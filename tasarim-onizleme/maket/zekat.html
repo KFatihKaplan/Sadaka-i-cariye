@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr" data-tasarim="a" data-tema="acik">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Maket · Zekât hesabı</title>
+  <link rel="stylesheet" href="maket.css">
+  <link rel="stylesheet" href="ibadet.css">
+  <script src="ibadet-ortak.js"></script>
+  <script src="maket.js"></script>
+</head>
+<body>
+<main id="icerik">
+  <p class="maket-notu" data-ikon="taslak">MAKET – saatler, tarihler, sayılar ve metinler örnektir; gerçekleri kaynaktan gelecek.</p>
+  <header class="sayfa-basligi">
+    <p class="ekmek">İbadet › Zekât hesabı</p>
+    <h1>Zekât düşüyor mu, ne kadar?</h1>
+    <p>Malını gir; <span class="kelime">nisabın</span> üstünde mi altında mı, hemen gör. <span class="mezhep-notu">Hanefî mezhebine göre</span></p>
+  </header>
+
+  <aside class="aciklayici" aria-label="Kelime açıklaması">
+    <header><strong>Nisap</strong><span class="yt" style="font-family:inherit;font-size:.8rem">[Arapçası kaynaktan]</span></header>
+    <div class="satir"><b>Kısaca</b><span class="yt">[Günlük dille bir cümle: zekâtın başladığı zenginlik sınırı]</span></div>
+    <div class="satir"><b>Bir örnekle</b><span class="yt">[Somut örnek: şu kadar altını olan sınırın üstündedir…]</span></div>
+    <div class="satir"><b>Nerede karşına çıkar?</b><span>Zekât, fitre ve kurban konularında.</span></div>
+    <a href="#">Delilini ve ayrıntısını gör →</a>
+  </aside>
+  <p class="kutu-notu">↑ Altı noktalı bir kelimeye (ör. “nisabın”) dokununca açılan açıklama kutusu. Sitedeki bütün zor kelimelerde aynı kutu açılır.</p>
+
+  <section class="bolum">
+    <h2>1 · Neyin var?</h2>
+    <div class="kutu">
+      <div class="hesap" data-hesap>
+        <label>Nakit ve banka <small>TL</small><input inputmode="decimal" data-arti value="300000"></label>
+        <label>Altın <small>gram</small><input inputmode="decimal" data-altin value="40"></label>
+        <label>Gümüş <small>gram</small><input inputmode="decimal" data-gumus value="0"></label>
+        <label>Ticaret malı <small>bugünkü değeri, TL</small><input inputmode="decimal" data-arti value="0"></label>
+        <label>Alacakların <small>geri alacağından emin olduğun, TL</small><input inputmode="decimal" data-arti value="30000"></label>
+        <label class="eksi">Borçların <small>düşülür, TL</small><input inputmode="decimal" data-eksi value="60000"></label>
+        <label>Gram altın fiyatı <small>bugün, TL · kendin gir</small><input inputmode="decimal" data-fiyat value="6000"></label>
+      </div>
+      <p class="kucuk">Girdiğin hiçbir şey cihazından çıkmaz. Ev, araba, ev eşyası gibi temel ihtiyaçlar hesaba katılmaz: <span class="yt">[kaynaklı liste]</span></p>
+    </div>
+  </section>
+
+  <section class="bolum">
+    <h2>2 · Sonuç</h2>
+    <div class="kutu">
+      <div class="terazi">
+        <div class="serit"><div class="dolgu" data-dolgu style="width:72%"></div><div class="esik" data-esik style="left:42%"><span>Nisap · <b data-nisap>480.000 TL</b></span></div></div>
+        <div class="uclar"><span>0</span><span>Zekâta tabi malın: <b data-toplam>460.000 TL</b></span></div>
+      </div>
+      <div class="sonuc" data-sonuc>
+        <span class="hukum" data-hukum>Nisabın üstündesin: zekât düşer.</span>
+        <span class="tutar" data-tutar>11.500 TL</span>
+        <span class="kucuk" data-aciklama>Malının kırkta biri. <span class="yt">[Oranın delili: hadis, kitap ve numarasıyla]</span></span>
+      </div>
+      <ul class="sartlar">
+        <li><label><input type="checkbox" checked><span>Bu mal bir <span class="kelime">kamerî yıldır</span> elimde ve nisabın altına düşmedi.</span></label></li>
+        <li><label><input type="checkbox" checked><span>Temel ihtiyaçlarım ve borçlarım düşüldükten sonraki tutar bu.</span></label></li>
+      </ul>
+      <p class="kucuk">Bu bir hesap yardımcısıdır, fetva değildir. Özel durumlar için müftülüğe danış.</p>
+    </div>
+  </section>
+
+  <section class="bolum">
+    <h2>Nisap nedir, neden var?</h2>
+    <p class="yt">[Nisabın altın ve gümüş ölçüsü, gram karşılığı ve hangi kaynağa göre alındığı; hikmeti ayrı başlıkta]</p>
+    <div class="delil-satiri"><b>Ayet</b><span class="yt">[Zekâtı emreden ve kimlere verileceğini sayan ayetler]</span></div>
+    <div class="delil-satiri hadis"><b>Hadis · sahih</b><span class="yt">[Nisap miktarını ve oranı bildiren hadis; kitap, numara]</span></div>
+  </section>
+</main>
+<script>
+// Maket hesabı: nisap makette 80 gram altın alındı (örnek); gerçek ölçü kaynaktan gelecek.
+(() => {
+  const k = document.querySelector('[data-hesap]'); if (!k) return;
+  const say = (el) => Number(String(el.value).replace(/\./g, '').replace(',', '.')) || 0;
+  const tl = (n) => Math.round(n).toLocaleString('tr-TR') + ' TL';
+  const hesapla = () => {
+    const fiyat = say(k.querySelector('[data-fiyat]'));
+    let toplam = say(k.querySelector('[data-altin]')) * fiyat + say(k.querySelector('[data-gumus]')) * fiyat / 80;
+    k.querySelectorAll('[data-arti]').forEach((e) => (toplam += say(e)));
+    k.querySelectorAll('[data-eksi]').forEach((e) => (toplam -= say(e)));
+    toplam = Math.max(0, toplam);
+    const nisap = 80 * fiyat, ust = Math.max(nisap * 2.4, toplam * 1.1, 1);
+    document.querySelector('[data-dolgu]').style.width = (toplam / ust * 100) + '%';
+    document.querySelector('[data-esik]').style.left = (nisap / ust * 100) + '%';
+    document.querySelector('[data-nisap]').textContent = tl(nisap);
+    document.querySelector('[data-toplam]').textContent = tl(toplam);
+    const uste = toplam >= nisap, s = document.querySelector('[data-sonuc]');
+    s.classList.toggle('alti', !uste);
+    document.querySelector('[data-hukum]').textContent = uste ? 'Nisabın üstündesin: zekât düşer.' : 'Nisabın altındasın: zekât düşmez.';
+    document.querySelector('[data-tutar]').textContent = uste ? tl(toplam / 40) : '0 TL';
+    document.querySelector('[data-aciklama]').hidden = !uste;
+  };
+  k.addEventListener('input', hesapla); hesapla();
+  const alt = new URLSearchParams(location.search).get('ornek');
+  if (alt === 'alti') { k.querySelector('[data-arti]').value = '50000'; hesapla(); }
+})();
+</script>
+</body>
+</html>

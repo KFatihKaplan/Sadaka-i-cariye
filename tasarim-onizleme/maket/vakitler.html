@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="tr" data-tasarim="a" data-tema="acik">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Maket · Namaz vakitleri</title>
+  <link rel="stylesheet" href="maket.css">
+  <link rel="stylesheet" href="ibadet.css">
+  <script src="ibadet-ortak.js"></script>
+  <script src="maket.js"></script>
+</head>
+<body>
+<main id="icerik">
+  <p class="maket-notu" data-ikon="taslak">MAKET – saatler, tarihler, sayılar ve metinler örnektir; gerçekleri kaynaktan gelecek.</p>
+  <header class="sayfa-basligi">
+    <p class="ekmek">İbadet › Namaz vakitleri</p>
+    <h1>Namaz vakitleri</h1>
+    <p>Vakitler güneşin gökyüzündeki yerine göre belirlenir. Şehrini seç; bugünün vakitlerini ve neye göre hesaplandığını gör.</p>
+  </header>
+
+  <section class="kutu" aria-label="Bugünün vakitleri">
+    <div class="sehir-secici">
+      <label>Şehir
+        <select><option>İstanbul</option><option>Ankara</option><option>İzmir</option></select>
+      </label>
+      <button class="dugme cizgili" type="button" data-ikon="konum">Konumumu kullan</button>
+    </div>
+    <p class="kucuk">Konumun cihazından çıkmaz; hesap tarayıcında yapılır.</p>
+
+    <div class="siradaki-satiri">
+      <strong>İkindiye kalan</strong>
+      <span class="sayac">01.18.24</span>
+    </div>
+    <ol class="vakitler">
+      <li class="gecti"><span>İmsak</span><b>06.49</b></li>
+      <li class="gecti"><span>Güneş</span><b>08.21</b></li>
+      <li class="gecti"><span>Öğle</span><b>13.12</b></li>
+      <li class="siradaki"><span>İkindi</span><b>15.42</b></li>
+      <li><span>Akşam</span><b>17.53</b></li>
+      <li><span>Yatsı</span><b>19.19</b></li>
+    </ol>
+    <p class="kucuk">31 Aralık 2026 Perşembe · 21 Receb 1448 · Hesaplanan vakittir; resmî vakit için <a href="#">Diyanet'in sayfasına</a> bak.</p>
+  </section>
+
+  <section class="bolum">
+    <h2>Vakit neye göre belirlenir?</h2>
+    <p>Her vakit güneşin bir durumuna bağlıdır. Çizgide bir vakte dokun; ona karşılık gelen güneş durumunu ve delilini gör.</p>
+    <div class="kutu">
+      <svg class="gun-yayi" viewBox="0 0 360 150" role="img" aria-label="Güneşin gün içindeki yolu ve altı vakit">
+        <path class="gece" d="M10 128 Q45 122 70 100"/>
+        <path class="gece" d="M290 100 Q315 122 350 128"/>
+        <path class="yay" d="M70 100 Q180 -80 290 100"/>
+        <line class="ufuk" x1="6" y1="100" x2="354" y2="100"/>
+        <circle class="gunes" cx="202" cy="13.6" r="9"/>
+        <circle class="nokta" cx="40" cy="117" r="5"/><text x="40" y="140">İmsak</text>
+        <circle class="nokta" cx="70" cy="100" r="5"/><text x="96" y="92">Güneş</text>
+        <circle class="nokta" cx="182" cy="10" r="5"/><text class="koyu" x="160" y="34">Öğle</text>
+        <circle class="nokta" cx="235" cy="32.5" r="5"/><text class="koyu" x="262" y="34">İkindi</text>
+        <circle class="nokta" cx="290" cy="100" r="5"/><text x="262" y="92">Akşam</text>
+        <circle class="nokta" cx="320" cy="117" r="5"/><text x="320" y="140">Yatsı</text>
+        <text x="24" y="96">ufuk</text>
+      </svg>
+      <dl class="tanim-listesi">
+        <div><dt>İmsak</dt><dd class="yt">[Güneşin ufka göre durumu ve Diyanet'in ölçüsü; kaynaktan]</dd></div>
+        <div><dt>Öğle</dt><dd class="yt">[Güneşin tepe noktasını geçmesi; kaynaktan]</dd></div>
+        <div><dt>İkindi</dt><dd class="yt">[Gölge boyu ölçüsü; Hanefî mezhebine göre; kaynaktan]</dd></div>
+        <div><dt>Akşam</dt><dd class="yt">[Güneşin batması; kaynaktan]</dd></div>
+        <div><dt>Yatsı</dt><dd class="yt">[Şafağın kaybolması; kaynaktan]</dd></div>
+      </dl>
+      <div class="delil-satiri"><b>Ayet</b><span class="yt">[Vakitlere işaret eden ayet, AyetBlogu ile]</span></div>
+      <div class="delil-satiri hadis"><b>Hadis · sahih</b><span class="yt">[Vakitlerin başını ve sonunu bildiren hadis, kitap ve numarasıyla]</span></div>
+    </div>
+  </section>
+
+  <section class="bolum">
+    <h2>Ramazan neden her yıl geri gider?</h2>
+    <p>Çünkü Ramazan ay takvimine bağlıdır ve ay yılı güneş yılından kısadır. Aradaki fark her yıl birikir.</p>
+    <div class="kutu">
+      <div class="yil-karsilastirma">
+        <div class="yil-cubugu"><span>Güneş yılı</span><i></i></div>
+        <div class="yil-cubugu ay"><span>Ay yılı</span><i></i></div>
+      </div>
+      <p class="kucuk">Ramazan'ın yıllar içinde mevsimler arasında kayışı (örnek gösterim):</p>
+      <div class="kayma" aria-hidden="true">
+        <div class="kayma-satiri aylar"><span></span><i>O</i><i>Ş</i><i>M</i><i>N</i><i>M</i><i>H</i><i>T</i><i>A</i><i>E</i><i>E</i><i>K</i><i>A</i></div>
+        <div class="kayma-satiri"><span>1. yıl</span><i></i><i></i><i></i><i></i><i></i><i class="r"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="kayma-satiri"><span>4. yıl</span><i></i><i></i><i></i><i></i><i class="r"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="kayma-satiri"><span>7. yıl</span><i></i><i></i><i></i><i class="r"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="kayma-satiri"><span>10. yıl</span><i></i><i></i><i class="r"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <p class="yt">[Kaç günlük fark olduğu ve Ramazan'ın bütün mevsimleri kaç yılda dolaştığı; kaynaklı anlatım]</p>
+      <div class="delil-satiri"><b>Ayet</b><span class="yt">[Ayların ve hilalin vakit ölçüsü oluşuna dair ayet]</span></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -9,7 +9,7 @@
   kok.dataset.tema = tema;
   if (sorgu.has('cekim')) kok.dataset.cekim = '1';
 
-  const SITE_ADI = 'Delil'; // geçici ad
+  const SITE_ADI = window.MAKET_ADI || 'Delil'; // geçici ad
 
   const yollar = {
     ayet: '<path d="M4 5.5c2.5-1 5.5-1 8 .5 2.5-1.5 5.5-1.5 8-.5V18c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z"/><path d="M12 6v12.5"/>',
@@ -31,6 +31,11 @@
     zaman: '<path d="M3 12h18"/><circle cx="6" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="18" cy="12" r="2"/>',
     domino: '<rect x="4" y="5" width="5" height="14" rx="1"/><rect x="12" y="6" width="5" height="14" rx="1" transform="rotate(14 14.5 13)"/>',
     taslak: '<path d="M12 4l9 16H3z"/><path d="M12 10v5M12 17.5v.1"/>',
+    ibadet: '<path d="M6 20V11a6 6 0 0 1 12 0v9"/><path d="M4 20h16M12 5V3"/>',
+    saat: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/>',
+    takvim: '<rect x="4" y="5.5" width="16" height="14" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/>',
+    kelime: '<path d="M5 5.5h14v10H11l-4 3.5v-3.5H5z"/><path d="M9 9.5h6M9 12.5h4"/>',
+    konum: '<path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
   };
   const ikon = (ad) => `<svg class="ikon" viewBox="0 0 24 24" aria-hidden="true">${yollar[ad] || ''}</svg>`;
 
@@ -40,7 +45,7 @@
   };
   const buSayfa = location.pathname.split('/').pop() || 'anasayfa.html';
 
-  const menuOgeleri = [
+  const menuOgeleri = window.MAKET_MENU || [
     ['Ana sayfa', 'yildiz', 'anasayfa.html'],
     ['Sorular', 'sorular', 'konu.html'],
     ['Kitaplık', 'kitaplik', '#'],
