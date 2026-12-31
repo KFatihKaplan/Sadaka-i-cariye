@@ -11,4 +11,7 @@ export default defineConfig({
   base,
   trailingSlash: 'always',
   integrations: [sitemap()],
+  // Geliştirme sunucusu bu klasörleri izlemez: arastirma/ içinde on binlerce indirilmiş sayfa var;
+  // izlenince sunucu çok geç açılıyor ve içerik ayarı zaman aşımına uğruyor. Site bu klasörlerden bir şey okumaz.
+  vite: { server: { watch: { ignored: ['**/arastirma/**', '**/tasarim-onizleme/**', '**/dist-onizleme/**'] } } },
 });
