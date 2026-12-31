@@ -9,6 +9,16 @@ import { dirname, join } from 'node:path';
 export const temizle = (metin) => metin.replace(/\s*\([٠-٩]+\)/g, '').replace(/\s+/g, ' ').trim();
 export const ilkAdres = (url) => (Array.isArray(url) ? url[0] : url);
 
+/**
+ * Sözlük tanımının sonundaki editör notunu ("(Tanım editöre ait; …)" gibi) tanımdan ayırır.
+ * Not okura gösterilmez; `editorNotu` alanına yazılır ve DOGRULAMA.md'de listelenir.
+ */
+export function notuAyir(aciklama) {
+  const es = /\s*\(([^()]*(?:Tanım|sözlük tanımı)[^()]*)\)\s*$/.exec(aciklama);
+  if (!es) return { tanim: aciklama.trim(), not: undefined };
+  return { tanim: aciklama.slice(0, es.index).trim(), not: es[1].trim() };
+}
+
 // ---- YAML yazıcı: kısa metin çift tırnakla, uzun metin katlamalı (>-), Arapça tek satırda.
 const B = (n) => '  '.repeat(n);
 function sar(metin, genislik = 100) {

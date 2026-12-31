@@ -13,6 +13,7 @@
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { notuAyir } from '../scripts/lib/icerik-yaz.mjs';
 
 const kok = join(dirname(fileURLToPath(import.meta.url)), '..');
 const sozlukKlasoru = join(kok, 'src/content/sozluk');
@@ -33,17 +34,21 @@ for (const rapor of raporlar) {
 }
 
 const sonuc = { yeni: [], eklenen: [], atlanan: [] };
-const ekAlanlar = (ornek, nerede) => [ornek ? `ornek: ${y(ornek)}` : null, nerede ? `nerede: ${y(nerede)}` : null].filter(Boolean);
+// Ajanın bize yazdığı not ("sözlükte kaydı zaten var") okura gösterilmez.
+const ajanNotsuz = (metin) => String(metin).replace(/\s*\(sözlükte kaydı zaten var\)/g, '');
+const ekAlanlar = (ornek, nerede) => [ornek ? `ornek: ${y(ornek)}` : null, nerede ? `nerede: ${y(ajanNotsuz(nerede))}` : null].filter(Boolean);
 
 for (const [kimlik, t] of terimler) {
   const dosya = join(sozlukKlasoru, `${kimlik}.yaml`);
   if (existsSync(dosya)) continue; // aşağıdaki ortak döngü yalnız eksik alanları ekler
   if (!/^[a-z0-9-]+$/.test(kimlik) || !t.terim || !t.kisaAciklama) { sonuc.atlanan.push(`${kimlik}: kimlik ya da tanım eksik`); continue; }
   if (!kaynaklar.has(t.kaynakKimlik)) { sonuc.atlanan.push(`${kimlik}: "${t.kaynakKimlik}" adlı kaynak kaydı yok`); continue; }
+  const { tanim, not: editorNotu } = notuAyir(t.kisaAciklama);
   const satirlar = [
     `# ${t.konu} konusunun raporundan arastirma/ibadet-sozluk.mjs ile üretildi.`,
     `terim: ${y(t.terim)}`,
-    `kisaAciklama: ${y(t.kisaAciklama)}`,
+    `kisaAciklama: ${y(tanim)}`,
+    editorNotu ? `editorNotu: ${y(editorNotu)}` : null,
     t.arapca ? `arapca: ${y(t.arapca)}` : null,
     ...ekAlanlar(t.ornek, t.nerede),
     `durum: "incelemede"`,

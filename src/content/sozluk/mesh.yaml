@@ -1,8 +1,7 @@
 # teyemmum konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
 terim: "Mesh"
-kisaAciklama: >-
-  Eli bir uzvun üzerinde gezdirmek; teyemmümde yüz ve eller mesh edilir. (Tanım editöre ait; kaynak
-  teyemmümdeki kullanımı gösterir.)
+kisaAciklama: "Eli bir uzvun üzerinde gezdirmek; teyemmümde yüz ve eller mesh edilir."
+editorNotu: "Tanım editöre ait; kaynak teyemmümdeki kullanımı gösterir."
 arapca: "المسح"
 durum: "incelemede"
 atiflar:

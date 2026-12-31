@@ -9,7 +9,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { dosyalariYaz, yamlYaz } from '../scripts/lib/icerik-yaz.mjs';
+import { dosyalariYaz, notuAyir, yamlYaz } from '../scripts/lib/icerik-yaz.mjs';
 
 const kok = join(dirname(fileURLToPath(import.meta.url)), '..');
 const raporlar = JSON.parse(readFileSync(join(kok, 'arastirma/RAPORLAR.json'), 'utf8'));
@@ -138,7 +138,9 @@ const uyarilar = [];
 const dosyalar = [];
 for (const t of [...secilen.values()].sort((a, b) => a.kimlik.localeCompare(b.kimlik))) {
   const atiflar = t.atiflar ?? atiflariKur(t, uyarilar);
-  let aciklama = t.kisaAciklama.trim();
+  // Tanımın sonundaki editör notu okura gösterilmez; ayrı alana alınır.
+  const { tanim, not: editorNotu } = notuAyir(t.kisaAciklama.trim());
+  let aciklama = tanim;
   if (atiflar.length === 0 && !aciklama.includes('[KAYNAK GEREKLİ]')) aciklama += ' [KAYNAK GEREKLİ]';
   // Ajanın kaynaktan betikle kopyalamadığını bildirdiği Arapça yazımlar sözlüğe alınmaz.
   const ARAPCA_ATLA = ['adalet-zabt', 'sened'];
@@ -146,7 +148,7 @@ for (const t of [...secilen.values()].sort((a, b) => a.kimlik.localeCompare(b.ki
   dosyalar.push([
     `src/content/sozluk/${t.kimlik}.yaml`,
     `# ${t.konu} konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.\n` +
-      yamlYaz({ terim: t.terim, kisaAciklama: aciklama, arapca, durum: 'incelemede', atiflar }) +
+      yamlYaz({ terim: t.terim, kisaAciklama: aciklama, editorNotu, arapca, durum: 'incelemede', atiflar }) +
       '\n',
   ]);
 }

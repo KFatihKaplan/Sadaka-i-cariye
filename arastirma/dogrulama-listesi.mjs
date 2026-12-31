@@ -58,7 +58,7 @@ Konuları yazan araştırma ajanlarının raporlarından betikle üretilir (\`no
 - Hadislerin Türkçesi kelime kelime çeviri değil, sitenin kendi anlam aktarımıdır; her biri Arapçasıyla karşılaştırılmalıdır.
 - Arapça alıntılar shamela.ws ve sunnah.com'daki dijital metinlerden araçla kopyalandı; basılı nüshalarla karşılaştırılmadı.
 - Hadislerin sıhhat derecesi ve hükmü veren âlim her kartta yazılıdır; çoğu sunnah.com kaydından ya da tahkik notundan alınmıştır.
-- Sözlükteki kısa tanımların bir kısmı hazır bir sözlük tanımı değil, kaynağın kullanımından çıkarılmıştır; böyle olanlar tanımda belirtilmiştir.
+- Sözlükteki kısa tanımların bir kısmı hazır bir sözlük tanımı değil, kaynağın kullanımından çıkarılmıştır; böyle olanlar bu dosyanın sonundaki “Sözlük: editör notu olan terimler” listesindedir (not okura gösterilmez).
 - İki meal de (İzmirli, Elmalılı) tam metin olarak alındı ve \`taslak\` durumunda; onayı \`src/data/kuran/meal-ayarlari.json\` içinden verilir (ayrıntı \`LISANSLAR.md\`).
 - **İbadet bölümü (1.1.2027):** altı sayfa Hanefî mezhebine göre yazıldı; dört mezhep ayrı ayrı anlatılmadı. Araçlardaki (vakit, takvim, zekât hesabı, farz haritası, namaz adımları) her bilgi sayfanın metninde de atıflı olarak geçer. Namazda okunanların Latin harfli okunuşu ve Türkçe anlamı sitenin kendi yazımıdır; Arapçasıyla karşılaştırılmalıdır. Vakitler Diyanet'in ilan ettiği saatlerle sınandı (48 vakitte en büyük fark 1 dakika) ama resmî takvimin yerini tutmaz; temkin dakikaları resmî belgeden değildir (ayrıntı \`LISANSLAR.md\`). Zekât hesabı Din İşleri Yüksek Kurulu'nun ölçüsünü (24 ayar 80,18 gram altın) esas alır; klasik Hanefî kaynaklardaki farklar sayfanın Derin katmanındadır.
 - **Zor kelimeler:** sözlükteki \`ornek\` (bir örnekle) ve \`nerede\` alanları kaynaktan alıntı değil, tanımı somutlaştıran editör cümleleridir; her biri tanımla birlikte okunup onaylanmalıdır.
@@ -87,6 +87,25 @@ ${liste(r.ilahiyatciDikkat)}
 
 ${uslupBolumu(k.uslup)}`;
 }
+
+// Sözlükte editör notu ya da kaynak eksiği olan terimler (notlar okura gösterilmez; yalnız burada durur).
+const sozlukKlasoru = join(kok, 'src/content/sozluk');
+const alan = (metin, ad) => {
+  const tek = new RegExp(`^${ad}:\\s*"((?:[^"\\\\]|\\\\.)*)"\\s*$`, 'm').exec(metin);
+  if (tek) return JSON.parse(`"${tek[1]}"`);
+  const cok = new RegExp(`^${ad}:\\s*>-\\n((?:  .*\\n?)+)`, 'm').exec(metin);
+  return cok ? cok[1].replace(/\s+/g, ' ').trim() : '';
+};
+const notlular = readdirSync(sozlukKlasoru).filter((ad) => ad.endsWith('.yaml')).map((ad) => {
+  const metin = readFileSync(join(sozlukKlasoru, ad), 'utf8');
+  return { kimlik: ad.replace(/\.yaml$/, ''), terim: alan(metin, 'terim'), not: alan(metin, 'editorNotu'), eksik: metin.includes('[KAYNAK GEREKLİ]') };
+}).filter((t) => t.not || t.eksik);
+cikti += `## Sözlük: editör notu olan terimler
+
+Bu notlar sitede okura gösterilmez; tanım onaylanırken göz önünde tutulmalıdır. Dosyalar: \`src/content/sozluk/<kimlik>.yaml\`.
+
+${notlular.map((t) => `- **${t.terim}** (\`${t.kimlik}\`): ${[t.not, t.eksik ? 'tanımın kaynağı eksik; sayfada \`[KAYNAK GEREKLİ]\` işareti duruyor.' : ''].filter(Boolean).join(' ')}`).join('\n') || '- (yok)'}
+`;
 
 writeFileSync(join(kok, 'DOGRULAMA.md'), cikti, 'utf8');
 console.log(`✓ DOGRULAMA.md (${konular.length} konu)`);

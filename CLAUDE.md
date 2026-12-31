@@ -26,7 +26,7 @@ Kullanıcıyla Türkçe konuş; kıdemli geliştirici değil, önemli teknik kar
 - Ses: doğrulanmış serbest kayıt yok; oynatıcı gizli kalır.
 - Hadis Türkçesi: sitenin kendi anlam aktarımı (`ceviriTuru: editor-meali`).
 - Kullanılmaz: Quran.com / Quran Foundation verisi, KFGQPC Hafs yazı tipi, telifli tenkitli neşirlerin metni (yalnız karşılaştırma için bakılır).
-- Yayın: GitHub Pages, herkese açık depo. **31.12.2026 kararı:** onay süreci bitene kadar site önizleme modunda yayımlanır (`PUBLIC_ICERIK_MODU=onizleme`; iş akışında): taslaklar “onaylanmadı” bandıyla görünür, sayfalar `noindex`tir, bağlantı paylaşılmaz. `durum` onayı yine yalnız kullanıcıda.
+- Yayın: GitHub Pages, herkese açık depo; iş akışı derlenen siteyi `gh-pages` dalına gönderir, Pages o dalı yayımlar (ayarda dal `gh-pages` olmalı). **31.12.2026 kararı:** onay süreci bitene kadar site önizleme modunda yayımlanır (`PUBLIC_ICERIK_MODU=onizleme`; iş akışında): taslaklar “onaylanmadı” bandıyla görünür, sayfalar `noindex`tir, bağlantı paylaşılmaz. `durum` onayı yine yalnız kullanıcıda.
 - İbadet ve uygulama sayfaları (namaz, zekât, vakitler vb.) **Hanefî mezhebine göre** yazılır; dört mezhep ayrı ayrı anlatılmaz, sayfada “Hanefî mezhebine göre” notu durur (31.12.2026 kararı).
 
 ## Kod
@@ -39,7 +39,7 @@ Kullanıcıyla Türkçe konuş; kıdemli geliştirici değil, önemli teknik kar
 - Adlandırma: içerik alanları ve dosya adları Türkçe, ASCII harflerle.
 
 ## Nerede ne var
-- `src/content/konular/*.md` konu · `hadisler/*.yaml` hadis · `kaynaklar/*.yaml` eser künyesi (dosya adı = kimlik) · `sozluk/*.yaml` terim · şema `src/content.config.ts`
+- `src/content/konular/*.md` konu · `hadisler/*.yaml` hadis · `kaynaklar/*.yaml` eser künyesi (dosya adı = kimlik) · `sozluk/*.yaml` terim (`editorNotu` okura gösterilmez, `DOGRULAMA.md`'de listelenir) · şema `src/content.config.ts`
 - `src/components/gorsel/*.astro`: konuya özel etkileşimli görseller. Konu dosyasında `gorsel: { tur: ozel, bilesen: Ad, ad, veri }`; bileşen `{ veri, konu }` alır, dinî/olgusal metin bileşene gömülmez, `veri`den gelir.
 - İbadet bölümü: `src/pages/ibadet/` (giriş + konu şablonu) · araçlar `src/components/gorsel/{NamazVakitleri,RamazanKaymasi,DiniGunler,ZekatHesabi,FarzHaritasi,NamazAdimlari}.astro` · “Bugün” şeridi `src/components/ibadet/BugunSeridi.astro` (ana sayfada da durur; veriyi namaz-vakitleri ve kandiller konularının `gorsel.veri`sinden alır) · tarayıcı betikleri `src/scripts/vakit-hesabi.ts` (güneş konumundan vakit; dış kitaplık yok) ve `src/scripts/ibadet.ts` (konum, sıradaki vakit, hicrî tarih) · il koordinatları `src/data/sehirler.json` (GeoNames, CC BY 4.0) · `gorsel.yer: ust` bileşeni başlığın hemen altına koyar · veri sözleşmeleri `arastirma/IBADET-TARIFI.md`
 - Sözlük kaydında `ornek` ve `nerede` alanları açıklayıcı kutuyu doldurur (“Kısaca / Bir örnekle / Nerede karşına çıkar?”); `ornek` yalnız tanımı somutlaştırır, yeni hüküm içermez.

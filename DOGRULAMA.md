@@ -13,7 +13,7 @@ Konuları yazan araştırma ajanlarının raporlarından betikle üretilir (`nod
 - Hadislerin Türkçesi kelime kelime çeviri değil, sitenin kendi anlam aktarımıdır; her biri Arapçasıyla karşılaştırılmalıdır.
 - Arapça alıntılar shamela.ws ve sunnah.com'daki dijital metinlerden araçla kopyalandı; basılı nüshalarla karşılaştırılmadı.
 - Hadislerin sıhhat derecesi ve hükmü veren âlim her kartta yazılıdır; çoğu sunnah.com kaydından ya da tahkik notundan alınmıştır.
-- Sözlükteki kısa tanımların bir kısmı hazır bir sözlük tanımı değil, kaynağın kullanımından çıkarılmıştır; böyle olanlar tanımda belirtilmiştir.
+- Sözlükteki kısa tanımların bir kısmı hazır bir sözlük tanımı değil, kaynağın kullanımından çıkarılmıştır; böyle olanlar bu dosyanın sonundaki “Sözlük: editör notu olan terimler” listesindedir (not okura gösterilmez).
 - İki meal de (İzmirli, Elmalılı) tam metin olarak alındı ve `taslak` durumunda; onayı `src/data/kuran/meal-ayarlari.json` içinden verilir (ayrıntı `LISANSLAR.md`).
 - **İbadet bölümü (1.1.2027):** altı sayfa Hanefî mezhebine göre yazıldı; dört mezhep ayrı ayrı anlatılmadı. Araçlardaki (vakit, takvim, zekât hesabı, farz haritası, namaz adımları) her bilgi sayfanın metninde de atıflı olarak geçer. Namazda okunanların Latin harfli okunuşu ve Türkçe anlamı sitenin kendi yazımıdır; Arapçasıyla karşılaştırılmalıdır. Vakitler Diyanet'in ilan ettiği saatlerle sınandı (48 vakitte en büyük fark 1 dakika) ama resmî takvimin yerini tutmaz; temkin dakikaları resmî belgeden değildir (ayrıntı `LISANSLAR.md`). Zekât hesabı Din İşleri Yüksek Kurulu'nun ölçüsünü (24 ayar 80,18 gram altın) esas alır; klasik Hanefî kaynaklardaki farklar sayfanın Derin katmanındadır.
 - **Zor kelimeler:** sözlükteki `ornek` (bir örnekle) ve `nerede` alanları kaynaktan alıntı değil, tanımı somutlaştıran editör cümleleridir; her biri tanımla birlikte okunup onaylanmalıdır.
@@ -1021,3 +1021,16 @@ Sayfa: `/ibadet/namaz-nasil-kilinir/` · Dosya: `src/content/konular/namaz-nasil
 - İbn Mes'ûd'un 'yalnız ilk tekbirde el kaldırdı' rivayeti: Tirmizî hasen diyor, zayıf sayanlar var; kartta 'hasen' yazıldı.
 - Sübhâneke rivayeti (Ebû Dâvûd 776) Arnaût'a göre 'sahih li-gayrihî'; kartta 'sahih' seçildi, tartışma notta.
 
+## Sözlük: editör notu olan terimler
+
+Bu notlar sitede okura gösterilmez; tanım onaylanırken göz önünde tutulmalıdır. Dosyalar: `src/content/sozluk/<kimlik>.yaml`.
+
+- **Hades** (`hades`): Tanım editöre ait; kaynak yalnız küçük-büyük hades ayrımını ve teyemmümle ilişkisini gösterir.
+- **Hamr** (`hamr`): İçki konusundaki kaynaklardan çıkarıldı; hazır bir sözlük tanımı değildir.
+- **İllet** (`illet`): tanımın kaynağı eksik; sayfada `[KAYNAK GEREKLİ]` işareti duruyor.
+- **İlmihal** (`ilmihal`): Tanım editöre ait; kaynak bu türü inceler.
+- **Mesh** (`mesh`): Tanım editöre ait; kaynak teyemmümdeki kullanımı gösterir.
+- **Mevzû (uydurma)** (`mevzu`): Tanım, arama sonucundaki kısmi metinden özetlendi; tam sayfa okunmalı.
+- **Münker** (`munker`): Tanım, arama sonucundaki kısmi metinden özetlendi; bazı âlimler terimi daha geniş kullanabilir, kontrol edilmeli.
+- **Ruhsat** (`ruhsat`): Tanım bu kullanıma dayanır; usul kitabından alınmadı.
+- **Tedrîc** (`tedric`): Kurtubî’nin kullanımından çıkarıldı; hazır bir sözlük tanımı değildir.

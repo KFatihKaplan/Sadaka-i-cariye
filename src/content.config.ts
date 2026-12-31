@@ -163,6 +163,8 @@ const sozluk = defineCollection({
       terim: z.string(),
       kisaAciklama: z.string(),
       arapca: z.string().optional(),
+      /** Onaylayacak kişi için not (ör. "tanım editöre ait"); okura gösterilmez, DOGRULAMA.md'de listelenir. */
+      editorNotu: z.string().optional(),
       /** Açıklayıcı kutu: tanımı somutlaştıran tek cümle (yeni hüküm içermez). */
       ornek: z.string().optional(),
       /** Açıklayıcı kutu: okur bu kelimeyle nerede karşılaşır. */

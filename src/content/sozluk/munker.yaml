@@ -1,9 +1,9 @@
 # mucizeler konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
 terim: "Münker"
-kisaAciklama: >-
-  Zayıf bir râvinin, kendisinden daha güvenilir olanlara aykırı aktardığı rivayet. (Tanım, arama
-  sonucundaki kısmi metinden özetlendi; bazı âlimler terimi daha geniş kullanabilir, kontrol
-  edilmeli.)
+kisaAciklama: "Zayıf bir râvinin, kendisinden daha güvenilir olanlara aykırı aktardığı rivayet."
+editorNotu: >-
+  Tanım, arama sonucundaki kısmi metinden özetlendi; bazı âlimler terimi daha geniş kullanabilir,
+  kontrol edilmeli.
 durum: "incelemede"
 atiflar:
   - kaynak: "nuzhetun-nazar"

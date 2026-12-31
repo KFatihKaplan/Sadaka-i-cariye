@@ -48,7 +48,7 @@ npm run build      # canlı derleme: yalnız onaylı içerik
 
 ## Yayın
 
-`main` dalına gönderilen her değişiklik GitHub Actions ile derlenir ve GitHub Pages'te yayımlanır (`.github/workflows/yayin.yml`).
+`main` dalına gönderilen her değişiklik GitHub Actions ile derlenir ve derlenen site `gh-pages` dalına gönderilir; GitHub Pages o dalı yayımlar (`.github/workflows/yayin.yml`). Depo ayarı: Settings → Pages → “Deploy from a branch”, dal `gh-pages`, klasör `/ (root)`.
 
 ## Kaynaklar ve lisanslar
 

@@ -1,6 +1,7 @@
 # otuz-iki-farz konusunun raporundan arastirma/ibadet-sozluk.mjs ile üretildi.
 terim: "İlmihal"
-kisaAciklama: "Her Müslümanın bilmesi gereken inanç, ibadet ve ahlak bilgisini kısaca anlatan el kitabı. (Tanım editöre ait; kaynak bu türü inceler.)"
+kisaAciklama: "Her Müslümanın bilmesi gereken inanç, ibadet ve ahlak bilgisini kısaca anlatan el kitabı."
+editorNotu: "Tanım editöre ait; kaynak bu türü inceler."
 ornek: "Evdeki rafta duran, abdestin nasıl alınacağını anlatan küçük din kitabı bir ilmihaldir."
 nerede: "Otuz iki farz listesinin kaynağı anlatılırken"
 durum: "incelemede"
