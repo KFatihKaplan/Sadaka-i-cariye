@@ -1,0 +1,598 @@
+{
+  "tarih": "2026-12-31",
+  "karsilastirilanKaynak": "Elmalılı Muhammed Hamdi Yazır, Hak Dini Kur’an Dili (İnceleme - Tenkitli Metin), haz. Asım Cüneyd Köksal - Murat Kaya, Türkiye Yazma Eserler Kurumu Başkanlığı, İstanbul 2021, 6 cilt. https://ekitap.yek.gov.tr/urun/hak-dini-kur-an-dili--cilt-1-4-_743.aspx (telifli; metni alınmadı, yalnız karşılaştırıldı). Neşir ilk baskıyı tek başına esas almıyor: ilk baskı (M, 1935-1938) ile üç yazma nüshadan (B, H, F) seçme yapıyor, farkları dipnotta gösteriyor (1. cilt, s. 74-79).",
+  "yontem": "Altı cildin PDF’inden pdftotext ile metin çıkarıldı. Yalnız “Meâl-i Şerîfi” başlıklı bölümler alındı, ayetler neşrin ayet numaralarıyla ayrıldı, tefsir dışarıda bırakıldı. Örneklemdeki ayetler fark sonuçları görülmeden seçildi (yalnız 23:14 ile 99:7 elle bulundu). Kelimeler betikle hizalandı; büyük harf, şapka, kesme, noktalama, bitişik-ayrı yazım, b/p, d/t, ı/i farkları ile eski-yeni ses ve yazım farkları (iyman/iman, rabbınız/rabbiniz) ve açık harf hataları imlâ sayıldı; kalan farklar tek tek okunup sınıflandı. Ek olarak aynı betik bütün mealde çalıştırıldı.",
+  "ozet": {
+    "toplam": 70,
+    "ayni": 3,
+    "imlaFarki": 53,
+    "kelimeFarki": 13,
+    "bulunamadi": 1
+  },
+  "ayetler": [
+    {
+      "ayet": "1:1",
+      "sonuc": "bulunamadi",
+      "kaynakYeri": "1. cilt, s. 170",
+      "farkOrnegi": "Neşrin Fâtiha meal bölümü 2. ayetten başlıyor; besmele yalnız tefsirde tartışılıyor (s. 159)"
+    },
+    {
+      "ayet": "1:5",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "1. cilt, s. 170",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "1:7",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "1. cilt, s. 170",
+      "farkOrnegi": "dijital: ‘gadap’ / basılı: ‘gazab’"
+    },
+    {
+      "ayet": "2:2",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "1. cilt, s. 270",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "2:177",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "1. cilt, s. 679",
+      "farkOrnegi": "dijitalde “bulunanlar” yok; neşrin dipnotuna göre ilk baskıda da yok"
+    },
+    {
+      "ayet": "2:183",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "1. cilt, s. 704",
+      "farkOrnegi": "dijital: ‘iyman’ / basılı: ‘iman’"
+    },
+    {
+      "ayet": "2:255",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "1. cilt, s. 898",
+      "farkOrnegi": "dijital: ‘yaşıyan’ / basılı: ‘yaşayan’"
+    },
+    {
+      "ayet": "2:256",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "1. cilt, s. 898",
+      "farkOrnegi": "dijital: ‘iyman’ / basılı: ‘iman’"
+    },
+    {
+      "ayet": "2:282",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "1. cilt, s. 1028",
+      "farkOrnegi": "dijital: ‘küçük’ / basılı: ‘bir kāsır’; dipnota göre ilk baskı da ‘küçük’. Ayrıca dijitalde dizgi hatası: ‘korkun’ / ‘korksun’, ‘adama’ / ‘adam’"
+    },
+    {
+      "ayet": "2:286",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "1. cilt, s. 1042",
+      "farkOrnegi": "dijitalde 8 kelimelik parça eksik (‘kasdımız’ sözünden sonra); anlam bozuluyor"
+    },
+    {
+      "ayet": "3:7",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "2. cilt, s. 17",
+      "farkOrnegi": "dijital: ‘yamıklık’ / basılı: ‘yamukluk’"
+    },
+    {
+      "ayet": "3:19",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "2. cilt, s. 52",
+      "farkOrnegi": "dijital: ‘bagıyden’ / basılı: ‘bagyden’"
+    },
+    {
+      "ayet": "3:103",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "2. cilt, s. 144",
+      "farkOrnegi": "dijital: ‘biribirinizden’ / basılı: ‘birbirinizden’"
+    },
+    {
+      "ayet": "3:159",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "2. cilt, s. 191",
+      "farkOrnegi": "dijital: ‘deme ki’ / basılı: ‘Demek’"
+    },
+    {
+      "ayet": "4:1",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "2. cilt, s. 254",
+      "farkOrnegi": "dijital: ‘kömeleri’ / basılı: ‘kümeleri’"
+    },
+    {
+      "ayet": "4:34",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "2. cilt, s. 322",
+      "farkOrnegi": "dijital: ‘kenidlerini’ / basılı: ‘kendilerini’"
+    },
+    {
+      "ayet": "4:136",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "2. cilt, s. 462",
+      "farkOrnegi": "dijital: ‘ve’ / basılı: ‘da’ (tek ek/bağlaç)"
+    },
+    {
+      "ayet": "5:3",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "2. cilt, s. 508",
+      "farkOrnegi": "dijital: ‘deninizi’ / basılı: ‘dininizi’"
+    },
+    {
+      "ayet": "5:32",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "2. cilt, s. 614",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "6:59",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "2. cilt, s. 872",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "6:151",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "2. cilt, s. 997",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "7:172",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "3. cilt, s. 183",
+      "farkOrnegi": "dijital: ‘evet’ / basılı: Arapça ‘belâ’ sözü"
+    },
+    {
+      "ayet": "9:5",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "3. cilt, s. 291",
+      "farkOrnegi": "dijital: ‘o bir’ / basılı: ‘öbür’"
+    },
+    {
+      "ayet": "10:62",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "3. cilt, s. 541",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "12:4",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "3. cilt, s. 635",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "13:28",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "3. cilt, s. 746",
+      "farkOrnegi": "dijital: ‘iyman’ / basılı: ‘iman’"
+    },
+    {
+      "ayet": "14:7",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "3. cilt, s. 776",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "16:90",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "3. cilt, s. 856",
+      "farkOrnegi": "dijital: ‘bagiyden’ / basılı: ‘bagyden’"
+    },
+    {
+      "ayet": "17:23",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "3. cilt, s. 910",
+      "farkOrnegi": "dijital: ‘söye’ / basılı: ‘söyle’"
+    },
+    {
+      "ayet": "18:10",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 17",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "18:110",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 77",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "19:30",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 83",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "20:14",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 96",
+      "farkOrnegi": "cümle aynı; neşirde ayet numarası bir cümle önce konmuş"
+    },
+    {
+      "ayet": "21:107",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 134",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "23:14",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "4. cilt, s. 177",
+      "farkOrnegi": "dijitalde ‘mudgayı … kemik’ cümleciği (5 kelime) eksik"
+    },
+    {
+      "ayet": "24:35",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 252",
+      "farkOrnegi": "dijital: ‘zeytundan’ / basılı: ‘zeytinden’"
+    },
+    {
+      "ayet": "25:63",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 320",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "29:45",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 458",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "31:14",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 512",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "33:40",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "4. cilt, s. 560",
+      "farkOrnegi": "dijital: ‘Peygamberin’ / basılı: ‘Peygamberlerin’"
+    },
+    {
+      "ayet": "36:12",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 654",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "36:82",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 683",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "39:53",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 759",
+      "farkOrnegi": "dijital: ‘magrifet’ / basılı: ‘magfiret’"
+    },
+    {
+      "ayet": "41:53",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "4. cilt, s. 831",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "42:38",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "4. cilt, s. 856",
+      "farkOrnegi": "dijital: ‘şurâdır (danışıklıdır)’ / basılı: ‘şûrâ (danışıklı) dır’; dipnota göre ilk baskı dijitaldeki gibi"
+    },
+    {
+      "ayet": "49:13",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "5. cilt, s. 139",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "51:56",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "5. cilt, s. 212",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "55:13",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "5. cilt, s. 330",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "57:4",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "5. cilt, s. 393",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "59:22",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "5. cilt, s. 527",
+      "farkOrnegi": "dijital: ‘de’ / basılı: ‘da’"
+    },
+    {
+      "ayet": "62:9",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "5. cilt, s. 616",
+      "farkOrnegi": "dijital: ‘iyman’ / basılı: ‘iman’"
+    },
+    {
+      "ayet": "67:1",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "5. cilt, s. 795",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "67:2",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "5. cilt, s. 795",
+      "farkOrnegi": "dijital: ‘kadir edip’ / basılı: ‘takdir edip’ (dijitalde dizgi hatası olmalı)"
+    },
+    {
+      "ayet": "67:15",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "5. cilt, s. 866",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "73:20",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "6. cilt, s. 76",
+      "farkOrnegi": "dijitalde ‘olarak’ yok"
+    },
+    {
+      "ayet": "78:1",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "6. cilt, s. 159",
+      "farkOrnegi": "dijital: ‘soruşturuyorlar’ / basılı: ‘soruşuyorlar’"
+    },
+    {
+      "ayet": "87:1",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "6. cilt, s. 359",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "93:5",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "6. cilt, s. 506",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "94:5",
+      "sonuc": "ayni",
+      "kaynakYeri": "6. cilt, s. 531",
+      "farkOrnegi": ""
+    },
+    {
+      "ayet": "96:1",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "6. cilt, s. 568",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "97:3",
+      "sonuc": "kelimeFarki",
+      "kaynakYeri": "6. cilt, s. 584",
+      "farkOrnegi": "dijital: ‘hayırdır’ / basılı: ‘hayırlıdır’; dipnota göre ilk baskı da ‘hayırdır’"
+    },
+    {
+      "ayet": "99:7",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "6. cilt, s. 627-628",
+      "farkOrnegi": "dijital: ‘mıkdarı’ / basılı: ‘mikdârı’"
+    },
+    {
+      "ayet": "103:3",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "6. cilt, s. 689",
+      "farkOrnegi": "dijital: ‘iyman’ / basılı: ‘iman’"
+    },
+    {
+      "ayet": "108:1",
+      "sonuc": "ayni",
+      "kaynakYeri": "6. cilt, s. 801",
+      "farkOrnegi": ""
+    },
+    {
+      "ayet": "109:6",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "6. cilt, s. 842",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "110:1",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "6. cilt, s. 860",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "112:1",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "6. cilt, s. 901",
+      "farkOrnegi": "yalnız büyük harf, şapka, kesme, noktalama veya bitişik-ayrı yazım"
+    },
+    {
+      "ayet": "112:3",
+      "sonuc": "ayni",
+      "kaynakYeri": "6. cilt, s. 901",
+      "farkOrnegi": ""
+    },
+    {
+      "ayet": "113:1",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "6. cilt, s. 1004",
+      "farkOrnegi": "dijital: ‘di’ / basılı: ‘de’"
+    },
+    {
+      "ayet": "114:1",
+      "sonuc": "imlaFarki",
+      "kaynakYeri": "6. cilt, s. 1051",
+      "farkOrnegi": "dijital: ‘rabbına’ / basılı: ‘rabbine’"
+    }
+  ],
+  "ekTarama": {
+    "aciklama": "Bütün meal üzerinde otomatik tarama; tek tek elle doğrulanmadı.",
+    "eslesenBolum": 6123,
+    "ayniVeyaYalnizImla": 3388,
+    "kelimeDuzeyindeAyniOran": "yaklaşık % 95 (111.877 kelimenin 5.350’sinde fark; bunların çoğu iyman/iman türü eski yazım)",
+    "nushaTesti": "Neşrin metni ile ilk baskının ayrıldığı ve dipnotta gösterildiği yerlerden 68’inde dijital metin, M’yi içeren okuyuşu veriyor (ör. 97:3, 2:282; 18:52 ‘önneyin’ gibi baskı hataları dahil). Yalnız yazma nüshalara ait okuyuşla eşleşen 15 yer var."
+  },
+  "dijitaldeEksikParcalar": {
+    "aciklama": "Dijital metinde kelime öbeği düşmüş görünen ayetler. Aksi yazılmadıkça neşir, ilk baskıda böyle bir eksik olduğunu bildirmiyor; bu yüzden dijitale aktarma sırasında satır atlandığı düşünülüyor (çıkarım). Liste tam olmayabilir. 5:5 ve 5:64 kaynak sitede de aynen eksik; indirme betiğinin hatası değil.",
+    "ayetler": [
+      {
+        "ayet": "2:224",
+        "kaynakYeri": "1. cilt, s. 846",
+        "eksik": "“Allah …” diye biten son cümle; neşre göre ilk baskıda da atlanmış"
+      },
+      {
+        "ayet": "2:286",
+        "kaynakYeri": "1. cilt, s. 1042",
+        "eksik": "yaklaşık 8 kelime"
+      },
+      {
+        "ayet": "4:109",
+        "kaynakYeri": "2. cilt, s. 429",
+        "eksik": "yaklaşık 7 kelime"
+      },
+      {
+        "ayet": "4:141",
+        "kaynakYeri": "2. cilt, s. 463",
+        "eksik": "yaklaşık 8 kelime"
+      },
+      {
+        "ayet": "5:5",
+        "kaynakYeri": "2. cilt, s. 534",
+        "eksik": "yaklaşık 12 kelime"
+      },
+      {
+        "ayet": "5:48",
+        "kaynakYeri": "2. cilt, s. 635",
+        "eksik": "yaklaşık 10 kelime"
+      },
+      {
+        "ayet": "5:49",
+        "kaynakYeri": "2. cilt, s. 636",
+        "eksik": "yaklaşık 8 kelime"
+      },
+      {
+        "ayet": "5:64",
+        "kaynakYeri": "2. cilt, s. 659",
+        "eksik": "yaklaşık 11 kelime"
+      },
+      {
+        "ayet": "6:4",
+        "kaynakYeri": "2. cilt, s. 801",
+        "eksik": "yaklaşık 8 kelime"
+      },
+      {
+        "ayet": "8:60",
+        "kaynakYeri": "3. cilt, s. 271",
+        "eksik": "yaklaşık 10 kelime"
+      },
+      {
+        "ayet": "9:64",
+        "kaynakYeri": "3. cilt, s. 420",
+        "eksik": "yaklaşık 8 kelime"
+      },
+      {
+        "ayet": "9:79",
+        "kaynakYeri": "3. cilt, s. 424",
+        "eksik": "yaklaşık 8 kelime"
+      },
+      {
+        "ayet": "10:4",
+        "kaynakYeri": "3. cilt, s. 491",
+        "eksik": "yaklaşık 12 kelime"
+      },
+      {
+        "ayet": "10:95",
+        "kaynakYeri": "3. cilt, s. 551",
+        "eksik": "“tekzib” ibaresi; 94 ile 95 birbirine karışmış"
+      },
+      {
+        "ayet": "14:36",
+        "kaynakYeri": "3. cilt, s. 783",
+        "eksik": "yaklaşık 2 kelime"
+      },
+      {
+        "ayet": "16:38",
+        "kaynakYeri": "3. cilt, s. 842",
+        "eksik": "yaklaşık 9 kelime"
+      },
+      {
+        "ayet": "17:12",
+        "kaynakYeri": "3. cilt, s. 903",
+        "eksik": "yaklaşık 11 kelime"
+      },
+      {
+        "ayet": "20:130",
+        "kaynakYeri": "4. cilt, s. 107",
+        "eksik": "yaklaşık 3 kelime"
+      },
+      {
+        "ayet": "22:5",
+        "kaynakYeri": "4. cilt, s. 139",
+        "eksik": "“sonra bir nutfeden”; neşre göre ilk baskıda da yok"
+      },
+      {
+        "ayet": "22:17",
+        "kaynakYeri": "4. cilt, s. 144",
+        "eksik": "yaklaşık 9 kelime"
+      },
+      {
+        "ayet": "22:50",
+        "kaynakYeri": "4. cilt, s. 162",
+        "eksik": "yaklaşık 2 kelime"
+      },
+      {
+        "ayet": "23:14",
+        "kaynakYeri": "4. cilt, s. 177",
+        "eksik": "yaklaşık 5 kelime"
+      },
+      {
+        "ayet": "23:34",
+        "kaynakYeri": "4. cilt, s. 195",
+        "eksik": "yaklaşık 9 kelime"
+      },
+      {
+        "ayet": "24:3",
+        "kaynakYeri": "4. cilt, s. 207",
+        "eksik": "yaklaşık 10 kelime"
+      },
+      {
+        "ayet": "26:94",
+        "kaynakYeri": "4. cilt, s. 339",
+        "eksik": "“ve azgınlar”; neşrin dipnotuna bak: ilk baskıda da mealde atlanmış"
+      },
+      {
+        "ayet": "26:151",
+        "kaynakYeri": "4. cilt, s. 343",
+        "eksik": "neşrin dipnotuna göre ilk baskıda da böyle"
+      },
+      {
+        "ayet": "28:6",
+        "kaynakYeri": "4. cilt, s. 410",
+        "eksik": "“Hâmân” adı"
+      },
+      {
+        "ayet": "37:54",
+        "kaynakYeri": "4. cilt, s. 694",
+        "eksik": "ikinci cümle, yaklaşık 7"
+      },
+      {
+        "ayet": "41:38",
+        "kaynakYeri": "4. cilt, s. 821",
+        "eksik": "yaklaşık 2 kelime"
+      },
+      {
+        "ayet": "89:20",
+        "kaynakYeri": "6. cilt, s. 412",
+        "eksik": "ayetin ilk yarısı, yaklaşık 7"
+      }
+    ]
+  },
+  "sonuc": "Dijital metin Elmalılı’nın özgün mealidir, sadeleştirilmiş bir sürüm değildir; ilk baskının kendine özgü okuyuşlarını ve baskı hatalarını da taşıyor. Ancak kusursuz bir kopya değil: harf hataları ve en az yirmi ayette düşmüş cümle parçaları var; bunlar düzeltilmeden bazı ayetlerin anlamı eksik veya bozuk kalıyor.",
+  "sinirlar": "İlk baskının taraması görülmedi; ilk baskıya dair bilgi neşrin dipnotlarından geliyor. Düşen parçaların ilk baskıda bulunduğu, dipnotta aksinin yazmamasından çıkarıldı. Besmele (1:1) karşılaştırılamadı. PDF metin çıkarımı dipnot numarası ve satır sonlarında küçük hatalar yapabiliyor. Neşir telifli olduğundan düzeltmeler oradan kopyalanmamalı; ilk baskı taramasından alınmalı."
+}

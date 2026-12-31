@@ -1,0 +1,83 @@
+---
+// KUR'AN FİHRİSTİ: 114 sure; her biri okuyucuda başladığı sayfaya götürür. Cüz başlangıçları da listelenir.
+// Sure adları, ayet sayıları, iniş dönemi ve sayfa bilgisi veri dosyalarından gelir (elle yazılmaz).
+import Temel from '../../../layouts/Temel.astro';
+import { taslaklarGorunur } from '../../../lib/icerik';
+import { ayetinSayfasi, MEALLER, SAYFA_SAYISI, SURE_SAYISI, sureAdi, sureAyetSayisi, sureBilgisi } from '../../../lib/kuran';
+import { yol } from '../../../lib/yollar';
+
+const sureler = Array.from({ length: SURE_SAYISI }, (_, i) => ({ no: i + 1, ad: sureAdi(i + 1), ayet: sureAyetSayisi(i + 1), sayfa: ayetinSayfasi(i + 1, 1), ...sureBilgisi(i + 1) }));
+const mealler = MEALLER.filter((m) => taslaklarGorunur || m.durum === 'onayli');
+const DONEM = { mekki: 'Mekke', medeni: 'Medine' } as const;
+---
+
+<Temel baslik="Kur'an oku" aciklama="Kur'an-ı Kerîm'i mushaf sayfası düzeninde, Arapça metin ve Türkçe mealle birlikte oku. 114 sure, 604 sayfa.">
+  <nav class="ekmek" aria-label="Konum"><a href={yol('/kitaplik/')}>Kitaplık</a> › Kur'an</nav>
+  <header class="sayfa-basligi">
+    <h1>Kur'an oku</h1>
+    <p>Mushaf düzeninde {SAYFA_SAYISI} sayfa. Arapça metin bir yanda, {mealler.length > 1 ? 'seçtiğin meal' : mealler.length === 1 ? 'meal' : 'meal (onaylanınca)'} öbür yanda; kitap gibi çevirerek okursun.</p>
+  </header>
+
+  <div class="baslat">
+    <a class="ana" href={yol('/kitaplik/kuran/1/')}>Baştan başla: Fâtiha</a>
+    <form data-sayfaya-git data-taban={yol('/kitaplik/kuran/')}>
+      <label>Sayfaya git <input type="number" name="sayfa" min="1" max={SAYFA_SAYISI} placeholder={`1–${SAYFA_SAYISI}`} inputmode="numeric" required /></label>
+      <button type="submit">Git</button>
+    </form>
+  </div>
+
+  <h2 class="ara">Sureler</h2>
+  <ol class="sureler">
+    {sureler.map((s) => (
+      <li>
+        <a href={yol(`/kitaplik/kuran/${s.sayfa}/#a-${s.no}-1`)}>
+          <span class="no">{s.no}</span>
+          <span class="ad"><strong>{s.ad}</strong><small>{s.ayet} ayet · {DONEM[s.donem]} · s. {s.sayfa}</small></span>
+          <span class="arapca" lang="ar" dir="rtl">{s.arapcaAd}</span>
+        </a>
+      </li>
+    ))}
+  </ol>
+  <p class="kaynak">Kur'an metni, sure ve sayfa bilgisi: <a href="https://tanzil.net" rel="noopener external">Tanzil Project (tanzil.net)</a>. Ayrıntı <a href={yol('/lisanslar/')}>Lisanslar</a> sayfasında.</p>
+</Temel>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-sayfaya-git]');
+  form?.addEventListener('submit', (olay) => {
+    olay.preventDefault();
+    const n = Number(new FormData(form).get('sayfa'));
+    if (n >= 1) location.href = `${form.dataset.taban}${n}/`;
+  });
+</script>
+
+<style>
+  .ekmek { font-size: .85rem; color: var(--metin-soluk); margin-bottom: var(--b3); }
+  .ekmek a { text-underline-offset: 3px; }
+  .baslat { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b3) var(--b5); margin-bottom: var(--b6); }
+  .ana {
+    display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--b5); text-decoration: none;
+    font: 700 .95rem var(--yazi-arayuz); color: var(--vurgu-metin); background: var(--vurgu); border-radius: var(--yaricap-dugme);
+  }
+  form { display: inline-flex; align-items: center; gap: var(--b2); font: 600 .85rem var(--yazi-arayuz); color: var(--metin-soluk); }
+  form label { display: inline-flex; align-items: center; gap: var(--b2); }
+  input, form button {
+    min-height: var(--dokunma); padding: 0 var(--b3); font: 600 .9rem var(--yazi-arayuz);
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap);
+  }
+  input { width: 6.5em; }
+  form button { cursor: pointer; color: var(--vurgu); }
+  .ara { font-size: 1.3rem; margin-bottom: var(--b3); }
+  .sureler { display: grid; gap: var(--b2); grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); list-style: none; margin: 0; padding: 0; }
+  .sureler a {
+    display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--b3); min-height: 60px; padding: var(--b2) var(--b4);
+    text-decoration: none; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap);
+  }
+  .sureler a:hover { border-color: var(--vurgu); }
+  .no { display: inline-grid; place-items: center; min-width: 34px; height: 34px; font: 700 .8rem var(--yazi-arayuz); color: var(--ikincil); background: var(--yuzey-2); border-radius: 50%; font-variant-numeric: tabular-nums; }
+  .ad { display: grid; }
+  .ad strong { font: 600 1rem var(--yazi-arayuz); }
+  .ad small { font-size: .76rem; color: var(--metin-soluk); }
+  .arapca { font: 1.25rem/1.6 var(--yazi-arapca); color: var(--vurgu); }
+  .kaynak { margin-top: var(--b5); font-size: .82rem; color: var(--metin-soluk); }
+  .kaynak a { color: var(--vurgu); text-underline-offset: 3px; }
+</style>

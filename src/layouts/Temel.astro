@@ -9,6 +9,7 @@ import TaslakBandi from '../components/kabuk/TaslakBandi.astro';
 import UstCubuk from '../components/kabuk/UstCubuk.astro';
 import YanMenu from '../components/kabuk/YanMenu.astro';
 import { taslaklarGorunur } from '../lib/icerik';
+import { MEALLER } from '../lib/kuran';
 import { yol } from '../lib/yollar';
 import { SITE } from '../site';
 
@@ -25,6 +26,12 @@ const { baslik, aciklama = SITE.aciklama, durum = 'onayli', dizinleme = true } =
 const tamBaslik = baslik ? `${baslik} · ${SITE.ad}` : `${SITE.ad} · ${SITE.slogan}`;
 const kanonik = new URL(Astro.url.pathname, Astro.site).href;
 const dizinle = dizinleme && durum === 'onayli' && !taslaklarGorunur;
+
+// Okur iki meal arasında geçebilir. Seçilmeyen mealin metni CSS ile gizlenir; böylece sayfa çizilirken titreme olmaz.
+const mealKimlikleri = MEALLER.filter((m) => taslaklarGorunur || m.durum === 'onayli').map((m) => m.kimlik);
+const mealStili = mealKimlikleri
+  .map((kimlik, sira) => `${sira === 0 ? 'html:not([data-meal]) [data-meal-metni]:not([data-meal-metni="' + kimlik + '"]),' : ''}html[data-meal="${kimlik}"] [data-meal-metni]:not([data-meal-metni="${kimlik}"]){display:none}`)
+  .join('');
 ---
 
 <!doctype html>
@@ -45,10 +52,13 @@ const dizinle = dizinleme && durum === 'onayli' && !taslaklarGorunur;
     <link rel="icon" type="image/svg+xml" href={yol('/favicon.svg')} />
     <link rel="sitemap" href={yol('/sitemap-index.xml')} />
     <!-- Görünüm ayarı sayfa çizilmeden uygulanır; yoksa tema bir an yanlış görünür. -->
-    <script is:inline>
+    <style is:inline set:html={mealStili}></style>
+    <script is:inline define:vars={{ mealKimlikleri }}>
       (function () {
         var kok = document.documentElement;
         try {
+          var meal = localStorage.getItem('gorunum-meal');
+          if (meal && mealKimlikleri.indexOf(meal) > 0) kok.dataset.meal = meal;
           if (localStorage.getItem('gorunum-tasarim') === 'b') kok.dataset.tasarim = 'b';
           var tema = localStorage.getItem('gorunum-tema');
           if (tema !== 'acik' && tema !== 'koyu') tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'koyu' : 'acik';

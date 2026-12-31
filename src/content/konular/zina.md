@@ -6,16 +6,16 @@ bolum: "sorular"
 durum: "incelemede"
 sira: 3
 kisaCevap: >-
-  Çünkü Kur'an onu açıkça yasaklar ve “çirkin iş, kötü yol” diye niteler; âlimler haramlığında
-  birleşir. İsrâ 32 “yapmayın” demekle kalmaz, “yaklaşmayın” der: oraya götüren adımlardan da uzak
-  durmayı öğretir. Âlimler bunun nesebi, çocuğu ve aile düzenini koruduğunu söyler. Yanlışa düşenin
-  önünde ise tövbe kapısı açıktır.
+  Çünkü Kur'an onu açıkça yasaklar, “çirkin iş, kötü yol” diye niteler; âlimler haramlığında birleşir.
+  İsrâ 32 “yapmayın” demekle kalmaz, “yaklaşmayın” der: insanı daha yolun başındayken korur. Âlimlere
+  göre bu yasak çocuğu, nesebi ve aile düzenini korur. Hz. Peygamber, zina için izin isteyen genci
+  yanına oturttu, onunla konuştu ve ona dua etti. Yanlışa düşenin önünde de tövbe kapısı açıktır.
 gorsel:
   tur: "ozel"
   bilesen: "YaklasmaSemasi"
   ad: "Adım adım yaklaşma şeması"
   veri:
-    baslik: "“Yaklaşmayın” ne demek? Bir bakıştan sınıra yedi adım"
+    baslik: "“Yaklaşmayın” ne demek? Yedi adım, her adımda bir dönüş yolu"
     sinir: "Sınır"
     adimlar:
       - ad: "Bakış"
@@ -72,7 +72,7 @@ gorsel:
           uzak durmak istenir.
     not: >-
       Halkaların sırası İbn Kayyim'in anlatımındandır. Dönüş yollarını adımlarla biz eşleştirdik.
-      Adımların günah derecesi aynı değildir ve herkes bu yolu aynı sırayla yaşamaz.
+      Adımların günah derecesi aynı değildir.
     kaynaklar:
       - ad: "İbn Kayyim, ed-Dâ’ ve’d-devâ’, s. 153"
         url: "https://shamela.ws/book/158/147"
@@ -89,8 +89,9 @@ ayetler:
     aciklama: >-
       Yasağın en bilinen ayeti budur. Kurtubî, âlimlerin “yaklaşmayın” sözünü “zina etmeyin” demekten daha
       güçlü bulduğunu aktarır; Râzî de aynı tespiti Kaffâl'den nakleder. İbn Kesîr yaklaşmayı, zinanın
-      sebeplerine ve ona götüren şeylere bulaşmak diye açıklar. Ayet gerekçesini de söyler: Taberî'ye göre
-      “kötü yol” oluşu, Allah'a isyan edenlerin yolu olması ve sahibini cehenneme götürmesidir.
+      sebeplerine ve ona götüren şeylere bulaşmak diye açıklar. Ayet gerekçesini de söyler: zinanın çirkin
+      bir iş ve kötü bir yol olması. Taberî “kötü yol” ifadesini, bunun Allah'a isyan edenlerin yolu
+      olmasıyla açıklar.
     aciklamaAtiflari:
       - kaynak: "kurtubi"
         yer: "c. 10, s. 253"
@@ -130,9 +131,8 @@ ayetler:
     asama: "Ağırlığı ve dönüş kapısı"
     ozet: "Zinayı şirk ve cinayetle birlikte anar; ardından tövbe edeni istisna eder."
     aciklama: >-
-      Zina burada en ağır günahların yanında sayılır. Fakat söz orada bitmez: tövbe eden, inanan ve iyi
-      işler yapan bu tehdidin dışında tutulur. Bu ayetler, “benden geçti” diyen birine de kapının açık
-      olduğunu söyler.
+      Zina burada en ağır günahların yanında sayılır. Söz orada bitmez: tövbe eden, inanan ve iyi işler
+      yapan bu tehdidin dışında tutulur. “Benden geçti” diyen birine de kapı açıktır.
     aciklamaAtiflari:
       - kaynak: "ed-da-ved-deva"
         yer: "s. 151"
@@ -200,16 +200,16 @@ bolumler:
       Bir genç Hz. Peygamber'e gelip açıkça izin ister. Çevredekiler kızar; o ise genci yanına çağırır,
       oturtur ve bir soru sorar: “Bunu annen için ister misin?”
 
-      Bu konuşmada ne bağırma var ne utandırma. Genç, karşısındaki kişinin de birinin kızı, kardeşi,
-      annesi olduğunu düşünmeye davet edilir. Sonra da onun için dua edilir. Bu konuyu konuşurken örnek
-      alınacak dil belki de tam olarak budur.
+      Hz. Peygamber'in sözlerinde ne bağırma var ne utandırma. Genç, karşısındaki kişinin de birinin kızı,
+      kardeşi, annesi olduğunu düşünmeye davet edilir. Sonra Hz. Peygamber elini onun üzerine koyup dua
+      eder. Bu konuyu konuşurken örnek alınacak dil budur.
     hadisler: ["genc-izin-ahmed-22211"]
   - katman: "derin"
     baslik: "İçinden geçen de günah mı?"
     metin: >-
       Hayır, akla gelen her düşünce günah sayılmaz. Bir hadiste, yapılmadıkça veya söylenmedikçe insanın
       içinden geçirdiklerinin bağışlandığı bildirilir. Nevevî kalbin düşünmesini mecazî zina arasında
-      sayar; ama bunu gerçek zinadan açıkça ayırır.
+      sayar; ama bunu gerçek zinadan açıkça ayırır. Görseldeki adımları da herkes aynı sırayla yaşamaz.
 
       İbn Kayyim'in tavsiyesi de pratik bir tavsiyedir: insan dört kapıda kendi kapıcısı olsun; bakışlar,
       akla gelenler, sözler ve adımlar. Ona göre gözü sakınmaya sabretmek, sonrasının acısına sabretmekten
@@ -244,6 +244,43 @@ bolumler:
         url: "https://shamela.ws/book/8463/3973"
         alinti: >-
           وَلَا حَدَّ عَلَى مُكْرَهَةٍ فِي قَوْلِ عَامَّةِ أَهْلِ الْعِلْمِ. رُوِيَ ذَلِكَ عَنْ عُمَرَ، وَالزُّهْرِيِّ، وَقَتَادَةَ، وَالثَّوْرِيِّ، وَالشَّافِعِيِّ، وَأَصْحَابِ الرَّأْيِ. وَلَا نَعْلَمُ فِيهِ مُخَالِفًا؛ وَذَلِكَ لِقَوْلِ رَسُولِ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ -: «عُفِيَ لِأُمَّتِي عَنْ الْخَطَأِ، وَالنِّسْيَانِ، وَمَا اُسْتُكْرِهُوا عَلَيْهِ
+  - katman: "derin"
+    baslik: "Araştırmalar ve hikmetler ne kadarını gösterir?"
+    metin: >-
+      Yukarıdaki iki ABD araştırması iki şeyin birlikte görüldüğünü gösterir; tek başına sebep-sonuç
+      ispatlamaz. Evlilik öncesi ilişki ile boşanma arasındaki bağı bulan yazarlar, nedenini
+      bilmediklerini açıkça söyler. Dünya Sağlık Örgütü'nün günlük enfeksiyon sayısı da yalnız zinayı
+      değil, bütün cinsel ilişkileri kapsar.
+
+      Hikmet olarak saydığımız zararlar her olayda ortaya çıkmaz. Kur'an'ı bağlayıcı görmeyen biri için bu
+      gerekçeler ihtiyatlı olmayı destekler, ama evli olmayan iki kişinin her ilişkisinin yanlış olduğunu
+      tek başına ispatlamaz. Râzî de bu ayeti açıklarken bir şeyin kötülüğünün akılla bilinip
+      bilinemeyeceğinin âlimler arasında tartışıldığını hatırlatır.
+    atiflar:
+      - kaynak: "whisman-2016"
+        yer: "c. 55, sy. 4, s. 713-723 (özet)"
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919212/"
+        alinti: >-
+          discovering a partner affair was associated with a higher prevalence of past-year MDE and a lower
+          level of marital adjustment
+        alintiDili: "en"
+      - kaynak: "smith-wolfinger-2024"
+        yer: "c. 45, sy. 3, s. 674-696 (özet)"
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10989935/"
+        alinti: "Premarital sex predicts divorce, but we do not know why."
+        alintiDili: "en"
+      - kaynak: "dso-cybe-bilgi-notu"
+        yer: "“Key facts” ve “Prevention of STIs” bölümleri (erişim: 31 Aralık 2026)"
+        url: "https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)"
+        alinti: >-
+          More than 1 million curable sexually transmitted infections (STIs) are acquired every day worldwide
+          in people 15–49 years old, the majority of which are asymptomatic.
+        alintiDili: "en"
+      - kaynak: "razi"
+        yer: "c. 20, s. 331"
+        url: "https://shamela.ws/book/23635/3575"
+        alinti: >-
+          وَاعْلَمْ أَنَّ النَّاسَ قَدِ اخْتَلَفُوا فِي أَنَّهُ تَعَالَى إِذَا أَمَرَ بِشَيْءٍ أَوْ نَهَى عَنْ شَيْءٍ فَهَلْ يَصِحُّ أَنْ يُقَالَ إِنَّهُ تَعَالَى إِنَّمَا أَمَرَ بِذَلِكَ الشَّيْءِ أَوْ نَهَى عَنْهُ لِوَجْهٍ عَائِدٍ إِلَيْهِ أَمْ لَا؟ فَقَالَ الْقَائِلُونَ بِتَحْسِينِ الْعَقْلِ وَتَقْبِيحِهِ الْأَمْرُ كَذَلِكَ. وَقَالَ الْمُنْكِرُونَ لِتَحْسِينِ الْعَقْلِ وَتَقْبِيحِهِ لَيْسَ الْأَمْرُ كَذَلِكَ
   - katman: "derin"
     baslik: "Klasik fıkıhta ceza: ispat şartı ve tartışma"
     metin: >-
@@ -313,8 +350,7 @@ hikmetler:
       Evlilikte aldatmanın yarası araştırmalarda da görülür. ABD'de evlilik doyumu düşük 227 kişiyle
       yapılan bir çalışmada, eşinin ilişkisini öğrenenlerde son bir yılda majör depresyon dönemi daha
       sıktı. Bir başka ABD araştırması, evlilik öncesi cinsel ilişki ile boşanma arasında güçlü bir bağ
-      buldu; yazarlar nedenini bilmediklerini açıkça söylüyor. Bu bulgular birlikte görülmeyi gösterir,
-      tek başına sebep-sonuç ispatlamaz.
+      buldu.
     atiflar:
       - kaynak: "whisman-2016"
         yer: "c. 55, sy. 4, s. 713-723 (özet)"
@@ -330,10 +366,10 @@ hikmetler:
         alintiDili: "en"
   - baslik: "Bedeni korur"
     metin: >-
-      Dünya Sağlık Örgütü'ne göre dünyada her gün 15-49 yaş arasında bir milyondan fazla tedavi edilebilir
-      cinsel yolla bulaşan enfeksiyon kapılıyor ve çoğu belirti vermiyor. Bu sayı bütün cinsel ilişkileri
-      kapsar, yalnız zinayı değil. Yine de enfeksiyonsuz iki kişinin yalnız birbirine bağlı kalmasının bu
-      yolu büyük ölçüde kapatacağını anlamak zor değil.
+      Dünya Sağlık Örgütü'ne göre dünyada her gün 15-49 yaş arasında, bütün cinsel ilişkiler hesaba
+      katıldığında, bir milyondan fazla tedavi edilebilir cinsel yolla bulaşan enfeksiyon kapılıyor ve
+      çoğu belirti vermiyor. Enfeksiyonsuz iki kişinin yalnız birbirine bağlı kalmasının bu yolu büyük
+      ölçüde kapatacağını anlamak zor değil.
     atiflar:
       - kaynak: "dso-cybe-bilgi-notu"
         yer: "“Key facts” ve “Prevention of STIs” bölümleri (erişim: 31 Aralık 2026)"
@@ -359,19 +395,23 @@ itirazlar:
       İki yetişkin bunu isteyerek yapıyor. Korunma yöntemleri var, babalık testi var. Kimseye zarar
       vermiyorlarsa bu neden yasak olsun?
     cevap: >-
-      Bu itirazın haklı bir yanı var: rıza ve korunma, bazı zararları gerçekten azaltır. Hikmet olarak
-      saydığımız zararlar da her olayda ortaya çıkmaz. Zaten hüküm bu zararların listesine değil, ayete ve
-      hadise dayanır; bir zarar önlendi diye hüküm düşmez.
+      İki kişinin rızası, etkilenen herkesin rızası değildir. Aldatılan eş ve doğabilecek çocuk o karara
+      katılmamıştır. Râzî'nin ilk sıraya koyduğu zarar da tam budur: babası belirsiz kalan ve sahipsiz
+      büyüyen çocuk.
 
-      Bununla birlikte iki kişinin rızası, etkilenen herkesin rızası değildir. Aldatılan eş ve doğabilecek
-      çocuk o karara katılmamıştır. Korunma da tam değildir: Dünya Sağlık Örgütü prezervatifin çok etkili
-      olduğunu, fakat frengi ve genital uçuk gibi enfeksiyonlara karşı tam koruma sağlamadığını belirtir.
+      Korunma da tam değildir. Dünya Sağlık Örgütü prezervatifin çok etkili olduğunu, fakat frengi ve
+      genital uçuk gibi enfeksiyonlara karşı tam koruma sağlamadığını belirtir.
 
-      Cevabın sınırı da şu: Kur'an'ı bağlayıcı görmeyen biri için bu gerekçeler ihtiyatlı olmayı
-      destekler, ama evli olmayan iki kişinin her ilişkisinin yanlış olduğunu tek başına ispatlamaz. Râzî
-      de bu ayeti açıklarken bir şeyin kötülüğünün akılla bilinip bilinemeyeceğinin âlimler arasında
-      tartışıldığını hatırlatır.
+      İtirazın haklı bir yanı var: rıza, korunma ve babalık testi bazı zararları gerçekten azaltır. Ama
+      hüküm bu zararların listesine değil, ayete ve hadise dayanır; bir zarar önlendi diye hüküm düşmez.
+      Kur'an'ı bağlayıcı görmeyen biri için ise bu gerekçeler ispat değil, ihtiyatlı olmak için ciddi
+      sebeplerdir.
     atiflar:
+      - kaynak: "razi"
+        yer: "c. 20, s. 332"
+        url: "https://shamela.ws/book/23635/3576"
+        alinti: >-
+          الزِّنَا اشْتَمَلَ عَلَى أَنْوَاعٍ مِنَ الْمَفَاسِدِ: أَوَّلُهَا: اخْتِلَاطُ الْأَنْسَابِ وَاشْتِبَاهُهَا فَلَا يَعْرِفُ الْإِنْسَانُ أَنَّ الْوَلَدَ الَّذِي أَتَتْ بِهِ الزَّانِيَةُ أَهُوَ مِنْهُ أَوْ مِنْ غَيْرِهِ، فَلَا يَقُومُ بِتَرْبِيَتِهِ وَلَا يَسْتَمِرُّ فِي تَعَهُّدِهِ، وَذَلِكَ يُوجِبُ ضَيَاعَ الْأَوْلَادِ، وَذَلِكَ يُوجِبُ انْقِطَاعَ النَّسْلِ وَخَرَابَ الْعَالَمِ […] وَثَانِيهَا: أَنَّهُ إِذَا لَمْ يُوجَدْ سَبَبٌ شَرْعِيٌّ لِأَجْلِهِ يَكُونُ هَذَا الرَّجُلُ أَوْلَى بِهَذِهِ الْمَرْأَةِ مِنْ غَيْرِهِ لَمْ يَبْقَ فِي حُصُولِ ذَلِكَ الِاخْتِصَاصِ إِلَّا التَّوَاثُبُ وَالتَّقَاتُلُ، وَذَلِكَ يُفْضِي إِلَى فَتْحِ بَابِ الْهَرَجِ وَالْمَرَجِ وَالْمُقَاتَلَةِ […] وَخَامِسُهَا: أَنَّهُ لَيْسَ الْمَقْصُودُ مِنَ الْمَرْأَةِ مُجَرَّدَ قَضَاءِ الشَّهْوَةِ بَلْ أَنْ تَصِيرَ شَرِيكَةً لِلرَّجُلِ فِي تَرْتِيبِ الْمَنْزِلِ
       - kaynak: "dso-cybe-bilgi-notu"
         yer: "“Prevention of STIs” bölümü (erişim: 31 Aralık 2026)"
         url: "https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)"
@@ -379,23 +419,19 @@ itirazlar:
           Although highly effective, condoms do not fully offer protection for STIs that cause extra-genital
           ulcers (i.e., syphilis or genital herpes).
         alintiDili: "en"
-      - kaynak: "razi"
-        yer: "c. 20, s. 331"
-        url: "https://shamela.ws/book/23635/3575"
-        alinti: >-
-          وَاعْلَمْ أَنَّ النَّاسَ قَدِ اخْتَلَفُوا فِي أَنَّهُ تَعَالَى إِذَا أَمَرَ بِشَيْءٍ أَوْ نَهَى عَنْ شَيْءٍ فَهَلْ يَصِحُّ أَنْ يُقَالَ إِنَّهُ تَعَالَى إِنَّمَا أَمَرَ بِذَلِكَ الشَّيْءِ أَوْ نَهَى عَنْهُ لِوَجْهٍ عَائِدٍ إِلَيْهِ أَمْ لَا؟ فَقَالَ الْقَائِلُونَ بِتَحْسِينِ الْعَقْلِ وَتَقْبِيحِهِ الْأَمْرُ كَذَلِكَ. وَقَالَ الْمُنْكِرُونَ لِتَحْسِينِ الْعَقْلِ وَتَقْبِيحِهِ لَيْسَ الْأَمْرُ كَذَلِكَ
   - itiraz: >-
       Bu günah için değnek ve taşlama cezasından söz ediliyor. Bu, merhametli bir dinle nasıl bağdaşır?
     cevap: >-
-      Klasik fıkıhta bu cezalar vardır; bunu gizlemek doğru olmaz. Ama aynı fıkıh ispat için fiili gözüyle
-      görmüş dört şahit ister. Mahremde kalan bir ilişki için bu şartın gerçekleşmesi çok zordur.
+      Hz. Peygamber'in ilk tavrı cezalandırmak değil, tövbeye yönlendirmektir. “Beni temizle” diyerek
+      gelen Mâiz'e, ne yaptığını sormadan “Dön, bağışlanma dile ve tövbe et” der ve bunu tekrarlar.
 
-      Hz. Peygamber'in ilk tavrı da dikkat çekicidir: “Beni temizle” diyerek gelen Mâiz'e, ne yaptığını
-      sormadan “Dön, bağışlanma dile ve tövbe et” der ve bunu tekrarlar. Aynı hadisin devamında ısrarlı
-      itiraf üzerine ceza uygulanır; bunu da söylemek gerekir.
+      Bu cezalar klasik fıkıhta vardır; aynı fıkıh ispat için fiili gözüyle görmüş dört âdil şahit ister.
+      Mahremde kalan bir ilişki için bu şartın gerçekleşmesi çok zordur. İbn Rüşd de dinin bu cezanın
+      ispatını diğer had cezalarından daha sıkı tutmak istediğinin görüldüğünü söyler. Uygulama yetkisi de
+      kural olarak kişilere değil, devlet yönetimine aittir.
 
-      Bu açıklama itirazı bütünüyle ortadan kaldırmaz. Cezanın dayanağı ve tartışması Derin bölümündedir.
-      Bu sayfanın konusu ise ceza değil, insanın kendini nasıl koruyacağıdır.
+      Mâiz hadisinin devamında, ısrarlı itiraf üzerine ceza uygulanır; bu yüzden açıklamamız itirazı
+      bütünüyle kaldırmaz, cezanın dayanağı ve tartışması Derin bölümündedir.
     hadisler: ["maiz-don-tevbe-et-muslim-1695"]
     atiflar:
       - kaynak: "bidayetul-muctehid"
@@ -403,6 +439,10 @@ itirazlar:
         url: "https://shamela.ws/book/21739/910"
         alinti: >-
           فَإِنَّ الْعُلَمَاءَ اتَّفَقُوا عَلَى أَنَّهُ يَثْبُتُ الزِّنَى بِالشُّهُودِ، وَأَنَّ الْعَدَدَ الْمُشْتَرَطَ فِي الشُّهُودِ أَرْبَعَةٌ بِخِلَافِ سَائِرِ الْحُقُوقِ؛ لِقَوْلِهِ تَعَالَى: {ثُمَّ لَمْ يَأْتُوا بِأَرْبَعَةِ شُهَدَاءَ} [النور: ٤] ، وَأَنَّ مِنْ صِفَتِهِمْ أَنْ يَكُونُوا عُدُولًا. وَأَنَّ مِنْ شَرْطِ هَذِهِ الشَّهَادَةِ أَنْ تَكُونَ بِمُعَايَنَةِ […] وَالظَّاهِرُ مِنَ الشَّرْعِ قَصْدُهُ إِلَى التَّوَثُّقِ فِي ثُبُوتِ هَذَا الْحَدِّ أَكْثَرَ مِنْهُ فِي سَائِرِ الْحُدُودِ
+      - kaynak: "el-mugni"
+        yer: "c. 9, s. 52"
+        url: "https://shamela.ws/book/8463/3966"
+        alinti: "الْأَصْلَ تَفْوِيضُ الْحَدِّ إلَى الْإِمَامِ"
 tefsirler:
   - mufessir: "Taberî (ö. h. 310) · Câmiu'l-beyân"
     ozet: >-

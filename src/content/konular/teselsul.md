@@ -6,11 +6,11 @@ bolum: "kelam"
 durum: "incelemede"
 sira: 19
 kisaCevap: >-
-  Teselsül, sebeplerin geriye doğru hiç bitmeden uzayıp gitmesidir. Kelam âlimleri bunu imkânsız
-  görür: Zincirdeki herkes varlığını bir öncekinden alıyorsa, ortada varlığı kendinden olan biri yok
-  demektir. Öyleyse zincir, sebebe muhtaç olmayan ezelî bir varlıkta durur. “Allah'ı kim yarattı?”
-  sorusu da burada düşer. Delil güçlüdür ama tartışmasız değildir; “Her halka açıklandıysa zincir de
-  açıklanmıştır” itirazını Teftâzânî de ciddiye alır.
+  Teselsül, sebepler zincirinin geriye doğru hiç bitmeden uzamasıdır. Kelam âlimlerinin cevabı nettir:
+  Böyle bir zincir olamaz. Her halka varlığını bir öncekinden ödünç alıyorsa, varlığı ödünç almadan
+  veren biri gerekir. O, hiçbir şeye muhtaç olmayan Allah'tır; Kur'an O'nu “el-Evvel” diye anar:
+  O'ndan önce hiçbir şey yoktur. “Allah'ı kim yarattı?” sorusu da burada çözülür: Yokken var olanın
+  bir sebebi olur; Allah ise hep vardı.
 gorsel:
   tur: "ozel"
   bilesen: "Domino"
@@ -47,15 +47,15 @@ gorsel:
           devrilir.
     notlar:
       - >-
-        Bu bir benzetmedir, ispat değildir. İtiraz eden şöyle der: “Taşlar ezelden beri devriliyorsa her
-        birinin önünde devrilmiş bir taş vardır; ilk taşa gerek kalmaz.” Bu itiraz aşağıda ele alınıyor.
-      - >-
         Domino zaman içinde devrilir. Delilin asıl konusu ise zaman sırası değil, muhtaçlıktır: Varlığını
         hep başkasından alanlar, kendiliğinden var olan biri olmadan var olabilir mi?
       - >-
         İlk taş Allah'ı resmetmez; yalnız “başkasına muhtaç olmayan başlangıç” fikrini gösterir. Râzî'ye
         göre zinciri var eden, zincirdekilerin türünden bir halka değil, onların dışında ve varlığı zorunlu
         olandır.
+      - >-
+        Domino bir benzetmedir; delilin kendisi aşağıda adım adım anlatılıyor. “Taşlar ezelden beri
+        devriliyorsa ilk taşa ne gerek var?” itirazının cevabı da aşağıda.
     kaynaklar:
       - ad: "Gazzâlî, el-İktisâd, s. 30"
         url: "https://shamela.ws/book/9217/22"
@@ -73,9 +73,8 @@ ayetler:
       ettiler? Ne o ne bu; onları Allah yarattı. Ayet uzun bir felsefe kurmaz, düşünen insanı iki çıkmazla
       yüz yüze bırakır.
 
-      “Teselsül” kelimesi ayette geçmez; sonsuz zincir ihtimalini sonradan kelamcılar ekleyip
-      tartışmıştır. Ayetin başındaki ifade için tefsirlerde başka anlamlar da vardır: “ana babasız” ve
-      “boşuna, amaçsız”.
+      Kurtubî'nin aktardığına göre İbn Abbas da ilk soruyu böyle anlar: Onları yaratan ve ölçüp biçen bir
+      Rab olmadan mı?
     aciklamaAtiflari:
       - kaynak: "ibn-kesir"
         yer: "c. 7, s. 437"
@@ -86,22 +85,14 @@ ayetler:
         yer: "c. 17, s. 74"
         url: "https://shamela.ws/book/20855/6341"
         alinti: "قَالَ ابْنُ عَبَّاسٍ: مِنْ غَيْرِ رَبٍّ خَلَقَهُمْ وَقَدَّرَهُمْ"
-      - kaynak: "kurtubi"
-        yer: "c. 17, s. 74"
-        url: "https://shamela.ws/book/20855/6341"
-        alinti: "وَقِيلَ: مِنْ غَيْرِ أُمٍّ وَلَا أَبٍ، فَهُمْ كَالْجَمَادِ لَا يَعْقِلُونَ"
-      - kaynak: "kurtubi"
-        yer: "c. 17, s. 74"
-        url: "https://shamela.ws/book/20855/6341"
-        alinti: >-
-          وَقَالَ ابْنُ كَيْسَانَ: أَمْ خُلِقُوا عَبَثًا وَتُرِكُوا سدى (مِنْ غَيْرِ شَيْءٍ) أي لغير شي فَ (مِنْ) بِمَعْنَى اللَّامِ
   - ref: "57:3"
     asama: "Zincirin durduğu yer"
     ozet: "Allah “el-Evvel”dir: O'ndan önce hiçbir şey yoktur."
     aciklama: >-
-      Kurtubî, bu isimlerin anlamında farklı görüşler bulunduğunu, ama Hz. Peygamber'in açıklamasının
-      başka söze ihtiyaç bırakmadığını söyler. Müslim'de geçen duaya göre “Evvel”, O'ndan önce hiçbir şey
-      olmaması demektir. Gazzâlî'nin “kadîm” tanımı da budur: Varlığından önce yokluk bulunmayan.
+      “Evvel”, O'ndan önce hiçbir şey olmaması demektir; bunu Müslim'de geçen duasında Hz. Peygamber
+      açıklar. Kurtubî, bu isimlerin anlamında farklı görüşler bulunsa da bu açıklamanın başka söze
+      ihtiyaç bırakmadığını söyler. Gazzâlî'nin “kadîm” tanımı da budur: Varlığından önce yokluk
+      bulunmayan.
     aciklamaAtiflari:
       - kaynak: "kurtubi"
         yer: "c. 17, s. 236"
@@ -116,8 +107,8 @@ adimlarBasligi: "Delil: zincirden ilk sebebe nasıl varılır?"
 hukumAdimlari:
   - metin: >-
       Yokken var olan şeyin bir sebebi vardır. Gazzâlî buna “hâdis” der. Yok olan bir şey, varlığını
-      yokluğuna üstün getiren bir etken bulunmadıkça yok kalmaya devam eder. Dikkat: Cümle “Her şeyin
-      sebebi vardır” değil, “Sonradan var olan her şeyin sebebi vardır” cümlesidir.
+      yokluğuna üstün getiren bir etken bulunmadıkça yok kalmaya devam eder. Cümle “Her şeyin sebebi
+      vardır” demez; “Sonradan var olan her şeyin sebebi vardır” der.
     dayanak: "akil"
     atiflar:
       - kaynak: "el-iktisad"
@@ -130,8 +121,8 @@ hukumAdimlari:
         alinti: >-
           والحاصل أن المعدوم المستمر العدم لا يتبدل عدمه بالوجود ما لم يتحقق أمر من الأمور يرجح جانب الوجود على استمرار العدم
   - metin: >-
-      Âlem sonradan var olmuştur; öyleyse onun da bir sebebi vardır. Bu öncül kendiliğinden belli
-      değildir; Gazzâlî onu ayrıca ispatlamaya girişir.
+      Âlem sonradan var olmuştur; öyleyse onun da bir sebebi vardır. Gazzâlî âlemin sonradan oluşunu
+      ayrıca delillendirir.
     dayanak: "akil"
     atiflar:
       - kaynak: "el-iktisad"
@@ -178,6 +169,9 @@ bolumler:
       bitiyorsa şekerin kimden geldiği bellidir. Ama hiç bitmiyorsa, herkes yalnız ödünç alıp aktarmıştır;
       elindeki şeker kimseden çıkmamış gibidir. Kelamcının sorusu şu: Varlık da böyle ödünç alınıyorsa,
       onu ödünç almadan veren kim?
+
+      İbn Teymiyye de bu noktada kelamcılarla aynı sonuca varır. Ona göre failin de faili, onun da faili
+      diye sonsuza giden bir zincir aklen açıkça bâtıldır.
     atiflar:
       - kaynak: "dusturul-ulema"
         yer: "c. 1, s. 198"
@@ -196,6 +190,11 @@ bolumler:
           But if the chain never ends, Anne ends up with a bag of sugar that doesn't seem to have come from
           anybody, as nobody has lost any bags of sugar—they all just borrowed it to pass it on.
         alintiDili: "en"
+      - kaynak: "der-u-tearuz"
+        yer: "c. 1, s. 363 (Reşâd Sâlim neşri)"
+        url: "https://shamela.ws/book/21506/362"
+        alinti: >-
+          ولفظ التسلسل يراد به التسلسل في المؤثرات، وهو أن يكون للحادث فاعل وللفاعل فاعل، وهذا باطل بصريح العقل واتفاق العقلاء، وهذا هو التسلسل الذي أمر التبي صلى الله عليه وسلم بأن يستعاذ بالله منه، وأمر بالانتهاء عنه، وأن يقول القائل: آمنت بالله ورسله
   - baslik: "Hadiste bu soru"
     katman: "aciklama"
     metin: >-
@@ -237,30 +236,6 @@ bolumler:
         url: "https://shamela.ws/book/1711/399"
         alinti: >-
           أَنَّ الْخَوَاطِرَ عَلَى قِسْمَيْنِ فَأَمَّا الَّتِي لَيْسَتْ بِمُسْتَقِرَّةٍ وَلَا اجْتَلَبَتْهَا شُبْهَةٌ طَرَأَتْ فَهِيَ الَّتِي تُدْفَعُ بِالْإِعْرَاضِ عَنْهَا وَعَلَى هَذَا يُحْمَلُ الْحَدِيثُ وَعَلَى مِثْلِهَا يَنْطَلِقُ اسْمُ الْوَسْوَسَةِ فَكَأَنَّهُ لَمَّا كَانَ أَمْرًا طَارِئًا بِغَيْرِ أَصْلٍ دُفِعَ بغير نظر فى دليل اذلا أَصْلَ لَهُ يُنْظَرُ فِيهِ وَأَمَّا الْخَوَاطِرُ الْمُسْتَقِرَّةُ الَّتِي أَوْجَبَتْهَا الشُّبْهَةُ فَإِنَّهَا لَا تُدْفَعُ إِلَّا بِالِاسْتِدْلَالِ وَالنَّظَرِ فِي إِبْطَالِهَا
-  - baslik: "Bu delil nereye kadar götürür?"
-    katman: "aciklama"
-    metin: >-
-      Delil tek başına “sebebi olmayan bir varlık vardır” sonucuna ulaştırır. Bu varlığın bir olduğu,
-      bildiği, dilediği ve peygamber gönderdiği başka delillerin konusudur. Gazzâlî'nin Tehâfüt'te
-      aktardığına göre filozoflar da bu ayrımı yapar: Sebebi olmayan bir varlığın bulunduğunda anlaşma
-      vardır; ihtilaf onun nasıl olduğundadır.
-
-      Çağdaş felsefe de aynı yere işaret eder: Delil sağlam olsa bile, ulaştığı varlığın dinin anlattığı
-      Allah olduğunu göstermek ayrı bir iştir.
-    atiflar:
-      - kaynak: "tehafutul-felasife"
-        yer: "s. 156 (4. mesele)"
-        url: "https://shamela.ws/book/11055/66"
-        alinti: >-
-          والمقصود أن موجوداً لا علة لوجوده ثابت بالضرورة والاتفاق. وإنما الخلاف في الصفات وهو الذي نعنيه بالمبدأ الأول
-      - kaynak: "sep-kozmolojik"
-        yer: "§10"
-        url: "https://plato.stanford.edu/entries/cosmological-argument/"
-        alinti: >-
-          even if the cosmological argument is sound or cogent, the difficult task remains to show, as part of
-          natural theology, whether the being to which the cosmological argument concludes is the God of
-          religion, and if so, of which religion and what properties it might have.
-        alintiDili: "en"
   - baslik: "İki ayrı teselsül"
     katman: "derin"
     metin: >-
@@ -355,6 +330,28 @@ bolumler:
         url: "https://shamela.ws/book/7038/192"
         alinti: >-
           وَفِيه أَن التَّضْعِيف من خَواص الْأَعْدَاد المتناهية ففرضه فِي الْأُمُور الْغَيْر المتناهية فرض محَال فَجَاز أَن يسْتَلْزم محالا آخر وَهُوَ تناهي غير المتناهي
+  - baslik: "Tûr 35 “teselsül”den söz eder mi?"
+    katman: "derin"
+    metin: >-
+      “Teselsül” kelimesi ayette geçmez. Ayet iki ihtimali sorar; sonsuz zincir ihtimalini sonradan
+      kelamcılar ekleyip tartışmıştır.
+
+      Ayetin başındaki ifade için tefsirlerde “yaratıcısız” dışında anlamlar da aktarılır: “ana babasız”
+      ve “boşuna, amaçsız”.
+    atiflar:
+      - kaynak: "kurtubi"
+        yer: "c. 17, s. 74"
+        url: "https://shamela.ws/book/20855/6341"
+        alinti: "قَالَ ابْنُ عَبَّاسٍ: مِنْ غَيْرِ رَبٍّ خَلَقَهُمْ وَقَدَّرَهُمْ"
+      - kaynak: "kurtubi"
+        yer: "c. 17, s. 74"
+        url: "https://shamela.ws/book/20855/6341"
+        alinti: "وَقِيلَ: مِنْ غَيْرِ أُمٍّ وَلَا أَبٍ، فَهُمْ كَالْجَمَادِ لَا يَعْقِلُونَ"
+      - kaynak: "kurtubi"
+        yer: "c. 17, s. 74"
+        url: "https://shamela.ws/book/20855/6341"
+        alinti: >-
+          وَقَالَ ابْنُ كَيْسَانَ: أَمْ خُلِقُوا عَبَثًا وَتُرِكُوا سدى (مِنْ غَيْرِ شَيْءٍ) أي لغير شي فَ (مِنْ) بِمَعْنَى اللَّامِ
   - baslik: "Kuantum olayları sebepsiz mi?"
     katman: "derin"
     metin: >-
@@ -382,12 +379,13 @@ itirazlar:
       Her şeyin bir sebebi varsa Allah'ın da sebebi olmalı. Yoksa kuralı işine geldiği yerde bozmuş
       olursun.
     cevap: >-
-      Bu itiraz “Her şeyin sebebi vardır” cümlesine karşı haklıdır; ama delil bu cümleyi kurmaz.
-      Gazzâlî'nin öncülü şudur: Yokken var olanın sebebi vardır. Öncesinde yokluk bulunmayan için “Onu kim
-      var etti?” sorusu, “Bekârın eşi kim?” sorusu gibi boşa düşer.
+      Kural bozulmuyor, çünkü delil “Her şeyin sebebi vardır” demez. Gazzâlî'nin öncülü şudur: Yokken var
+      olanın sebebi vardır. Öncesinde yokluk bulunmayan için “Onu kim var etti?” sorusu, “Bekârın eşi
+      kim?” sorusu gibi boşa düşer. İtiraz ancak “Her şeyin sebebi vardır” diyen birine karşı haklı
+      olurdu.
 
-      Cevabın sınırı: Bu, Allah'ın var olduğunu ispatlamaz; yalnız delilin kendisiyle çelişmediğini
-      gösterir. “Sebebe muhtaç olmayan neden evrenin kendisi değil?” sorusu ise üçüncü itirazdır.
+      Cevabın sınırı: Bu cevap delilin kendisiyle çelişmediğini gösterir, Allah'ın varlığını tek başına
+      ispatlamaz; “Sebebe muhtaç olmayan neden evrenin kendisi değil?” sorusu üçüncü itirazdadır.
     atiflar:
       - kaynak: "el-iktisad"
         yer: "s. 25"
@@ -402,22 +400,49 @@ itirazlar:
       zihnimin topladığı bir şeydir. Yirmi parçacığın her birinin sebebini söyledikten sonra bir de
       yirmisinin birden sebebini sormak anlamsızdır. (David Hume'un itirazı)
     cevap: >-
-      Bu itiraz kelam geleneğinde Hume'dan yüzyıllar önce yazılmıştır. Teftâzânî, on adamın toplamının,
-      adamların kendi sebepleri dışında bir sebebe muhtaç olmadığını hatırlatır ve bu itirazı orada
-      cevapsız bırakır. Gazzâlî de filozoflara, parçalar için doğru olanın bütün için doğru olmak zorunda
-      olmadığını söyler.
+      Geriye asıl soru kalır. “Bu neden var?” ile “Neden hiç yok değil de muhtaç varlıklar var?” iki ayrı
+      sorudur; William Rowe'un dediği gibi ilkini cevaplamak ikinciyi cevaplamaz. Şeker örneğinde her
+      komşu torbayı kimden aldığını söyler, ama şekerin nereden çıktığı yine açıklanmamış olur. Ricki
+      Bliss de aynı ayrımı yapar: Tek tek şeyleri soruyorsan sonsuz zincir yeterlidir, neden bir şeylerin
+      var olduğunu soruyorsan yetersizdir.
 
-      Verilebilecek cevap şudur: “Bu neden var?” ile “Neden hiç yok değil de muhtaç varlıklar var?” iki
-      ayrı sorudur. William Rowe'un dediği gibi ilkini cevaplamak ikinciyi cevaplamaz. Şeker örneğinde de
-      her komşu torbayı kimden aldığını söyler, ama şekerin nereden çıktığı yine açıklanmamış olur.
-      Parça-bütün geçişi de her zaman hata değildir: Küçük tuğlalardan büyük duvar çıkar, ama tuğladan
-      yapılan duvar yine tuğladır. Muhtaçlık ikinci türe benzer.
+      Parçadan bütüne geçmek de her zaman hata değildir. Küçük tuğlalardan büyük duvar çıkar, ama tuğladan
+      yapılan duvar yine tuğladır. Muhtaçlık ikinci türe benzer: Muhtaçların toplamı da muhtaçtır.
+
+      Kelam geleneği bu itirazı Hume'dan yüzyıllar önce tanıyordu. Teftâzânî, on adamın toplamının,
+      adamların kendi sebepleri dışında bir sebebe muhtaç olmadığı itirazını kendi kitabına yazar ve orada
+      cevapsız bırakır. Gazzâlî de filozoflarla tartışırken, parçalar için doğru olanın bütün için doğru
+      olmak zorunda olmadığını söyler.
 
       Cevabın sınırı: “İkinci soruyu sormak zorunda değilim” diyen birini bu cevap mantıkla köşeye
-      sıkıştırmaz. Thomas Oberle gibi çağdaş felsefeciler Hume'un yanındadır. Ricki Bliss ise ortayı
-      bulur: Tek tek şeyleri soruyorsan sonsuz zincir yeterlidir, neden bir şeylerin var olduğunu
-      soruyorsan yetersizdir.
+      sıkıştırmaz; Thomas Oberle gibi çağdaş felsefeciler Hume'un yanındadır.
     atiflar:
+      - kaynak: "sep-kozmolojik"
+        yer: "§5.3 (Rowe'dan)"
+        url: "https://plato.stanford.edu/entries/cosmological-argument/"
+        alinti: >-
+          For it is one thing for there to be an explanation of the existence of each dependent being and
+          quite another thing for there to be an explanation of why there are dependent beings at all.
+        alintiDili: "en"
+      - kaynak: "sep-sonsuz-gerileme"
+        yer: "§2"
+        url: "https://plato.stanford.edu/entries/infinite-regress/"
+        alinti: >-
+          If all we want is an account of why each thing exists, then it is benign; but if we want an account
+          of why there are things at all, it is vicious.
+        alintiDili: "en"
+      - kaynak: "sep-kozmolojik"
+        yer: "§5.2"
+        url: "https://plato.stanford.edu/entries/cosmological-argument/"
+        alinti: >-
+          Sometimes the totality has the same quality as the parts because of the nature of the parts
+          invoked—the wall is brick (composed of baked clay) because it is built of bricks
+        alintiDili: "en"
+      - kaynak: "mealimu-usulid-din"
+        yer: "s. 44"
+        url: "https://shamela.ws/book/6372/22"
+        alinti: >-
+          والتسلسل إِلَى غير النِّهَايَة بَاطِل لِأَن ذَلِك الْمَجْمُوع مفتقر إِلَى كل وَاحِد من تِلْكَ الْآحَاد وكل وَاحِد مِنْهُمَا مُمكن والمفتقر إِلَى الْمُمكن أولى بالإمكان فَذَلِك الْمَجْمُوع مُمكن وَله مُؤثر
       - kaynak: "hume-diyaloglar"
         yer: "IX. bölüm"
         url: "https://www.gutenberg.org/ebooks/4583"
@@ -438,54 +463,28 @@ itirazlar:
         alinti: >-
           وليس كل ما صدق على الآحاد يلزم أن يصدق على المجموع، إذ يصدق على كل واحد أنه واحد وأنه بعض وأنه جزء ولا يصدق على المجموع
       - kaynak: "sep-kozmolojik"
-        yer: "§5.3 (Rowe'dan)"
-        url: "https://plato.stanford.edu/entries/cosmological-argument/"
-        alinti: >-
-          For it is one thing for there to be an explanation of the existence of each dependent being and
-          quite another thing for there to be an explanation of why there are dependent beings at all.
-        alintiDili: "en"
-      - kaynak: "sep-kozmolojik"
-        yer: "§5.2"
-        url: "https://plato.stanford.edu/entries/cosmological-argument/"
-        alinti: >-
-          Sometimes the totality has the same quality as the parts because of the nature of the parts
-          invoked—the wall is brick (composed of baked clay) because it is built of bricks
-        alintiDili: "en"
-      - kaynak: "sep-kozmolojik"
         yer: "§5.3"
         url: "https://plato.stanford.edu/entries/cosmological-argument/"
         alinti: >-
           if each of the contingent facts is explained by or grounded in other contingent facts, even to
           infinity, then the plurality of contingent facts is explained.
         alintiDili: "en"
-      - kaynak: "sep-sonsuz-gerileme"
-        yer: "§2"
-        url: "https://plato.stanford.edu/entries/infinite-regress/"
-        alinti: >-
-          If all we want is an account of why each thing exists, then it is benign; but if we want an account
-          of why there are things at all, it is vicious.
-        alintiDili: "en"
   - itiraz: >-
       Zincir bir yerde duracaksa neden evrende durmasın? Evren vardır, o kadar. Onun öylece var olmasını
       kabul etmek, Allah'ın öylece var olmasını kabul etmekten neden daha zor olsun?
     cevap: >-
-      Dikkat edersen bu itiraz sonsuz zinciri savunmaz; bir ilk varlık bulunduğunu kabul edip onun ne
-      olduğunu tartışır. Gazzâlî'nin aktardığı filozoflar da bunu söyler: Âlem kendi başına varsa,
-      sebepsiz ilk varlık yine bulunmuş olur.
+      Kelamcının cevabı açıktır: Evren bu yere uygun değildir. Değişen, parçalardan oluşan, başka türlü de
+      olabilecek bir şey varlığını kendinden almaz. Gazzâlî bunu âlemin sonradan oluşuyla, Râzî “mümkün”
+      oluşuyla temellendirir.
 
-      Kelamcının cevabı, evrenin bu yere uygun olmadığıdır. Değişen, parçalardan oluşan, başka türlü de
-      olabilecek bir şey varlığını kendinden alıyor görünmez. Gazzâlî bunu âlemin sonradan oluşuyla, Râzî
-      “mümkün” oluşuyla temellendirir.
+      Bu itiraz sonsuz zinciri de savunmaz; bir ilk varlık bulunduğunu kabul edip onun ne olduğunu
+      tartışır. Gazzâlî'nin aktardığı filozoflar da bunu söyler: Âlem kendi başına varsa, sebepsiz ilk
+      varlık yine bulunmuş olur.
 
       Cevabın sınırı: Evrenin gerçekten sonradan ya da “başka türlü de olabilir” olduğu ayrıca
-      gösterilmelidir; tartışmanın düğümü buradadır. Hume, maddenin bilmediğimiz bir zorunluluk
-      taşıyabileceğini söyler; Russell evrenin açıklama istemediğini düşünür.
+      gösterilmelidir; Hume maddenin bilmediğimiz bir zorunluluk taşıyabileceğini söyler, Russell evrenin
+      açıklama istemediğini düşünür.
     atiflar:
-      - kaynak: "tehafutul-felasife"
-        yer: "s. 155 (4. mesele)"
-        url: "https://shamela.ws/book/11055/65"
-        alinti: >-
-          وإن كان العالم موجوداً بنفسه لا علة له فقد ظهر المبدأ الأول، فإنا لم نعن به إلا موجوداً لا علة له، وهو ثابت بالضرورة
       - kaynak: "el-iktisad"
         yer: "s. 24"
         url: "https://shamela.ws/book/9217/16"
@@ -495,6 +494,11 @@ itirazlar:
         url: "https://shamela.ws/book/6372/22"
         alinti: >-
           وَإِمَّا أَن يكون الْمُؤثر فِي ذَلِك الْمَجْمُوع أمرا خَارِجا عَن ذَلِك الْمَجْمُوع لَكِن من الْمَعْلُوم أَن الْخَارِج عَن كل الممكنات لَا يكون مُمكنا بل يكون وَاجِبا وَحِينَئِذٍ يلْزم انْتِهَاء جَمِيع الممكنات لذاتها إِلَى وجود وَاجِب الْوُجُود لذاته وَهُوَ الْمَطْلُوب
+      - kaynak: "tehafutul-felasife"
+        yer: "s. 155 (4. mesele)"
+        url: "https://shamela.ws/book/11055/65"
+        alinti: >-
+          وإن كان العالم موجوداً بنفسه لا علة له فقد ظهر المبدأ الأول، فإنا لم نعن به إلا موجوداً لا علة له، وهو ثابت بالضرورة
       - kaynak: "hume-diyaloglar"
         yer: "IX. bölüm"
         url: "https://www.gutenberg.org/ebooks/4583"
@@ -515,20 +519,57 @@ itirazlar:
           fact of a necessary being such as God?
         alintiDili: "en"
   - itiraz: >-
+      Diyelim ki sebepsiz bir ilk varlık var. Bunun dinin anlattığı Allah olduğunu nereden biliyorsun?
+    cevap: >-
+      Delil sana az şey söylemez: Râzî'ye göre bütün “mümkün”lerin, yani var olmak için başkasına muhtaç
+      olanların gelip dayandığı, varlığı zorunlu bir varlık bulunur. Gazzâlî'nin Tehâfüt'te aktardığına
+      göre filozoflar da sebebi olmayan bir varlığın bulunduğunda anlaşma olduğunu söyler; ihtilaf onun
+      nasıl olduğundadır.
+
+      Bu varlığın bir olduğu, bildiği, dilediği ve peygamber gönderdiği başka delillerin konusudur. Yani
+      bu sayfa yolun ilk adımıdır; peygamberliğin delilleri ayrı bir sayfada ele alınır.
+
+      Cevabın sınırı: Çağdaş felsefe de aynı yere işaret eder; delil sağlam olsa bile, ulaştığı varlığın
+      dinin anlattığı Allah olduğunu göstermek ayrı bir iştir.
+    atiflar:
+      - kaynak: "mealimu-usulid-din"
+        yer: "s. 44"
+        url: "https://shamela.ws/book/6372/22"
+        alinti: >-
+          وَإِمَّا أَن يكون الْمُؤثر فِي ذَلِك الْمَجْمُوع أمرا خَارِجا عَن ذَلِك الْمَجْمُوع لَكِن من الْمَعْلُوم أَن الْخَارِج عَن كل الممكنات لَا يكون مُمكنا بل يكون وَاجِبا وَحِينَئِذٍ يلْزم انْتِهَاء جَمِيع الممكنات لذاتها إِلَى وجود وَاجِب الْوُجُود لذاته وَهُوَ الْمَطْلُوب
+      - kaynak: "tehafutul-felasife"
+        yer: "s. 156 (4. mesele)"
+        url: "https://shamela.ws/book/11055/66"
+        alinti: >-
+          والمقصود أن موجوداً لا علة لوجوده ثابت بالضرورة والاتفاق. وإنما الخلاف في الصفات وهو الذي نعنيه بالمبدأ الأول
+      - kaynak: "sep-kozmolojik"
+        yer: "§10"
+        url: "https://plato.stanford.edu/entries/cosmological-argument/"
+        alinti: >-
+          even if the cosmological argument is sound or cogent, the difficult task remains to show, as part of
+          natural theology, whether the being to which the cosmological argument concludes is the God of
+          religion, and if so, of which religion and what properties it might have.
+        alintiDili: "en"
+  - itiraz: >-
       Domino benzetmesi yanıltıyor. Zincir ezelden beri sürüyorsa “ilk taşı beklemek” diye bir şey yoktur;
       her taşın önünde zaten devrilmiş bir taş vardır. İlk yılı olmayan bir geçmiş neden mümkün olmasın?
     cevap: >-
-      Zaman içindeki sıra için bu ciddi bir itirazdır ve Müslüman âlimler de bu noktada ayrılmıştır (Derin
-      bölümünde “İki ayrı teselsül”). Gazzâlî bir adım daha atar: Başlangıçsız olaylar zincirini kabul
-      eden, sonsuz sebepler zincirini de artık reddedemez.
+      Delil zamana değil muhtaçlığa bakar. Zincir ezelî olsa bile, her halkası varlığını ödünç alıyorsa
+      ödünç almayan bir kaynağa ihtiyaç sürer. Yani soru “Ne zaman başladı?” değil, “Neye dayanıyor?”
+      sorusudur. Râzî'nin yukarıdaki delili bu biçimdedir.
 
-      Delilin bundan daha az etkilenen biçimi zamana değil muhtaçlığa bakar. Zincir ezelî olsa bile, her
-      halkası varlığını ödünç alıyorsa ödünç almayan bir kaynağa ihtiyaç sürer. Yani soru “Ne zaman
-      başladı?” değil, “Neye dayanıyor?” sorusudur.
+      Zaman içindeki sıra için ise bu ciddi bir itirazdır ve Müslüman âlimler bu noktada ayrılmıştır
+      (Derin bölümünde “İki ayrı teselsül”). Gazzâlî başlangıçsız geçmişi de reddeder ve bir adım daha
+      atar: Başlangıçsız olaylar zincirini kabul eden, sonsuz sebepler zincirini de artık reddedemez.
 
-      Cevabın sınırı: Bu biçim de bir önceki itirazla, yani “Her halka açıklandıysa iş bitmiştir”
-      diyenlerle hesaplaşmak zorundadır.
+      Cevabın sınırı: Muhtaçlığa bakan biçim de ikinci itirazla, yani “Her halka açıklandıysa iş
+      bitmiştir” diyenlerle hesaplaşmak zorundadır.
     atiflar:
+      - kaynak: "mealimu-usulid-din"
+        yer: "s. 44"
+        url: "https://shamela.ws/book/6372/22"
+        alinti: >-
+          والتسلسل إِلَى غير النِّهَايَة بَاطِل لِأَن ذَلِك الْمَجْمُوع مفتقر إِلَى كل وَاحِد من تِلْكَ الْآحَاد وكل وَاحِد مِنْهُمَا مُمكن والمفتقر إِلَى الْمُمكن أولى بالإمكان فَذَلِك الْمَجْمُوع مُمكن وَله مُؤثر
       - kaynak: "sep-kozmolojik"
         yer: "§8.3 (Morriston'dan)"
         url: "https://plato.stanford.edu/entries/cosmological-argument/"
@@ -539,16 +580,16 @@ itirazlar:
         url: "https://shamela.ws/book/21506/320"
         alinti: >-
           ولفظ التسلسل يراد به التسلسل في العلل والفاعلين والمؤثرات: بأن يكون للفاعل فاعل، وللفاعل فاعل إلى ما لا نهاية له، وهذا متفق على امتناعه بين العقلاء. والثاني: التسلسل في الآثار: بأن يكون الحدث الثاني موقوفا على حادث قبله، وذلك الحادث موقوف على حادث قبل ذلك، وهلم جراً، فهذا في جوازه قولان مشهوران للعقلاء، وأئمة السنة والحديث ـ مع كثير من النظار أهل الكلام والفلاسفة ـ يجوزون ذلك، وكثير من النظار وغيرهم يحيلون ذلك
+      - kaynak: "el-iktisad"
+        yer: "s. 28"
+        url: "https://shamela.ws/book/9217/20"
+        alinti: >-
+          أن ذلك لو ثبت لكان قد انقضى ما لا نهاية له، ووقع الفراغ منه وانتهى، ولا فرق بين قولنا انقضى ولا بين قولنا انتهى ولا بين قولنا تناهى، فيلزم أن يقال قد تناهى ما لا يتناهى، ومن المحال البين أن يتناهى ما لا يتناهى وأن ينتهي وينقضي ما لا يتناهى
       - kaynak: "tehafutul-felasife"
         yer: "s. 158 (4. mesele)"
         url: "https://shamela.ws/book/11055/68"
         alinti: >-
           فتبين أن من يجوز حوادث لا أول لها، وهي صور العناصر الأربعة والمتغيرات، فلا يتمكن من إنكار علل لا نهاية لها
-      - kaynak: "mealimu-usulid-din"
-        yer: "s. 44"
-        url: "https://shamela.ws/book/6372/22"
-        alinti: >-
-          والتسلسل إِلَى غير النِّهَايَة بَاطِل لِأَن ذَلِك الْمَجْمُوع مفتقر إِلَى كل وَاحِد من تِلْكَ الْآحَاد وكل وَاحِد مِنْهُمَا مُمكن والمفتقر إِلَى الْمُمكن أولى بالإمكان فَذَلِك الْمَجْمُوع مُمكن وَله مُؤثر
 tefsirler:
   - mufessir: "Fahreddin er-Râzî (ö. h. 606) · Mefâtîhu'l-gayb"
     ozet: >-

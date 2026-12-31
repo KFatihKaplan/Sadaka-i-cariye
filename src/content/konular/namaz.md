@@ -6,11 +6,11 @@ bolum: "sorular"
 sira: 4
 durum: "incelemede"
 kisaCevap: >-
-  Çünkü Kur'an namazı müminlere vakitleri belli bir farz olarak bildirir, Allah'ı anmanın yolu sayar
-  ve insanı kötülükten alıkoyduğunu söyler. Hadislerde İslam'ın beş esasından biri ve dinin direği
-  diye anılır. Beş vakit günü sabahtan geceye böler; araya her seferinde kısa bir duruş koyar. Namazın
-  farz oluşunda Müslümanlar birleşir. Aksatanın hükmünde ise âlimler ayrılmıştır; çoğunluk, farz
-  oluşunu inkâr etmeyeni Müslüman sayar.
+  Çünkü namaz, insanın Allah'ı andığı ve O'nun huzurunda durduğu ibadettir. Kur'an onu vakitleri belli
+  bir farz olarak bildirir ve insanı kötülükten alıkoyduğunu söyler. Hz. Peygamber namazı dinin direği
+  diye anar; beş vakti, kapının önünden akan ve günde beş kez yıkanılan bir nehre benzetir. Beş vaktin
+  farz olduğunda Müslümanlar birleşir. Kapı zorlanana da açıktır: Unutan hatırladığında, gücü yetmeyen
+  gücünün yettiği biçimde kılar.
 gorsel:
   tur: "ozel"
   bilesen: "GunDairesi"
@@ -18,9 +18,8 @@ gorsel:
   veri:
     baslik: "Beş vakit günü nasıl böler?"
     uyari: >-
-      Şematik örnektir, namaz vakti hesabı değildir. Güneşin 06.00'da doğup 18.00'de battığı hayalî bir
-      gün çizildi; diğer saatler de örnek olsun diye seçildi. Gerçek vakitler bulunduğun yere ve mevsime
-      göre her gün değişir.
+      Örnek bir gün: Güneş 06.00'da doğuyor, 18.00'de batıyor; diğer saatler de örnektir. Gerçek vakitler
+      bulunduğun yere ve mevsime göre her gün değişir, bu çizim vakit hesabı için kullanılmaz.
     baslangic: 780
     vakitler:
       - id: "sabah"
@@ -110,6 +109,23 @@ ayetler:
         url: "https://shamela.ws/book/20855/4316"
         alinti: >-
           فَقِيلَ: يَحْتَمِلُ أَنْ يُرِيدَ لِتَذْكُرَنِي فِيهَا، أَوْ يُرِيدَ لِأَذْكُرَكَ بِالْمَدْحِ فِي عِلِّيِّينَ بِهَا […] وَهَذَا تَنْبِيهٌ عَلَى عِظَمِ قَدْرِ الصَّلَاةِ إِذْ هِيَ تَضَرُّعٌ إِلَى اللَّهِ تَعَالَى، وَقِيَامٌ بَيْنَ يَدَيْهِ، وَعَلَى هَذَا فَالصَّلَاةُ هِيَ الذِّكْرُ
+  - ref: "29:45"
+    asama: "Hayata etkisi"
+    ozet: "Namaz çirkin işlerden ve kötülükten alıkoyar."
+    aciklama: >-
+      Taberî'ye göre namaz, içinde olanı alıkoyar; onunla meşgul olan kötülükle meşgul olamaz. Namaza
+      “uymak” da onu hakkıyla kılmaktır ve bunda kötülükten caydıran bir güç vardır. İbn Kesîr namaza
+      devam etmenin zamanla kötülüğü bırakmaya götürdüğünü söyler.
+    aciklamaAtiflari:
+      - kaynak: "taberi"
+        yer: "c. 18, s. 410"
+        url: "https://shamela.ws/book/7798/12508"
+        alinti: >-
+          تنهى من كان فيها، فتَحُولُ بينَه وبينَ إتيانِ الفواحشِ؛ لأن شُغْلَه بها يقطَعُه عن الشغلِ بالمنكرِ […] وذلك أن طاعتَه لها إقامتُه إيَّاها بحدودِها، وفي طاعتِه لها مُزْدَجَرٌ عن الفحشاءِ والمنكرِ
+      - kaynak: "ibn-kesir"
+        yer: "c. 6, s. 280"
+        url: "https://shamela.ws/book/8473/3185"
+        alinti: "أن الصلاة تشتمل على شيئين: على ترك الفواحش والمنكرات، أي: إن مواظبتها تحمل على ترك ذلك"
   - ref: "4:103"
     asama: "Vakitli bir farz"
     ozet: "Namaz, vakti belirlenmiş bir farzdır."
@@ -132,14 +148,13 @@ ayetler:
     aciklama: >-
       Kurtubî, müfessirlerin bu ayetin farz namazlara işaret ettiğinde birleştiğini söyler. İbn Kesîr'e
       göre beş vakit de ayetin içindedir: Güneşin kaymasından gece karanlığına kadar öğle, ikindi, akşam
-      ve yatsı; “fecir Kur'an'ı” ise sabah namazı. Ancak “dulûk” kelimesini bazı sahâbîler “güneşin
-      batması” diye anlamıştır. Râzî bu durumda ayete yalnız üç namazın gireceğini belirtir.
+      ve yatsı; “fecir Kur'an'ı” ise sabah namazı. Râzî de “dulûk” kelimesinin güneşin tepeden kayması
+      olarak anlaşılmasını savunur; böylece ayet beş vakti kapsar. Diğer yorum Derin katmanındadır.
     aciklamaAtiflari:
       - kaynak: "kurtubi"
         yer: "c. 10, s. 303"
         url: "https://shamela.ws/book/20855/4020"
-        alinti: >-
-          بِإِجْمَاعٍ مِنَ الْمُفَسِّرِينَ إِشَارَةٌ إِلَى الصَّلَوَاتِ الْمَفْرُوضَةِ […] وَاخْتَلَفَ الْعُلَمَاءُ فِي الدُّلُوكِ عَلَى قَوْلَيْنِ: أَحَدُهُمَا- أَنَّهُ زَوَالُ الشَّمْسِ عَنْ كَبِدِ السَّمَاءِ، قَالَهُ عُمَرُ وَابْنُهُ وَأَبُو هُرَيْرَةَ وَابْنُ عَبَّاسٍ وَطَائِفَةٌ سِوَاهُمْ مِنْ عُلَمَاءِ التَّابِعِينَ وَغَيْرِهِمْ. الثَّانِي- أن الدلوك هو المغرب
+        alinti: "بِإِجْمَاعٍ مِنَ الْمُفَسِّرِينَ إِشَارَةٌ إِلَى الصَّلَوَاتِ الْمَفْرُوضَةِ"
       - kaynak: "ibn-kesir"
         yer: "c. 5, s. 102"
         url: "https://shamela.ws/book/8473/2513"
@@ -154,11 +169,9 @@ ayetler:
     asama: "Gündüzün uçları, gecenin başı"
     ozet: "Gündüzün iki ucunda ve geceye yakın saatlerde namaz."
     aciklama: >-
-      Kurtubî, burada farz namazların kastedildiğinde müfessirlerin ayrılmadığını yazar. Hangi vakitler
-      olduğunda ise farklı görüşler vardır. Mücâhid'e göre ilk uç sabah, ikinci uç öğle ve ikindidir;
-      başkalarına göre iki uç sabah ve akşamdır. “Geceye yakın saatler”i Mücâhid, Katâde ve Dahhâk akşam
-      ve yatsı diye açıklar. İbn Kesîr bir ihtimali daha hatırlatır: Ayet, beş vakit farz kılınmadan önce
-      inmiş olabilir.
+      Kurtubî, burada farz namazların kastedildiğinde müfessirlerin ayrılmadığını yazar. İlk nesillerden
+      Mücâhid'e göre ilk uç sabah, ikinci uç öğle ve ikindidir; “geceye yakın saatler” ise akşam ve
+      yatsıdır. Böyle okununca beş vaktin beşi de ayetin içindedir. Diğer yorumlar Derin katmanındadır.
     aciklamaAtiflari:
       - kaynak: "kurtubi"
         yer: "c. 9, s. 109"
@@ -168,43 +181,25 @@ ayetler:
       - kaynak: "ibn-kesir"
         yer: "c. 4, s. 355"
         url: "https://shamela.ws/book/8473/2154"
-        alinti: >-
-          وكذا قال مجاهد، ومحمد بن كعب، وقتادة، والضحاك: إنها صلاة المغرب والعشاء […] وقد يحتمل أن تكون هذه الآية نزلت قبل فرض الصلوات الخمس ليلة الإسراء؛ فإنه إنما كان يجب من الصلاة صلاتان: صلاة قبل طلوع الشمس، وصلاة قبل غروبها
+        alinti: "وكذا قال مجاهد، ومحمد بن كعب، وقتادة، والضحاك: إنها صلاة المغرب والعشاء"
   - ref: "30:17-18"
     asama: "Akşam, sabah, gündüzün sonu, öğle"
     ozet: "Günün dönüm noktalarında Allah'ı tesbih."
     aciklama: >-
       Kurtubî'nin aktardığına göre İbn Abbas “Beş vakit Kur'an'dadır” demiş, nerede olduğu sorulunca bu
-      iki ayeti okumuştur. Ondan gelen başka bir rivayette ayetler dört namaza işaret eder. İbn Kesîr
-      burada önce bir tesbih çağrısı görür: Birbirini izleyen bu vakitler Allah'ın kudretini gösterir.
+      iki ayeti okumuştur. İbn Kesîr burada önce bir tesbih çağrısı görür: Birbirini izleyen bu vakitler
+      Allah'ın kudretini gösterir.
     aciklamaAtiflari:
       - kaynak: "kurtubi"
         yer: "c. 14, s. 14"
         url: "https://shamela.ws/book/20855/5193"
         alinti: >-
-          قَالَ ابْنُ عَبَّاسٍ: الصَّلَوَاتُ الْخَمْسُ فِي الْقُرْآنِ، قِيلَ لَهُ: أَيْنَ؟ فَقَالَ: قَالَ اللَّهُ تَعَالَى " فَسُبْحانَ اللَّهِ حِينَ تُمْسُونَ" صَلَاةُ الْمَغْرِبِ وَالْعِشَاءِ " وَحِينَ تُصْبِحُونَ" صَلَاةُ الْفَجْرِ " وَعَشِيًّا" الْعَصْرُ " وَحِينَ تُظْهِرُونَ" الظُّهْرُ […] وَعَنِ ابْنِ عَبَّاسٍ أَيْضًا وَقَتَادَةُ: أَنَّ الْآيَةَ تَنْبِيهٌ عَلَى أَرْبَعِ صَلَوَاتٍ: الْمَغْرِبُ وَالصُّبْحُ وَالْعَصْرُ وَالظُّهْرُ
+          قَالَ ابْنُ عَبَّاسٍ: الصَّلَوَاتُ الْخَمْسُ فِي الْقُرْآنِ، قِيلَ لَهُ: أَيْنَ؟ فَقَالَ: قَالَ اللَّهُ تَعَالَى " فَسُبْحانَ اللَّهِ حِينَ تُمْسُونَ" صَلَاةُ الْمَغْرِبِ وَالْعِشَاءِ " وَحِينَ تُصْبِحُونَ" صَلَاةُ الْفَجْرِ " وَعَشِيًّا" الْعَصْرُ " وَحِينَ تُظْهِرُونَ" الظُّهْرُ
       - kaynak: "ibn-kesir"
         yer: "c. 6, s. 307"
         url: "https://shamela.ws/book/8473/3212"
         alinti: >-
           هذا تسبيح منه تعالى لنفسه المقدسة، وإرشاد لعباده إلى تسبيحه وتحميده، في هذه الأوقات المتعاقبة الدالة على كمال قدرته وعظيم سلطانه
-  - ref: "29:45"
-    asama: "Hayata etkisi"
-    ozet: "Namaz çirkin işlerden ve kötülükten alıkoyar."
-    aciklama: >-
-      Taberî'ye göre namaz, içinde olanı alıkoyar; onunla meşgul olan kötülükle meşgul olamaz. Namaza
-      “uymak” da onu hakkıyla kılmaktır ve bunda kötülükten caydıran bir güç vardır. İbn Kesîr namaza
-      devam etmenin zamanla kötülüğü bırakmaya götürdüğünü söyler.
-    aciklamaAtiflari:
-      - kaynak: "taberi"
-        yer: "c. 18, s. 410"
-        url: "https://shamela.ws/book/7798/12508"
-        alinti: >-
-          تنهى من كان فيها، فتَحُولُ بينَه وبينَ إتيانِ الفواحشِ؛ لأن شُغْلَه بها يقطَعُه عن الشغلِ بالمنكرِ […] وذلك أن طاعتَه لها إقامتُه إيَّاها بحدودِها، وفي طاعتِه لها مُزْدَجَرٌ عن الفحشاءِ والمنكرِ
-      - kaynak: "ibn-kesir"
-        yer: "c. 6, s. 280"
-        url: "https://shamela.ws/book/8473/3185"
-        alinti: "أن الصلاة تشتمل على شيئين: على ترك الفواحش والمنكرات، أي: إن مواظبتها تحمل على ترك ذلك"
 adimlarBasligi: "Delil: beş vakit neden farz?"
 hukumAdimlari:
   - dayanak: "ayet"
@@ -216,8 +211,8 @@ hukumAdimlari:
         alinti: "إنما هو كانت على المؤمنين فرضًا، وقَّت لهم وقتَ وُجوبِ أدائه، فبيَّن ذلك لهم"
   - dayanak: "ayet"
     metin: >-
-      İsrâ 78, Hûd 114 ve Rûm 17-18 namazı günün belli dönüm noktalarına bağlar. Hangi kelimenin hangi
-      vakti anlattığı konusunda yorumlar farklıdır.
+      İsrâ 78, Hûd 114 ve Rûm 17-18 namazı günün belli dönüm noktalarına bağlar. İbn Kesîr İsrâ 78'de beş
+      vaktin beşini de bulur; İbn Abbas da “Beş vakit Kur'an'dadır” diyerek Rûm 17-18'i okumuştur.
     atiflar:
       - kaynak: "ibn-kesir"
         yer: "c. 5, s. 102"
@@ -231,8 +226,8 @@ hukumAdimlari:
           قَالَ ابْنُ عَبَّاسٍ: الصَّلَوَاتُ الْخَمْسُ فِي الْقُرْآنِ، قِيلَ لَهُ: أَيْنَ؟ فَقَالَ: قَالَ اللَّهُ تَعَالَى " فَسُبْحانَ اللَّهِ حِينَ تُمْسُونَ" صَلَاةُ الْمَغْرِبِ وَالْعِشَاءِ " وَحِينَ تُصْبِحُونَ" صَلَاةُ الْفَجْرِ " وَعَشِيًّا" الْعَصْرُ " وَحِينَ تُظْهِرُونَ" الظُّهْرُ
   - dayanak: "hadis"
     metin: >-
-      “Beş” sayısını açıkça söyleyen hadistir. Hz. Peygamber, İslam'ı soran bir adama bir gün ve gecede
-      beş namaz olduğunu bildirmiştir.
+      Hz. Peygamber “beş” sayısını açıkça söyler. İslam'ı soran bir adama bir gün ve gecede beş namaz
+      olduğunu bildirmiştir.
     hadisler: ["bir-gunde-bes-namaz-buhari-46"]
   - dayanak: "hadis"
     metin: >-
@@ -269,12 +264,15 @@ bolumler:
   - baslik: "Aksatıyorsan ya da zorlanıyorsan"
     katman: "aciklama"
     metin: >-
-      Namazın önemli olması, kapının kapalı olduğu anlamına gelmez. Uyuyakalan veya unutan, hatırladığında
-      kılar. Hasta olan veya güç yetiremeyen, gücünün yettiği biçimde kılar; İbn Kudâme bunu “gücü
-      ölçüsünde” diye ifade eder. Su bulamayan için de teyemmüm vardır.
+      Kapı açık. Uyuyakalan veya unutan, hatırladığında kılar. Hasta olan veya güç yetiremeyen, gücünün
+      yettiği biçimde kılar; İbn Kudâme bunu “gücü ölçüsünde” diye ifade eder. Su bulamayan için de
+      teyemmüm vardır.
 
       Ubâde b. Sâmit'in aktardığı hadis, beş vakti yerine getirene bir söz verir. Yerine getirmeyen için
       ise azabı da affı da Allah'ın dilemesine bırakır. Ciddiyet ve umut aynı cümlede yan yanadır.
+
+      İbn Kudâme'nin aktardığına göre fakihlerin çoğu, namazı tembellikle bırakan kişiyi de Müslüman
+      sayar. Görüş ayrılığı ve klasik kitaplardaki hükümler Derin katmanındadır.
     hadisler: ["bes-namaz-ahid-ebu-davud-1420"]
     atiflar:
       - kaynak: "kurtubi"
@@ -286,6 +284,11 @@ bolumler:
         url: "https://shamela.ws/book/8463/777"
         alinti: >-
           وَإِنْ تَرَكَهَا لِمَرَضٍ، أَوْ عَجْزٍ عَنْ أَرْكَانِهَا وَشُرُوطِهَا، قِيلَ لَهُ: إنَّ ذَلِكَ لَا يُسْقِطُ الصَّلَاةَ، وَإِنَّهُ يَجِبُ عَلَيْهِ أَنْ يُصَلِّيَ عَلَى حَسَبِ طَاقَتِهِ
+      - kaynak: "el-mugni"
+        yer: "c. 2, s. 331"
+        url: "https://shamela.ws/book/8463/779"
+        alinti: >-
+          وَالرِّوَايَةُ الثَّانِيَةُ، يُقْتَلُ حَدًّا، مَعَ الْحُكْمِ بِإِسْلَامِهِ، كَالزَّانِي الْمُحْصَنِ، وَهَذَا اخْتِيَارُ أَبِي عَبْدِ اللَّهِ بْنِ بَطَّةَ، وَأَنْكَرَ قَوْلَ مَنْ قَالَ: إنَّهُ يَكْفُر. وَذَكَرَ أَنَّ الْمَذْهَبَ عَلَى هَذَا، لَمْ يَجِدْ فِي الْمَذْهَبِ خِلَافًا فِيهِ. وَهَذَا قَوْلُ أَكْثَرِ الْفُقَهَاءِ، وَقَوْلُ أَبِي حَنِيفَةَ، وَمَالِكٍ، وَالشَّافِعِيِّ
   - baslik: "Tartışmanın kaynağındaki hadis"
     katman: "derin"
     metin: >-
@@ -320,6 +323,71 @@ bolumler:
         url: "https://shamela.ws/book/8473/2154"
         alinti: >-
           وقد يحتمل أن تكون هذه الآية نزلت قبل فرض الصلوات الخمس ليلة الإسراء؛ فإنه إنما كان يجب من الصلاة صلاتان: صلاة قبل طلوع الشمس، وصلاة قبل غروبها
+  - baslik: "Hangi ayet hangi vakti gösterir?"
+    katman: "derin"
+    metin: >-
+      Müfessirler İsrâ 78 ve Hûd 114'ün farz namazlarla ilgili olduğunda birleşir. Hangi kelimenin hangi
+      vakti gösterdiğinde ise yorumları farklıdır.
+
+      İsrâ 78: Kurtubî, Hz. Ömer, oğlu, Ebû Hüreyre ve İbn Abbas'ın “dulûk” kelimesini “güneşin tepeden
+      kayması” diye açıkladığını aktarır. Bazı sahâbîler ise “güneşin batması” diye anlamıştır. Râzî bu
+      durumda ayete yalnız üç namazın gireceğini belirtir.
+
+      Hûd 114: Mücâhid'e göre gündüzün iki ucu sabah ile öğle-ikindidir; başkalarına göre sabah ve
+      akşamdır. “Geceye yakın saatler”i Mücâhid, Katâde ve Dahhâk akşam ve yatsı diye açıklar. İbn Kesîr
+      bir ihtimali daha hatırlatır: Ayet, beş vakit farz kılınmadan önce inmiş olabilir.
+
+      Rûm 17-18: İbn Abbas'tan gelen bir rivayette ayetler beş, bir başkasında dört namaza işaret eder.
+    atiflar:
+      - kaynak: "kurtubi"
+        yer: "c. 10, s. 303"
+        url: "https://shamela.ws/book/20855/4020"
+        alinti: >-
+          بِإِجْمَاعٍ مِنَ الْمُفَسِّرِينَ إِشَارَةٌ إِلَى الصَّلَوَاتِ الْمَفْرُوضَةِ […] وَاخْتَلَفَ الْعُلَمَاءُ فِي الدُّلُوكِ عَلَى قَوْلَيْنِ: أَحَدُهُمَا- أَنَّهُ زَوَالُ الشَّمْسِ عَنْ كَبِدِ السَّمَاءِ، قَالَهُ عُمَرُ وَابْنُهُ وَأَبُو هُرَيْرَةَ وَابْنُ عَبَّاسٍ وَطَائِفَةٌ سِوَاهُمْ مِنْ عُلَمَاءِ التَّابِعِينَ وَغَيْرِهِمْ. الثَّانِي- أن الدلوك هو المغرب
+      - kaynak: "razi"
+        yer: "c. 21, s. 383"
+        url: "https://shamela.ws/book/23635/3625"
+        alinti: >-
+          فَإِذَا حَمَلْنَا الدُّلُوكَ عَلَى الزَّوَالِ دَخَلَتِ الصَّلَوَاتُ الْخَمْسُ فِي هَذِهِ الْآيَةِ، وَإِنْ حَمَلْنَاهُ عَلَى الْغُرُوبِ لَمْ يَدْخُلْ فِيهِ إِلَّا ثَلَاثُ صَلَوَاتٍ وَهِيَ الْمَغْرِبُ وَالْعِشَاءُ وَالْفَجْرُ
+      - kaynak: "kurtubi"
+        yer: "c. 9, s. 109"
+        url: "https://shamela.ws/book/20855/3440"
+        alinti: >-
+          لَمْ يَخْتَلِفْ أَحَدٌ مِنْ أَهْلِ التَّأْوِيلِ فِي أَنَّ الصَّلَاةَ فِي هَذِهِ الْآيَةِ يُرَادُ بِهَا الصَّلَوَاتُ الْمَفْرُوضَةُ […] قَالَ مُجَاهِدٌ: الطَّرَفُ الْأَوَّلُ، صَلَاةُ الصُّبْحِ، وَالطَّرَفُ الثَّانِي صَلَاةُ الظُّهْرِ وَالْعَصْرِ، وَاخْتَارَهُ ابْنُ عَطِيَّةَ. وَقِيلَ: الطَّرَفَانِ الصبح والمغرب، قال ابْنُ عَبَّاسٍ وَالْحَسَنُ
+      - kaynak: "ibn-kesir"
+        yer: "c. 4, s. 355"
+        url: "https://shamela.ws/book/8473/2154"
+        alinti: >-
+          وكذا قال مجاهد، ومحمد بن كعب، وقتادة، والضحاك: إنها صلاة المغرب والعشاء […] وقد يحتمل أن تكون هذه الآية نزلت قبل فرض الصلوات الخمس ليلة الإسراء؛ فإنه إنما كان يجب من الصلاة صلاتان: صلاة قبل طلوع الشمس، وصلاة قبل غروبها
+      - kaynak: "kurtubi"
+        yer: "c. 14, s. 14"
+        url: "https://shamela.ws/book/20855/5193"
+        alinti: >-
+          قَالَ ابْنُ عَبَّاسٍ: الصَّلَوَاتُ الْخَمْسُ فِي الْقُرْآنِ، قِيلَ لَهُ: أَيْنَ؟ فَقَالَ: قَالَ اللَّهُ تَعَالَى " فَسُبْحانَ اللَّهِ حِينَ تُمْسُونَ" صَلَاةُ الْمَغْرِبِ وَالْعِشَاءِ " وَحِينَ تُصْبِحُونَ" صَلَاةُ الْفَجْرِ " وَعَشِيًّا" الْعَصْرُ " وَحِينَ تُظْهِرُونَ" الظُّهْرُ […] وَعَنِ ابْنِ عَبَّاسٍ أَيْضًا وَقَتَادَةُ: أَنَّ الْآيَةَ تَنْبِيهٌ عَلَى أَرْبَعِ صَلَوَاتٍ: الْمَغْرِبُ وَالصُّبْحُ وَالْعَصْرُ وَالظُّهْرُ
+  - baslik: "Namaz ve kötülük üzerine iki rivayet"
+    katman: "derin"
+    metin: >-
+      İbn Kesîr, Ahmed b. Hanbel'in Müsned'inden şunu aktarır: Gece namaz kılıp sabah hırsızlık yapan biri
+      için “söylediği şey onu alıkoyacaktır” denmiştir. Baktığımız sayfada bu rivayetin sıhhat derecesi
+      verilmiyor.
+
+      “Namazı kendisini alıkoymayan Allah'tan ancak uzaklaşır” sözü yaygındır. İbn Kesîr'e göre bu sözün
+      Hz. Peygamber'e değil, ilk nesillere ait olması daha doğrudur. Kurtubî'nin aktardığı bir açıklamaya
+      göre de günahkârın namazı, bir günah gibi onu Allah'tan uzaklaştırmaz.
+    atiflar:
+      - kaynak: "ibn-kesir"
+        yer: "c. 6, s. 282"
+        url: "https://shamela.ws/book/8473/3187"
+        alinti: "جاء رجل إلى النبي ﷺ فقال: إن فلانا يصلي بالليل فإذا أصبح سرق؟ فقال: \"إنه سينهاه ما يقول"
+      - kaynak: "ibn-kesir"
+        yer: "c. 6, s. 281"
+        url: "https://shamela.ws/book/8473/3186"
+        alinti: "والأصح في هذا كله الموقوفات عن ابن مسعود، وابن عباس، والحسن وقتادة، والأعمش وغيرهم"
+      - kaynak: "kurtubi"
+        yer: "c. 13, s. 348"
+        url: "https://shamela.ws/book/20855/5162"
+        alinti: >-
+          فَغَيْرُ جَائِزٍ أَنْ يَقُولَ إِنَّ نَفْسَ صَلَاةِ الْعَاصِي تُبْعِدُهُ مِنَ اللَّهِ حَتَّى كَأَنَّهَا مَعْصِيَةٌ
   - baslik: "Vakitlerin sınırında farklı görüşler"
     katman: "derin"
     metin: >-
@@ -390,8 +458,7 @@ hikmetler:
     metin: >-
       Râzî beş vakti insan ömrüne benzetir. Sabah, uykudan uyanıp ışığa kavuşmanın şükrüdür. Öğleyle
       birlikte güneş alçalmaya başlar, ikindi yaşlılığı andırır. Batış ölüm gibidir; yatsıda güneşin izi
-      de silinir. Râzî sözünü “Allah fiillerinin sırlarını en iyi bilendir” diye bitirir. Yani bu bir
-      benzetmedir, vakitlerin kesin sebebi değildir.
+      de silinir. Râzî sözünü “Allah fiillerinin sırlarını en iyi bilendir” diye bitirir.
     atiflar:
       - kaynak: "razi"
         yer: "c. 11, s. 210"
@@ -408,22 +475,23 @@ itirazlar:
       Namaz kılıp yalan söyleyen, kul hakkı yiyen, zulmeden bunca insan var. Kılmayıp dürüst yaşayanlar da
       var. O hâlde “namaz kötülükten alıkoyar” sözü gerçeğe uymuyor.
     cevap: >-
-      Gözlem doğru ve hafife alınamaz. Müfessirler de bu soruyu sormuştur. Taberî'nin cevabı şudur: Namaz,
-      onu hakkıyla kılanı ve ona uyanı alıkoyar. İbn Kesîr devamlılığın zamanla sonuç verdiğini söyler.
-      Gece namaz kılıp sabah hırsızlık yapan biri için “söylediği şey onu alıkoyacaktır” dendiğini de
-      Ahmed b. Hanbel'in Müsned'inden aktarır (baktığımız sayfada bu rivayetin sıhhat derecesi
-      verilmiyor).
+      Kur'an kılınan her namazı övmez. Mâûn sûresinde namazından gafil olanlar kınanır; İbn Kesîr bunu
+      vaktini geçirmekten, özensiz ve huşûsuz kılmaya kadar geniş anlar. Yani anlattığın çelişkiyi önce
+      Kur'an dile getirir.
 
-      Kur'an da kılınan her namazı övmez. Mâûn sûresinde namazından gafil olanlar kınanır; İbn Kesîr bunu
-      vaktini geçirmekten, özensiz ve huşûsuz kılmaya kadar geniş anlar. “Namazı kendisini alıkoymayan
-      Allah'tan ancak uzaklaşır” sözü ise yaygındır; İbn Kesîr'e göre Hz. Peygamber'e değil, ilk nesillere
-      ait olması daha doğrudur. Kurtubî'nin aktardığı bir açıklamaya göre de günahkârın namazı bir günah
-      gibi onu uzaklaştırmaz.
+      Müfessirler alıkoymanın nasıl olduğunu da açıklar. Taberî'ye göre namaz, onu hakkıyla kılanı ve ona
+      uyanı alıkoyar. İbn Kesîr'e göre bu, devam ettikçe gerçekleşir: Namaza bağlılık insanı kötülüğü
+      bırakmaya götürür. Namaz ahlakın yerine geçmez; insanı ahlaka taşımak için vardır. Kötülükten
+      uzaklaştırmıyorsa kişinin kendi namazına bakması gerekir.
 
-      Bu cevabın sınırı var: Ayet bize bir istatistik vermez. Namaz kılmayan her insanın kötü olduğunu da
-      söylemez. Namaz ahlakın yerine geçmez; kötülükten uzaklaştırmıyorsa kişinin kendi namazına bakması
-      gerekir.
+      Gözlemin doğru yanı da var: Ayet bir istatistik vermez, namaz kılmayan herkesin kötü olduğunu da
+      söylemez.
     atiflar:
+      - kaynak: "ibn-kesir"
+        yer: "c. 8, s. 493"
+        url: "https://shamela.ws/book/8473/4539"
+        alinti: >-
+          إما عن فعلها بالكلية، كما قاله ابن عباس، وإما عن فعلها في الوقت المقدر لها شرعا، فيخرجها عن وقتها بالكلية، كما قاله مسروق، وأبو الضحى. وقال عطاء بن دينار: والحمد لله الذي قال: (عَنْ صَلاتِهِمْ سَاهُونَ) ولم يقل: في صلاتهم ساهون. وإما عن وقتها الأول فيؤخرونها إلى آخره دائما أو غالبا. وإما عن أدائها بأركانها وشروطها على الوجه المأمور به. وإما عن الخشوع فيها والتدبر لمعانيها، فاللفظ يشمل هذا كله
       - kaynak: "taberi"
         yer: "c. 18, s. 410"
         url: "https://shamela.ws/book/7798/12508"
@@ -433,35 +501,17 @@ itirazlar:
         yer: "c. 6, s. 280"
         url: "https://shamela.ws/book/8473/3185"
         alinti: "أن الصلاة تشتمل على شيئين: على ترك الفواحش والمنكرات، أي: إن مواظبتها تحمل على ترك ذلك"
-      - kaynak: "ibn-kesir"
-        yer: "c. 6, s. 282"
-        url: "https://shamela.ws/book/8473/3187"
-        alinti: "جاء رجل إلى النبي ﷺ فقال: إن فلانا يصلي بالليل فإذا أصبح سرق؟ فقال: \"إنه سينهاه ما يقول"
-      - kaynak: "ibn-kesir"
-        yer: "c. 8, s. 493"
-        url: "https://shamela.ws/book/8473/4539"
-        alinti: >-
-          إما عن فعلها بالكلية، كما قاله ابن عباس، وإما عن فعلها في الوقت المقدر لها شرعا، فيخرجها عن وقتها بالكلية، كما قاله مسروق، وأبو الضحى. وقال عطاء بن دينار: والحمد لله الذي قال: (عَنْ صَلاتِهِمْ سَاهُونَ) ولم يقل: في صلاتهم ساهون. وإما عن وقتها الأول فيؤخرونها إلى آخره دائما أو غالبا. وإما عن أدائها بأركانها وشروطها على الوجه المأمور به. وإما عن الخشوع فيها والتدبر لمعانيها، فاللفظ يشمل هذا كله
-      - kaynak: "ibn-kesir"
-        yer: "c. 6, s. 281"
-        url: "https://shamela.ws/book/8473/3186"
-        alinti: "والأصح في هذا كله الموقوفات عن ابن مسعود، وابن عباس، والحسن وقتادة، والأعمش وغيرهم"
-      - kaynak: "kurtubi"
-        yer: "c. 13, s. 348"
-        url: "https://shamela.ws/book/20855/5162"
-        alinti: >-
-          فَغَيْرُ جَائِزٍ أَنْ يَقُولَ إِنَّ نَفْسَ صَلَاةِ الْعَاصِي تُبْعِدُهُ مِنَ اللَّهِ حَتَّى كَأَنَّهَا مَعْصِيَةٌ
   - itiraz: >-
       Hiçbir şeye ihtiyacı olmayan bir Allah neden günde beş kez kendisine secde edilmesini istesin? Bu,
       övülme ihtiyacı değil mi?
     cevap: >-
-      Kur'an ibadeti Allah'ın ihtiyacına bağlamaz. İbn Kesîr, Zâriyât 56-58'i açıklarken Allah'ın
-      insanları “onlara ihtiyacı olduğu için değil”, kendilerine ibadeti emretmek üzere yarattığını
-      söyler. Muhtaç olan O değil, insandır.
+      Hayır; muhtaç olan Allah değil, insandır. İbn Kesîr, Zâriyât 56-58'i açıklarken Allah'ın insanları
+      “onlara ihtiyacı olduğu için değil”, kendilerine ibadeti emretmek üzere yarattığını söyler. İnsanlar
+      ise her hâllerinde O'na muhtaçtır.
 
       Öyleyse namaz kimin işine yarar? Tâhâ 14 hatırlamaktan, Ankebût 45 kötülükten korunmaktan söz eder;
-      ikisi de insanda gerçekleşir. Bu cevap Allah'ın varlığını kabul eden biri için tutarlıdır. Allah'a
-      inanmayan birine namazı tek başına kanıtlamaz; onunla önce daha temel soruları konuşmak gerekir.
+      ikisi de insanda gerçekleşir. Yani namaz, Allah'a bir şey katmak için değil, insana bir şey
+      kazandırmak içindir. Allah'ın var olup olmadığı ise ayrı ve daha temel bir sorudur.
     atiflar:
       - kaynak: "ibn-kesir"
         yer: "c. 7, s. 425"
@@ -475,20 +525,16 @@ itirazlar:
           وَهَذَا تَنْبِيهٌ عَلَى عِظَمِ قَدْرِ الصَّلَاةِ إِذْ هِيَ تَضَرُّعٌ إِلَى اللَّهِ تَعَالَى، وَقِيَامٌ بَيْنَ يَدَيْهِ، وَعَلَى هَذَا فَالصَّلَاةُ هِيَ الذِّكْرُ
   - itiraz: "Kur'an'da “beş vakit” ifadesi geçmiyor. Demek ki bu sayı sonradan konmuş."
     cevap: >-
-      İlk cümle doğrudur: Bu ayetlerde “beş” sayısı söylenmez, vakitlere işaret edilir. İşaretlerin yorumu
-      da tek değildir; İbn Abbas'tan bile hem “beş”, hem “dört” rivayeti gelir.
+      Sayıyı bizzat Hz. Peygamber söyler: “Bir gün ve gecede beş namaz.” Beş vakit, onun her gün yaşanan
+      uygulamasıyla da bilinir. İbn Kesîr bu aktarımın kuşaktan kuşağa kesintisiz geldiğini, İbn Kudâme
+      ümmetin bunda birleştiğini söyler. Sonradan konmuş bir sayı değildir.
 
-      Sonuç ise buradan çıkmaz. Sayıyı Hz. Peygamber'in sözü ve her gün topluluk önünde yapılan uygulaması
-      bildirir. İbn Kesîr bu aktarımın kuşaktan kuşağa kesintisiz geldiğini, İbn Kudâme ümmetin bunda
-      birleştiğini söyler. Kısacası delil yalnız ayet değil, ayet ile sünnetin birlikte okunmasıdır.
-      Sünneti delil saymayan biriyle tartışma, namazdan önce sünnetin yeri üzerine olmalıdır.
-    hadisler: []
+      Bu ayetlerde “beş” sayısının geçmediği doğrudur; Kur'an vakitlere işaret eder. İbn Abbas'a beş
+      vaktin Kur'an'da nerede olduğu sorulunca Rûm 17-18'i okumuştur; ondan gelen başka bir rivayet bu
+      ayetlerde dört vakit sayar. Delil, ayet ile sünnetin birlikte okunmasıdır. Sünneti delil saymayan
+      biriyle ise önce sünnetin yeri konuşulmalıdır.
+    hadisler: ["bir-gunde-bes-namaz-buhari-46"]
     atiflar:
-      - kaynak: "kurtubi"
-        yer: "c. 14, s. 14"
-        url: "https://shamela.ws/book/20855/5193"
-        alinti: >-
-          قَالَ ابْنُ عَبَّاسٍ: الصَّلَوَاتُ الْخَمْسُ فِي الْقُرْآنِ، قِيلَ لَهُ: أَيْنَ؟ فَقَالَ: قَالَ اللَّهُ تَعَالَى " فَسُبْحانَ اللَّهِ حِينَ تُمْسُونَ" صَلَاةُ الْمَغْرِبِ وَالْعِشَاءِ " وَحِينَ تُصْبِحُونَ" صَلَاةُ الْفَجْرِ " وَعَشِيًّا" الْعَصْرُ " وَحِينَ تُظْهِرُونَ" الظُّهْرُ […] وَعَنِ ابْنِ عَبَّاسٍ أَيْضًا وَقَتَادَةُ: أَنَّ الْآيَةَ تَنْبِيهٌ عَلَى أَرْبَعِ صَلَوَاتٍ: الْمَغْرِبُ وَالصُّبْحُ وَالْعَصْرُ وَالظُّهْرُ
       - kaynak: "ibn-kesir"
         yer: "c. 5, s. 102"
         url: "https://shamela.ws/book/8473/2513"
@@ -499,6 +545,11 @@ itirazlar:
         url: "https://shamela.ws/book/8463/265"
         alinti: >-
           وَأَمَّا الْإِجْمَاعُ فَقَدْ أَجْمَعَتْ الْأُمَّةُ عَلَى وُجُوبِ خَمْسِ صَلَوَاتٍ فِي الْيَوْمِ وَاللَّيْلَةِ
+      - kaynak: "kurtubi"
+        yer: "c. 14, s. 14"
+        url: "https://shamela.ws/book/20855/5193"
+        alinti: >-
+          قَالَ ابْنُ عَبَّاسٍ: الصَّلَوَاتُ الْخَمْسُ فِي الْقُرْآنِ، قِيلَ لَهُ: أَيْنَ؟ فَقَالَ: قَالَ اللَّهُ تَعَالَى " فَسُبْحانَ اللَّهِ حِينَ تُمْسُونَ" صَلَاةُ الْمَغْرِبِ وَالْعِشَاءِ " وَحِينَ تُصْبِحُونَ" صَلَاةُ الْفَجْرِ " وَعَشِيًّا" الْعَصْرُ " وَحِينَ تُظْهِرُونَ" الظُّهْرُ […] وَعَنِ ابْنِ عَبَّاسٍ أَيْضًا وَقَتَادَةُ: أَنَّ الْآيَةَ تَنْبِيهٌ عَلَى أَرْبَعِ صَلَوَاتٍ: الْمَغْرِبُ وَالصُّبْحُ وَالْعَصْرُ وَالظُّهْرُ
 tefsirler:
   - mufessir: "Taberî (ö. h. 310) · Câmiu'l-beyân"
     ozet: >-
@@ -539,7 +590,8 @@ tefsirler:
     ozet: >-
       İsrâ 78'de “dulûk”un güneşin tepeden kayması olarak anlaşılmasını savunur; böylece ayet beş vakti
       kapsar. Nisâ 103'te vakitlerin güneşin doğuş, yükseliş, alçalış ve batışıyla uyumunu insan ömrüne
-      benzeterek anlatır.
+      benzeterek anlatır. Bu bir benzetmedir, vakitlerin kesin sebebi değildir; Râzî de sözünü “Allah
+      fiillerinin sırlarını en iyi bilendir” diye bitirir.
     atiflar:
       - kaynak: "razi"
         yer: "c. 21, s. 383"
@@ -550,7 +602,7 @@ tefsirler:
         yer: "c. 11, s. 210"
         url: "https://shamela.ws/book/23635/1875"
         alinti: >-
-          فَأَوْجَبَ عِنْدَ قُرْبِ الشَّمْسِ مِنَ الطُّلُوعِ صَلَاةَ الْفَجْرِ شُكْرًا لِلنِّعْمَةِ الْعَظِيمَةِ الْحَاصِلَةِ بِسَبَبِ زَوَالِ تِلْكَ الظُّلْمَةِ وَحُصُولِ النُّورِ، وَبِسَبَبِ زَوَالِ النَّوْمِ الَّذِي هُوَ كَالْمَوْتِ وَحُصُولِ الْيَقَظَةِ الَّتِي هِيَ كَالْحَيَاةِ
+          فَأَوْجَبَ عِنْدَ قُرْبِ الشَّمْسِ مِنَ الطُّلُوعِ صَلَاةَ الْفَجْرِ شُكْرًا لِلنِّعْمَةِ الْعَظِيمَةِ الْحَاصِلَةِ بِسَبَبِ زَوَالِ تِلْكَ الظُّلْمَةِ وَحُصُولِ النُّورِ، وَبِسَبَبِ زَوَالِ النَّوْمِ الَّذِي هُوَ كَالْمَوْتِ وَحُصُولِ الْيَقَظَةِ الَّتِي هِيَ كَالْحَيَاةِ […] واللَّه أعلم بأسرار أفعاله
   - mufessir: "İbn Kesîr (ö. h. 774) · Tefsîru'l-Kur'âni'l-azîm"
     ozet: >-
       İsrâ 78'de beş vaktin de bulunduğunu, ayrıntının ise sünnetle geldiğini söyler. Hûd 114'ün beş
@@ -574,14 +626,21 @@ tefsirler:
           إما عن فعلها بالكلية، كما قاله ابن عباس، وإما عن فعلها في الوقت المقدر لها شرعا، فيخرجها عن وقتها بالكلية، كما قاله مسروق، وأبو الضحى. وقال عطاء بن دينار: والحمد لله الذي قال: (عَنْ صَلاتِهِمْ سَاهُونَ) ولم يقل: في صلاتهم ساهون. وإما عن وقتها الأول فيؤخرونها إلى آخره دائما أو غالبا. وإما عن أدائها بأركانها وشروطها على الوجه المأمور به. وإما عن الخشوع فيها والتدبر لمعانيها، فاللفظ يشمل هذا كله
 gorusAyriligi:
   metin: >-
-    Soru şudur: Farz olduğunu kabul eden ama tembellikle namazı bırakan kişinin hükmü nedir? Hadiste
-    geçen “küfür” kelimesini bazıları gerçek anlamıyla almış, çoğunluk ağır bir uyarı saymıştır. İbn
-    Kudâme ikinci görüşü “hakiki anlamda değil, sakındırma için” diyerek destekler. İbn Rüşd de küfrün
-    gerçekte yalanlamak olduğunu, namazı bırakanın yalanlamadığını hatırlatır. Namazın farz oluşunu
-    bilerek inkâr etmek ise ayrı bir konudur; İbn Kudâme bunun dinden çıkardığında ihtilaf bilmediğini
-    yazar. Aşağıda klasik kitaplardaki ceza hükümleri olduğu gibi aktarılmıştır; bunlar bir çağrı
-    değildir ve kimseye başkasını yargılama yetkisi vermez.
+    Farz olduğunu kabul eden ama tembellikle namazı bırakan kişi Müslüman mıdır? Fakihlerin çoğuna göre
+    evet; İbn Kudâme bu görüşü Ebû Hanîfe, Mâlik ve Şâfiî'den aktarır ve kendisi de destekler. Hadiste
+    geçen “küfür” kelimesini “hakiki anlamda değil, sakındırma için” diye açıklar. İbn Rüşd de küfrün
+    gerçekte yalanlamak olduğunu, namazı bırakanın yalanlamadığını hatırlatır. Bazı âlimler ise kelimeyi
+    gerçek anlamıyla almıştır. Klasik kitaplar bu kişi için ceza hükümleri de yazar ve bunlarda
+    ayrılırlar. Ebû Hanîfe'ye göre öldürülmez. Mâlik, Şâfiî ve Ahmed b. Hanbel'den ölüm cezası
+    aktarılır; Mâlikî âlim İbn Rüşd bu görüşü zayıf bulur. Bu hükümler burada olduğu gibi aktarılmıştır;
+    bir çağrı değildir ve kimseye başkasını yargılama yetkisi vermez. Namazın farz oluşunu bilerek inkâr
+    etmek ayrı bir konudur; İbn Kudâme bunun dinden çıkardığında ihtilaf bilmediğini yazar.
   atiflar:
+    - kaynak: "el-mugni"
+      yer: "c. 2, s. 331"
+      url: "https://shamela.ws/book/8463/779"
+      alinti: >-
+        وَالرِّوَايَةُ الثَّانِيَةُ، يُقْتَلُ حَدًّا، مَعَ الْحُكْمِ بِإِسْلَامِهِ، كَالزَّانِي الْمُحْصَنِ، وَهَذَا اخْتِيَارُ أَبِي عَبْدِ اللَّهِ بْنِ بَطَّةَ، وَأَنْكَرَ قَوْلَ مَنْ قَالَ: إنَّهُ يَكْفُر. وَذَكَرَ أَنَّ الْمَذْهَبَ عَلَى هَذَا، لَمْ يَجِدْ فِي الْمَذْهَبِ خِلَافًا فِيهِ. وَهَذَا قَوْلُ أَكْثَرِ الْفُقَهَاءِ، وَقَوْلُ أَبِي حَنِيفَةَ، وَمَالِكٍ، وَالشَّافِعِيِّ
     - kaynak: "el-mugni"
       yer: "c. 2, s. 332"
       url: "https://shamela.ws/book/8463/780"
@@ -591,12 +650,12 @@ gorusAyriligi:
       yer: "c. 1, s. 98"
       url: "https://shamela.ws/book/21739/90"
       alinti: >-
-        وَعَلَى الْجُمْلَةِ فَاسْمُ الْكُفْرِ إِنَّمَا يُطْلَقُ بِالْحَقِيقَةِ عَلَى التَّكْذِيبِ، وَتَارِكُ الصَّلَاةِ مَعْلُومٌ أَنَّهُ لَيْسَ بِمُكَذِّبٍ
+        وَعَلَى الْجُمْلَةِ فَاسْمُ الْكُفْرِ إِنَّمَا يُطْلَقُ بِالْحَقِيقَةِ عَلَى التَّكْذِيبِ، وَتَارِكُ الصَّلَاةِ مَعْلُومٌ أَنَّهُ لَيْسَ بِمُكَذِّبٍ […] وَأَمَّا مَنْ قَالَ يُقْتَلُ حَدًّا فَضَعِيفٌ، وَلَا مُسْتَنَدَ لَهُ إِلَّا قِيَاسٌ شِبْهُ ضَعِيفٍ
     - kaynak: "el-mugni"
       yer: "c. 2, s. 329"
       url: "https://shamela.ws/book/8463/777"
       alinti: >-
-        فَلَا يَجْحَدُهَا إلَّا تَكْذِيبًا لِلَّهِ تَعَالَى وَلِرَسُولِهِ وَإِجْمَاعِ الْأُمَّةِ، وَهَذَا يَصِيرُ مُرْتَدًّا عَنْ الْإِسْلَامِ، وَحُكْمُهُ حُكْمُ سَائِرِ الْمُرْتَدِّينَ، فِي الِاسْتِتَابَةِ وَالْقَتْلِ، وَلَا أَعْلَمُ فِي هَذَا خِلَافًا
+        وَبِهَذَا قَالَ مَالِكٌ، وَحَمَّادُ بْنُ زَيْدٍ، وَوَكِيعٌ وَالشَّافِعِيُّ. وَقَالَ الزُّهْرِيُّ: يُضْرَبُ وَيُسْجَنُ. وَبِهِ قَالَ أَبُو حَنِيفَةَ، قَالَ: وَلَا يُقْتَلُ […] وَإِنْ تَرَكَهَا تَهَاوُنًا أَوْ كَسَلًا، دُعِيَ إلَى فِعْلِهَا، وَقِيلَ لَهُ: إنْ صَلَّيْت، وَإِلَّا قَتَلْنَاكَ. فَإِنْ صَلَّى، وَإِلَّا وَجَبَ قَتْلُهُ […] فَلَا يَجْحَدُهَا إلَّا تَكْذِيبًا لِلَّهِ تَعَالَى وَلِرَسُولِهِ وَإِجْمَاعِ الْأُمَّةِ، وَهَذَا يَصِيرُ مُرْتَدًّا عَنْ الْإِسْلَامِ، وَحُكْمُهُ حُكْمُ سَائِرِ الْمُرْتَدِّينَ، فِي الِاسْتِتَابَةِ وَالْقَتْلِ، وَلَا أَعْلَمُ فِي هَذَا خِلَافًا
 mezhepler:
   - mezhep: "hanefi"
     gorus: >-

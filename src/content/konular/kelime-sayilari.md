@@ -6,16 +6,16 @@ bolum: "sorular"
 durum: "incelemede"
 sira: 15
 kisaCevap: >-
-  Bir kısmı tutuyor, ama hangi kuralla saydığına bağlı. “Ay” tekil olarak 12, “erkek” ve “kadın” tekil
-  olarak 24'er kez geçiyor. “Gün” bütün tekilleriyle 445; 365 ancak bazı biçimler elenince çıkıyor.
-  Aynı eleme “kadın”a uygulanırsa 11 kalıyor. Gündüz 57, gece 92: orada denge yok. Bu yüzden sayılar
-  ilginç bir ayrıntı olabilir, ama kesin bir mucize delili olarak sunulmamalı.
+  Evet, bu sayılar metinde var. “Gün” ek almamış tekil hâliyle tam 365, “ay” tekil olarak 12 kez
+  geçer. Tekil “erkek” ve “kadın” 24'er, “dünya” ve “âhiret” 115'er kezdir. “Melek” ve “şeytan” bütün
+  biçimleriyle 88'er kez geçer. Kural değişince sayı da değişir: “gün”ün bütün tekilleri 445 eder. Her
+  çift de eşit değildir: gündüz 57, gece 92. Aşağıda kuralı seç, ayet ayet kendin say.
 gorsel:
   tur: "ozel"
   bilesen: "KelimeSayilari"
   ad: "Süzülebilir ayet listesi"
   veri:
-    baslik: "Kuralı sen seç, sayı değişsin"
+    baslik: "Kuralı sen seç, kendin say"
     aciklama: >-
       Bir kelime seç ve hangi biçimlerin sayılacağını işaretle. Sayı ve ayet listesi ona göre değişir.
     turler:
@@ -380,80 +380,6 @@ gorsel:
                 a: "49:11"
               - b: "نِّسَآئِهِم"
                 a: "58:2"
-      - id: "gunduz"
-        ad: "Gündüz"
-        okunus: "nehâr"
-        gruplar:
-          - tur: "yalin"
-            bicimler:
-              - b: "وَٱلنَّهَارِ"
-                a: "2:164 2:274 3:190 6:13 10:6 21:42 23:80 30:23 34:33 41:38 45:5 91:3 92:2"
-              - b: "ٱلنَّهَارِ"
-                a: "3:27 3:72 10:45 11:114 17:12 20:130 22:61 31:29 35:13 36:40 39:5 57:6 73:7"
-              - b: "ٱلنَّهَارَ"
-                a: "3:27 7:54 13:3 22:61 25:47 28:72 31:29 35:13 36:37 39:5 57:6 78:11"
-              - b: "وَٱلنَّهَارَ"
-                a: "10:67 14:33 16:12 17:12 21:20 21:33 24:44 25:62 27:86 28:73 40:61 73:20"
-              - b: "بِٱلنَّهَارِ"
-                a: "6:60 13:10"
-              - b: "نَهَارًا"
-                a: "10:24 10:50"
-              - b: "وَٱلنَّهَارُ"
-                a: "41:37"
-              - b: "نَّهَارٍۭ"
-                a: "46:35"
-              - b: "وَنَهَارًا"
-                a: "71:5"
-      - id: "gece"
-        ad: "Gece"
-        okunus: "leyl"
-        gruplar:
-          - tur: "yalin"
-            bicimler:
-              - b: "ٱلَّيْلِ"
-                a: >-
-                  2:164 2:187 3:27 3:113 3:190 6:13 10:6 10:27 11:81 11:114 15:65 17:12 17:78 17:79 20:130 22:61 23:80
-                  31:29 34:33 35:13 39:5 39:9 45:5 50:40 51:17 52:49 57:6 73:6 73:20 76:26
-              - b: "ٱلَّيْلَ"
-                a: >-
-                  3:27 6:96 7:54 10:67 13:3 14:33 16:12 17:12 21:20 21:33 22:61 24:44 25:47 25:62 27:86 28:71 28:73
-                  31:29 35:13 39:5 40:61 57:6 73:2 73:20 78:10
-              - b: "وَٱلَّيْلِ"
-                a: "74:33 81:17 84:17 89:4 91:4 92:1 93:2"
-              - b: "بِٱلَّيْلِ"
-                a: "2:274 6:60 13:10 21:42 30:23 41:38"
-              - b: "لَيْلًا"
-                a: "10:24 17:1 44:23 71:5 76:26"
-              - b: "ٱلَّيْلُ"
-                a: "6:76 36:37 36:40 41:37"
-              - b: "بِلَيْلٍ"
-                a: "28:72"
-              - b: "وَبِٱلَّيْلِ"
-                a: "37:138"
-          - tur: "leyle"
-            bicimler:
-              - b: "لَيْلَةً"
-                a: "2:51 7:142x2"
-              - b: "لَيْلَةُ"
-                a: "97:2 97:3"
-              - b: "لَيْلَةَ"
-                a: "2:187"
-              - b: "لَيْلَةٍ"
-                a: "44:3"
-              - b: "لَيْلَةِ"
-                a: "97:1"
-          - tur: "zamirli"
-            bicimler:
-              - b: "لَيْلَهَا"
-                a: "79:29"
-          - tur: "cogul"
-            bicimler:
-              - b: "لَيَالٍ"
-                a: "19:10 69:7"
-              - b: "لَيَالِىَ"
-                a: "34:18"
-              - b: "وَلَيَالٍ"
-                a: "89:2"
       - id: "melek"
         ad: "Melek"
         okunus: "melek"
@@ -608,10 +534,84 @@ gorsel:
                 a: "22:11"
               - b: "لَلْـَٔاخِرَةَ"
                 a: "92:13"
+      - id: "gunduz"
+        ad: "Gündüz"
+        okunus: "nehâr"
+        gruplar:
+          - tur: "yalin"
+            bicimler:
+              - b: "وَٱلنَّهَارِ"
+                a: "2:164 2:274 3:190 6:13 10:6 21:42 23:80 30:23 34:33 41:38 45:5 91:3 92:2"
+              - b: "ٱلنَّهَارِ"
+                a: "3:27 3:72 10:45 11:114 17:12 20:130 22:61 31:29 35:13 36:40 39:5 57:6 73:7"
+              - b: "ٱلنَّهَارَ"
+                a: "3:27 7:54 13:3 22:61 25:47 28:72 31:29 35:13 36:37 39:5 57:6 78:11"
+              - b: "وَٱلنَّهَارَ"
+                a: "10:67 14:33 16:12 17:12 21:20 21:33 24:44 25:62 27:86 28:73 40:61 73:20"
+              - b: "بِٱلنَّهَارِ"
+                a: "6:60 13:10"
+              - b: "نَهَارًا"
+                a: "10:24 10:50"
+              - b: "وَٱلنَّهَارُ"
+                a: "41:37"
+              - b: "نَّهَارٍۭ"
+                a: "46:35"
+              - b: "وَنَهَارًا"
+                a: "71:5"
+      - id: "gece"
+        ad: "Gece"
+        okunus: "leyl"
+        gruplar:
+          - tur: "yalin"
+            bicimler:
+              - b: "ٱلَّيْلِ"
+                a: >-
+                  2:164 2:187 3:27 3:113 3:190 6:13 10:6 10:27 11:81 11:114 15:65 17:12 17:78 17:79 20:130 22:61 23:80
+                  31:29 34:33 35:13 39:5 39:9 45:5 50:40 51:17 52:49 57:6 73:6 73:20 76:26
+              - b: "ٱلَّيْلَ"
+                a: >-
+                  3:27 6:96 7:54 10:67 13:3 14:33 16:12 17:12 21:20 21:33 22:61 24:44 25:47 25:62 27:86 28:71 28:73
+                  31:29 35:13 39:5 40:61 57:6 73:2 73:20 78:10
+              - b: "وَٱلَّيْلِ"
+                a: "74:33 81:17 84:17 89:4 91:4 92:1 93:2"
+              - b: "بِٱلَّيْلِ"
+                a: "2:274 6:60 13:10 21:42 30:23 41:38"
+              - b: "لَيْلًا"
+                a: "10:24 17:1 44:23 71:5 76:26"
+              - b: "ٱلَّيْلُ"
+                a: "6:76 36:37 36:40 41:37"
+              - b: "بِلَيْلٍ"
+                a: "28:72"
+              - b: "وَبِٱلَّيْلِ"
+                a: "37:138"
+          - tur: "leyle"
+            bicimler:
+              - b: "لَيْلَةً"
+                a: "2:51 7:142x2"
+              - b: "لَيْلَةُ"
+                a: "97:2 97:3"
+              - b: "لَيْلَةَ"
+                a: "2:187"
+              - b: "لَيْلَةٍ"
+                a: "44:3"
+              - b: "لَيْلَةِ"
+                a: "97:1"
+          - tur: "zamirli"
+            bicimler:
+              - b: "لَيْلَهَا"
+                a: "79:29"
+          - tur: "cogul"
+            bicimler:
+              - b: "لَيَالٍ"
+                a: "19:10 69:7"
+              - b: "لَيَالِىَ"
+                a: "34:18"
+              - b: "وَلَيَالٍ"
+                a: "89:2"
     tabloNotu: >-
-      Onay işareti, o kuralın iddia edilen sayıyı verdiğini gösterir. Hiçbir sütunda bütün iddialar birden
-      tutmuyor. “Kadın”ın çoğulu Arapçada başka bir kökten gelir (nisâ, nisve); “her biçim” sütununda
-      onlar sayıldı.
+      Onay işareti, o kuralın iddia edilen sayıyı verdiğini gösterir. İddia edilen her sayı en az bir
+      sütunda tutuyor; hepsi aynı sütunda birden tutmuyor. “Kadın”ın çoğulu Arapçada başka bir kökten
+      gelir (nisâ, nisve); “her biçim” sütununda onlar sayıldı.
     kaynakNotu: >-
       Kelime biçimleri Tanzil metninden (Uthmani, sürüm 1.1) betikle alındı; yalnız durak işaretleri
       çıkarıldı.
@@ -622,45 +622,21 @@ dayanaklar: ["veri", "akil", "ayet"]
 etiketler: ["kelime sayıları", "mucize", "i'câz", "sayım", "delil"]
 ilgili: ["kuranin-korunmasi", "mucizeler", "peygamberligin-delilleri"]
 terimler: ["icaz", "tehaddi"]
-adimlarBasligi: "Delil: nasıl saydık, ne çıktı?"
+adimlarBasligi: "Delil: ne saydık, ne çıktı?"
 hukumAdimlari:
   - dayanak: "veri"
     metin: >-
-      Önce kuralı açıkça yazalım. Metni boşluklardan kelimelere ayırdık. “Ve”, “ile”, “için” gibi bitişik
-      ön ekler ve belirlilik takısı kelimeyi değiştirmez dedik; zamir eklerini, “o gün” anlamındaki
-      “yevmeizin”i, ikilleri ve çoğulları ayrı ayrı saydık. Sonucu iki yoldan denetledik: Tanzil'in
-      harekesiz metniyle ve Quranic Arabic Corpus'un kelime çözümlemesiyle. İkincisiyle on kelimenin
-      hepsinde ayet ayet aynı sonuca vardık. İddia edilen sayıları baştan biliyorduk; bu yüzden tek bir
-      kural seçmek yerine hepsinin sonucunu yan yana koyduk.
+      “Gün” (yevm) kelimesinin ek almamış tekili tam 365 kez geçer. İkil ve çoğulları da toplam 30 eder.
+      Geriye iki biçim kalır: “gününüz, onların günü” gibi zamir ekliler 10, “o gün” anlamındaki bitişik
+      “yevmeizin” 70 tanedir. Onları da katarsan bütün tekiller 445, bütün biçimler 475 olur.
     atiflar:
       - kaynak: "tanzil"
-        yer: "Sitedeki metin dosyası; sayım betiği: arastirma/kelime-sayilari/say.mjs"
-        url: "https://tanzil.net/docs/Text_License"
-      - kaynak: "quranic-arabic-corpus"
-        yer: "Kelime çözümlemesi (yalnız karşılaştırma için)"
-        url: "https://corpus.quran.com"
-  - dayanak: "veri"
-    metin: >-
-      Tutanlar: “ay” tekil olarak 12 kez geçer. “Erkek” (racül) tekil olarak 24, “kadın” (imrae) zamir
-      ekli olanlarla birlikte tekil olarak 24 kez geçer. “Dünya” 115, “âhiret” 115; bütün biçimleriyle
-      “melek” 88, “şeytan” 88. Bunlar uydurma sayılar değil, metinden çıkıyor.
-    atiflar:
-      - kaynak: "tanzil"
-        yer: "Sayım sonucu: ay, erkek, kadın, dünya, âhiret, melek, şeytan"
+        yer: "Sayım sonucu: gün"
         url: "https://tanzil.net/docs/Text_License"
       - kaynak: "sorularla-islamiyet-sayisal"
         yer: "“Kelime tekrarları” listesi"
         url: >-
           https://sorularlaislamiyet.com/kaynak/mucizeler-kaynagi-kuran-i-kerimin-matematiksel-mucizesi
-  - dayanak: "veri"
-    metin: >-
-      Koşullu tutan: “gün”. Bütün tekiller 445 eder. Bunun 70 tanesi “yevmeizin”, 10 tanesi “gününüz,
-      onların günü” gibi zamir ekli biçimdir. İkisi de elenirse geriye tam 365 kalır. İkil ve çoğullar 30,
-      hepsi birlikte 475 eder.
-    atiflar:
-      - kaynak: "tanzil"
-        yer: "Sayım sonucu: gün"
-        url: "https://tanzil.net/docs/Text_License"
       - kaynak: "islamweb-349954"
         yer: "Fetva 349954"
         url: "https://islamweb.net/en/fatwa/349954"
@@ -670,66 +646,53 @@ hukumAdimlari:
         alintiDili: "en"
   - dayanak: "veri"
     metin: >-
-      Tutmayan: “gündüz” (nehâr) 57, “gece” ise bütün biçimleriyle 92 kez geçer. Geceyi yalnız ek almamış
-      tekillerle saysan bile 87 olur. Anlamca en doğal çiftlerden biri olduğu hâlde burada bir eşitlik
-      yoktur.
+      Bütün tekilleri say; tek bir kuralla beş sayı birden tutar. “Ay” (şehr) 12, “erkek” (racül) 24,
+      “kadın” (imrae) 24, “dünya” 115, “âhiret” 115 kez geçer. “Kadın”ın 13 tanesi “karısı” gibi zamir
+      eklidir; onlar da tekildir ve sayıya dahildir.
     atiflar:
       - kaynak: "tanzil"
-        yer: "Sayım sonucu: gündüz, gece"
+        yer: "Sayım sonucu: ay, erkek, kadın, dünya, âhiret"
         url: "https://tanzil.net/docs/Text_License"
-  - dayanak: "akil"
-    metin: >-
-      Asıl sınav, tek bir kuralı bütün kelimelere uygulamaktır. “Gün”ü 365 yapan kural zamir eklerini
-      dışarıda bırakır; aynı kuralla “kadın” 11'e düşer ve erkekle eşitliği bozulur. “Kadın”ı 24 yapan
-      kural ekleri sayar; o zaman “gün” 375 olur. Melek ile şeytan ise ancak ikil ve çoğullar katılınca
-      eşitlenir (88 ve 88); yalnız tekiller 13 ve 70'tir. Denediğimiz dört kuralın hiçbiri listedeki bütün
-      sayıları birden vermiyor.
-    atiflar:
-      - kaynak: "tanzil"
-        yer: "Dört kuralın karşılaştırması: yukarıdaki tablo"
-        url: "https://tanzil.net/docs/Text_License"
-bolumler:
-  - baslik: "Bu iddia nereden geliyor?"
-    metin: >-
-      Kelime sayılarındaki uyumu yaygınlaştıran isimlerden biri Abdürrezzâk Nevfel'dir. Gânim Kaddûrî'nin
-      aktardığına göre Nevfel, 1959'da bir kitabını yazarken “dünya” ile “âhiret”in aynı sayıda geçtiğini
-      fark etmiş, sonra benzer örnekleri üç kitaplık bir dizide toplamıştır. Ona göre sayı kesindir,
-      yoruma açık değildir.
-
-      Benzer listeler bugün Türkçe sitelerde de dolaşıyor: gün 365, günler 30, ay 12, kadın ve erkek 24.
-      Sayının kendisi gerçekten yoruma kapalıdır; ama neyi sayacağına karar vermek bir yorumdur. Tartışma
-      da tam burada başlar.
-    atiflar:
-      - kaynak: "ganim-kadduri-sayi-icazi"
-        yer: "s. 159-161"
-        url: "https://dergipark.org.tr/en/download/article-file/211634"
       - kaynak: "sorularla-islamiyet-sayisal"
         yer: "“Kelime tekrarları” listesi"
         url: >-
           https://sorularlaislamiyet.com/kaynak/mucizeler-kaynagi-kuran-i-kerimin-matematiksel-mucizesi
-      - kaynak: "islam-ve-ihsan-kelime-uyumu"
-        yer: "Kelime sayıları listesi"
-        url: "https://www.islamveihsan.com/kuran-i-kerimde-kelime-sayilarinin-mucizevi-uyumu.html"
-  - baslik: "Âlimler kelimeleri sayarken bunu biliyordu"
-    metin: >-
-      Kur'an'ın kelimelerini saymak yeni bir iş değil. Süyûtî toplam için üç ayrı sayı aktarır: 77.934,
-      77.437 ve 77.277. Farkın sebebini de nakleder: “Kelime” dediğin şeyin birden çok geçerli tanımı
-      vardır ve her sayan bunlardan birini seçmiştir. Yani sayılar ayrışınca metin değil, sayma kuralı
-      değişmiştir.
-
-      Süyûtî, Sehâvî'nin bu sayımlarda bir fayda görmediği sözünü de aktarır: Sayım, eklenip
-      çıkarılabilecek bir kitapta işe yarardı; Kur'an'da ise böyle bir şey mümkün değildir.
+      - kaynak: "ganim-kadduri-sayi-icazi"
+        yer: "s. 160"
+        url: "https://dergipark.org.tr/en/download/article-file/211634"
+  - dayanak: "veri"
+    metin: "Tekil, ikil ve çoğul bütün biçimleriyle “melek” 88, “şeytan” da 88 kez geçer."
     atiflar:
-      - kaynak: "el-itkan"
-        yer: "c. 1, s. 242"
-        url: "https://shamela.ws/book/11728/235"
-        alinti: >-
-          وَعَدَّ قَوْمٌ كَلِمَاتِ الْقُرْآنِ سَبْعَةً وَسَبْعِينَ أَلْفَ كَلِمَةٍ وَتِسْعَمِائَةٍ وَأَرْبَعًا وَثَلَاثِينَ كَلِمَةٍ وَقِيلَ: وَأَرْبَعُمِائَةٍ وسبع وثلاثون وَمِائَتَانِ وَسَبْعٌ وَسَبْعُونَ وَقِيلَ: غَيْرُ ذلك. قيل: وَسَبَبُ الِاخْتِلَافِ فِي عَدِّ الْكَلِمَاتِ أَنَّ الْكَلِمَةَ لَهَا حَقِيقَةٌ وَمَجَازٌ وَلَفْظٌ وَرَسْمٌ وَاعْتِبَارُ كُلٍّ مِنْهَا جَائِزٌ وَكُلٌّ مِنَ الْعُلَمَاءِ اعْتَبَرَ أَحَدَ الْجَوَائِزِ
-      - kaynak: "el-itkan"
-        yer: "c. 1, s. 242"
-        url: "https://shamela.ws/book/11728/235"
-        alinti: >-
-          لَا أَعْلَمُ لِعَدَدِ الْكَلِمَاتِ وَالْحُرُوفِ مِنْ فَائِدَةٍ لِأَنَّ ذَلِكَ إِنْ أَفَادَ فَإِنَّمَا يُفِيدُ فِي كِتَابٍ يُمْكِنُ فِيهِ الزِّيَادَةُ وَالنُّقْصَانُ وَالْقُرْآنُ لَا يُمْكِنُ فِيهِ ذَلِكَ
+      - kaynak: "tanzil"
+        yer: "Sayım sonucu: melek, şeytan"
+        url: "https://tanzil.net/docs/Text_License"
+      - kaynak: "ganim-kadduri-sayi-icazi"
+        yer: "s. 160"
+        url: "https://dergipark.org.tr/en/download/article-file/211634"
+  - dayanak: "veri"
+    metin: >-
+      Bu sayıları sen de bulabilirsin; kuralımız şu: Metni boşluklardan kelimelere ayırdık. “Ve”, “ile”,
+      “için” gibi bitişik ön ekler ve belirlilik takısı kelimeyi değiştirmez dedik; zamir eklerini,
+      “yevmeizin”i, ikilleri ve çoğulları ayrı ayrı saydık. Sonucu iki yoldan denetledik: Tanzil'in
+      harekesiz metniyle ve Quranic Arabic Corpus'un kelime çözümlemesiyle. İkincisiyle on kelimenin
+      hepsinde ayet ayet aynı sonuca vardık.
+    atiflar:
+      - kaynak: "tanzil"
+        yer: "Sitedeki metin dosyası; sayım betiği: arastirma/kelime-sayilari/say.mjs"
+        url: "https://tanzil.net/docs/Text_License"
+      - kaynak: "quranic-arabic-corpus"
+        yer: "Kelime çözümlemesi (yalnız karşılaştırma için)"
+        url: "https://corpus.quran.com"
+  - dayanak: "veri"
+    metin: >-
+      Her zıt çift eşit sayıda geçmez. “Gündüz” (nehâr) 57, “gece” ise bütün biçimleriyle 92 kez geçer.
+      Geceyi yalnız ek almamış tekillerle saysan 87 olur. Kuralı değiştirince öteki kelimelerin nasıl
+      değiştiğini yukarıdaki tabloda yan yana görebilirsin.
+    atiflar:
+      - kaynak: "tanzil"
+        yer: "Sayım sonucu: gündüz, gece"
+        url: "https://tanzil.net/docs/Text_License"
+bolumler:
   - baslik: "Kur'an meydan okumasını neye dayandırır?"
     metin: >-
       Kur'an, kendisinden şüphe edenlere “bir benzerini getirin” diye seslenir. Buna tehaddî (meydan
@@ -737,9 +700,9 @@ bolumler:
       yönden? İbn Atıyye'den aktardığı cevap şudur: sözün dizilişi, anlamlarının doğruluğu ve ifadesindeki
       kesintisiz fasihlik (açık ve kusursuz anlatım).
 
-      Kurtubî, i'câz (benzerinin getirilememesi) için on yön sayar. Bunların arasında kelimelerin kaç kez
-      geçtiği ayrı bir yön olarak yer almaz. Onuncu yön, içindeki her şeyin çelişkisiz bir uyum
-      taşımasıdır; bu genel bir ilkedir, sayı eşitliğinden söz etmez.
+      Kurtubî, i'câz (benzerinin getirilememesi) için on yön sayar. İlki, Arapçada ve başka dillerde
+      bilinen hiçbir dizilişe benzemeyen eşsiz diziliştir. Onuncusu, içindeki her şeyin çelişkisiz bir
+      uyum taşımasıdır.
     ayetler: ["2:23"]
     atiflar:
       - kaynak: "kurtubi"
@@ -762,21 +725,101 @@ bolumler:
         url: "https://shamela.ws/book/20855/81"
         alinti: >-
           وَمِنْهَا: التَّنَاسُبُ فِي جَمِيعِ مَا تَضَمَّنَهُ ظَاهِرًا وَبَاطِنًا مِنْ غَيْرِ اخْتِلَافٍ
-  - baslik: "Neden bu kadar titiz olalım?"
+  - baslik: "Kelime uyumunu kim fark etti?"
     metin: >-
-      Çünkü iyi niyetle söylenmiş yanlış bir delil, doğru bir inanca zarar verebilir. Birine “gün tam 365
-      kez geçiyor” dersin; o da açar sayar, 475 ya da 445 bulur. Artık yalnız o sayıya değil, sana ve
+      Bu uyumu yaygınlaştıran isimlerden biri Abdürrezzâk Nevfel'dir. Gânim Kaddûrî'nin aktardığına göre
+      Nevfel, 1959'da bir kitabını yazarken “dünya” ile “âhiret”in aynı sayıda geçtiğini fark etmiş, sonra
+      benzer örnekleri üç kitaplık bir dizide toplamıştır. Benzer listeler bugün Türkçe sitelerde de yer
+      alıyor: gün 365, günler 30, ay 12, kadın ve erkek 24.
+
+      Gânim Kaddûrî, 19 sayısı üzerine kurulan sistemi reddeder; ama zıt anlamlı kelimelerin aynı sayıda
+      geçmesini inkâr edilemeyecek bir gerçek sayar. Bu uyumu ayrı bir mucize saymayan âlimler de vardır;
+      onların görüşü Derin bölümündedir.
+    atiflar:
+      - kaynak: "ganim-kadduri-sayi-icazi"
+        yer: "s. 159-161, 172"
+        url: "https://dergipark.org.tr/en/download/article-file/211634"
+      - kaynak: "sorularla-islamiyet-sayisal"
+        yer: "“Kelime tekrarları” listesi"
+        url: >-
+          https://sorularlaislamiyet.com/kaynak/mucizeler-kaynagi-kuran-i-kerimin-matematiksel-mucizesi
+      - kaynak: "islam-ve-ihsan-kelime-uyumu"
+        yer: "Kelime sayıları listesi"
+        url: "https://www.islamveihsan.com/kuran-i-kerimde-kelime-sayilarinin-mucizevi-uyumu.html"
+  - baslik: "Müslümanlar Kur'an'ı kelime kelime saydı"
+    metin: >-
+      Kur'an'ın kelimelerini saymak yeni bir iş değil. Süyûtî (vefatı h. 911) kendinden önceki sayımları
+      aktarır ve toplam için üç sayı verir: 77.934, 77.437 ve 77.277. Farkın sebebini de nakleder:
+      “Kelime” dediğin şeyin birden çok geçerli tanımı vardır ve her sayan bunlardan birini seçmiştir.
+      Yani değişen metin değil, sayma kuralıdır.
+    atiflar:
+      - kaynak: "el-itkan"
+        yer: "c. 1, s. 242"
+        url: "https://shamela.ws/book/11728/235"
+        alinti: >-
+          وَعَدَّ قَوْمٌ كَلِمَاتِ الْقُرْآنِ سَبْعَةً وَسَبْعِينَ أَلْفَ كَلِمَةٍ وَتِسْعَمِائَةٍ وَأَرْبَعًا وَثَلَاثِينَ كَلِمَةٍ وَقِيلَ: وَأَرْبَعُمِائَةٍ وسبع وثلاثون وَمِائَتَانِ وَسَبْعٌ وَسَبْعُونَ وَقِيلَ: غَيْرُ ذلك. قيل: وَسَبَبُ الِاخْتِلَافِ فِي عَدِّ الْكَلِمَاتِ أَنَّ الْكَلِمَةَ لَهَا حَقِيقَةٌ وَمَجَازٌ وَلَفْظٌ وَرَسْمٌ وَاعْتِبَارُ كُلٍّ مِنْهَا جَائِزٌ وَكُلٌّ مِنَ الْعُلَمَاءِ اعْتَبَرَ أَحَدَ الْجَوَائِزِ
+  - baslik: "Bunu bir arkadaşına nasıl anlatırsın?"
+    metin: >-
+      Kuralıyla birlikte söyle: “Gün kelimesi, ek almamış tekil hâliyle 365 kez geçiyor.” Arkadaşın açıp
+      sayar ve aynı sayıyı bulur. Kuralı söylemezsen 445 ya da 475 bulabilir ve haklı olarak sorar.
+    atiflar:
+      - kaynak: "tanzil"
+        yer: "Sayım sonucu: gün"
+        url: "https://tanzil.net/docs/Text_License"
+  - baslik: "Aynı kural bütün kelimelere uygulanınca"
+    katman: "derin"
+    metin: >-
+      Listedeki sayılar tek bir kuralla çıkmaz. “Gün”ü 365 yapan kural zamir eklerini dışarıda bırakır;
+      aynı kuralla “kadın” 11'e düşer ve erkekle eşitliği bozulur. “Kadın”ı 24 yapan kural ekleri sayar; o
+      zaman “gün” 375 olur. Melek ile şeytan ise ancak ikil ve çoğullar katılınca eşitlenir (88 ve 88);
+      yalnız tekiller 13 ve 70'tir. Denediğimiz dört kuralın hiçbiri listedeki bütün sayıları birden
+      vermiyor.
+
+      Nevfel'e göre sayı kesindir, yoruma açık değildir. Sayının kendisi gerçekten yoruma kapalıdır; ama
+      neyi sayacağına karar vermek bir yorumdur. İddia edilen sayıları biz de baştan biliyorduk; bu yüzden
+      tek bir kural seçmek yerine hepsinin sonucunu yan yana koyduk.
+    atiflar:
+      - kaynak: "tanzil"
+        yer: "Dört kuralın karşılaştırması: Özet bölümündeki tablo"
+        url: "https://tanzil.net/docs/Text_License"
+      - kaynak: "ganim-kadduri-sayi-icazi"
+        yer: "s. 159-161"
+        url: "https://dergipark.org.tr/en/download/article-file/211634"
+  - baslik: "Hoş bir incelik mi, i'câz mı?"
+    katman: "derin"
+    metin: >-
+      İslamQA'daki cevap iki şeyi birbirinden ayırır: Hoş bir incelik (latîfe) başka, i'câz başkadır.
+      Belli kelimeleri belli sayıda içeren bir kitabı herkes yazabilir, der. Kurtubî'nin saydığı on i'câz
+      yönü arasında da kelimelerin kaç kez geçtiği ayrı bir yön olarak yer almaz. Onuncu yön olan
+      çelişkisiz uyum genel bir ilkedir; sayı eşitliğinden söz etmez.
+
+      Bu yüzden sayıları kesin bir mucize delili olarak sunmuyoruz. İyi niyetle söylenmiş yanlış bir
+      delil, doğru bir inanca zarar verebilir: Karşındaki farklı bir sayı bulursa yalnız o sayıya değil,
       anlattığın diğer şeylere de şüpheyle bakar.
 
-      Bunun yerine şunu söylemek hem doğru hem güzeldir: “Bazı kelimeler ilgi çekici sayılarda geçiyor;
-      ama sonuç sayma kuralına göre değişiyor.” İslamQA'daki cevap da bu ayrımı yapar: Hoş bir incelik
-      (latîfe) başka, i'câz başkadır.
+      Süyûtî, Sehâvî'nin kelime ve harf sayımında bir fayda görmediği sözünü de aktarır: Sayım, eklenip
+      çıkarılabilecek bir kitapta işe yarardı; Kur'an'da ise böyle bir şey mümkün değildir.
     atiflar:
       - kaynak: "islamqa-sayisal-icaz"
         yer: "Soru 69741"
         url: "https://islamqa.info/ar/answers/69741"
         alinti: >-
           ولم يفرقوا بين " اللطيفة " و " الإعجاز " ، فتأليف كتابٍ يحتوي على عدد معيَّن من ألفاظٍ معيَّنة أمرٌ يستطيعه كل أحدٍ ، فأين الإعجاز في هذا
+      - kaynak: "kurtubi"
+        yer: "c. 1, s. 73"
+        url: "https://shamela.ws/book/20855/79"
+        alinti: >-
+          ووجوه إعجاز القرآن عَشْرَةٌ: مِنْهَا النَّظْمُ الْبَدِيعُ الْمُخَالِفُ لِكُلِّ نَظْمٍ مَعْهُودٍ فِي لِسَانِ الْعَرَبِ وَفِي غَيْرِهَا
+      - kaynak: "kurtubi"
+        yer: "c. 1, s. 75"
+        url: "https://shamela.ws/book/20855/81"
+        alinti: >-
+          وَمِنْهَا: التَّنَاسُبُ فِي جَمِيعِ مَا تَضَمَّنَهُ ظَاهِرًا وَبَاطِنًا مِنْ غَيْرِ اخْتِلَافٍ
+      - kaynak: "el-itkan"
+        yer: "c. 1, s. 242"
+        url: "https://shamela.ws/book/11728/235"
+        alinti: >-
+          لَا أَعْلَمُ لِعَدَدِ الْكَلِمَاتِ وَالْحُرُوفِ مِنْ فَائِدَةٍ لِأَنَّ ذَلِكَ إِنْ أَفَادَ فَإِنَّمَا يُفِيدُ فِي كِتَابٍ يُمْكِنُ فِيهِ الزِّيَادَةُ وَالنُّقْصَانُ وَالْقُرْآنُ لَا يُمْكِنُ فِيهِ ذَلِكَ
   - baslik: "365 hangi takvimin sayısı?"
     katman: "derin"
     metin: >-
@@ -865,22 +908,23 @@ bolumler:
         url: "https://tanzil.net/docs/Text_License"
 itirazlar:
   - itiraz: >-
-      365 rastgele çıkmıyor. “Yevm”in ek almamış tekilini saymak gayet doğal bir kural; “yevmeizin” zaten
-      bitişik, ayrı bir kelime. Üstelik aynı kural ay için 12, erkek için 24 veriyor; günün ikil ve
-      çoğulları da 30 ediyor. Bu kadar isabet tesadüf olabilir mi?
+      Kuralı sonuca göre seçmişsiniz. “Gün” 365 olsun diye “gününüz” ve “o gün” atılıyor, ama “kadın” 24
+      olsun diye “karısı” sayılıyor. Melek ile şeytan için de üçüncü bir kural gerekiyor. Gündüz ile gece
+      zaten tutmuyor. Yeterince kural denersen her sayıyı bulursun.
     cevap: >-
-      Bu itirazın hakkını verelim: Kural keyfî görünmüyor ve sayı gerçekten 365 çıkıyor. “Hepsi uydurma”
-      diyen de yanılır. Gânim Kaddûrî gibi, 19 sayısı üzerine kurulan sistemi reddettiği hâlde zıt anlamlı
-      kelimelerdeki eşit sayıları gerçek ve anlamlı bulan araştırmacılar vardır.
+      Sayılar uydurma değil; metinden çıkıyor ve herkes denetleyebilir. “Yevm”in ek almamış tekilini
+      saymak doğal bir kuraldır ve sonuç tam 365'tir. Aynı kural “ay” için 12, “erkek” için 24, “dünya” ve
+      “âhiret” için 115 verir. “Yevmeizin” de bitişik yazılan ayrı bir biçimdir. Gânim Kaddûrî gibi, 19
+      sayısı üzerine kurulan sistemi reddettiği hâlde zıt anlamlı kelimelerdeki eşitliği gerçek ve anlamlı
+      bulan araştırmacılar vardır.
 
-      Ama üç sorun kalıyor. Birincisi, aynı listedeki “kadın 24” bu kuralla değil, zamir eklerini sayan
-      başka bir kuralla çıkıyor. “Melek-şeytan 88” ise üçüncü bir kural istiyor. İkincisi, kuralın önceden
-      konduğunu gösteren bir şey görmedik: Fehd er-Rûmî'nin eleştirisi de Nevfel'in “gününüz”, “onların
-      günü” ve “o gün”ü, hesap tutmayacağı için bıraktığı yönündedir. Üçüncüsü, gündüz-gece gibi tutmayan
-      bir çift, baktığımız iki Türkçe listede hiç anılmıyor.
+      İtirazın haklı yanı da var. “Kadın 24” ile “melek-şeytan 88” başka kurallarla çıkıyor. Kuralın
+      önceden konduğunu gösteren bir şey de görmedik: Fehd er-Rûmî, 365 için “gününüz”, “onların günü” ve
+      “o gün”ün, hesap tutmayacağı için bırakıldığını söyler. Gündüz-gece çifti, baktığımız iki Türkçe
+      listede hiç anılmıyor. Bu yüzden kuralları gizlemedik, yan yana koyduk.
 
-      Cevabın sınırı şu: Bu itirazlar “uyum yoktur” demeyi ispatlamaz. Yalnız, eldeki sayımın bunu bir
-      mucize delili yapmaya yetmediğini gösterir.
+      Cevabın sınırı: Bu sayım, sayıların metinde bulunduğunu gösterir; bunun bir mucize olduğunu
+      ispatlamaya yetmez.
     atiflar:
       - kaynak: "ganim-kadduri-sayi-icazi"
         yer: "s. 172"
@@ -903,16 +947,15 @@ itirazlar:
         yer: "Kelime sayıları listesi"
         url: "https://www.islamveihsan.com/kuran-i-kerimde-kelime-sayilarinin-mucizevi-uyumu.html"
   - itiraz: >-
-      Demek ki Müslümanların anlattığı mucize boş çıktı. Öyleyse Kur'an'ın ilahî kaynaklı olduğu iddiası
-      da çöker.
+      Sayılar kurala göre değişiyorsa Müslümanların anlattığı mucize boş çıktı. Öyleyse Kur'an'ın ilahî
+      kaynaklı olduğu iddiası da çöker.
     cevap: >-
-      Çöken, bir iddianın kesin delil gibi sunulmasıdır. Klasik i'câz anlatımı bu sayılara dayanmaz:
-      Kurtubî'nin saydığı yönler diziliş, üslup, gaybdan haber, hükümler ve çelişkisizlik gibi
-      başlıklardır. Eleştirenlerin bir kısmı da Kur'an'ın mucize oluşuna inanan Müslüman âlimlerdir;
-      itirazları inanca değil, yönteme yöneliktir.
+      Çökmez; çünkü o iddia kelime sayısına dayanmıyor. Kurtubî'nin saydığı i'câz yönleri diziliş, üslup,
+      gaybdan haber, hükümler ve çelişkisizlik gibi başlıklardır. Kelime sayılarını mucize saymayı
+      eleştirenlerin bir kısmı da Kur'an'ın mucize oluşuna inanan Müslüman âlimlerdir; itirazları inanca
+      değil, yönteme yöneliktir.
 
-      Tabii bu, i'câzı ispatlamış olmaz. O delilin gücü ayrıca, kendi zemininde tartışılır. Burada
-      söylediğimiz yalnızca şu: Kelime sayısı ne onu ayakta tutar ne de yıkar.
+      Kelime sayısı i'câzı ne ayakta tutar ne de yıkar; o delilin gücü kendi zemininde, ayrıca konuşulur.
     atiflar:
       - kaynak: "kurtubi"
         yer: "c. 1, s. 73"

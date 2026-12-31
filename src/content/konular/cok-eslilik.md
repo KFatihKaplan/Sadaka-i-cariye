@@ -6,18 +6,20 @@ bolum: "sorular"
 durum: "incelemede"
 sira: 6
 kisaCevap: >-
-  Kur’an, câhiliye Araplarında üst sınırı olmayan çok eşliliği dörtle sınırladı ve adalet şartına
-  bağladı. Bu bir emir değil, şartlı bir izindir; adaletsizlikten korkana tek eş gösterilir. Evli
-  kadının ikinci bir kocayla evlenememesi de ayete ve âlimlerin görüş birliğine dayanır. Âlimler bunun
-  hikmeti olarak en çok soyun karışmamasını anar. DNA testi babayı bulabilir; ama hüküm hikmete değil
-  delile dayandığı için testle ortadan kalkmaz.
+  Kur’an çok eşliliği başlatmadı, sınırladı. Nisâ 3, câhiliye Araplarında üst sınırı olmayan eş
+  sayısını dörde indirdi, adaleti şart koştu ve haksızlıktan korkana tek eşi gösterdi. Bu bir emir
+  değil, şartlı bir izindir. Evli kadının ikinci bir kocayla evlenememesi ise Nisâ 24’e ve âlimlerin
+  görüş birliğine dayanır. Âlimlerin andığı başlıca hikmet, soyların karışmamasıdır. DNA testi babayı
+  sonradan bulur; hüküm ise teste değil ayete dayanır.
 gorsel:
   tur: "ozel"
   bilesen: "OncesiSonrasi"
   ad: "Öncesi / sonrası"
   veri:
     baslik: "Nisâ 3 neyi değiştirdi?"
-    aciklama: "Ortadaki halka kocayı, çevresindeki kareler aynı anda süren evlilikleri gösterir."
+    aciklama: >-
+      Sınırsız sayı dörde indi; adaletsizlikten korkana tek eş gösterildi. Ortadaki halka kocayı,
+      çevresindeki kareler aynı anda süren evlilikleri gösterir.
     durumlar:
       - id: "oncesi"
         etiket: "Öncesi"
@@ -106,8 +108,8 @@ ayetler:
         Cübeyr, Süddî ve Katâde ise şöyle açıklar: yetimin hakkından korktuğunuz gibi, kadınların hakkını
         çiğnemekten de korkun.
       not: >-
-        Bunlar ayetin sebebi hakkında farklı açıklamalardır. Taberî sonuncusunu tercih eder; ama hepsi aynı
-        yere çıkar: ayetin derdi, güçsüzün hakkını korumaktır.
+        Üç açıklama da aynı yere çıkar: ayetin derdi, güçsüzün hakkını korumaktır. Taberî bunlardan
+        sonuncusunu tercih eder.
       hadisler: ["nisa-3-yetim-kizlar-buhari-4574"]
       atiflar:
         - kaynak: "taberi"
@@ -162,8 +164,7 @@ hukumAdimlari:
   - dayanak: "ayet"
     metin: >-
       Erkek için izin Nisâ 3’ten gelir ve aynı cümlede sınırlanır. Elmalılı, çok eşliliğin aslında yalnız
-      bir müsaade olduğunu, haksızlık korkusu varsa mekruh sayıldığını söyler. Ardından bir kayıt düşer:
-      ayet bazı hâllerde bunun mendup, hatta vacip olabileceğini de sezdirir.
+      bir müsaade olduğunu, haksızlık korkusu varsa mekruh sayıldığını söyler.
     atiflar:
       - kaynak: "elmalili"
         yer: "s. 1290"
@@ -175,11 +176,10 @@ hukumAdimlari:
         alintiDili: "tr"
   - dayanak: "hadis"
     metin: >-
-      Sınır uygulanmıştır: Müslüman olduğunda sekiz eşi olan bir sahâbîye dördünü seçmesi söylenir. On eşi
-      olan Gaylân b. Seleme için de benzer bir rivayet vardır. Buhârî, Gaylân rivayetinin bu senedini
-      hatalı bulur; İbn Kesîr ise diğer rivayetlerin onu desteklediğini savunur. İbn Abdülber bu konudaki
-      rivayetlerin hepsinin senedinde kusur görür, ama aksini söyleyen bir rivayet bulunmadığını ve genel
-      ilkelerin bunları desteklediğini ekler.
+      Sınır kâğıt üzerinde kalmadı, uygulandı: Müslüman olduğunda sekiz eşi olan bir sahâbîye Hz.
+      Peygamber dördünü seçmesini söyledi. On eşi olan Gaylân b. Seleme hakkındaki rivayet de aynı
+      yöndedir. İbn Abdülber, bunun aksini bildiren hiçbir rivayet bulunmadığını ve genel ilkelerin bu
+      sınırı desteklediğini söyler. Rivayetlerin senetleri hakkındaki değerlendirmeler Derin bölümündedir.
     hadisler: ["sekiz-es-dordunu-sec-ebu-davud-2241"]
     atiflar:
       - kaynak: "tirmizi"
@@ -187,10 +187,6 @@ hukumAdimlari:
         url: "https://shamela.ws/book/7895/1940"
         alinti: >-
           أَسْلَمَ وَلَهُ عَشْرُ نِسْوَةٍ فِي الْجَاهِلِيَّةِ، فَأَسْلَمْنَ مَعَهُ، فَأَمَرَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنْ يَتَخَيَّرَ أَرْبَعًا مِنْهُنَّ
-      - kaynak: "ibn-kesir"
-        yer: "c. 2, s. 212"
-        url: "https://shamela.ws/book/8473/994"
-        alinti: "فهذه كلها شواهد بصحة ما تقدم من حديث غَيْلان"
       - kaynak: "ebu-davud"
         yer: "c. 3, s. 557"
         url: "https://shamela.ws/book/117359/1827"
@@ -242,8 +238,7 @@ hikmetler:
 
       Soy yalnız bir
       merak konusu değildir: Nisâ 11’de miras payları, Nisâ 23’te evlenme yasakları kan bağı üzerinden
-      sayılır. Babalık belirsizleşince bunlar da belirsizleşir. Açtığımız klasik metinler mirası değil
-      soyu anar; miras bağlantısını biz ayetlerden kurduk.
+      sayılır. Babalık belirsizleşince bunlar da belirsizleşir.
     atiflar:
       - kaynak: "ilamul-muvakkiin"
         yer: "c. 3, s. 325"
@@ -289,25 +284,25 @@ itirazlar:
       Gerekçe soyun karışmasıysa bugün DNA testi var. Babanın kim olduğu kolayca öğrenilir. O hâlde
       yasağın sebebi ortadan kalkmadı mı?
     cevap: >-
-      İtirazın haklı yanı büyük: DNA testi babalığı belirlemede çok güçlüdür. Uluslararası İslam Fıkıh
-      Akademisi de 2012’deki kararında bunu neredeyse hiç yanılmayan bir yöntem diye anar. “Soy asla
-      bilinemez” savunması artık geçerli değildir.
+      Yasağın sebebi ortadan kalkmadı; çünkü hüküm bu gerekçeyle değil, ayetle kondu. Soyun korunması,
+      âlimlerin gösterdiği hikmettir. Fıkıhta bunun açık bir örneği var: İbn Kudâme, rahimde çocuk
+      olmadığı bilindiği hâlde de iddetin gerekebileceğini söyler. Demek ki soy bilgisi tamamlanınca hüküm
+      kendiliğinden düşmez.
 
 
-      Ama hüküm bu gerekçeyle konmadı; ayetle kondu. Soyun
-      korunması, âlimlerin sonradan gösterdiği hikmettir. Fıkıhta bunun açık bir örneği var: İbn Kudâme,
-      rahimde çocuk olmadığı bilindiği hâlde de iddetin gerekebileceğini söyler. Demek ki soy bilgisi
-      tamamlanınca hüküm kendiliğinden düşmez.
+      Test, babanın kim olduğunu söyler; kimin babalık edeceğini, çocuğun hangi
+      evde büyüyeceğini söylemez. Test sonradan gelir, evlilik ise ilişkiyi baştan kurar.
 
 
-      Ayrıca test, babanın kim olduğunu söyler; kimin babalık
-      edeceğini, çocuğun hangi evde büyüyeceğini söylemez. Test sonradan gelir, evlilik ise ilişkiyi
-      baştan kurar. Mekke’de toplanan fıkıh meclisinin de DNA ile, evlilik içinde doğan çocuğun soyunun
-      reddedilmesini caiz görmediği aktarılır.
+      DNA testinin
+      gücünü teslim etmek gerekir: Uluslararası İslam Fıkıh Akademisi 2012’deki kararında onu, babalığı
+      belirlemede neredeyse hiç yanılmayan bir yöntem diye anar. Buna rağmen Mekke’de toplanan fıkıh
+      meclisinin, evlilik içinde doğan çocuğun soyunun DNA ile reddedilmesini caiz görmediği aktarılır.
+      Yani bu kararda test tanınır, ama evlilik içinde kurulan soy bağını bozmak için kullanılmaz.
 
 
-      Bu cevabın sınırı şudur: Vahyi delil kabul etmeyen birini
-      yalnız soy gerekçesiyle ikna etmek bugün eskisinden zordur. Onunla konuşma, “hüküm nereden gelir?”
+
+      Cevabın sınırı: vahyi delil kabul etmeyen biriyle konuşma soydan değil, “hüküm nereden gelir?”
       sorusundan başlamalıdır.
     atiflar:
       - kaynak: "fikih-akademisi-karar-194"
@@ -328,33 +323,41 @@ itirazlar:
   - itiraz: >-
       Bu açık bir eşitsizlik. Kadın da kıskanır, onun da kalbi kırılır. Neden yalnız erkeğe izin var?
     cevap: >-
-      Evet, iki taraf aynı kurala bağlı değil; bunu yumuşatarak anlatmak dürüst olmaz. Kırgınlık da
-      gerçektir. Hz. Peygamber, kızı Fâtıma’nın üzerine evlenilmek istendiğinde “onu inciten beni incitir”
-      demiştir. Bu söz genel bir yasak değildir; başka bir rivayette olayın özel yönü de belirtilir. Yine
-      de incinmenin hafife alınmadığını gösterir.
+      Nisâ 3 erkeğe sınırsız bir ayrıcalık vermez; var olan sınırsızlığı keser ve sorumluluk yükler.
+      Eşlerin her birine geceleme, yiyecek, giyecek ve barınmada eşit davranmak zorunludur. Bunu
+      yapamamaktan korkana tek eş gösterilir. Şâfiî ve Hanbelî kitaplarında, ihtiyaç yoksa tek eşle
+      yetinmek daha iyi (müstehap) görülür.
 
 
-      Fıkıhta kadının elinde bir yol da vardır: Hanbelîlere
-      göre kadın nikâhta “üzerime evlenmeyeceksin” diye şart koşabilir; koca uymazsa nikâhı bozabilir.
-      Mâlik, Ebû Hanîfe ve Şâfiî bu şartı bağlayıcı saymaz. Şâfiî ve Hanbelî kitaplarında, ihtiyaç yoksa
-      tek eşle yetinmek daha iyi (müstehap) görülür.
+      Kadının elinde bir yol da vardır: Hanbelîlere göre nikâhta
+      “üzerime evlenmeyeceksin” diye şart koşabilir; koca uymazsa nikâhı bozabilir. Mâlik, Ebû Hanîfe ve
+      Şâfiî ise bu şartı bağlayıcı saymaz.
 
 
-      Eski âlimlerin bazı açıklamalarını ise bugün aynen
-      savunamayız. İbn Kayyim farkı kadının “soğuk mizacı” ve evde kapalı yaşamasıyla açıklar; bu, çağının
-      tıp anlayışı ve âdetidir, ayetin sözü değildir.
+      Kadının kırgınlığı gerçektir ve hafife alınmaz. Hz.
+      Peygamber, kızı Fâtıma’nın üzerine evlenilmek istendiğinde “onu inciten beni incitir” demiştir. Bu
+      söz genel bir yasak değildir; başka bir rivayette olayın özel yönü de belirtilir.
 
 
-      Cevabın sınırı: Bunlar farkı daraltır, ortadan
-      kaldırmaz. Mümin burada Allah’ın hikmetine güvenir; ama bu güven, bir erkeğin haksızlığını örtmek
-      için kullanılamaz.
+      Cevabın sınırı:
+      iki tarafın kuralı aynı değildir ve bunlar farkı daraltır, ortadan kaldırmaz; mümin burada Allah’ın
+      hikmetine güvenir, ama bu güven bir erkeğin haksızlığını örtmek için kullanılamaz.
     hadisler: ["fatima-uzerine-evlilik-buhari-5230"]
     atiflar:
-      - kaynak: "buhari"
-        yer: "c. 4, s. 83"
-        url: "https://shamela.ws/book/1681/4920"
+      - kaynak: "bedaius-sanai"
+        yer: "c. 2, s. 332"
+        url: "https://shamela.ws/book/8183/655"
         alinti: >-
-          وَإِنِّي لَسْتُ أُحَرِّمُ حَلَالًا، وَلَا أُحِلُّ حَرَامًا، وَلَكِنْ وَاللهِ لَا تَجْتَمِعُ بِنْتُ رَسُولِ اللهِ ﷺ وَبِنْتُ عَدُوِّ اللهِ أَبَدًا
+          فَعَلَيْهِ الْعَدْلُ بَيْنَهُنَّ فِي حُقُوقِهِنَّ مِنْ الْقَسْمِ وَالنَّفَقَةِ وَالْكِسْوَةِ، وَهُوَ التَّسْوِيَةُ بَيْنَهُنَّ فِي ذَلِكَ حَتَّى لَوْ كَانَتْ تَحْتَهُ امْرَأَتَانِ حُرَّتَانِ أَوْ أَمَتَانِ يَجِبُ عَلَيْهِ أَنْ يَعْدِلَ بَيْنَهُمَا فِي الْمَأْكُولِ وَالْمَشْرُوبِ وَالْمَلْبُوسِ وَالسُّكْنَى وَالْبَيْتُوتَةِ
+      - kaynak: "ravzatut-talibin"
+        yer: "c. 7, s. 19"
+        url: "https://shamela.ws/book/499/2692"
+        alinti: "وَالْمُسْتَحَبُّ أَنْ لَا يَزِيدَ عَلَى امْرَأَةٍ مِنْ غَيْرِ حَاجَةٍ ظَاهِرَةٍ"
+      - kaynak: "kessaful-kina"
+        yer: "c. 5, s. 9"
+        url: "https://shamela.ws/book/21642/2175"
+        alinti: >-
+          أَنْ لَا يَزِيدَ عَلَى وَاحِدَةٍ إنْ حَصَلَ بِهَا الْإِعْفَافُ) لِمَا فِيهِ مِنْ التَّعَرُّضِ لِلْمُحَرَّمِ
       - kaynak: "el-mugni"
         yer: "c. 7, s. 93"
         url: "https://shamela.ws/book/8463/2903"
@@ -365,23 +368,24 @@ itirazlar:
         url: "https://shamela.ws/book/8463/2903"
         alinti: >-
           وَأَبْطَلَ هَذِهِ الشُّرُوطَ الزُّهْرِيُّ، وَقَتَادَةُ وَهِشَامُ بْنُ عُرْوَةَ وَمَالِكٌ، وَاللَّيْثُ، وَالثَّوْرِيُّ، وَالشَّافِعِيُّ، وَابْنُ الْمُنْذِرِ، وَأَصْحَابُ الرَّأْيِ
-      - kaynak: "ilamul-muvakkiin"
-        yer: "c. 3, s. 325"
-        url: "https://shamela.ws/book/17798/1119"
+      - kaynak: "buhari"
+        yer: "c. 4, s. 83"
+        url: "https://shamela.ws/book/1681/4920"
         alinti: >-
-          لما كانت المرأة من عادتها أن تكون مخبأةً من وراء الخُدُرِ، ومحجوبةً في كِنِّ بيتها، وكان مزاجُها أبرد من مزاج الرجل، وحركتها الظاهرة والباطنة أقل من حركته
+          وَإِنِّي لَسْتُ أُحَرِّمُ حَلَالًا، وَلَا أُحِلُّ حَرَامًا، وَلَكِنْ وَاللهِ لَا تَجْتَمِعُ بِنْتُ رَسُولِ اللهِ ﷺ وَبِنْتُ عَدُوِّ اللهِ أَبَدًا
   - itiraz: >-
       Nisâ 129 “adaleti sağlayamazsınız” diyor. Öyleyse Kur’an çok eşliliği aslında yasaklamış olmaz mı?
     cevap: >-
-      Tefsirlerdeki yaygın okuma böyle değildir: güç yetmeyen kısım sevgidir, istenen kısım ise
-      paylaştırma ve geçimdir. Ayetin devamı da birden çok eşin bulunduğu bir evde nasıl davranılacağını
-      anlatır.
+      Hayır, tefsirlerdeki yaygın okuma iki ayeti birbirini tamamlar biçimde anlar: güç yetmeyen kısım
+      sevgidir, istenen kısım ise paylaştırma ve geçimdir. Ayetin devamı da birden çok eşin bulunduğu bir
+      evde nasıl davranılacağını anlatır.
 
 
-      Yine de itiraz boş değildir. Muhammed Abduh iki ayeti birlikte okuyunca iznin son derece
-      dar olduğunu, neredeyse bir zaruret gibi durduğunu söyler ve adaletsizlik korkusu varken çok
-      eşliliğin kesinlikle haram olduğunu belirtir. Elmalılı da âdil davranamayacağını bilerek evlenenin
-      günahkâr olacağını, fakat nikâhının geçersiz sayılmayacağını yazar.
+      İtirazın yakaladığı bir gerçek de var: izin geniş değildir.
+      Muhammed Abduh iki ayeti birlikte okuyunca iznin son derece dar olduğunu, neredeyse bir zaruret gibi
+      durduğunu söyler ve adaletsizlik korkusu varken çok eşliliğin kesinlikle haram olduğunu belirtir.
+      Elmalılı da âdil davranamayacağını bilerek evlenenin günahkâr olacağını, fakat nikâhının geçersiz
+      sayılmayacağını yazar.
     hadisler: ["kalp-bolusumu-ebu-davud-2134"]
     atiflar:
       - kaynak: "kurtubi"
@@ -407,6 +411,13 @@ itirazlar:
           olur. Fakat nikâhı da dörtten ziyade almış gibi batıl ve fasid olmaz
         alintiDili: "tr"
 bolumler:
+  - baslik: "Değişen yalnız sayı değildi"
+    metin: >-
+      Hz. Âişe, câhiliye döneminde birkaç erkeğin aynı kadınla birlikte olduğu türleri anlatır. Çocuğun
+      babasını bazen annenin seçimi, bazen de benzetme yapan kişiler belirlerdi. İslam bunların hepsini
+      kaldırdı; geriye velisinden isteme ve mehirle yapılan nikâh kaldı. Böylece eş sayısıyla birlikte
+      babalığın nasıl belirlendiği de değişti.
+    hadisler: ["cahiliye-nikahlari-buhari-5127"]
   - baslik: "Tavsiye mi, izin mi?"
     metin: >-
       Çok eşlilik İslam’da bir ibadet ya da övünç değildir. Şâfiî âlim Nevevî, açık bir ihtiyaç yokken tek
@@ -471,19 +482,67 @@ bolumler:
           Evli olmasına rağmen, başkasıyla evlenme işlemi yaptıran kişi, altı aydan iki yıla kadar hapis
           cezası ile cezalandırılır
         alintiDili: "tr"
-  - baslik: "Kadının birden çok erkekle birlikte olduğu âdetler"
+  - baslik: "Dörde indirme rivayetlerinin senedi"
     katman: "derin"
     metin: >-
-      Hz. Âişe, câhiliye döneminde birkaç erkeğin aynı kadınla birlikte olduğu türleri anlatır. Çocuğun
-      babasını bazen annenin seçimi, bazen de benzetme yapan kişiler belirlerdi. İslam bunların hepsini
-      kaldırdı. Yani değişen yalnız erkeğin eş sayısı değildir; babalığın nasıl belirlendiği de
-      değişmiştir.
+      Sekiz eşi olan sahâbînin rivayetini Şuayb el-Arnaût hasen sayar, İbn Kesîr de isnadını hasen bulur.
+      Gaylân b. Seleme rivayetinin Tirmizî’deki senedini Buhârî hatalı bulur; İbn Kesîr ise diğer
+      rivayetlerin onu desteklediğini savunur. İbn Abdülber bu konudaki rivayetlerin hepsinin senedinde
+      kusur görür, ama aksini söyleyen bir rivayet bulunmadığını ve genel ilkelerin bunları desteklediğini
+      ekler. Sınırın öteki dayanakları ayet ve âlimlerin görüş birliğidir.
+    atiflar:
+      - kaynak: "tirmizi"
+        yer: "c. 2, s. 421"
+        url: "https://shamela.ws/book/7895/1940"
+        alinti: >-
+          أَسْلَمَ وَلَهُ عَشْرُ نِسْوَةٍ فِي الْجَاهِلِيَّةِ، فَأَسْلَمْنَ مَعَهُ، فَأَمَرَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنْ يَتَخَيَّرَ أَرْبَعًا مِنْهُنَّ
+      - kaynak: "ibn-kesir"
+        yer: "c. 2, s. 212"
+        url: "https://shamela.ws/book/8473/994"
+        alinti: "فهذه كلها شواهد بصحة ما تقدم من حديث غَيْلان"
+      - kaynak: "ebu-davud"
+        yer: "c. 3, s. 557"
+        url: "https://shamela.ws/book/117359/1827"
+        alinti: >-
+          قال ابن عبد البر: الأحاديث المروية في هذا الباب كُلُّها معلولة، وليست أسانيدها بالقوية، ولكنها لم يُرو شيء يُخالفها عن النبي - صلَّى الله عليه وسلم -، والأصول تعضدها
+      - kaynak: "meratibul-icma"
+        yer: "s. 63"
+        url: "https://shamela.ws/book/12446/58"
+        alinti: >-
+          وَاتَّفَقُوا على أَن نِكَاح أكثرمن أَربع زَوْجَات لَا يحل لأحد بعد رَسُول الله صلى الله عَلَيْهِ وَسلم
+  - baslik: "Hikmet açıklamaları üzerine notlar"
+    katman: "derin"
+    metin: >-
+      Açtığımız klasik metinler hikmet olarak mirası değil soyu anar; miras bağlantısını biz ayetlerden
+      kurduk. DNA testinden sonra “soy asla bilinemez” savunması da artık geçerli değildir; hikmeti
+      anlatırken buna dayanmayız.
 
 
-      Çok kocalılık tarihte az görülmüştür ama hiç yok değildir: 2012 tarihli bir tarama,
-      bilinen Himalaya ve Markiz örneklerinin dışında buna izin veren 53 toplum saymıştır. “Hiçbir
-      toplumda olmamıştır” demek doğru olmaz.
-    hadisler: ["cahiliye-nikahlari-buhari-5127"]
+      Eski âlimlerin bazı açıklamalarını bugün aynen savunamayız. İbn Kayyim
+      erkekle kadın arasındaki farkı kadının “soğuk mizacı” ve evde kapalı yaşamasıyla da açıklar; bu,
+      çağının tıp anlayışı ve âdetidir, ayetin sözü değildir.
+    atiflar:
+      - kaynak: "ilamul-muvakkiin"
+        yer: "c. 3, s. 325"
+        url: "https://shamela.ws/book/17798/1119"
+        alinti: >-
+          ولو أبيح للمرأة أن تكونَ عند زوجين فأكثر لفسد العالم، وضاعت الأَنسابُ، وقتل الأزواج بعضُهُم بعضًا، وعظمت البليَّة، واشتدت الفتنة
+      - kaynak: "fikih-akademisi-karar-194"
+        yer: "194 (9/20) sayılı karar, 4. bölüm"
+        url: "https://iifa-aifi.org/en/33049.html"
+        alinti: "a means that can hardly fail in the verification of biological fatherhood"
+        alintiDili: "en"
+      - kaynak: "ilamul-muvakkiin"
+        yer: "c. 3, s. 325"
+        url: "https://shamela.ws/book/17798/1119"
+        alinti: >-
+          لما كانت المرأة من عادتها أن تكون مخبأةً من وراء الخُدُرِ، ومحجوبةً في كِنِّ بيتها، وكان مزاجُها أبرد من مزاج الرجل، وحركتها الظاهرة والباطنة أقل من حركته
+  - baslik: "Tarihte çok kocalılık var mı?"
+    katman: "derin"
+    metin: >-
+      Az görülmüştür ama hiç yok değildir: 2012 tarihli bir tarama, bilinen Himalaya ve Markiz
+      örneklerinin dışında buna izin veren 53 toplum saymıştır. “Hiçbir toplumda olmamıştır” demek doğru
+      olmaz.
     atiflar:
       - kaynak: "starkweather-hames-2012"
         yer: "özet"
@@ -596,9 +655,10 @@ tefsirler:
           وهذا الذي قاله الشافعي، ﵀، مجمع عليه بين العلماء، إلا ما حُكي عن طائفة من الشيعة أنه يجوز الجمع بين أكثر من أربع إلى تسع. وقال بعضهم: بلا حصر
   - mufessir: "Elmalılı Muhammed Hamdi Yazır (ö. 1942) · Hak Dini Kur'an Dili"
     ozet: >-
-      Çok eşliliği yalnız bir müsaade olarak niteler, haksızlık korkusunda mekruh sayar. Nisâ 129’u
-      açıklarken Nisâ 3’ün tek eşe teşvik ettiğini söyler. İzni de büsbütün reddetmez: zinadan korunma ve
-      kadınların sahipsiz kalmaması gibi sebepler sayar.
+      Çok eşliliği yalnız bir müsaade olarak niteler, haksızlık korkusunda mekruh sayar. Bir kayıt da
+      düşer: ayet bazı hâllerde bunun mendup, hatta vacip olabileceğini sezdirir. Nisâ 129’u açıklarken
+      Nisâ 3’ün tek eşe teşvik ettiğini söyler. İzni de büsbütün reddetmez: zinadan korunma ve kadınların
+      sahipsiz kalmaması gibi sebepler sayar.
     atiflar:
       - kaynak: "elmalili"
         yer: "s. 1290"

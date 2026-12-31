@@ -210,8 +210,14 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
     }
   </section>
 
+  <!-- Derin katman kapalı gelir; okur isterse açar. (#derin ya da içindeki bir yere bağlantıyla gelinirse kendiliğinden açılır.) -->
   <section class="katman" id="derin" aria-labelledby="derin-baslik">
-    <h2 id="derin-baslik"><span class="no">3</span>Derin</h2>
+    <details class="derin-kutusu" data-derin>
+      <summary>
+        <h2 id="derin-baslik"><span class="no">3</span>Derin</h2>
+        <span class="derin-ipucu">Tefsirler, görüş ayrılıkları, ayrıntılar ve kaynak listesi. <b>Açmak için dokun.</b></span>
+      </summary>
+      <div class="derin-ici">
 
     {
       v.tefsirler.length > 0 && (
@@ -302,6 +308,8 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
         </>
       )
     }
+      </div>
+    </details>
   </section>
 
   {
@@ -343,6 +351,21 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
     color: var(--rozet-metin); background: var(--rozet-zemin); border: 1.5px solid var(--vurgu);
   }
   .ara-baslik { font-size: 1.2rem; margin: var(--b6) 0 var(--b3); }
+
+  .derin-kutusu { background: var(--yuzey-2); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); }
+  .derin-kutusu[open] { background: transparent; border-color: transparent; }
+  .derin-kutusu > summary {
+    display: grid; gap: var(--b2); padding: var(--b4) var(--b5); cursor: pointer; list-style: none; border-radius: var(--yaricap-buyuk);
+  }
+  .derin-kutusu > summary::-webkit-details-marker { display: none; }
+  .derin-kutusu > summary h2 { display: flex; align-items: center; gap: var(--b3); font-size: 1.5rem; }
+  .derin-kutusu > summary h2::after { content: "+"; margin-left: auto; font: 400 1.8rem/1 var(--yazi-arayuz); color: var(--vurgu); }
+  .derin-kutusu[open] > summary h2::after { content: "–"; }
+  .derin-kutusu[open] > summary { padding-inline: 0; }
+  .derin-ipucu { font-size: .9rem; color: var(--metin-soluk); }
+  .derin-ipucu b { color: var(--vurgu); font-weight: 600; }
+  .derin-kutusu[open] .derin-ipucu b { display: none; }
+  .derin-ici > .ara-baslik:first-child { margin-top: var(--b3); }
   .giris { margin-bottom: var(--b5); }
 
   .kisa-cevap {
@@ -412,3 +435,24 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
   .kaynaklar { padding-left: 1.4em; display: grid; gap: var(--b2); font-size: .95rem; }
   .kaynaklar a { margin-left: var(--b2); color: var(--vurgu); text-underline-offset: 3px; }
 </style>
+
+<script>
+  // Derin katman kapalı gelir. Bağlantıyla (#derin ya da içindeki bir çapa) gelinirse açılır.
+  const derin = document.querySelector<HTMLDetailsElement>('[data-derin]');
+  function gerekirseAc() {
+    if (!derin || derin.open || !location.hash) return;
+    let hedef: Element | null = null;
+    try { hedef = document.querySelector(decodeURIComponent(location.hash)); } catch { return; }
+    if (hedef && (hedef.id === 'derin' || derin.contains(hedef))) {
+      derin.open = true;
+      hedef.scrollIntoView();
+    }
+  }
+  gerekirseAc();
+  addEventListener('hashchange', gerekirseAc);
+  // Aynı çapaya ikinci kez tıklanınca hashchange oluşmaz; tıklamayı da dinle.
+  document.addEventListener('click', (olay) => {
+    const baglanti = (olay.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
+    if (baglanti) setTimeout(gerekirseAc, 0);
+  });
+</script>

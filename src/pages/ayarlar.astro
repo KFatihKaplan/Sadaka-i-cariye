@@ -2,6 +2,11 @@
 // AYARLAR: ziyaretçi iki görünümden birini ve temayı seçer.
 // Seçim yalnız kendi tarayıcısında saklanır (bkz. src/scripts/gorunum.ts).
 import Temel from '../layouts/Temel.astro';
+import { taslaklarGorunur } from '../lib/icerik';
+import { MEALLER } from '../lib/kuran';
+
+// Canlıda yalnız onaylı mealler seçilebilir.
+const mealler = MEALLER.filter((m) => taslaklarGorunur || m.durum === 'onayli');
 
 const tasarimlar = [
   { deger: 'a', ad: 'Kâğıt ve Mürekkep', aciklama: 'Sakin, kitap sayfası gibi. Uzun okumaya uygun.' },
@@ -14,7 +19,7 @@ const temalar = [
 ];
 ---
 
-<Temel baslik="Ayarlar" aciklama="Sitenin görünümünü ve temasını seç.">
+<Temel baslik="Ayarlar" aciklama="Sitenin görünümünü, temasını ve okumak istediğin meali seç.">
   <header class="sayfa-basligi">
     <h1>Ayarlar</h1>
     <p>Seçimlerin yalnız bu cihazda saklanır; üyelik gerekmez.</p>
@@ -56,13 +61,28 @@ const temalar = [
         }
       </div>
     </fieldset>
+    {
+      mealler.length > 1 && (
+        <fieldset>
+          <legend>Meal</legend>
+          <div class="secenekler">
+            {mealler.map((m) => (
+              <label class="secenek">
+                <input type="radio" name="meal" value={m.kimlik} />
+                <span class="yazi"><strong>{m.kisaAd}</strong><span>{m.kunye}</span></span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      )
+    }
     <p class="durum" role="status" aria-live="polite" data-ayar-durumu></p>
     <noscript><p class="bos-durum">Ayarları değiştirmek için tarayıcıda JavaScript açık olmalı.</p></noscript>
   </form>
 </Temel>
 
 <script>
-  import { tasarimAyarla, tasarimSecimi, temaAyarla, temaSecimi, type Tasarim, type TemaSecimi } from '../scripts/gorunum';
+  import { mealAyarla, mealSecimi, tasarimAyarla, tasarimSecimi, temaAyarla, temaSecimi, type Tasarim, type TemaSecimi } from '../scripts/gorunum';
 
   const form = document.querySelector<HTMLFormElement>('[data-ayarlar]')!;
   const durum = document.querySelector<HTMLElement>('[data-ayar-durumu]')!;
@@ -72,6 +92,8 @@ const temalar = [
   };
   isaretle('tasarim', tasarimSecimi());
   isaretle('tema', temaSecimi());
+  // Meal seçimi yoksa ilk seçenek (sitenin varsayılanı) işaretlenir.
+  isaretle('meal', document.documentElement.dataset.meal ?? mealSecimi() ?? form.querySelector<HTMLInputElement>('input[name="meal"]')?.value ?? '');
   // Hızlı tema düğmesiyle değişirse buradaki seçim de güncellensin.
   document.addEventListener('tema-degisti', () => isaretle('tema', temaSecimi()));
 
@@ -79,6 +101,7 @@ const temalar = [
     const kutu = olay.target as HTMLInputElement;
     if (kutu.name === 'tasarim') tasarimAyarla(kutu.value as Tasarim);
     if (kutu.name === 'tema') temaAyarla(kutu.value as TemaSecimi);
+    if (kutu.name === 'meal') mealAyarla(kutu.value);
     durum.textContent = 'Kaydedildi.';
   });
 </script>

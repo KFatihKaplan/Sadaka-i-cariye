@@ -17,18 +17,22 @@ const a = (...idler) => idler.map((id) => {
   return { kaynak: k.eser, yer: k.cilt_sayfa, url: k.url, alinti: temizle(k.ozgun_metin), ...(k.dil === 'tr' && { alintiDili: 'tr' }) };
 });
 
-// Üç kısa alıntı daha, doğrudan indirilen sayfadan kesilir (bulunamazsa hata verir).
-const kes = (id, eser, cilt_sayfa, sayfa, kitap, no, bas, uzunluk) => {
+// Birkaç kısa alıntı daha, doğrudan indirilen sayfadan kesilir (bulunamazsa hata verir).
+const kes = (id, eser, cilt_sayfa, sayfa, kitap, no, bas, uzunluk, ek = {}) => {
   const s = readFileSync(join(BURASI, 'indirilen', sayfa), 'utf8').replace(/\s+/g, ' ');
   const i = s.indexOf(bas);
   if (i < 0) throw new Error('alıntı bulunamadı: ' + id);
   const son = s.indexOf(uzunluk, i);
   if (son < 0) throw new Error('alıntı sonu bulunamadı: ' + id);
-  K.push({ id, eser, cilt_sayfa, url: `https://shamela.ws/book/${kitap}/${no}`, ozgun_metin: s.slice(i, son + uzunluk.length) });
+  K.push({ id, eser, cilt_sayfa, url: `https://shamela.ws/book/${kitap}/${no}`, ozgun_metin: s.slice(i, son + uzunluk.length), ...ek });
 };
 kes('kt-zekat', 'kurtubi', 'c. 14, s. 212', 's20855-5390.txt', 20855, 5390, 'تَحْرِيمُ الزَّكَاةِ عَلَيْهِ', 'صَدَقَةُ التَّطَوُّعِ عَلَيْهِ');
 kes('hisam-onuc', 'ibn-hisam', 'c. 2, s. 643', 's23833-1380.txt', 23833, 1380, 'ثَلَاثَ عَشْرَةَ', 'خُوَيْلِدٍ');
 kes('ik-52-taberi', 'ibn-kesir', 'c. 6, s. 449', 's8473-3354.txt', 8473, 3354, 'واختار ابن جرير', 'تسعا');
+kes('sad-aise-soz', 'ibn-sad', 'c. 8, s. 59', 's9351-3437.txt', 9351, 3437, 'إني كنت أعطيتها مطعما', 'فطلقها');
+const TDV_AISE = { url: 'https://islamansiklopedisi.org.tr/aise', dil: 'tr' };
+kes('tdv-aise-2210', 'tdv-islam-ansiklopedisi', '“Âişe”, c. 2, s. 201-205', 'tdv-aise.txt', 0, 0, 'Rivayet ettiği hadislerin sayısı 2210', '’dur', TDV_AISE);
+kes('tdv-aise-sira', 'tdv-islam-ansiklopedisi', '“Âişe”, c. 2, s. 201-205', 'tdv-aise.txt', 0, 0, 'O hem Hz. Peygamber’in diğer hanımlarından', 'tek kadındır', TDV_AISE);
 
 const kaynaklar = {
   'ibn-hisam': { yazar: 'İbn Hişâm', vefat: 'h. 213', eser: 'es-Sîretü’n-nebeviyye', baski: 'thk. Mustafa es-Sakkā, İbrâhim el-Ebyârî, Abdülhafîz Şelebî, Mustafa el-Bâbî el-Halebî, Kahire, 2. baskı, 1375/1955', url: 'https://shamela.ws/book/23833', tur: 'siyer' },
@@ -74,9 +78,9 @@ const IS = (id) => g(`İbn Sa‘d, ${bul(id).cilt_sayfa}`, id);
 const TDV = (m, id) => g(`TDV İslâm Ansiklopedisi, “${m}”`, id);
 const gorsel = {
   baslik: 'Hangi yaşta kaç eşi vardı?',
-  aciklama: 'Çizgi, Hz. Peygamber’in 25 ile 63 yaşları arasını gösterir. Her satır bir evliliktir; bir satıra dokununca tarihi, yaşlar ve sebebi açılır.',
+  aciklama: '25 yaşından yaklaşık 54 yaşına kadar aynı anda tek bir hanımla yaşadı: 25 yıl Hz. Hatice ile, sonra yaklaşık 3 yıl Hz. Sevde ile. Çizgi 25 ile 63 yaşları arasını gösterir. Her satır bir evliliktir; bir satıra dokununca tarihi, yaşlar ve sebebi açılır.',
   bas: 25, son: 63, baslangicYasi: 40,
-  oneCikan: '25 yaşından 54 yaşına kadar aynı anda tek bir hanımla yaşadı: 25 yıl Hz. Hatice ile, sonra yaklaşık 3 yıl Hz. Sevde ile. Çok eşli dönem son 9-10 yıldır.',
+  oneCikan: 'Çok eşli dönem, hayatının yalnız son 9-10 yılıdır. Hz. Âişe dışındaki bütün hanımları daha önce evlenmişti; çoğu duldu.',
   isaretler: [{ yas: 40, ad: 'İlk vahiy' }, { yas: 53, ad: 'Hicret' }],
   esler: [
     { ad: 'Hz. Hatice', bas: 25, bit: 50, tarih: 'Peygamberlikten 15 yıl önce', pYas: '25', eYas: '40 (28 diyen de var)', onceki: 'İki kez dul', sebep: 'Evlilik teklifi Hz. Hatice’den geldi. Vefatına kadar başka evlilik olmadı.', ihtilaf: 'Hz. Hatice’nin yaşı: yaygın rivayet 40; İbn Sa‘d 28 rivayetini de aktarır.', kaynaklar: [IS('sad-hatice-yas'), TDV('Hatice', 'tdv-hatice-yas')] },
@@ -91,7 +95,7 @@ const gorsel = {
     { ad: 'Hz. Safiyye', bas: 59.25, bit: 63, tarih: 'Hicretin 7. yılı (Hayber dönüşü)', pYas: 'yaklaşık 59', eYas: '17’den küçük (kendi sözü)', onceki: 'Dul, savaş esiri', sebep: 'Kurayza ve Nadîr kabilelerinin hanımefendisi diye anılırdı. Azat edildi ve evlenildi.', kaynaklar: [IS('sad-safiyye'), IS('sad-safiyye-yas'), { ad: 'Buhârî 371', url: 'https://sunnah.com/bukhari:371' }] },
     { ad: 'Hz. Meymûne', bas: 59.7, bit: 63, tarih: 'Hicretin 7. yılı, zilkade', pYas: 'yaklaşık 60', eYas: '[KAYNAK GEREKLİ]', onceki: 'Dul', sebep: 'Amcası Hz. Abbas’ın baldızı; nikâha Abbas aracı oldu. Bu, son evliliğidir.', kaynaklar: [IS('sad-meymune'), IS('sad-meymune-koca')] },
   ],
-  not: 'Hz. Peygamber’in yaşları hesapla bulundu: 25 yaşında evlendi, Hz. Hatice 25 yıl sonra vefat etti, hicret bundan 3 yıl sonradır. Kamerî yıl kullanıldığı için birer yıl oynayabilir. Tarih ve yaşların çoğu İbn Sa‘d’ın Vâkıdî’den aktardıklarına dayanır; İbn Hacer onu “hüccet değil” diye niteler. Bu yüzden sayılar yaklaşık okunmalıdır. Hz. Mâriye ve durumu tartışmalı olan Hz. Reyhâne çizgide yer almaz.',
+  not: 'Yaşlar yaklaşıktır, birer yıl oynayabilir; nasıl hesaplandığı ve tarihlerin kaynağı Derin bölümündedir. Hz. Mâriye ve durumu tartışmalı olan Hz. Reyhâne çizgide yer almaz; onlar da Derin bölümünde anlatılır.',
 };
 
 // ---------------------------------------------------------------- KONU
@@ -102,7 +106,7 @@ const konu = {
   durum: 'incelemede',
   sira: 5,
   kisaCevap:
-    'Hz. Peygamber 25 yaşından yaklaşık 54 yaşına kadar tek eşle yaşadı; bunun 25 yılı Hz. Hatice iledir. Çok eşli dönem, hayatının son on yılına aittir; hanımlarının çoğu duldu. Âlimler, Ahzâb 50’ye dayanarak dörtten fazla eşin yalnız ona özel olduğunda birleşir; Ahzâb 52 ise yeni evliliği kapatır. Sebep tek değildir: himaye, akrabalık, dinin öğretilmesi ve şahsî sevgi iç içedir.',
+    'Hz. Peygamber 25 yaşından yaklaşık 54 yaşına kadar tek eşle yaşadı; bunun 25 yılı, kendisinden büyük ve dul olan Hz. Hatice iledir. Çok eşli dönem, hayatının yalnız son on yılıdır. Bu tablo bir harem hikâyesi değildir: Hz. Âişe dışındaki bütün hanımları daha önce evlenmişti, çoğu duldu. Âlimler, Ahzâb 50’ye dayanarak dörtten fazla eşin yalnız ona özel olduğunda birleşir. Ahzâb 52 ise ona yeni evliliğin kapısını kapatır.',
   gorsel: { tur: 'ozel', bilesen: 'EvlilikZamanCizgisi', ad: 'Evliliklerin zaman çizgisi', veri: gorsel },
   dayanaklar: ['ayet', 'hadis', 'icma', 'veri'],
   etiketler: ['aile', 'siyer', 'çok eşlilik', 'ahzâb sûresi', 'peygamberlik'],
@@ -117,17 +121,17 @@ const konu = {
     },
     {
       ref: '33:50', asama: 'Ona özel hüküm', ozet: 'Hz. Peygamber’e helal olan hanımları sayar ve bir kısmı için bunun ona özel olduğunu belirtir.',
-      aciklama: 'Ayette “dokuz” ya da “dörtten fazla” sözü geçmez; bu anlam tefsirle kurulur. İbn Kesîr’in aktardığına göre Übey b. Kâ‘b, Mücâhid, Hasan-ı Basrî ve Katâde, ayetin sonundaki “müminlere neyi farz kıldığımızı biliyoruz” sözünü şöyle açıklar: Müminler dört eşle sınırlıdır, velî, mehir ve şahit şartı onlara gerekir; Hz. Peygamber’e ise bu konuda ruhsat verilmiştir.',
+      aciklama: 'Dörtten fazla eşin yalnız ona özel oluşu bu ayete dayandırılır. İbn Kesîr’in aktardığına göre Übey b. Kâ‘b, Mücâhid, Hasan-ı Basrî ve Katâde, ayetin sonundaki “müminlere neyi farz kıldığımızı biliyoruz” sözünü şöyle açıklar: Müminler dört eşle sınırlıdır, velî, mehir ve şahit şartı onlara gerekir; Hz. Peygamber’e ise bu konuda ruhsat verilmiştir.',
       aciklamaAtiflari: a('ik-3350'),
     },
     {
       ref: '33:51', asama: 'Sıra konusunda serbestlik', ozet: 'Hanımları arasındaki düzende onu serbest bırakır.',
-      aciklama: 'Bir yoruma göre ayet, kendini ona adayan kadınlar hakkındadır; başka bir yoruma göre ise hanımları arasındaki gece sırasını zorunlu olmaktan çıkarır. İbn Kesîr, Taberî’nin iki anlamı birleştiren görüşünü beğenir ve ekler: Zorunlu olmadığı hâlde Hz. Peygamber sırayı kendi isteğiyle korudu, hanımlarını sevindiren de buydu.',
+      aciklama: 'Ayet onu serbest bıraktı, o ise adaleti seçti: İbn Kesîr, zorunlu olmadığı hâlde Hz. Peygamber’in gece sırasını kendi isteğiyle koruduğunu, hanımlarını sevindirenin de bu olduğunu söyler. Ayetin kimler hakkında olduğu iki türlü açıklanmıştır: kendini ona adayan kadınlar veya hanımları arasındaki gece sırası. İbn Kesîr, Taberî’nin iki anlamı birleştiren görüşünü beğenir.',
       aciklamaAtiflari: a('ik-kasm'),
     },
     {
       ref: '33:52', asama: 'Kapının kapanması', ozet: 'Bundan sonra yeni evliliği ve eş değiştirmeyi yasaklar.',
-      aciklama: 'İzin veren sûre, sınırı da koyar. İbn Abbas, Mücâhid, Katâde ve başkalarına göre bu ayet hanımlarına bir ödüldür: Dünya rahatı yerine Allah’ı, Resûlünü ve ahireti seçtikleri için onların üzerine evlilik yasaklandı. Ayet câriyeleri yasağın dışında tutar. Yasağın sonradan kaldırılıp kaldırılmadığı tartışılmıştır (Derin bölümünde). İbn Kesîr, kaldırıldığını söyleyen görüşte bile bundan sonra bir evlilik olmadığını belirtir.',
+      aciklama: 'İzin veren sûre, sınırı da koyar. İbn Abbas, Mücâhid, Katâde ve başkalarına göre bu ayet hanımlarına bir ödüldür: Dünya rahatı yerine Allah’ı, Resûlünü ve ahireti seçtikleri için onların üzerine evlilik yasaklandı. Ayet câriyeleri yasağın dışında tutar. İbn Kesîr, yasağın sonradan kaldırıldığını söyleyen görüşte bile (Derin bölümünde) bundan sonra bir evlilik olmadığını belirtir.',
       aciklamaAtiflari: a('ik-52', 'ik-52-yok'),
     },
   ],
@@ -141,16 +145,16 @@ const konu = {
   ],
   bolumler: [
     {
-      baslik: 'Önce 25 yıl: tek eş, Hz. Hatice',
-      metin: 'Hz. Peygamber 25 yaşında, kendisinden büyük ve dul olan Hz. Hatice ile evlendi. Yaygın rivayete göre Hz. Hatice 40 yaşındaydı; İbn Sa‘d 28 rivayetini de aktarır. TDV İslâm Ansiklopedisi 28 rivayetini senet bakımından zayıf sayar ama yedi çocukla daha iyi bağdaştığını da söyler.\n\nSekiz hanımı olan kimselerin bulunduğu bir toplumda, 25 yıl boyunca ikinci bir eş almadı. Vefatından yıllar sonra bile onu öyle anardı ki Hz. Âişe, hiç görmediği Hz. Hatice’yi kıskandığını anlatır.\n\nArdından dul bir hanım olan Hz. Sevde ile evlendi. Hz. Âişe’nin evine gelişine kadar, yaklaşık üç yıl, tek eşi o oldu.',
+      baslik: 'Yaklaşık 54 yaşına kadar tek eş',
+      metin: 'Hz. Peygamber 25 yaşında, kendisinden büyük ve dul olan Hz. Hatice ile evlendi. Yaygın rivayete göre Hz. Hatice 40 yaşındaydı. Sekiz hanımı olan kimselerin bulunduğu bir toplumda, 25 yıl boyunca, o vefat edene kadar ikinci bir eş almadı.\n\nArdından yine dul bir hanımla, yaşı ellinin üzerinde olan Hz. Sevde ile evlendi. Hz. Âişe’nin evine gelişine kadar, yaklaşık üç yıl, tek eşi o oldu.\n\nBöylece gençliği ve orta yaşı tek eşli bir evde geçti. Öteki evlilikler, Medine’de, hayatının son on yılına sığar. Derdi harem kurmak olan birinin hayatı böyle görünmezdi.\n\nHz. Hatice’yi de unutmadı. Vefatından sonra onu öyle çok anardı ki Hz. Âişe, hiç görmediği Hz. Hatice’yi kıskandığını anlatır.',
       hadisler: ['hatice-tek-es-muslim-2436', 'hatice-anilmasi-buhari-3818'],
-      atiflar: a('sad-hatice-yas', 'sad-hatice-28', 'sad-hatice-vefat', 'tdv-hatice-yas', 'tdv-sevde'),
+      atiflar: a('sad-hatice-yas', 'sad-hatice-vefat', 'tdv-hatice-yas', 'tdv-sevde', 'tdv-sevde-yas'),
     },
     {
-      baslik: 'Evliliklerin her birinin hikâyesi ayrı',
-      metin: 'Tek cümlelik bir sebep aramak yanıltır. Kaynaklarda hikâyeler şöyle görünür:\n\nDul ve korumasız kalanlar: Hz. Sevde’nin eşi Habeşistan dönüşünde öldü. Hz. Ümmü Seleme yetimleriyle kaldı; evlenmekte çekinince Hz. Peygamber yetimlerinin sorumluluğunu üstlendi. Hz. Ümmü Habîbe’nin eşi Habeşistan’da din değiştirip öldü; babası Ebû Süfyân Müslümanların karşısında olduğu için Mekke’ye de dönemiyordu.\n\nDostluğu akrabalığa çevirenler: Hz. Âişe, Hz. Ebû Bekir’in; Hz. Hafsa, Hz. Ömer’in kızıdır. Hz. Ömer, dul kalan kızını önce Hz. Osman’a, sonra Hz. Ebû Bekir’e teklif etmişti.\n\nSavaşan kabilelerle bağ kuranlar: Hz. Cüveyriye ile evlenince insanlar “bunlar artık Resûlullah’ın hısımları” diyerek kabilesinden yüz aileyi serbest bıraktı.\n\nAma kaynaklar yalnız “siyasî sebep” anlatmaz. Hz. Âişe, Hz. Cüveyriye’nin güzelliğinin de etkili olacağını düşündüğünü açıkça söyler. Sevgi ve beğeni de bu evliliklerin insanî bir parçasıdır; bunu gizlemeye gerek yok.',
+      baslik: 'Her evliliğin ayrı bir hikâyesi var',
+      metin: 'İbn Hişâm’ın belirttiği gibi, daha önce hiç evlenmemiş tek hanımı Hz. Âişe’ydi. Hz. Zeyneb bint Cahş boşanmıştı, ötekiler duldu. Hikâyeleri kaynaklarda şöyle anlatılır:\n\nDul ve korumasız kalanlar: Hz. Sevde’nin eşi Habeşistan dönüşünde öldü. Hz. Ümmü Seleme yetimleriyle kaldı; evlenmekte çekinince Hz. Peygamber yetimlerinin sorumluluğunu üstlendi. Hz. Ümmü Habîbe’nin eşi Habeşistan’da din değiştirip öldü; babası Ebû Süfyân Müslümanların karşısında olduğu için Mekke’ye de dönemiyordu.\n\nDostluğu akrabalığa çevirenler: Hz. Âişe, Hz. Ebû Bekir’in; Hz. Hafsa, Hz. Ömer’in kızıdır. Hz. Ömer, dul kalan kızını önce Hz. Osman’a, sonra Hz. Ebû Bekir’e teklif etmişti.\n\nSavaşan kabilelerle bağ kuranlar: Hz. Cüveyriye ile evlenince insanlar “bunlar artık Resûlullah’ın hısımları” diyerek kabilesinden yüz aileyi serbest bıraktı.\n\nSevgi ve beğeni de bu evliliklerin insanî bir parçasıdır; kaynaklar bunu saklamaz. Hz. Âişe, Hz. Cüveyriye’nin güzelliğinin de etkili olacağını düşündüğünü açıkça söyler.',
       hadisler: ['hafsa-teklif-buhari-5122', 'ummu-seleme-muslim-918', 'ummu-habibe-ebu-davud-2107', 'cuveyriye-ebu-davud-3931'],
-      atiflar: a('sad-sevde', 'sad-ummu-seleme-soz', 'sad-ummu-habibe-koca', 'tdv-ummu-habibe'),
+      atiflar: a('hisam-aise', 'sad-zeyneb-c', 'sad-sevde', 'sad-ummu-seleme-soz', 'sad-ummu-habibe-koca', 'tdv-ummu-habibe'),
     },
     {
       baslik: 'Hanımlarına “gitmek” seçeneği verildi',
@@ -166,13 +170,18 @@ const konu = {
     },
     {
       baslik: 'Hangi ayet önce indi?', katman: 'derin',
-      metin: 'Sorunun can alıcı yeri burasıdır, ama kesin bir takvim yok. Nisâ 3’ün iniş yılını veren klasik bir kaynak bulamadık: [KAYNAK GEREKLİ]. Toğuşlu ve Sabuncu, Nisâ sûresinin hicretin 8. yılında indiğine dair kaydı aktarır. Bu doğruysa sınır geldiğinde bütün evlilikler (sonuncusu 7. yıl) zaten yapılmıştı ve sorun “yeni evlilik” değil, “var olanlar ne olacak?” sorusuydu.\n\nNisâ 3 daha önce indiyse, sonraki evliliklerin dayanağı Ahzâb 50’deki özel izin olur. İki durumda da âlimlerin vardığı sonuç aynıdır: Dörtten fazlası ona özgüdür. Aynı yazarlar, Ahzâb 52’den sonra ne bir boşama ne de yeni bir evlilik olduğunda kuşku bulunmadığını belirtir.',
-      atiflar: a('makale-sekiz', 'makale-52', 'sad-meymune'),
+      metin: 'Ahzâb 50’de “dokuz” ya da “dörtten fazla” sözü geçmez; bu anlam, yukarıda adı geçen müfessirlerin açıklamasıyla kurulur. İki ayetin iniş sırası için de kesin bir takvim yok. Nisâ 3’ün iniş yılını veren klasik bir kaynak bulamadık: [KAYNAK GEREKLİ]. Toğuşlu ve Sabuncu, Nisâ sûresinin hicretin 8. yılında indiğine dair kaydı aktarır. Bu doğruysa sınır geldiğinde bütün evlilikler (sonuncusu 7. yıl) zaten yapılmıştı ve sorun “yeni evlilik” değil, “var olanlar ne olacak?” sorusuydu.\n\nNisâ 3 daha önce indiyse, sonraki evliliklerin dayanağı Ahzâb 50’deki özel izin olur. İki durumda da âlimlerin vardığı sonuç aynıdır: Dörtten fazlası ona özgüdür. Aynı yazarlar, Ahzâb 52’den sonra ne bir boşama ne de yeni bir evlilik olduğunda kuşku bulunmadığını belirtir.',
+      atiflar: a('ik-3350', 'makale-sekiz', 'makale-52', 'sad-meymune'),
     },
     {
       baslik: 'Hz. Zeyneb bint Cahş evliliği', katman: 'derin',
       metin: 'Bu evlilik Kur’an’da adıyla anılan bir olaya bağlıdır. Hz. Zeyneb, Hz. Peygamber’in azatlısı ve evlatlığı Zeyd ile evliydi; geçinemediler. Hz. Peygamber Zeyd’e “eşini yanında tut” diyordu. Ayrıldıktan sonra Hz. Peygamber onunla evlendi. Ahzâb 37 bunun hikmetini kendisi söyler: Evlatlıkların boşadığı hanımlarla evlenmek müminlere yasak sanılmasın.\n\nBazı eski kitaplarda, Hz. Peygamber’in Hz. Zeyneb’i görüp ona gönül verdiğine dair hikâyeler anlatılır. İbn Kesîr bunları “sahih olmadıkları için” kitabına almadığını söyler. Onun aktardığı bir açıklamaya göre Hz. Peygamber’in içinde sakladığı şey, Hz. Zeyneb’in ileride eşi olacağının kendisine bildirilmiş olmasıdır.\n\nAyet, Hz. Peygamber’i “insanlardan çekiniyordun” diye uyarır. Hz. Âişe’nin dediği gibi, bir ayet gizleyecek olsaydı bunu gizlerdi.',
       ayetler: ['33:37'], hadisler: ['zeyneb-saklasaydi-buhari-7420'], atiflar: a('ik-zeyneb', 'ik-zeyneb-ali', 'sad-zeyneb-c', 'tdv-zeyneb-c-yil'),
+    },
+    {
+      baslik: 'Yaşlar ve tarihler nereden geliyor?', katman: 'derin',
+      metin: 'Hz. Peygamber’in yaşları hesapla bulundu: 25 yaşında evlendi, Hz. Hatice 25 yıl sonra vefat etti, hicret bundan 3 yıl sonradır. Kamerî yıl kullanıldığı için birer yıl oynayabilir.\n\nTarih ve yaşların çoğu İbn Sa‘d’ın Vâkıdî’den aktardıklarına dayanır; İbn Hacer onu “hüccet değil” diye niteler. Bu yüzden sayılar yaklaşık okunmalıdır.\n\nHz. Hatice’nin evlendiğindeki yaşı için yaygın rivayet 40’tır. İbn Sa‘d 28 rivayetini de aktarır. TDV İslâm Ansiklopedisi 28 rivayetinin zayıf kabul edildiğini, ama yedi çocukla daha iyi bağdaştığını söyler.',
+      atiflar: a('sad-hatice-yas', 'sad-hatice-28', 'sad-hatice-vefat', 'fb-vakidi', 'tdv-hatice-yas'),
     },
   ],
   hikmetler: [
@@ -183,31 +192,31 @@ const konu = {
   itirazlar: [
     {
       itiraz: '“Herkese dört sınırı koyan kişi, kendisi için istisna getiriyor. Bu, işine gelen bir vahiy gibi durmuyor mu?”',
-      cevap: 'Bu ciddi bir soru ve yeni değil. Hz. Âişe, Ahzâb 51 inince “Görüyorum ki Rabbin senin arzunu hemen yerine getiriyor” demiş, bu söz de en güvenilir hadis kitabına girmiştir.\n\nTabloyu bütünüyle görmek gerekir. İsteseydi kısıtlamanın olmadığı gençlik yıllarında çok eşli yaşayabilirdi; 25 yıl tek eşle yaşadı. Ona özel hükümler de yalnız kolaylık değildir: Kurtubî, yalnız ona farz veya yasak olan hükümleri de sayar; zekât ve sadaka alamamak bunlardandır. Aynı sûre ona yeni evliliği de yasaklar. Evinde bolluk yoktu ve hanımlarına ayrılma hakkı tanındı.\n\nCevabın sınırı: Bunlar “keyfine göre hüküm koydu” iddiasını zayıflatır, ama peygamberliğini tek başına ispatlamaz. Ona peygamber olarak inanan için istisna Allah’ın hükmüdür; inanmayan için asıl konuşulması gereken, peygamberliğin delilleridir.',
+      cevap: 'Hayatının akışı bunun tersini gösteriyor. Dört sınırının henüz gelmediği gençlik yıllarında çok eşli yaşayabilirdi; 25 yılı tek eşle, Hz. Hatice ile geçirdi.\n\nOna özel hükümler de yalnız kolaylık değildir. Kurtubî, yalnız ona farz veya yasak olan hükümleri de sayar; zekât ve sadaka alamamak bunlardandır. Aynı sûre ona yeni evliliği de yasakladı. Evinde bolluk yoktu ve hanımlarına ayrılma hakkı tanındı.\n\nBu soru yeni de değil, saklanmış da değil. Hz. Âişe, Ahzâb 51 inince “Görüyorum ki Rabbin senin arzunu hemen yerine getiriyor” demiş, bu söz Buhârî’nin Sahîh’ine girmiştir.\n\nCevabın sınırı: Bunlar “keyfine göre hüküm koydu” iddiasına cevaptır; peygamberliğin kendi delilleri ayrı bir sayfanın konusudur.',
       hadisler: ['kiskanclik-ahzab-51-buhari-4788'], atiflar: a('kt-yuk', 'kt-zekat', 'kt-hasais'),
     },
     {
       itiraz: '“Başkasına ‘dördünü seç, gerisini boşa’ dedi. Kendisi neden aynısını yapmadı?”',
-      cevap: 'Çünkü iki durumun sonucu aynı değildi. Başka birinin boşadığı hanım yeniden evlenebilirdi. Hz. Peygamber’in hanımları ise müminlerin anneleri sayılmıştı ve Ahzâb 53 onlarla evlenmeyi ebediyen yasaklar. Boşansalar ömür boyu yalnız kalacaklardı. Ayrıca Ahzâb 52 onları bırakıp yerlerine başkalarını almasını da yasaklar. (İlk gerekçe, ayetlerden çıkarılan bir yorumdur; ayetler bunu “sebep” diye söylemez.)\n\nFarklı düşünen de vardır: Muhammed Hamidullah, ona sayı bakımından bir ayrıcalık tanınmadığını, sınır gelince dört hanımıyla eş hayatını sürdürüp diğerleriyle yalnız hukuken evli kaldığını savunur. Toğuşlu ve Sabuncu, bu görüşün dayandığı rivayetin öteki bilgilerle uyuşmadığını söyler.',
-      atiflar: a('tdv-aise-yasak', 'makale-hamidullah', 'makale-rezin'),
+      cevap: 'Çünkü iki durumun sonucu aynı değildi. Başka birinin boşadığı hanım yeniden evlenebilirdi. Hz. Peygamber’in hanımları ise müminlerin anneleri sayılmıştı ve Ahzâb 53 onlarla evlenmeyi ebediyen yasaklar. Boşansalar ömür boyu yalnız kalacaklardı. Ayrıca Ahzâb 52 onları bırakıp yerlerine başkalarını almasını da yasaklar. \n\nCevabın sınırı: İlk gerekçe ayetlerden çıkarılan bir yorumdur; ayetler bunu “sebep” diye söylemez. Farklı düşünen Muhammed Hamidullah’ın görüşü Derin bölümündedir.',
+      atiflar: a('tdv-aise-yasak'),
     },
     {
       itiraz: '“Hz. Âişe dokuz yaşındaydı. Bunu nasıl savunabilirsiniz?”',
-      cevap: 'Önce bilgiyi olduğu gibi söyleyelim: En güvenilir hadis kitaplarında Hz. Âişe’nin kendi sözüyle nikâhta altı, birlikte yaşamaya başladığında dokuz yaşında olduğu geçer. İbn Hişâm “dokuz veya on” der. Bazı çağdaş araştırmacılar yaşının 14-18 olduğunu savunur; TDV İslâm Ansiklopedisi bu görüşün dayandığı rivayetleri sağlam bulmaz.\n\nBugün bu yaşı duyunca irkilmek doğaldır. Yedinci yüzyıl Arabistan’ında evlilik bugünkü gibi yaşla düzenlenmiyordu [KAYNAK GEREKLİ]. Hz. Âişe’nin sonraki hayatı da biliniyor: Kendisine ayrılma hakkı verildiğinde kalmayı seçti ve 2210 rivayetle Hz. Peygamber’in sözlerini en çok aktaran isimlerden oldu.\n\nCevabın sınırı: Bu açıklama rahatsızlığı bütünüyle gidermeyebilir. Şu ise nettir: Bu olay bugün bir çocuğun evlendirilmesine dayanak yapılamaz. Din İşleri Yüksek Kurulu Başkanı Ekrem Keleş 2018’de, kızın 17, erkeğin 18 yaşından önce evlenmemesi gerektiğini ve kimsenin çocuğunu 9, 10, hatta 15 yaşında evlendirmemesi gerektiğini açıkladı.',
+      cevap: 'Bu evliliği en iyi Hz. Âişe’nin kendi hayatı anlatır. Kendisine ayrılma hakkı verildiğinde, anne babasına danışmaya bile gerek görmeden kalmayı seçti. 2210 rivayetle Hz. Peygamber’in sözlerini en çok aktaran isimlerden oldu; TDV İslâm Ansiklopedisi’ne göre yalnız üç sahâbî ondan daha çok hadis aktarmıştır.\n\nYaş bilgisini de olduğu gibi söyleyelim: En güvenilir hadis kitaplarında, kendi sözüyle, nikâhta altı, birlikte yaşamaya başladığında dokuz yaşında olduğu geçer. İbn Hişâm “dokuz veya on” der. Bazı çağdaş araştırmacılar yaşının 14-18 olduğunu savunur; TDV İslâm Ansiklopedisi bu görüşün dayandığı rivayetleri sağlam bulmaz.\n\nBugün bu yaşı duyunca irkilmek doğaldır. Ama o çevrede bu yaşta evlilik sözü verilmesi yalnız bu olaya özgü değildi: İbn Sa‘d’ın aktardığı bir rivayete göre Hz. Ebû Bekir, kızını daha önce Mut‘im’in oğlu Cübeyr’e söz vermişti.\n\nBu olay bugün bir çocuğun evlendirilmesine dayanak yapılamaz. Din İşleri Yüksek Kurulu Başkanı Ekrem Keleş 2018’de, kızın 17, erkeğin 18 yaşından önce evlenmemesi gerektiğini ve kimsenin çocuğunu 9, 10, hatta 15 yaşında evlendirmemesi gerektiğini açıkladı.\n\nCevabın sınırı: Bu açıklama, bugünün okurundaki rahatsızlığı bütünüyle gidermeyebilir.',
       hadisler: ['aise-yas-buhari-5134'],
-      atiflar: [...a('hisam-aise', 'tdv-aise-yas'), { kaynak: 'keles-evlilik-yasi-2018', yer: '4 Ocak 2018', url: 'https://www.cnnturk.com/turkiye/diyanetten-yeni-aciklama-kiz-cocuklari-en-az', alinti: 'Diyanet’in görüşü, bir kız 17, erkek 18 yaşından önce evlenmemeli.', alintiDili: 'tr' }],
+      atiflar: [...a('tdv-aise-2210', 'tdv-aise-sira', 'hisam-aise', 'tdv-aise-yas', 'sad-aise-soz'), { kaynak: 'keles-evlilik-yasi-2018', yer: '4 Ocak 2018', url: 'https://www.cnnturk.com/turkiye/diyanetten-yeni-aciklama-kiz-cocuklari-en-az', alinti: 'Diyanet’in görüşü, bir kız 17, erkek 18 yaşından önce evlenmemeli.', alintiDili: 'tr' }],
     },
     {
       itiraz: '“Hz. Safiyye ile Hz. Cüveyriye savaş esiriydi. Ailesini kaybetmiş bir esirin ‘evet’i ne kadar özgürdür?”',
-      cevap: 'Bugünün gözüyle bu sorunun ağırlığı büyüktür ve kaynaklar da olayı süslemez: Hz. Safiyye’nin eşi Hayber’de öldürülmüştü.\n\nO çağın savaş hukukunda esir, köle olurdu. Bu iki olayda ise esaret özgürlükle sonuçlandı. Hz. Cüveyriye özgürlük bedeli için yardım istemeye gelmişti; bedeli ödendi, evlilik ona teklif edildi, o da kabul etti. İbn Sa‘d’daki bir rivayete göre Hz. Safiyye’ye “dininde kalırsan seni azat edip kavmine gönderebilirim” anlamında bir seçenek sunuldu; o kalmayı seçti. Kurtubî, kendisiyle yaşamak istemeyen bir kadınla evlenmenin Hz. Peygamber’e yasak olduğunu yazar.\n\nCevabın sınırı: Hz. Safiyye’ye seçenek sunulduğunu anlatan bu rivayet Vâkıdî’den gelir; İbn Hacer onu “hüccet değil” diye niteler. Buhârî’deki anlatımda azat ve evlilik vardır, bu konuşma yoktur.',
-      hadisler: ['safiyye-buhari-371'], atiflar: a('sad-safiyye', 'sad-safiyye-secim', 'kt-istemeyen', 'fb-vakidi'),
+      cevap: 'Bu iki olayda esaret özgürlükle sonuçlandı. Hz. Cüveyriye özgürlük bedeli için yardım istemeye gelmişti; bedelinin ödenmesi ve evlilik ona teklif edildi, o da “kabul ettim” dedi. Bu evlilik üzerine kabilesinden yüz aile de özgür kaldı.\n\nHz. Safiyye de azat edildi. İbn Sa‘d’daki bir rivayete göre ona “dininde kalırsan seni azat edip kavmine gönderebilirim” anlamında bir seçenek sunuldu; o kalmayı seçti. Kurtubî, kendisiyle yaşamak istemeyen bir kadınla evlenmenin Hz. Peygamber’e yasak olduğunu yazar.\n\nBugünün gözüyle bu sorunun ağırlığı büyüktür ve kaynaklar olayı süslemez: O çağın savaş hukukunda esir, köle olurdu; Hz. Safiyye’nin eşi de Hayber’de öldürülmüştü.\n\nCevabın sınırı: Hz. Safiyye’ye seçenek sunulduğunu anlatan rivayet, İbn Hacer’in “hüccet değil” dediği Vâkıdî’den gelir; Buhârî’deki anlatımda azat ve evlilik vardır, bu konuşma yoktur.',
+      hadisler: ['cuveyriye-ebu-davud-3931', 'safiyye-buhari-371'], atiflar: a('sad-safiyye', 'sad-safiyye-secim', 'kt-istemeyen', 'fb-vakidi'),
     },
   ],
   gorusler: [
     { sahip: 'Ahzâb 52’yi neshedilmiş sayanlar', gorus: 'Hz. Âişe’ye göre vefatından önce Hz. Peygamber’e evlilik yeniden helal kılındı. Kurtubî, yasağın bu sünnetle kaldırıldığı görüşünü ve Ahzâb 51 ile kaldırıldığı görüşünü aktarır; dilci Nahhâs ikincisini en uygun yorum sayar. Hz. Âişe’nin sözü Tirmizî 3216’dadır (Tirmizî: hasen-sahih).', atiflar: a('kt-52', 'kt-52-nahhas') },
     { sahip: 'Yasağı hanımlara ödül görenler', gorus: 'İbn Abbas, Mücâhid, Dahhâk, Katâde ve başkaları: Hanımları onu seçince, o da yalnız onlarla sınırlandırıldı.', atiflar: a('ik-52') },
     { sahip: 'Yasağı kadın gruplarıyla açıklayanlar', gorus: 'Übey b. Kâ‘b, Mücâhid, İkrime ve başkalarından gelen yoruma göre ayet “artık hiç evlenemezsin” demez; Ahzâb 50’de sayılan gruplar dışındakileri yasaklar. Taberî, ayetin hem bu grupları hem o andaki dokuz hanımını kapsadığını düşünür.', atiflar: a('ik-52-sinif', 'ik-52-taberi') },
-    { sahip: 'Muhammed Hamidullah (ö. 2002)', gorus: 'Hz. Peygamber’e eş sayısında özel bir hüküm tanınmadığını, Nisâ 3’ün onun aile hayatında da uygulandığını savunur. Çoğunluktan ayrılan bir görüştür.', atiflar: a('makale-hamidullah') },
+    { sahip: 'Muhammed Hamidullah (ö. 2002)', gorus: 'Hz. Peygamber’e eş sayısında özel bir hüküm tanınmadığını, Nisâ 3’ün onun aile hayatında da uygulandığını savunur: Sınır gelince dört hanımıyla eş hayatını sürdürmüş, diğerleriyle yalnız hukuken evli kalmıştır. Çoğunluktan ayrılan bir görüştür. Toğuşlu ve Sabuncu, bu görüşün dayandığı rivayetin öteki bilgilerle uyuşmadığını söyler.', atiflar: a('makale-hamidullah', 'makale-rezin') },
   ],
 };
 // Hz. Âişe'nin sözü hadis kartı olarak da görünsün

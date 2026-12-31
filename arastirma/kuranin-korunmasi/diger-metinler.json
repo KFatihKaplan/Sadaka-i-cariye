@@ -1,0 +1,913 @@
+{
+ "aciklama": "Kur'an'ın el yazması durumunu başka eski metinlerle karşılaştırmak için kaynaklı veri. Her ozgun_metin indirilen sayfadan betikle kesilmiştir. “metinler” tablosu kayıtlardan türetilmiş özettir; “aradaki_sure” satırlarında (hesap) yazanlar basit çıkarma işlemidir, kaynak cümlesi değildir.",
+ "uretim": "31.12.2026",
+ "metinler": [
+  {
+   "metin": "ilyada",
+   "ad": "Homeros, İlyada",
+   "olusum": "Uzun sözlü gelenek; tek bir yazılış tarihi yok (alfabe MÖ 8. yy'da gelişmeye başlar)",
+   "en_eski_parca": "Papirüs parçaları, MÖ 3. yüzyıl",
+   "en_eski_tam": "Venetus A (Marciana gr. Z. 454), MS 10. yüzyıl",
+   "aradaki_sure": "En eski parçalar ile en eski tam nüsha arası yaklaşık 1200 yıl (kaynağın kendi ifadesi); oluşumdan tam nüshaya daha uzun",
+   "toplam_sayi": "Kesin sayı doğrulanamadı (“staggering”)",
+   "kayitlar": [
+    "ilyada-papirus-tarih",
+    "ilyada-ortacag-baslangic",
+    "ilyada-akiskan-metin",
+    "ilyada-venetus-a",
+    "ilyada-olusum",
+    "ilyada-yazili-kayit",
+    "ilyada-venetus-bmcr",
+    "ilyada-papirus-sayi-umich"
+   ]
+  },
+  {
+   "metin": "yeni-ahit",
+   "ad": "Yeni Ahit (Yunanca)",
+   "olusum": "MS 1. yüzyılın ikinci yarısı (alintilar.json: tdv-incil-tarih)",
+   "en_eski_parca": "P52, genellikle 2. yy ilk yarısı; aralık 3. yy'a uzanabilir (alintilar.json: p52-aralik)",
+   "en_eski_tam": "Codex Vaticanus ve Codex Sinaiticus, 4. yüzyıl",
+   "aradaki_sure": "Yazılıştan en eski parçaya yaklaşık 50-150 yıl; en eski tam nüshalara yaklaşık 250-300 yıl (hesap)",
+   "toplam_sayi": "Yunanca: beş binlerde (INTF yazısı: yaklaşık 5.500; 2.-14. yy); Latince: yaklaşık 10.000. Sayıca Kur'an'ın erken dönem nüshalarından ÇOK fazla",
+   "kayitlar": [
+    "ya-sayi-wibilex",
+    "ya-sayi-intf",
+    "ya-otograf-yok",
+    "ya-tanik-fark",
+    "ya-p52-wibilex",
+    "ya-tam-nusha",
+    "ya-lektionar",
+    "ya-vaticanus-bav"
+   ]
+  },
+  {
+   "metin": "ibranice-kutsal-kitap",
+   "ad": "İbranice Kutsal Kitap (Tanah)",
+   "olusum": "Kitaptan kitaba değişir; Hz. Musa için MÖ 14.-13. yy (alintilar.json: musa-tarih)",
+   "en_eski_parca": "Ölü Deniz tomarları, MÖ 3. yy – MS 1. yy (alintilar.json: kumran-tarih; Büyük İşaya tomarı yaklaşık MÖ 125)",
+   "en_eski_tam": "Leningrad Kodeksi, MS 1010 (USC); Halep Kodeksi yaklaşık 930 (bugün eksik olduğu doğrulanamadı)",
+   "aradaki_sure": "Britannica: bazı kitaplarda ilk yazım ile en eski nüsha arası “bin yılı hayli aşar”",
+   "toplam_sayi": "Araştırılmadı",
+   "kayitlar": [
+    "tanah-leningrad",
+    "tanah-halep",
+    "tanah-masora-kodeks",
+    "tanah-sadakat",
+    "tanah-aralik"
+   ]
+  },
+  {
+   "metin": "platon",
+   "ad": "Platon, diyaloglar",
+   "olusum": "Platon MÖ 429?–347",
+   "en_eski_parca": "Araştırılamadı (papirüsler)",
+   "en_eski_tam": "Bodleian, Clarke 39: MS 895 tarihli (en eski Orta Çağ nüshası olduğu açılan sayfadan doğrulanamadı; Pinakes kaydında 23 eser listelenir, yani külliyatın tamamı değil)",
+   "aradaki_sure": "Yazarın ölümünden bu nüshaya yaklaşık 1240 yıl (hesap: 347 + 895)",
+   "toplam_sayi": "Bulunamadı",
+   "kayitlar": [
+    "platon-yasam",
+    "platon-clarke-tarih",
+    "platon-clarke-arethas"
+   ]
+  },
+  {
+   "metin": "herodotos",
+   "ad": "Herodotos, Tarih",
+   "olusum": "MÖ 5. yüzyıl",
+   "en_eski_parca": "Araştırılamadı (papirüsler)",
+   "en_eski_tam": "Laurenziana Plut. 70.3: MS 10. yüzyıl (en eski olduğu açılan sayfadan doğrulanamadı)",
+   "aradaki_sure": "Yaklaşık 1300-1500 yıl (hesap)",
+   "toplam_sayi": "Bulunamadı",
+   "kayitlar": [
+    "herodot-donem",
+    "herodot-laur"
+   ]
+  },
+  {
+   "metin": "caesar-galya-savasi",
+   "ad": "Caesar, Galya Savaşı",
+   "olusum": "Caesar MÖ 44'te öldü (eserin yazılış yılı doğrulanamadı)",
+   "en_eski_parca": "—",
+   "en_eski_tam": "Parisinus Lat. 5763 (B): MS 9. yüzyıl, “en eski tanık”",
+   "aradaki_sure": "Yazarın ölümünden en eski tanığa yaklaşık 850-950 yıl (hesap)",
+   "toplam_sayi": "Bulunamadı",
+   "kayitlar": [
+    "caesar-en-eski",
+    "caesar-en-eski-ozet",
+    "caesar-olum"
+   ]
+  },
+  {
+   "metin": "tacitus-annales",
+   "ad": "Tacitus, Annales (1-6. kitaplar)",
+   "olusum": "Tacitus MS 56 – yaklaşık 120",
+   "en_eski_parca": "—",
+   "en_eski_tam": "Codex Mediceus (Laurentianus 68.1): 9. yüzyıl; yalnız 1-6. kitaplar",
+   "aradaki_sure": "Yazarın ölümünden yaklaşık 680-780 yıl (hesap)",
+   "toplam_sayi": "1-6. kitaplar için tek ana nüsha (dolaylı; açık cümleyle doğrulanamadı)",
+   "kayitlar": [
+    "tacitus-yasam",
+    "tacitus-annales",
+    "tacitus-mediceus",
+    "tacitus-fulda"
+   ]
+  },
+  {
+   "metin": "avesta",
+   "ad": "Avesta",
+   "olusum": "Gâthâ'lar MÖ 1000 dolayları; en az milada kadar yalnız sözlü",
+   "en_eski_parca": "—",
+   "en_eski_tam": "En eski el yazması K7a: MS 1288 (aynı maddede 1278 de geçer); bütün nüshalar 9.-10. yy'daki tek bir ata nüshadan",
+   "aradaki_sure": "En eski bölümlerin oluşumundan en eski el yazmasına yaklaşık 2300 yıl (hesap)",
+   "toplam_sayi": "Sâsânî derlemesinin yalnız bir bölümü ulaşmış",
+   "kayitlar": [
+    "avesta-en-eski",
+    "avesta-k7a-1278",
+    "avesta-tarih",
+    "avesta-sozlu",
+    "avesta-arketip",
+    "avesta-kayip"
+   ]
+  },
+  {
+   "metin": "rigveda",
+   "ad": "Rigveda",
+   "olusum": "UNESCO dosyasına göre üç bin yılı aşkın; sözlü aktarım",
+   "en_eski_parca": "—",
+   "en_eski_tam": "Bhandarkar Enstitüsü'ndeki 30 nüshanın en eski tarihlisi: MS 1464 (dünyadaki en eski nüsha olduğu söylenmiyor)",
+   "aradaki_sure": "Yaklaşık 2500 yıl ya da daha fazla (hesap; oluşum tarihi kesin değil)",
+   "toplam_sayi": "Bu koleksiyonda 30 nüsha; genel sayı araştırılmadı",
+   "kayitlar": [
+    "rigveda-en-eski",
+    "rigveda-sozlu"
+   ]
+  }
+ ],
+ "kayitlar": [
+  {
+   "id": "ilyada-papirus-tarih",
+   "metin": "ilyada",
+   "eser": "Casey Dué, “An Introduction to Homer and the Papyri” (Center for Hellenic Studies, Harvard University)",
+   "yer": "giriş, 1. paragraf",
+   "url": "https://chs.harvard.edu/homer-the-papyri-introduction/",
+   "dil": "en",
+   "ozgun_metin": "The Homeric papyri are, with the exception of a few ancient quotations, the oldest surviving witnesses to the text of Homer. These papyrus documents are all fragmentary, and range in date from as early as the third century BCE to the seventh century CE.",
+   "turkce_aktarim": "Homeros papirüsleri, birkaç antik alıntı dışında, Homeros metninin elde kalan en eski tanıklarıdır. Hepsi parça hâlindedir; en eskisi MÖ 3. yüzyıla, en geçi MS 7. yüzyıla tarihlenir.",
+   "dogrulama": "indirilen/dm-chs-papyri-intro.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "ilyada-ortacag-baslangic",
+   "metin": "ilyada",
+   "eser": "Casey Dué, “An Introduction to Homer and the Papyri” (Center for Hellenic Studies, Harvard University)",
+   "yer": "giriş, 2. paragraf",
+   "url": "https://chs.harvard.edu/homer-the-papyri-introduction/",
+   "dil": "en",
+   "ozgun_metin": "The medieval manuscript tradition of Homer begins with the tenth century CE manuscripts of the Iliad known as D (Laurentianus 32.15) and Venetus A (Marcianus Graecus 454). Some papyrus fragments predate the medieval tradition by as many as 1200 years.",
+   "turkce_aktarim": "Homeros'un Orta Çağ el yazması geleneği MS 10. yüzyılda, İlyada'nın D (Laurentianus 32.15) ve Venetus A (Marcianus Graecus 454) nüshalarıyla başlar. Bazı papirüs parçaları bu gelenekten 1200 yıl kadar eskidir.",
+   "dogrulama": "indirilen/dm-chs-papyri-intro.html dosyasından betikle kopyalandı.",
+   "notlar": "Kaynak, 10. yüzyıla ait İKİ nüsha sayıyor (D ve Venetus A). “En eski tam nüsha” nitelemesi için bkz. ilyada-venetus-a ve ilyada-venetus-bmcr."
+  },
+  {
+   "id": "ilyada-akiskan-metin",
+   "metin": "ilyada",
+   "eser": "Casey Dué, “An Introduction to Homer and the Papyri” (Center for Hellenic Studies, Harvard University)",
+   "yer": "giriş, 2. paragraf",
+   "url": "https://chs.harvard.edu/homer-the-papyri-introduction/",
+   "dil": "en",
+   "ozgun_metin": "In other words, it seems from this most ancient evidence that the poems were performed and recorded with a considerable amount of fluidity in antiquity. It is not until about 150 BCE that the papyrus texts begin to stabilize and present a relatively more uniform text.",
+   "turkce_aktarim": "En eski tanıklara göre şiirler antik çağda hatırı sayılır bir akışkanlıkla icra edilip kaydedilmiştir. Papirüs metinleri ancak MÖ 150 dolaylarında durulmaya ve görece tekdüze bir metin sunmaya başlar.",
+   "dogrulama": "indirilen/dm-chs-papyri-intro.html dosyasından betikle kopyalandı.",
+   "notlar": "En eski papirüslerde fazla ve eksik dizeler bulunduğunu aynı paragraf anlatır (“plus verses”, “minus verses”)."
+  },
+  {
+   "id": "ilyada-venetus-a",
+   "metin": "ilyada",
+   "eser": "Casey Dué (ed.), Recapturing a Homeric Legacy: Images and Insights from the Venetus A Manuscript of the Iliad, Hellenic Studies 35 (Center for Hellenic Studies, Harvard University, 2009)",
+   "yer": "PDF s. 12 (basılı sayfa numarası doğrulanmadı)",
+   "url": "https://chs.harvard.edu/wp-content/uploads/2021/02/Recapturing_Homeric_Legacy.pdf",
+   "dil": "en",
+   "ozgun_metin": "The manuscript Marcianus Graecus Z. 454 [= 822], known to Homeric scholars as the Venetus A, is the oldest complete text of the Iliad in existence. A scribe whose name we will never know labored to create the 654 pages of this book during the tenth century CE",
+   "turkce_aktarim": "Homeros araştırmacılarının Venetus A dediği Marcianus Graecus Z. 454 [= 822], İlyada'nın eldeki en eski TAM metnidir; adını bilmediğimiz bir kâtip bu 654 sayfalık kitabı MS 10. yüzyılda yazmıştır.",
+   "dogrulama": "PDF indirildi (indirilen/dm-chs-recapturing.pdf), pdftotext ile metne çevrildi, betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "ilyada-olusum",
+   "metin": "ilyada",
+   "eser": "Casey Dué (ed.), Recapturing a Homeric Legacy: Images and Insights from the Venetus A Manuscript of the Iliad, Hellenic Studies 35 (Center for Hellenic Studies, Harvard University, 2009)",
+   "yer": "PDF s. 12 (basılı sayfa numarası doğrulanmadı)",
+   "url": "https://chs.harvard.edu/wp-content/uploads/2021/02/Recapturing_Homeric_Legacy.pdf",
+   "dil": "en",
+   "ozgun_metin": "The poem it contains seems to have emerged over the course of a millennium or more from a tradition of songs about heroes and heroic deeds.",
+   "turkce_aktarim": "İlyada, kahramanlık türküleri geleneğinden bin yıl ya da daha uzun bir sürede ortaya çıkmış görünüyor.",
+   "dogrulama": "PDF indirildi (indirilen/dm-chs-recapturing.pdf), pdftotext ile metne çevrildi, betikle kopyalandı.",
+   "notlar": "Kaynak tek bir “yazılış yılı” vermiyor; şiiri uzun bir sözlü geleneğin ürünü sayıyor. Aynı sayfada kökeninin MÖ 2. binyıla uzandığı söylenir."
+  },
+  {
+   "id": "ilyada-yazili-kayit",
+   "metin": "ilyada",
+   "eser": "Casey Dué (ed.), Recapturing a Homeric Legacy: Images and Insights from the Venetus A Manuscript of the Iliad, Hellenic Studies 35 (Center for Hellenic Studies, Harvard University, 2009)",
+   "yer": "PDF s. 31 (basılı sayfa numarası doğrulanmadı)",
+   "url": "https://chs.harvard.edu/wp-content/uploads/2021/02/Recapturing_Homeric_Legacy.pdf",
+   "dil": "en",
+   "ozgun_metin": "Although alphabetic writing began to develop in the ancient Greek world in the eighth century BCE, our textual record of the Iliad goes back only to the third century BCE. There are extant papyrus fragments of the epics produced during that time and also in the next several centuries. So there were already many centuries of performance and then writing of the Iliad before any of those surviving texts were produced, and, of course, many more centuries to come before reaching the production of the Venetus A in the tenth century CE.",
+   "turkce_aktarim": "Eski Yunan dünyasında alfabe MÖ 8. yüzyılda gelişmeye başladı; İlyada'nın elimizdeki yazılı kaydı ise ancak MÖ 3. yüzyıla kadar geri gider. O döneme ve sonraki yüzyıllara ait papirüs parçaları vardır. Yani bu parçalardan önce yüzyıllarca icra ve yazım, Venetus A'ya (MS 10. yüzyıl) kadar da daha pek çok yüzyıl geçmiştir.",
+   "dogrulama": "PDF indirildi (indirilen/dm-chs-recapturing.pdf), pdftotext ile metne çevrildi, betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "ilyada-venetus-bmcr",
+   "metin": "ilyada",
+   "eser": "Bryn Mawr Classical Review 2010.02.80 (Recapturing a Homeric Legacy kitabının değerlendirmesi)",
+   "yer": "değerlendirmenin 1. paragrafı",
+   "url": "https://bmcr.brynmawr.edu/2010/recapturing-a-homeric-legacy-images-and-insights-from-the-venetus-a-manuscript-of-the-iliad.hellenic-studies-35/",
+   "dil": "en",
+   "ozgun_metin": "This Byzantine luxury codex dates back to the tenth century AD and contains the oldest complete text of the Iliad",
+   "turkce_aktarim": "Bu Bizans lüks kodeksi MS 10. yüzyıla aittir ve İlyada'nın en eski tam metnini içerir.",
+   "dogrulama": "indirilen/dm-bmcr-venetus.html dosyasından betikle kopyalandı.",
+   "notlar": "Bağımsız ikinci kaynak (hakemli değerlendirme dergisi)."
+  },
+  {
+   "id": "ilyada-papirus-sayi-umich",
+   "metin": "ilyada",
+   "eser": "University of Michigan Library, çevrim içi sergi “Translating Homer”",
+   "yer": "“Translating an Oral Tradition into Writing” bölümü",
+   "url": "https://apps.lib.umich.edu/online-exhibits/exhibits/show/translating-homer--from-papyri/translating",
+   "dil": "en",
+   "ozgun_metin": "While fifth-century writers mention the Homeric poems as well-established works, the earliest extant fragments of the poems discovered in Egypt date from the third century B.C.E. In general, the number of Homeric papyri is staggering, confirming the overwhelming presence of the poems in the education and literary culture of the ancient world.",
+   "turkce_aktarim": "MÖ 5. yüzyıl yazarları Homeros şiirlerinden yerleşik eserler olarak söz eder; ama Mısır'da bulunan en eski parçalar MÖ 3. yüzyıla aittir. Homeros papirüslerinin sayısı “şaşırtıcı” ölçüde çoktur.",
+   "dogrulama": "indirilen/dm-umich-homer2.html dosyasından betikle kopyalandı.",
+   "notlar": "Kaynak kesin sayı vermiyor (“staggering”). Toplam papirüs/el yazması sayısı için açılabilen bir kaynak bulunamadı; bkz. bulunamayanlar."
+  },
+  {
+   "id": "ilyada-pinakes-venetus",
+   "metin": "ilyada",
+   "eser": "Pinakes | Πίνακες. Textes et manuscrits grecs (IRHT-CNRS), Venezia, Biblioteca Nazionale Marciana, gr. Z. 454 (coll. 0822) kaydı",
+   "yer": "katalog kaydı, diktyon 69925",
+   "url": "https://pinakes.irht.cnrs.fr/notices/cote/69925/",
+   "dil": "fr",
+   "ozgun_metin": "Numéro diktyon : 69925 Type de cote : Actuelle Remarque : Venetus A de l'Iliade",
+   "turkce_aktarim": "Venedik, Marciana Kütüphanesi, gr. Z. 454 (= 822): İlyada'nın “Venetus A” nüshası (kurumsal katalog kaydı).",
+   "dogrulama": "indirilen/dm-pinakes-venetusA.html dosyasından betikle kopyalandı.",
+   "notlar": "Kayıt yalnız kimlik için; tarih bilgisi diğer kayıtlardan."
+  },
+  {
+   "id": "ya-sayi-wibilex",
+   "metin": "yeni-ahit",
+   "eser": "Holger Strutwolf, “Bibeltext / Textkritik (NT)”, WiBiLex – Das wissenschaftliche Bibellexikon im Internet (Deutsche Bibelgesellschaft; Mayıs 2024)",
+   "yer": "§ 3.2.1 “Die lateinischen Übersetzungen”",
+   "url": "https://www.die-bibel.de/ressourcen/wibilex/neues-testament/bibeltext-textkritik-nt",
+   "dil": "de",
+   "ozgun_metin": "Während die Zahl der griechischen neutestamentlichen Handschriften in den Fünftausendern liegen, können wir von ca. 10.000 lateinischen Handschriften ausgehen.",
+   "turkce_aktarim": "Yeni Ahit'in Yunanca el yazmalarının sayısı beş binlerdedir; Latince el yazmaları ise yaklaşık 10.000 kabul edilebilir.",
+   "dogrulama": "indirilen/dm-wibilex-nt.html dosyasından betikle kopyalandı.",
+   "notlar": "Yazar, Münster'deki INTF'nin (Yeni Ahit Metin Araştırmaları Enstitüsü) müdürüdür. Sayı Kur'an'ın erken dönem parçalarıyla değil, 2.-16. yüzyıllar arasındaki bütün Yunanca nüshalarla ilgilidir; çoğu Orta Çağ'a aittir (bkz. ya-sayi-intf: “2. bis 14. Jahrhundert”)."
+  },
+  {
+   "id": "ya-sayi-intf",
+   "metin": "yeni-ahit",
+   "eser": "INTF (Institut für Neutestamentliche Textforschung, Universität Münster) sitesinde yayımlanan tanıtım yazısı, Museumskunde 84 (2019)",
+   "yer": "PDF s. 2",
+   "url": "https://www.uni-muenster.de/imperia/md/content/INTF/ntvmr.pdf",
+   "dil": "de",
+   "ozgun_metin": "Das INTF erforscht den Text des griechischen Neuen Testaments und rekonstruiert den sogenannten Ausgangstext, da die antiken Autorenexemplare heute verschollen sind. Bislang sind rund 5.500 Handschriften des 2. bis 14. Jahrhunderts bekannt, die für das INTF von Belang sind.",
+   "turkce_aktarim": "INTF, Yunanca Yeni Ahit metnini araştırır ve “çıkış metni”ni yeniden kurar; çünkü yazarların kendi nüshaları bugün kayıptır. Şimdiye dek 2.-14. yüzyıllara ait yaklaşık 5.500 el yazması bilinmektedir.",
+   "dogrulama": "PDF indirildi (indirilen/dm-intf-ntvmr.pdf), pdftotext ile metne çevrildi, betikle kopyalandı.",
+   "notlar": "INTF'nin güncel sayıyı veren blog yazısı (ntvmr.uni-muenster.de) otomatik isteğe 403 verdi; açılamadı. Arama özetine göre orada “5.700 kayıt” deniyor; bu sayı sayfadan DOĞRULANMADI."
+  },
+  {
+   "id": "ya-otograf-yok",
+   "metin": "yeni-ahit",
+   "eser": "Holger Strutwolf, “Bibeltext / Textkritik (NT)”, WiBiLex – Das wissenschaftliche Bibellexikon im Internet (Deutsche Bibelgesellschaft; Mayıs 2024)",
+   "yer": "§ 1 “Die Aufgabe der neutestamentlichen Textkritik”",
+   "url": "https://www.die-bibel.de/ressourcen/wibilex/neues-testament/bibeltext-textkritik-nt",
+   "dil": "de",
+   "ozgun_metin": "weil das Neue Testament in den ersten anderthalb Jahrtausenden seiner Geschichte nur handschriftlich tradiert wurde und wir die Autographen, also die von den Autoren der einzelnen Bücher diktierten und veröffentlichten Handschriften, nicht mehr besitzen, sondern nur Abschriften von Abschriften, die mehrere Generationen von den Urdokumenten entfernt sind.",
+   "turkce_aktarim": "Yeni Ahit ilk bin beş yüz yılında yalnız elle çoğaltılmıştır; yazarların kendi nüshaları (otograflar) elimizde yoktur, yalnız asıllardan birkaç kuşak uzak “kopyaların kopyaları” vardır.",
+   "dogrulama": "indirilen/dm-wibilex-nt.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "ya-tanik-fark",
+   "metin": "yeni-ahit",
+   "eser": "Holger Strutwolf, “Bibeltext / Textkritik (NT)”, WiBiLex – Das wissenschaftliche Bibellexikon im Internet (Deutsche Bibelgesellschaft; Mayıs 2024)",
+   "yer": "§ 1 “Die Aufgabe der neutestamentlichen Textkritik”",
+   "url": "https://www.die-bibel.de/ressourcen/wibilex/neues-testament/bibeltext-textkritik-nt",
+   "dil": "de",
+   "ozgun_metin": "Daher gibt es einerseits keine zwei Zeugen, die miteinander vollständig übereinstimmen, andererseits sind schon die ältesten der heute noch erhaltenen Zeugen recht weit vom Text der Autoren entfernt.",
+   "turkce_aktarim": "Birbiriyle tamamen örtüşen iki tanık yoktur; bugün elde olan en eski tanıklar bile yazarların metninden hayli uzaktır.",
+   "dogrulama": "indirilen/dm-wibilex-nt.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "ya-p52-wibilex",
+   "metin": "yeni-ahit",
+   "eser": "Holger Strutwolf, “Bibeltext / Textkritik (NT)”, WiBiLex – Das wissenschaftliche Bibellexikon im Internet (Deutsche Bibelgesellschaft; Mayıs 2024)",
+   "yer": "§ 3.1.1 “Die Papyri”",
+   "url": "https://www.die-bibel.de/ressourcen/wibilex/neues-testament/bibeltext-textkritik-nt",
+   "dil": "de",
+   "ozgun_metin": "Der wahrscheinlich älteste bis heute bekannte neutestamentliche Papyrus ist 𝔓52, der im Allgemeinen auf die erste Hälfte des zweiten Jahrhunderts datiert wird. Er enthält kaum ein vollständiges Wort, kann aber mit einiger Sicherheit als Zeuge für das griechische Johannesevangelium angesehen werden.",
+   "turkce_aktarim": "Bilinen muhtemelen en eski Yeni Ahit papirüsü P52'dir; genellikle 2. yüzyılın ilk yarısına tarihlenir. Neredeyse tek bir tam kelime içermez; ama Yuhanna İncili'nin tanığı sayılabilir.",
+   "dogrulama": "indirilen/dm-wibilex-nt.html dosyasından betikle kopyalandı.",
+   "notlar": "alintilar.json'daki “p52” ve “p52-aralik” kayıtları (Nongbri 2020) bu tarihin yalnız yazı biçimine dayandığını ve aralığın 3. yüzyıla uzandığını söyler. İkisi birlikte verilmeli."
+  },
+  {
+   "id": "ya-tam-nusha",
+   "metin": "yeni-ahit",
+   "eser": "Holger Strutwolf, “Bibeltext / Textkritik (NT)”, WiBiLex – Das wissenschaftliche Bibellexikon im Internet (Deutsche Bibelgesellschaft; Mayıs 2024)",
+   "yer": "§ 3.1.2 “Die Majuskeln”",
+   "url": "https://www.die-bibel.de/ressourcen/wibilex/neues-testament/bibeltext-textkritik-nt",
+   "dil": "de",
+   "ozgun_metin": "Unter den Majuskeln befinden sich die ältesten und besten Vollhandschriften, die sowohl das griechische Alte und das Neuen Testaments enthalten, aus dem vierten bzw. dem fünften Jahrhundert, wie der berühmte Codex Vaticanus (B 03) und der von von Tischendorf entdeckte Codex Sinaiticus",
+   "turkce_aktarim": "Büyük harfli (majüskül) nüshalar arasında, Yunanca Eski ve Yeni Ahit'i birlikte içeren en eski ve en iyi tam nüshalar bulunur; bunlar 4. ve 5. yüzyıldandır: Codex Vaticanus (B 03) ve Codex Sinaiticus gibi.",
+   "dogrulama": "indirilen/dm-wibilex-nt.html dosyasından betikle kopyalandı.",
+   "notlar": "Codex Sinaiticus'un British Library tarihi alintilar.json'da (“sina”)."
+  },
+  {
+   "id": "ya-lektionar",
+   "metin": "yeni-ahit",
+   "eser": "Holger Strutwolf, “Bibeltext / Textkritik (NT)”, WiBiLex – Das wissenschaftliche Bibellexikon im Internet (Deutsche Bibelgesellschaft; Mayıs 2024)",
+   "yer": "§ 3.1.4 “Die Lektionare”",
+   "url": "https://www.die-bibel.de/ressourcen/wibilex/neues-testament/bibeltext-textkritik-nt",
+   "dil": "de",
+   "ozgun_metin": "Diese Lesebibeln stellen mit über 2500 Exemplaren einen großen Teil der griechischen neutestamentlichen Handschriften dar.",
+   "turkce_aktarim": "Ayin okuma kitapları (lektionerler) 2500'ü aşkın nüshayla Yunanca Yeni Ahit el yazmalarının büyük bir bölümünü oluşturur.",
+   "dogrulama": "indirilen/dm-wibilex-nt.html dosyasından betikle kopyalandı.",
+   "notlar": "Kaynağa göre okuma parçalarının ayrı kodekslerde toplanmasına 5. yüzyıldan itibaren yavaş yavaş geçilmiştir; yani toplam sayının büyük bir bölümü ayin kitaplarıdır."
+  },
+  {
+   "id": "ya-vaticanus-bav",
+   "metin": "yeni-ahit",
+   "eser": "Biblioteca Apostolica Vaticana, DigiVatLib, Vat.gr.1209 (Codex Vaticanus) el yazması kaydı",
+   "yer": "katalog kaydı, “Browse” listesi 1. satır",
+   "url": "https://digi.vatlib.it/mss/detail/Vat.gr.1209",
+   "dil": "la/it",
+   "ozgun_metin": "Manuscript - Vat.gr.1209 BROWSE 1) sec. IV",
+   "turkce_aktarim": "Vatikan Kütüphanesi kaydı: Vat.gr.1209, 4. yüzyıl.",
+   "dogrulama": "indirilen/dm-vatlib-detail.html dosyasından betikle kopyalandı.",
+   "notlar": "Kütüphanenin kendi kaydı; yalnız yüzyılı verir."
+  },
+  {
+   "id": "ya-intf-liste",
+   "metin": "yeni-ahit",
+   "eser": "INTF (Universität Münster), “Institut” sayfası",
+   "yer": "“List of Greek NT manuscripts” paragrafı",
+   "url": "https://www.uni-muenster.de/INTF/en/institut/index.html",
+   "dil": "en",
+   "ozgun_metin": "The Institute for New Testament Textual Research operates the international recording list of Greek manuscripts of the New Testament. All newly discovered manuscripts anywhere in the world are being recorded, examined and provided with a short description at the Institute.",
+   "turkce_aktarim": "Yunanca Yeni Ahit el yazmalarının uluslararası kayıt listesini INTF tutar; dünyada yeni bulunan her el yazması burada kaydedilir.",
+   "dogrulama": "indirilen/dm-intf-institut.html dosyasından betikle kopyalandı.",
+   "notlar": "Sayının kaynağının hangi kurum olduğunu göstermek için."
+  },
+  {
+   "id": "tanah-leningrad",
+   "metin": "ibranice-kutsal-kitap",
+   "eser": "West Semitic Research Project (University of Southern California), “Leningrad Codex Firkovitch B19A”",
+   "yer": "tanıtım sayfası, 1. paragraf",
+   "url": "https://dornsife.usc.edu/wsrp/biblical-manuscripts-2/",
+   "dil": "en",
+   "ozgun_metin": "The Leningrad Codex, or Leningradensis, is the oldest complete Hebrew Bible still preserved. Dating to the year 1010 C.E., the manuscript contains the whole Hebrew Bible (or Old Testament in Hebrew).",
+   "turkce_aktarim": "Leningrad Kodeksi, bugüne ulaşan en eski TAM İbranice Kutsal Kitap'tır; MS 1010 yılına tarihlenir ve İbranice Kutsal Kitap'ın tamamını içerir.",
+   "dogrulama": "indirilen/dm-usc-leningrad-b19a.html dosyasından betikle kopyalandı.",
+   "notlar": "Bu kaynak 1010 diyor. Arama sonuçlarında başka kaynakların 1008 ya da 1008/1009 dediği görüldü (açılıp doğrulanmadı); ipucundaki tarihten farklı, bkz. uyarilar."
+  },
+  {
+   "id": "tanah-halep",
+   "metin": "ibranice-kutsal-kitap",
+   "eser": "Ben-Zvi Institute (Kudüs), The Aleppo Codex sitesi",
+   "yer": "giriş sayfası",
+   "url": "https://www.aleppocodex.org/",
+   "dil": "en",
+   "ozgun_metin": "A manuscript of the Bible from the 10th century (about 930 CE) that reflects the Masora very exactly, produced by the renowned Masorete Aharon Ben Asher",
+   "turkce_aktarim": "Halep Kodeksi: 10. yüzyıldan (yaklaşık MS 930) bir Kutsal Kitap el yazması; Masora'yı çok titizlikle yansıtır ve ünlü Masoret Aharon Ben Aşer'in elinden çıkmıştır.",
+   "dogrulama": "indirilen/dm-aleppocodex.html dosyasından betikle kopyalandı.",
+   "notlar": "Kodeksin bugün eksik olduğu (yaprakların bir bölümünün kayıp olduğu) bilgisi açılabilen bir kurumsal sayfadan doğrulanamadı (Israel Museum ve İsrail Millî Kütüphanesi sayfaları otomatik isteği engelledi). alintilar.json'daki “tdv-tevrat-halep” kaydı tarihi “tahminen 950” verir."
+  },
+  {
+   "id": "tanah-masora-kodeks",
+   "metin": "ibranice-kutsal-kitap",
+   "eser": "Encyclopaedia Britannica, “Biblical literature: Texts and versions”",
+   "yer": "“Texts and versions” bölümü, giriş",
+   "url": "https://www.britannica.com/topic/biblical-literature/Texts-and-versions",
+   "dil": "en",
+   "ozgun_metin": "The oldest Masoretic codices stem from the end of the 9th century and the beginning of the 10th.",
+   "turkce_aktarim": "En eski Masoretik kodeksler 9. yüzyılın sonu ile 10. yüzyılın başından kalmadır.",
+   "dogrulama": "indirilen/dm-brit-biblit-nt.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "tanah-sadakat",
+   "metin": "ibranice-kutsal-kitap",
+   "eser": "Encyclopaedia Britannica, “Biblical literature: Texts and versions”",
+   "yer": "“Texts and versions” bölümü, giriş",
+   "url": "https://www.britannica.com/topic/biblical-literature/Texts-and-versions",
+   "dil": "en",
+   "ozgun_metin": "A single standardized recension enjoyed an absolute monopoly and was transmitted by the scribes with amazing fidelity. Not one of the medieval Hebrew manuscripts and none of the thousands of fragments preserved in the Cairo Geniza (synagogue storeroom) contains departures of any real significance from the received text. This situation, however, was a relatively late development; there is much evidence for the existence of a period when more than one Hebrew text-form of a given book was current.",
+   "turkce_aktarim": "Tek bir standart metin mutlak bir tekel kurmuş ve kâtiplerce şaşırtıcı bir sadakatle aktarılmıştır; Orta Çağ İbranice yazmalarında ve Kahire Genizası'nın binlerce parçasında kayda değer bir sapma yoktur. Ancak bu durum görece geç bir gelişmedir; aynı kitabın birden çok İbranice metin biçiminin dolaşımda olduğu bir dönemin varlığına dair çok kanıt vardır.",
+   "dogrulama": "indirilen/dm-brit-biblit-nt.html dosyasından betikle kopyalandı.",
+   "notlar": "Kumran tomarlarının Masoretik metne yakınlığı alintilar.json'da (“kumran-benzer”, “isaya-fark”)."
+  },
+  {
+   "id": "tanah-aralik",
+   "metin": "ibranice-kutsal-kitap",
+   "eser": "Encyclopaedia Britannica, “Biblical literature: Texts and versions”",
+   "yer": "“Texts and versions” bölümü, giriş",
+   "url": "https://www.britannica.com/topic/biblical-literature/Texts-and-versions",
+   "dil": "en",
+   "ozgun_metin": "The problem is complicated further by the great difference in time between the autograph (original writing) of a biblical work, even when it assumed written form from its inception, and its oldest extant exemplars. In some instances, this may amount to well over a thousand years of scribal activity.",
+   "turkce_aktarim": "Bir Kutsal Kitap eserinin ilk yazımı ile elde kalan en eski nüshaları arasındaki büyük zaman farkı işi zorlaştırır; bazı durumlarda bu fark bin yılı hayli aşan bir kâtiplik faaliyeti demektir.",
+   "dogrulama": "indirilen/dm-brit-biblit-nt.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "platon-yasam",
+   "metin": "platon",
+   "eser": "“Plato”, Stanford Encyclopedia of Philosophy (Stanford University)",
+   "yer": "madde girişi",
+   "url": "https://plato.stanford.edu/entries/plato/",
+   "dil": "en",
+   "ozgun_metin": "Plato (429?–347 B.C.E.)",
+   "turkce_aktarim": "Platon: MÖ 429?–347.",
+   "dogrulama": "indirilen/dm-sep-plato.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "platon-clarke-tarih",
+   "metin": "platon",
+   "eser": "Pinakes | Πίνακες. Textes et manuscrits grecs (IRHT-CNRS), Oxford, Bodleian Library, Clarke 39 kaydı",
+   "yer": "katalog kaydı, diktyon 47776, “Contenu” N°1",
+   "url": "https://pinakes.irht.cnrs.fr/notices/cote/47776/",
+   "dil": "fr",
+   "ozgun_metin": "N°1, Folios 001-418v Date : s. 09 (0895) Date & lieu remarque : Souscription Dimensions : 340 x 241 Support principal : parchemin",
+   "turkce_aktarim": "Oxford, Bodleian, Clarke 39 (Platon, Eserler): 1-418. yapraklar, 9. yüzyıl (895); tarih kâtibin ketebe kaydından (souscription); malzeme parşömen.",
+   "dogrulama": "indirilen/dm-pinakes-clarke39.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "platon-clarke-arethas",
+   "metin": "platon",
+   "eser": "Pinakes | Πίνακες. Textes et manuscrits grecs (IRHT-CNRS), Oxford, Bodleian Library, Clarke 39 kaydı",
+   "yer": "katalog kaydı, kaynakça notu (Gamillscheg 1993)",
+   "url": "https://pinakes.irht.cnrs.fr/notices/cote/47776/",
+   "dil": "fr",
+   "ozgun_metin": "Achevé en 895 pour le diacre Aréthas de Patras ; acquis en 1801 par E. D. Clarke au monastère S. Jean l’Évangéliste de Patmos",
+   "turkce_aktarim": "Nüsha 895'te Patraslı diyakoz Arethas için tamamlanmış; 1801'de E. D. Clarke tarafından Patmos'taki Aziz Yuhanna Manastırı'ndan alınmıştır.",
+   "dogrulama": "indirilen/dm-pinakes-clarke39.html dosyasından betikle kopyalandı.",
+   "notlar": "Bu nüshanın Platon diyaloglarının (yaklaşık yarısının) “en eski” Orta Çağ nüshası olduğu yaygın biçimde söylenir; ancak bunu söyleyen Bodleian katalog sayfası otomatik isteği engelledi (Anubis bot denetimi), açılıp doğrulanamadı. Platon papirüslerinin tarihi de araştırılamadı. Pinakes kaydı tarihi ve sahibi doğrular, “en eski” nitelemesini değil."
+  },
+  {
+   "id": "herodot-donem",
+   "metin": "herodotos",
+   "eser": "Robert Rollinger, “HERODOTUS”, Encyclopaedia Iranica, c. XII/3, s. 254-288",
+   "yer": "madde girişi",
+   "url": "https://www.iranicaonline.org/articles/herodotus/",
+   "dil": "en",
+   "ozgun_metin": "the first monumental Greek work in prose which is still extant (5th cent. B.C.E.)",
+   "turkce_aktarim": "Herodotos, bugüne ulaşan ilk büyük Yunanca düzyazı eser olan Tarih'in yazarıdır (MÖ 5. yüzyıl).",
+   "dogrulama": "indirilen/dm-iranica-herodotus.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "herodot-laur",
+   "metin": "herodotos",
+   "eser": "Pinakes | Πίνακες (IRHT-CNRS), Firenze, Biblioteca Medicea Laurenziana, Plut. 70.03 kaydı",
+   "yer": "katalog kaydı, diktyon 16568, “Contenu” N°1",
+   "url": "https://pinakes.irht.cnrs.fr/notices/cote/16568/",
+   "dil": "fr",
+   "ozgun_metin": "N°1, Folios 1-374 Date : s. 10 Dimensions : ? x 225 Support principal : parchemin",
+   "turkce_aktarim": "Floransa, Laurenziana, Plut. 70.3 (Herodotos): 1-374. yapraklar, 10. yüzyıl, parşömen.",
+   "dogrulama": "indirilen/dm-pinakes-laur703.html dosyasından betikle kopyalandı.",
+   "notlar": "Bu nüshanın (A) Herodotos'un en eski Orta Çağ nüshası olduğunu anlatan akademik makale (A. Corcella, Syllogos, Heidelberg) otomatik isteği engelledi; arama özetine göre nüsha 10. yüzyıl başına ait, ilk bölümü sonradan onarılmış olabilir. “En eski” nitelemesi açılan sayfadan DOĞRULANMADI. Herodotos papirüsleri araştırılamadı."
+  },
+  {
+   "id": "caesar-en-eski",
+   "metin": "caesar-galya-savasi",
+   "eser": "Ana José García Villena, “El texto del Bellum Gallicum de César en los códices de la clase β conservados en España”, Cuadernos de Filología Clásica. Estudios Latinos 26/2 (2006)",
+   "yer": "§ 1 “Introducción”, PDF s. 2",
+   "url": "https://revistas.ucm.es/index.php/CFCL/article/download/CFCL0606220017A/15991/16922",
+   "dil": "es",
+   "ozgun_metin": "El texto del Bellum Gallicum de César transmitido por la tradición manuscrita presenta, como es bien sabido, un elevado nivel de contaminación desde los más antiguos testimonios que conservamos: el códice Parisinus Lat. 5763 (B), del siglo IX",
+   "turkce_aktarim": "Caesar'ın Galya Savaşı metni, eldeki en eski tanıklardan itibaren yüksek düzeyde “bulaşma” (nüshaların birbirinden düzeltilmesi) gösterir: en eski tanıklardan Parisinus Lat. 5763 (B) 9. yüzyıla aittir.",
+   "dogrulama": "PDF indirildi (indirilen/dm-ucm-caesar.pdf), pdftotext ile metne çevrildi, betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "caesar-en-eski-ozet",
+   "metin": "caesar-galya-savasi",
+   "eser": "Ana José García Villena, “El texto del Bellum Gallicum de César en los códices de la clase β conservados en España”, Cuadernos de Filología Clásica. Estudios Latinos 26/2 (2006)",
+   "yer": "İngilizce özet (derginin makale sayfası)",
+   "url": "https://revistas.ucm.es/index.php/CFCL/en/article/view/CFCL0606220017A",
+   "dil": "en",
+   "ozgun_metin": "the connection with the manuscripts of the a-class, and particularly with B, the oldest witness of Bellum Gallicum",
+   "turkce_aktarim": "B nüshası Galya Savaşı'nın en eski tanığıdır.",
+   "dogrulama": "indirilen/dm-ucm-caesar.html dosyasından betikle kopyalandı.",
+   "notlar": "El yazmalarının toplam sayısı bu makalede verilmiyor; bulunamadı."
+  },
+  {
+   "id": "caesar-olum",
+   "metin": "caesar-galya-savasi",
+   "eser": "Dickinson College Commentaries, Caesar: Gallic War (ed. Christopher Francese), “Introduction”",
+   "yer": "sayfa sonundaki görsel açıklaması",
+   "url": "https://dcc.dickinson.edu/caesar/caesar-introduction",
+   "dil": "en",
+   "ozgun_metin": "Julius Caesar (died 44 BCE)",
+   "turkce_aktarim": "Julius Caesar MÖ 44'te öldü.",
+   "dogrulama": "indirilen/dm-dcc-caesar.html dosyasından betikle kopyalandı.",
+   "notlar": "Eserin yazılış yılı için açılabilen kurumsal kaynak bulunamadı (Britannica engelledi); yalnız yazarın ölüm yılı üst sınır olarak kaydedildi."
+  },
+  {
+   "id": "tacitus-yasam",
+   "metin": "tacitus-annales",
+   "eser": "Encyclopaedia Britannica, “Tacitus”",
+   "yer": "madde başı, “Quick Facts”",
+   "url": "https://www.britannica.com/biography/Tacitus-Roman-historian",
+   "dil": "en",
+   "ozgun_metin": "Born: ad 56 Died: c. 120",
+   "turkce_aktarim": "Tacitus: doğum MS 56, ölüm yaklaşık 120.",
+   "dogrulama": "indirilen/dm-brit-tacitus.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "tacitus-annales",
+   "metin": "tacitus-annales",
+   "eser": "Encyclopaedia Britannica, “Tacitus”",
+   "yer": "madde girişi",
+   "url": "https://www.britannica.com/biography/Tacitus-Roman-historian",
+   "dil": "en",
+   "ozgun_metin": "and the later Annals, dealing with the empire in the period from ad 14 to 68.",
+   "turkce_aktarim": "Daha geç tarihli Annales, imparatorluğun MS 14-68 dönemini anlatır.",
+   "dogrulama": "indirilen/dm-brit-tacitus.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "tacitus-mediceus",
+   "metin": "tacitus-annales",
+   "eser": "A. J. Woodman (ed.), The Annals of Tacitus: Books 5–6 (Cambridge University Press, 2016), “Sigla”",
+   "yer": "“Sigla” sayfası (Cambridge Core özeti)",
+   "url": "https://www.cambridge.org/core/books/abs/annals-of-tacitus/sigla/17C28604B7DA68FC2C388E2E7B847413",
+   "dil": "la",
+   "ozgun_metin": "M Codex Mediceus siue Laurentianus 68.1 (saec. ix)",
+   "turkce_aktarim": "M = Codex Mediceus (Laurentianus 68.1), 9. yüzyıl.",
+   "dogrulama": "indirilen/dm-cup-tacitus-sigla.html dosyasından betikle kopyalandı.",
+   "notlar": "Tenkitli neşrin dayandığı nüsha listesi; Annales 5-6 için tek ana nüsha olarak yalnız M sayılıyor (öbür satırlar aynı nüshanın kenar notları ve düzeltmeleridir). Arama sonuçlarında başka kaynakların bu nüshayı 11. yüzyıla tarihlediği görüldü (açılıp doğrulanmadı)."
+  },
+  {
+   "id": "tacitus-fulda",
+   "metin": "tacitus-annales",
+   "eser": "Hans-Walter Stork, “Tacitus in Corvey” (Philipps-Universität Marburg, açık erişim deposu, 2021), özet",
+   "yer": "özet (abstract)",
+   "url": "https://open.uni-marburg.de/entities/presentationslides/d6b33e8e-b620-4f3f-9898-889534c994e2",
+   "dil": "en",
+   "ozgun_metin": "The video describes a in the monastery of Fulda created mansucript, which contains the books 1 to 6 of the Annals of Tacitus. After the creaotion, the manuscript quickly came to the Corvey Monastery, where it remained until its memorable theft in 1508.",
+   "turkce_aktarim": "Fulda Manastırı'nda yazılan bu el yazması Tacitus'un Annales'inin 1-6. kitaplarını içerir; kısa süre sonra Corvey Manastırı'na geçmiş ve 1508'deki çalınışına kadar orada kalmıştır.",
+   "dogrulama": "indirilen/dm-marburg-tacitus.html dosyasından betikle kopyalandı.",
+   "notlar": "Özgün metindeki yazım hataları (“mansucript”) kaynaktan aynen. Annales 1-6'nın YALNIZ bu nüshayla ulaştığı bilgisi açılan kurumsal bir sayfada açık cümleyle bulunamadı; dolaylı olarak tacitus-mediceus kaydından anlaşılıyor."
+  },
+  {
+   "id": "avesta-en-eski",
+   "metin": "avesta",
+   "eser": "Jean Kellens, “AVESTA i. Survey of the history and contents of the book”, Encyclopaedia Iranica",
+   "yer": "madde girişi",
+   "url": "https://www.iranicaonline.org/articles/avesta-holy-book/",
+   "dil": "en",
+   "ozgun_metin": "The corpus which Western scholarship has reconstituted is found in manuscripts that all date from this millennium; the most ancient (K 7a) dates from A.D. 1288",
+   "turkce_aktarim": "Batı biliminin yeniden kurduğu Avesta külliyatı, hepsi bu binyıldan (MS 1000 sonrası) kalma el yazmalarında bulunur; en eskisi (K 7a) MS 1288 tarihlidir.",
+   "dogrulama": "indirilen/dm-iranica-avesta.html dosyasından betikle kopyalandı.",
+   "notlar": "Aynı maddenin “The manuscripts of the Avesta” bölümünde aynı nüsha “K7a (1278)” diye geçiyor; kaynak kendi içinde tutarsız (1288 / 1278). Bkz. avesta-k7a-1278."
+  },
+  {
+   "id": "avesta-k7a-1278",
+   "metin": "avesta",
+   "eser": "Jean Kellens, “AVESTA i. Survey of the history and contents of the book”, Encyclopaedia Iranica",
+   "yer": "“The manuscripts of the Avesta” bölümü, (b)",
+   "url": "https://www.iranicaonline.org/articles/avesta-holy-book/",
+   "dil": "en",
+   "ozgun_metin": "All the manuscripts of the Pahlavi Visprad (M6, J15, M4, Pt4) derive from K7a (1278).",
+   "turkce_aktarim": "Pehlevice Visprad'ın bütün el yazmaları K7a'dan (1278) türemiştir.",
+   "dogrulama": "indirilen/dm-iranica-avesta.html dosyasından betikle kopyalandı.",
+   "notlar": "Girişteki 1288 ile çelişiyor."
+  },
+  {
+   "id": "avesta-tarih",
+   "metin": "avesta",
+   "eser": "Jean Kellens, “AVESTA i. Survey of the history and contents of the book”, Encyclopaedia Iranica",
+   "yer": "giriş, metinlerin tarihlenmesi",
+   "url": "https://www.iranicaonline.org/articles/avesta-holy-book/",
+   "dil": "en",
+   "ozgun_metin": "The Old Avestan texts are probably several centuries older than the others, although a precise date can not yet be justified. In the last ten years a general consensus has gradually emerged in favor of placing the Gāthās around 1000 BCE and assuming that the composition of the best texts of the recent Avesta is more or less contemporary with the Old Persian monuments.",
+   "turkce_aktarim": "Eski Avestaca metinler ötekilerden muhtemelen birkaç yüzyıl eskidir; kesin tarih verilemez. Son on yılda Gâthâ'ları MÖ 1000 dolaylarına yerleştirme yönünde genel bir uzlaşı oluşmuştur.",
+   "dogrulama": "indirilen/dm-iranica-avesta.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "avesta-sozlu",
+   "metin": "avesta",
+   "eser": "Jean Kellens, “AVESTA i. Survey of the history and contents of the book”, Encyclopaedia Iranica",
+   "yer": "giriş, aktarım tarihi",
+   "url": "https://www.iranicaonline.org/articles/avesta-holy-book/",
+   "dil": "en",
+   "ozgun_metin": "The earliest transmission of the Avesta must have been oral only, since no Iranian people seem to have used writing in early times. […] Thus, until the beginning of our era, at least, the liturgical texts of Mazdaism could only have formed the subject of an oral tradition",
+   "turkce_aktarim": "Avesta'nın en erken aktarımı yalnız sözlü olmuş olmalıdır; en azından milat başlangıcına kadar Mazdeizm'in ayin metinleri ancak sözlü gelenekle taşınmış olabilir.",
+   "dogrulama": "indirilen/dm-iranica-avesta.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "avesta-arketip",
+   "metin": "avesta",
+   "eser": "Jean Kellens, “AVESTA i. Survey of the history and contents of the book”, Encyclopaedia Iranica",
+   "yer": "giriş, el yazmalarının ortak atası",
+   "url": "https://www.iranicaonline.org/articles/avesta-holy-book/",
+   "dil": "en",
+   "ozgun_metin": "examination of the manuscripts reveals mistakes which prove that all of them derive from a single common ancestor, which K. Hoffmann (Aufsätze II, p. 515) calls the “base manuscript” and places in the ninth to tenth century A.D.",
+   "turkce_aktarim": "El yazmalarındaki ortak hatalar, hepsinin tek bir ortak atadan türediğini gösterir; K. Hoffmann bu “temel nüsha”yı MS 9.-10. yüzyıla yerleştirir.",
+   "dogrulama": "indirilen/dm-iranica-avesta.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "avesta-kayip",
+   "metin": "avesta",
+   "eser": "Jean Kellens, “AVESTA i. Survey of the history and contents of the book”, Encyclopaedia Iranica",
+   "yer": "“Contents of the Avesta” bölümü",
+   "url": "https://www.iranicaonline.org/articles/avesta-holy-book/",
+   "dil": "en",
+   "ozgun_metin": "It is certain that only a part of the Avestan texts collected in the Sasanian archetype is now extant.",
+   "turkce_aktarim": "Sâsânî döneminde derlenen Avesta metinlerinin yalnız bir bölümünün bugüne ulaştığı kesindir.",
+   "dogrulama": "indirilen/dm-iranica-avesta.html dosyasından betikle kopyalandı.",
+   "notlar": "Aynı yerde Duchesne-Guillemin'in “yalnız dörtte birini biliyoruz” tahmini aktarılır."
+  },
+  {
+   "id": "rigveda-en-eski",
+   "metin": "rigveda",
+   "eser": "UNESCO Memory of the World Register, “Rigveda” adaylık dosyası (Hindistan; Bhandarkar Oriental Research Institute, Pune)",
+   "yer": "adaylık formu, PDF s. 7",
+   "url": "https://media.unesco.org/sites/default/files/webform/mow001/india_rigveda.pdf",
+   "dil": "en",
+   "ozgun_metin": "There are 30 manuscripts of Rigveda at the Institute, collected from different parts of India like Kashmir, Gujarat, the then Rajaputana, Central Provinces etc. They are written in Sharada, Devanagari and Devanagari with Prishthamatra and the material used for writing is birch bark as well as paper. The oldest of these manuscripts is dated 1464 A. D.",
+   "turkce_aktarim": "Enstitüde Hindistan'ın farklı bölgelerinden toplanmış 30 Rigveda el yazması vardır; malzeme huş kabuğu ve kâğıttır. Bunların en eskisi MS 1464 tarihlidir.",
+   "dogrulama": "PDF indirildi (indirilen/dm-unesco-rigveda.pdf), pdftotext ile metne çevrildi, betikle kopyalandı.",
+   "notlar": "1464, bu koleksiyondaki (UNESCO listesine giren 30 nüsha) en eski TARİHLİ nüshadır; dünyadaki en eski Rigveda nüshası olduğu kaynakta söylenmiyor."
+  },
+  {
+   "id": "rigveda-sozlu",
+   "metin": "rigveda",
+   "eser": "UNESCO Memory of the World Register, “Rigveda” adaylık dosyası (Hindistan; Bhandarkar Oriental Research Institute, Pune)",
+   "yer": "adaylık formu, PDF s. 6",
+   "url": "https://media.unesco.org/sites/default/files/webform/mow001/india_rigveda.pdf",
+   "dil": "en",
+   "ozgun_metin": "This collection of poems, composed in Sanskrit, one of the world’s oldest languages, is one of the wonders of the world because it has preserved for us intact, not only a vibrant expression of human imagination, aspiration, ambition and ideology more than three thousand years old, but also the aesthetics of expression in terms of sound, intonation and accent. […] has been orally transmitted through the ages with little change in its language and intonation.",
+   "turkce_aktarim": "Sanskritçe bu şiir derlemesi üç bin yılı aşkın bir geçmişi olan anlatımı bozulmadan korumuştur; Rigveda çağlar boyunca dilinde ve tonlamasında pek az değişiklikle SÖZLÜ olarak aktarılmıştır.",
+   "dogrulama": "PDF indirildi (indirilen/dm-unesco-rigveda.pdf), pdftotext ile metne çevrildi, betikle kopyalandı.",
+   "notlar": "Adaylık dosyası başvuran ülkenin hazırladığı metindir; “üç bin yıl” ve “pek az değişiklik” ifadeleri bu dosyanın iddiasıdır. Rigveda, yazılı nüshası çok geç ama sözlü aktarımı çok eski bir metin örneğidir; Kur'an'ın ezber geleneğiyle karşılaştırmada dürüstçe anılması gerekir."
+  },
+  {
+   "id": "sinai-2-ozet",
+   "metin": "kuran-akademisyen",
+   "eser": "Nicolai Sinai, “When did the consonantal skeleton of the Quran reach closure? Part II”, Bulletin of the School of Oriental and African Studies 77/3 (2014), s. 509-521",
+   "yer": "özet (abstract), s. 509",
+   "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/when-did-the-consonantal-skeleton-of-the-quran-reach-closure-part-ii1/022A637F114CD329041BA679B28CABDE",
+   "dil": "en",
+   "ozgun_metin": "It concludes that as long as no Quranic passages with a distinct stylistic and terminological profile have been compellingly placed in a late seventh-century context, the traditional dating of the standard rasm (excepting certain orthographical features) to 650 or earlier ought to be our default view.",
+   "turkce_aktarim": "Makale şu sonuca varır: Belirgin üslup ve terim özelliği taşıyan hiçbir Kur'an pasajı ikna edici biçimde 7. yüzyıl sonuna yerleştirilemediği sürece, standart resmin (ünsüz iskeletin; bazı imlâ özellikleri dışında) 650 ya da öncesine tarihlenmesi varsayılan görüşümüz olmalıdır.",
+   "dogrulama": "indirilen/dm-sinai-2.html dosyasından betikle kopyalandı.",
+   "notlar": "Oxford Üniversitesi. Yayıncının kendi sayfasındaki özetten. DOI: 10.1017/S0041977X14000111."
+  },
+  {
+   "id": "sinai-1-660",
+   "metin": "kuran-akademisyen",
+   "eser": "Nicolai Sinai, “When did the consonantal skeleton of the Quran reach closure? Part I”, Bulletin of the School of Oriental and African Studies 77/2 (Haziran 2014), s. 273-292",
+   "yer": "FirstView s. 17 (20 sayfanın 17.'si; basılı ciltte s. 289 olmalı, ciltten doğrulanmadı)",
+   "url": "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2012/02/Sinai-Nicolai-2014-When-did-the-consonantal-skeleto1.pdf",
+   "dil": "en",
+   "ozgun_metin": "Even more compellingly, the carbon dating of the Ṣanʿā’ palimpsest makes it highly likely that by 660 a broadly familiar version of the Quran had come into existence and was being transmitted at considerable expense.",
+   "turkce_aktarim": "San‘a palimpsestinin karbon tarihlemesi, 660'a gelindiğinde Kur'an'ın genel hatlarıyla tanıdık bir biçiminin ortaya çıkmış olmasını ve hatırı sayılır masrafla çoğaltılıyor olmasını yüksek ihtimalli kılar.",
+   "dogrulama": "Makalenin Cambridge “FirstView” PDF'inin bir üniversite ders sitesindeki kopyası indirildi (indirilen/dm-sinai-part1.pdf), pdftotext ile metne çevrildi, betikle kopyalandı. Yayıncı sayfası tam metni ücretli veriyor. PDF metninde bazı harflerden sonra fazladan boşluk çıkıyor (ör. “al-Ḥ ajjāj”); elle düzeltilmedi.",
+   "notlar": "DOI: 10.1017/S0041977X1400010X."
+  },
+  {
+   "id": "sinai-1-varsayilan",
+   "metin": "kuran-akademisyen",
+   "eser": "Nicolai Sinai, “When did the consonantal skeleton of the Quran reach closure? Part I”, Bulletin of the School of Oriental and African Studies 77/2 (Haziran 2014), s. 273-292",
+   "yer": "FirstView s. 12 (20 sayfanın 12.'si; basılı ciltte s. 284 olmalı, ciltten doğrulanmadı)",
+   "url": "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2012/02/Sinai-Nicolai-2014-When-did-the-consonantal-skeleto1.pdf",
+   "dil": "en",
+   "ozgun_metin": "For a second time, then, our result is inconclusive: like the epigraphic data, the material on al-Ḥ ajjāj is compatible with the emergent canon model and with the traditional view that the standard rasm of the Quran existed by the midseventh century. The latter scenario would allow us to take most of what the Islamic sources say at face value, and it is not clear why, in the absence of compelling evidence to the contrary, this should not be our default position.",
+   "turkce_aktarim": "İkinci kez sonucumuz kesin değil: yazıt verileri gibi Haccâc'la ilgili malzeme de hem “sonradan oluşan kanon” modeliyle hem de standart resmin 7. yüzyıl ortasında var olduğu yolundaki geleneksel görüşle bağdaşır. Bu senaryo İslam kaynaklarının söylediklerinin çoğunu olduğu gibi kabul etmemize imkân verir; aksine zorlayıcı kanıt yokken bunun neden varsayılan tutumumuz olmayacağı açık değildir.",
+   "dogrulama": "Makalenin Cambridge “FirstView” PDF'inin bir üniversite ders sitesindeki kopyası indirildi (indirilen/dm-sinai-part1.pdf), pdftotext ile metne çevrildi, betikle kopyalandı. Yayıncı sayfası tam metni ücretli veriyor. PDF metninde bazı harflerden sonra fazladan boşluk çıkıyor (ör. “al-Ḥ ajjāj”); elle düzeltilmedi.",
+   "notlar": "Yazar bu bölümdeki sonucu “kesin değil” (inconclusive) diye niteler; asıl sonucunu II. bölümde verir (bkz. sinai-2-ozet). DOI: 10.1017/S0041977X1400010X."
+  },
+  {
+   "id": "sinai-2-erken-sabitlenme",
+   "metin": "kuran-akademisyen",
+   "eser": "Nicolai Sinai, “When did the consonantal skeleton of the Quran reach closure? Part II”, Bulletin of the School of Oriental and African Studies 77/3 (2014), s. 509-521",
+   "yer": "FirstView s. 10 (13 sayfanın 10.'si; basılı ciltte s. 518 olmalı, ciltten doğrulanmadı)",
+   "url": "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/Sinai-Nicolai-2014-When-did-the-consonantal-skelet.pdf",
+   "dil": "en",
+   "ozgun_metin": "As comparative evidence from the Hebrew Bible demonstrates, collections of prophetic logia seem to display a natural tendency to attract legends about the life and times of the respective prophet.36 It is therefore indicative of an early stabilization of the Quran that such legendary accretions could apparently no longer be incorporated into the Islamic scripture and needed to be outsourced to a separate body of literature.",
+   "turkce_aktarim": "İbranice Kutsal Kitap'tan gelen karşılaştırmalı kanıtın gösterdiği gibi, peygamber sözü derlemeleri o peygamberin hayatına dair menkıbeleri kendine çekme eğilimindedir. Bu tür menkıbevî eklemelerin Kur'an'a artık girememiş ve ayrı bir literatüre (siyer, tefsir) aktarılmak zorunda kalmış olması, Kur'an'ın erken sabitlendiğinin göstergesidir.",
+   "dogrulama": "Makalenin Cambridge “FirstView” PDF'inin bir üniversite ders sitesindeki kopyası indirildi (indirilen/dm-sinai-part2.pdf), pdftotext ile metne çevrildi, betikle kopyalandı. Dipnot numaraları (ör. “text,46”) PDF metninden aynen geldi.",
+   "notlar": "Kur'an'ı başka bir kutsal metinle AÇIKÇA karşılaştıran akademik cümle. DOI: 10.1017/S0041977X14000111."
+  },
+  {
+   "id": "sinai-2-tanah-karsilastirma",
+   "metin": "kuran-akademisyen",
+   "eser": "Nicolai Sinai, “When did the consonantal skeleton of the Quran reach closure? Part II”, Bulletin of the School of Oriental and African Studies 77/3 (2014), s. 509-521",
+   "yer": "FirstView s. 12 (13 sayfanın 12.'si; basılı ciltte s. 520 olmalı, ciltten doğrulanmadı)",
+   "url": "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/Sinai-Nicolai-2014-When-did-the-consonantal-skelet.pdf",
+   "dil": "en",
+   "ozgun_metin": "In the Hebrew Bible, too, anomalous or obscure expressions and place names have frequently been retained, but there they have often given rise to interpretative glosses inserted into the text,46 which are conspicuously absent from the Quran.",
+   "turkce_aktarim": "İbranice Kutsal Kitap'ta da alışılmadık ya da anlaşılmaz ifadeler ve yer adları çoğu kez korunmuştur; ama orada bunlar sık sık metnin içine sokulmuş açıklayıcı notlara yol açmıştır. Kur'an'da bu tür ekler göze çarpacak biçimde yoktur.",
+   "dogrulama": "Makalenin Cambridge “FirstView” PDF'inin bir üniversite ders sitesindeki kopyası indirildi (indirilen/dm-sinai-part2.pdf), pdftotext ile metne çevrildi, betikle kopyalandı. Dipnot numaraları (ör. “text,46”) PDF metninden aynen geldi.",
+   "notlar": "Özgün metindeki “46” dipnot numarasıdır (alıntı sırasında çıkarılmalı). Yazar cümlenin sonundaki 47. dipnotta bir istisna iddiasını (Fischer: 101:10-11) anıp reddeder."
+  },
+  {
+   "id": "sinai-2-yuhanna",
+   "metin": "kuran-akademisyen",
+   "eser": "Nicolai Sinai, “When did the consonantal skeleton of the Quran reach closure? Part II”, Bulletin of the School of Oriental and African Studies 77/3 (2014), s. 509-521",
+   "yer": "FirstView s. 8 (13 sayfanın 8.'si; basılı ciltte s. 516 olmalı, ciltten doğrulanmadı)",
+   "url": "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/Sinai-Nicolai-2014-When-did-the-consonantal-skelet.pdf",
+   "dil": "en",
+   "ozgun_metin": "there is nothing “out of period” about the story of Jesus and the woman taken in adultery (John 7:53–8:11), often considered to be a later addition to the Gospel of John due to its absence in early New Testament manuscripts.",
+   "turkce_aktarim": "Zina eden kadın kıssası (Yuhanna 7:53–8:11) dönemine aykırı bir şey içermez; yine de erken Yeni Ahit el yazmalarında bulunmadığı için çoğu kez Yuhanna İncili'ne sonradan eklenmiş sayılır.",
+   "dogrulama": "Makalenin Cambridge “FirstView” PDF'inin bir üniversite ders sitesindeki kopyası indirildi (indirilen/dm-sinai-part2.pdf), pdftotext ile metne çevrildi, betikle kopyalandı. Dipnot numaraları (ör. “text,46”) PDF metninden aynen geldi.",
+   "notlar": "Yazar bu örneği bir İHTİYAT için verir: bir metinde çağ dışı unsur bulunmaması, küçük sonradan eklemeleri tek başına dışlamaz. Yeni Ahit'te erken yazmalarda bulunmayan bir pasaj örneği olarak kullanılabilir; ama cümlenin asıl amacı Kur'an lehine değil, yöntem uyarısıdır."
+  },
+  {
+   "id": "sinai-2-sinir",
+   "metin": "kuran-akademisyen",
+   "eser": "Nicolai Sinai, “When did the consonantal skeleton of the Quran reach closure? Part II”, Bulletin of the School of Oriental and African Studies 77/3 (2014), s. 509-521",
+   "yer": "FirstView s. 13 (13 sayfanın 13.'si; basılı ciltte s. 521 olmalı, ciltten doğrulanmadı)",
+   "url": "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/Sinai-Nicolai-2014-When-did-the-consonantal-skelet.pdf",
+   "dil": "en",
+   "ozgun_metin": "Thus, it seems wise to concede that during the first decade or so after Muḥammad’s traditional year of death, the latter’s literary legacy may not yet have been fully fixed.",
+   "turkce_aktarim": "Dolayısıyla, Muhammed'in geleneksel vefat yılından sonraki ilk on yıl kadar sürede onun bıraktığı metnin henüz tam olarak sabitlenmemiş olabileceğini kabul etmek akıllıca görünüyor.",
+   "dogrulama": "Makalenin Cambridge “FirstView” PDF'inin bir üniversite ders sitesindeki kopyası indirildi (indirilen/dm-sinai-part2.pdf), pdftotext ile metne çevrildi, betikle kopyalandı. Dipnot numaraları (ör. “text,46”) PDF metninden aynen geldi.",
+   "notlar": "Aynı yazarın çekincesi; dürüstlük gereği erken sabitlenme sözleriyle birlikte verilmeli. Hemen ardından yazar, sûrelerin çoğunda ayet diziliminin Peygamber dönemine dayandığına inanmak için iyi nedenler olduğunu söyler (bkz. sinai-2-sure-ici)."
+  },
+  {
+   "id": "sinai-2-sure-ici",
+   "metin": "kuran-akademisyen",
+   "eser": "Nicolai Sinai, “When did the consonantal skeleton of the Quran reach closure? Part II”, Bulletin of the School of Oriental and African Studies 77/3 (2014), s. 509-521",
+   "yer": "FirstView s. 13 (13 sayfanın 13.'si; basılı ciltte s. 521 olmalı, ciltten doğrulanmadı)",
+   "url": "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/Sinai-Nicolai-2014-When-did-the-consonantal-skelet.pdf",
+   "dil": "en",
+   "ozgun_metin": "There are nevertheless good reasons to believe that the arrangement of verses in most sūras does go back to the lifetime of Muḥammad. […] But neither C-1 nor the literary sources reveal any genuine disagreement about the contents of each sūra,53 thus lending credence to the view that at least the majority of them were extant by Muḥammad’s death.",
+   "turkce_aktarim": "Yine de çoğu sûredeki ayet diziliminin Muhammed'in hayatına kadar gittiğine inanmak için iyi nedenler vardır. Ne C-1 (San‘a palimpsestinin alt metni) ne de yazılı kaynaklar sûrelerin içeriği konusunda gerçek bir anlaşmazlık gösterir; bu da sûrelerin en azından çoğunun Muhammed vefat ettiğinde mevcut olduğu görüşünü destekler.",
+   "dogrulama": "Makalenin Cambridge “FirstView” PDF'inin bir üniversite ders sitesindeki kopyası indirildi (indirilen/dm-sinai-part2.pdf), pdftotext ile metne çevrildi, betikle kopyalandı. Dipnot numaraları (ör. “text,46”) PDF metninden aynen geldi.",
+   "notlar": "Özgün metindeki “53” dipnot numarasıdır."
+  },
+  {
+   "id": "thomas-bham",
+   "metin": "kuran-akademisyen",
+   "eser": "Prof. David Thomas (University of Birmingham), üniversitenin 22 Temmuz 2015 tarihli haberi içinde",
+   "yer": "haber metni",
+   "url": "https://www.birmingham.ac.uk/news-archive/2015/birmingham-quran-manuscript-dated-among-the-oldest-in-the-world",
+   "dil": "en",
+   "ozgun_metin": "These portions must have been in a form that is very close to the form of the Qur’an read today, supporting the view that the text has undergone little or no alteration and that it can be dated to a point very close to the time it was believed to be revealed.",
+   "turkce_aktarim": "Bu bölümler bugün okunan Kur'an'a çok yakın bir biçimde olmalıdır; bu da metnin çok az değiştiği ya da hiç değişmediği ve vahyedildiğine inanılan zamana çok yakın bir tarihe götürülebileceği görüşünü destekler.",
+   "dogrulama": "Daha önce indirilmiş sayfadan (indirilen/bham-news.html) betikle kopyalandı.",
+   "notlar": "Söz, Birmingham parşömeninin içerdiği bölümler (18-20. sûrelerden parçalar) hakkındadır; Kur'an'ın tamamı hakkında değil."
+  },
+  {
+   "id": "bora-uzlasi",
+   "metin": "kuran-akademisyen",
+   "eser": "Fozia Bora (University of Leeds), “Discovery of ‘oldest’ Qur'an fragments could resolve enigmatic history of holy text”, The Conversation, 22 Temmuz 2015",
+   "yer": "yazının son bölümü",
+   "url": "https://theconversation.com/discovery-of-oldest-quran-fragments-could-resolve-enigmatic-history-of-holy-text-45066",
+   "dil": "en",
+   "ozgun_metin": "But for academic historians of early Islam, the early stabilisation of Qur'anic text is one of the few areas which a broad spectrum of scholars agree on.",
+   "turkce_aktarim": "Erken İslam'ın akademik tarihçileri için Kur'an metninin erken sabitlenmesi, geniş bir araştırmacı yelpazesinin üzerinde anlaştığı az sayıdaki alandan biridir.",
+   "dogrulama": "indirilen/dm-conversation.html dosyasından betikle kopyalandı.",
+   "notlar": "Yazar Leeds Üniversitesi'nde Orta Doğu ve İslam tarihi öğretim üyesi (sayfadaki yazar bilgisinden). Akademisyenin halka dönük yazısı; hakemli makale değil."
+  },
+  {
+   "id": "bora-yakin",
+   "metin": "kuran-akademisyen",
+   "eser": "Fozia Bora (University of Leeds), “Discovery of ‘oldest’ Qur'an fragments could resolve enigmatic history of holy text”, The Conversation, 22 Temmuz 2015",
+   "yer": "yazının son paragrafı",
+   "url": "https://theconversation.com/discovery-of-oldest-quran-fragments-could-resolve-enigmatic-history-of-holy-text-45066",
+   "dil": "en",
+   "ozgun_metin": "Clearly, Qur'anic verses with a very close match to the version we have today were being transcribed during or soon after the Prophet’s lifetime.",
+   "turkce_aktarim": "Açıkça görülüyor ki bugün elimizdeki biçimle çok yakından örtüşen Kur'an ayetleri Peygamber'in hayatında ya da hemen sonrasında yazıya geçiriliyordu.",
+   "dogrulama": "indirilen/dm-conversation.html dosyasından betikle kopyalandı.",
+   "notlar": ""
+  },
+  {
+   "id": "csntm-varyant",
+   "metin": "kuran-akademisyen",
+   "eser": "Nicholas Lammé, “The Qur’ān, Textual Criticism, and the New Testament”, Center for the Study of New Testament Manuscripts (CSNTM), 30 Eylül 2024",
+   "yer": "yazı metni, Kur'an el yazmalarının tarihini anlatan bölüm",
+   "url": "https://www.csntm.org/2024/09/30/the-quran-textual-criticism-and-the-new-testament/",
+   "dil": "en",
+   "ozgun_metin": "While variant readings exist among Qur’?n manuscripts, most are not meaningful, like spelling differences (i.e., orthographic variants). Meaningful variants—those that change the sense of the text or suggest a relationship between manuscripts—are extremely rare.",
+   "turkce_aktarim": "Kur'an el yazmaları arasında farklı okuyuşlar bulunsa da çoğu anlamlı değildir (imlâ farkları gibi). Anlamı değiştiren ya da nüshalar arası ilişki gösteren anlamlı varyantlar son derece nadirdir.",
+   "dogrulama": "indirilen/dm-csntm-quran.html dosyasından betikle kopyalandı.",
+   "notlar": "KARŞI TARAFIN kaynağı: Yeni Ahit el yazmalarını inceleyen bir merkezin (CSNTM) yazısı; yazar Kur'an uzmanı olarak tanıtılmıyor. Kaynak sayfada “ā” harfi bozuk (“Qur’?n”) göründüğü için özgün metinde de öyle. Aynı yazı bu azlığı Hz. Osman'ın öbür nüshaları imha ettirmesine bağlar (bkz. csntm-itiraz)."
+  },
+  {
+   "id": "csntm-itiraz",
+   "metin": "kuran-akademisyen",
+   "eser": "Nicholas Lammé, “The Qur’ān, Textual Criticism, and the New Testament”, Center for the Study of New Testament Manuscripts (CSNTM), 30 Eylül 2024",
+   "yer": "yazı metni, Kur'an el yazmalarının tarihini anlatan bölüm",
+   "url": "https://www.csntm.org/2024/09/30/the-quran-textual-criticism-and-the-new-testament/",
+   "dil": "en",
+   "ozgun_metin": "However, the scarcity of viable variants does not mean they never existed. Instead, their absence is likely due to Uthman’s successful efforts to eliminate competing textual traditions by destroying non-standard manuscripts.",
+   "turkce_aktarim": "Ancak geçerli varyantların azlığı, hiç var olmadıkları anlamına gelmez; yoklukları muhtemelen Osman'ın standart dışı nüshaları yok ederek rakip metin geleneklerini ortadan kaldırmadaki başarısından kaynaklanır.",
+   "dogrulama": "indirilen/dm-csntm-quran.html dosyasından betikle kopyalandı.",
+   "notlar": "En güçlü itirazın karşı tarafın kendi diliyle ifadesi; sayfanın “itirazlar” bölümü için."
+  },
+  {
+   "id": "csntm-erken-tanik",
+   "metin": "kuran-akademisyen",
+   "eser": "Nicholas Lammé, “The Qur’ān, Textual Criticism, and the New Testament”, Center for the Study of New Testament Manuscripts (CSNTM), 30 Eylül 2024",
+   "yer": "yazı metni, Kur'an el yazmalarının tarihini anlatan bölüm",
+   "url": "https://www.csntm.org/2024/09/30/the-quran-textual-criticism-and-the-new-testament/",
+   "dil": "en",
+   "ozgun_metin": "Early witnesses to the Qur’?n are relatively few.",
+   "turkce_aktarim": "Kur'an'ın erken tanıkları görece azdır.",
+   "dogrulama": "indirilen/dm-csntm-quran.html dosyasından betikle kopyalandı.",
+   "notlar": "Aynı yazı Corpus Coranicum kataloğunda 800'den fazla parça, 30.000'den fazla sayfa bulunduğunu aktarır (bkz. csntm-corpus)."
+  },
+  {
+   "id": "csntm-corpus",
+   "metin": "kuran-akademisyen",
+   "eser": "Nicholas Lammé, “The Qur’ān, Textual Criticism, and the New Testament”, Center for the Study of New Testament Manuscripts (CSNTM), 30 Eylül 2024",
+   "yer": "yazı metni, Kur'an el yazmalarının tarihini anlatan bölüm",
+   "url": "https://www.csntm.org/2024/09/30/the-quran-textual-criticism-and-the-new-testament/",
+   "dil": "en",
+   "ozgun_metin": "As of this writing, the catalog contains over 800 fragments, representing more than 30,000 pages from 95 collections worldwide.",
+   "turkce_aktarim": "Yazının yazıldığı tarihte (2024) Corpus Coranicum kataloğu, dünyadaki 95 koleksiyondan 800'den fazla parçayı, 30.000'den fazla sayfayı içermektedir.",
+   "dogrulama": "indirilen/dm-csntm-quran.html dosyasından betikle kopyalandı.",
+   "notlar": "İkinci elden sayı (CSNTM'nin Corpus Coranicum'dan aktarımı); Corpus Coranicum sitesinden ayrıca doğrulanmalı. Bu sayı yalnız erken dönem nüshalarını değil, kataloğa alınmış bütün parçaları kapsar."
+  }
+ ],
+ "bulunamayanlar": [
+  {
+   "konu": "INTF (Münster) güncel el yazması sayısı: “How Many Greek New Testament Manuscripts Are There REALLY?” blog yazısı ve Kurzgefasste Liste",
+   "neden": "ntvmr.uni-muenster.de otomatik isteğe 403 verdi. Yerine INTF müdürünün WiBiLex maddesi (2024) ve INTF sitesindeki 2019 tarihli yazı kullanıldı. Arama özetindeki “5.700 kayıt” sayısı sayfadan doğrulanmadı."
+  },
+  {
+   "konu": "Encyclopaedia Britannica: Iliad, Homer, Codex Vaticanus, Codex Sinaiticus, Aleppo Codex, Leningrad Codex, Plato, Herodotus, Julius Caesar, Avesta, Rigveda, Veda maddeleri",
+   "neden": "Cloudflare bot denetimi (403). Yalnız “Tacitus” ve “Biblical literature: Texts and versions” sayfaları açıldı."
+  },
+  {
+   "konu": "Israel Museum (Halep Kodeksi sayfası) ve İsrail Millî Kütüphanesi",
+   "neden": "Bot denetimi / 403. Halep Kodeksi'nin bugün eksik olduğu bilgisi doğrulanamadı; tarih Ben-Zvi Enstitüsü sitesinden alındı."
+  },
+  {
+   "konu": "İlyada papirüslerinin ve el yazmalarının toplam sayısı",
+   "neden": "Sayıyı verdiği anlaşılan kaynak (G. Bird, Multitextuality in the Homeric Iliad, CHS, 3. bölüm) boş yanıt döndü. Arama özetinde “yaklaşık 1.900 İlyada papirüsü” geçiyor; DOĞRULANMADI, kullanılmamalı."
+  },
+  {
+   "konu": "Bodleian Library, MS. E. D. Clarke 39 katalog sayfası (Platon'un “en eski” nüshası nitelemesi) ve Platon papirüsleri",
+   "neden": "medieval.bodleian.ox.ac.uk Anubis bot denetimi istedi. Tarih (895) Pinakes (IRHT-CNRS) kaydından alındı."
+  },
+  {
+   "konu": "Herodotos: A. Corcella'nın metin geleneği makalesi (Syllogos, Heidelberg) ve Herodotos papirüsleri",
+   "neden": "Bot denetimi. Yalnız Pinakes katalog kaydı (10. yy) alındı."
+  },
+  {
+   "konu": "Caesar, Galya Savaşı: yazılış yılı ve toplam el yazması sayısı",
+   "neden": "Açılabilen kurumsal kaynakta bulunamadı."
+  },
+  {
+   "konu": "Tacitus Annales 1-6'nın tek nüshayla ulaştığını açık cümleyle söyleyen kurumsal kaynak",
+   "neden": "Bulunamadı; Cambridge neşrinin nüsha listesi ve Marburg özeti dolaylı olarak gösteriyor."
+  },
+  {
+   "konu": "Marx & Jocham, “Radiocarbon (14C) Dating of Qurʾān Manuscripts” (Brill 2019)",
+   "neden": "corpuscoranicum.de'deki PDF bozuk/eksik indi (98 KB, okunamadı); Brill indirme adresi boş yanıt verdi."
+  },
+  {
+   "konu": "Sadeghi & Goudarzi, “Ṣanʿāʾ 1 and the Origins of the Qurʾān” (Der Islam 87, 2012)",
+   "neden": "De Gruyter sayfası boş yanıt (202) verdi; tam metin açılamadı."
+  },
+  {
+   "konu": "François Déroche (Qur'ans of the Umayyads; La voix et le calame)",
+   "neden": "OpenEdition bot denetimi istedi. Collège de France 2016-17 yıllık raporu açıldı; ama içinde erken sabitlenmeyi açıkça söyleyen ya da başka metinlerle karşılaştıran bir cümle bulunamadı, kayıt alınmadı."
+  },
+  {
+   "konu": "Michael Cook, Angelika Neuwirth, Alba Fedeli, Hythem Sidky, Behnam Sadeghi'den açık karşılaştırma cümleleri",
+   "neden": "Süre içinde tam metni açılabilen yayın bulunamadı. Marijn van Putten (2019) zaten alintilar.json'da."
+  },
+  {
+   "konu": "Kur'an'ın el yazması tanıklığını Homeros / Yeni Ahit ile SAYISAL olarak (yıl farkı, nüsha sayısı) açıkça karşılaştıran bir Kur'an uzmanı cümlesi",
+   "neden": "Bulunamadı. Bulunan en yakın sözler: Sinai'nin İbranice Kutsal Kitap ve Yuhanna İncili ile yaptığı nitelik karşılaştırmaları (sinai-2-*) ve CSNTM'nin (Yeni Ahit tarafı) karşılaştırma yazısı (csntm-*)."
+  }
+ ],
+ "uyarilar": [
+  "Leningrad Kodeksi: açılan kaynak (USC West Semitic Research Project) 1010 diyor; yaygın anlatımda ve ipucunda 1008/1009 geçer.",
+  "Venetus A “en eski tam İlyada” (CHS, BMCR); ancak CHS aynı yüzyıla (10. yy) ait ikinci bir nüshayı (D, Laurentianus 32.15) da Orta Çağ geleneğinin başlangıcı sayıyor.",
+  "İlyada için kaynaklar tek bir “yazılış tarihi” vermiyor; şiiri uzun bir sözlü geleneğin ürünü sayıyor. “Yazılışından X yıl sonra” biçiminde kesin bir aralık kaynaktan çıkmıyor; kaynağın verdiği sayı, en eski papirüsler ile Orta Çağ nüshaları arasındaki “1200 yıla varan” farktır.",
+  "Yeni Ahit'in el yazması SAYISI çok yüksektir (Yunanca beş binlerde, Latince yaklaşık 10.000). Kur'an lehine olan karşılaştırma sayıda değil, metnin ortaya çıkışı ile en eski nüshalar arasındaki SÜREDE ve metnin tekdüzeliğindedir. Sayının büyük bir bölümü ayin kitabıdır (2500'ü aşkın lektioner) ve nüshalar 2.-14. yüzyıllara yayılır.",
+  "P52: WiBiLex “genellikle 2. yüzyılın ilk yarısı” der; alintilar.json'daki Nongbri kaydı bu tarihin kesin olmadığını ve aralığın 3. yüzyıla uzandığını söyler.",
+  "INTF sayısı: ipucundaki kurum sayfası (ntvmr) açılamadı; açılan INTF yazısı “yaklaşık 5.500” (2019), WiBiLex “beş binlerde” (2024) diyor.",
+  "Avesta'nın en eski el yazması için Encyclopaedia Iranica aynı maddede iki tarih veriyor: girişte 1288, el yazmaları bölümünde K7a (1278).",
+  "Tacitus Mediceus I: Cambridge neşri 9. yüzyıl der; arama sonuçlarında 11. yüzyıl diyen kaynaklar da görüldü (açılmadı).",
+  "Rigveda: 1464, UNESCO'ya kaydedilen Pune koleksiyonundaki en eski tarihli nüshadır; kaynak bunun dünyadaki en eski nüsha olduğunu söylemiyor. Rigveda ve Avesta “sözlü aktarımı çok eski, yazılı nüshası çok geç” örnekleridir.",
+  "İbranice Kutsal Kitap: Britannica, Masoretik metnin Orta Çağ'da “şaşırtıcı sadakatle” aktarıldığını da söyler; bu, Kur'an'a özgü sanılan titiz aktarımın tek örnek olmadığını gösterir. Fark, standart metnin ortaya çıkış zamanındadır.",
+  "Nicolai Sinai erken sabitlenmeyi savunur; ama aynı makalede Peygamber'in vefatından sonraki ilk on yıl kadar sürede metnin “henüz tam sabitlenmemiş olabileceğini” de söyler (sinai-2-sinir). “%100 kesin” gibi bir ifade bu kaynaktan çıkmaz; kaynağın dili “varsayılan görüş”, “yüksek ihtimal”dir.",
+  "Sinai makalelerinin tam metni yayıncıda ücretlidir; tam metin bir üniversite ders sitesindeki FirstView kopyasından okundu. Sayfa numaraları FirstView'a göredir; basılı cilt sayfaları hesapla verildi, ciltten doğrulanmadı.",
+  "CSNTM yazısı (Yeni Ahit tarafı) Kur'an'ın erken tanıklarını “görece az” bulur ve varyant azlığını Hz. Osman'ın imhasına bağlar; itiraz bölümünde dürüstçe yer almalı."
+ ]
+}

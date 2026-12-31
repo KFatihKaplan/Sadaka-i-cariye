@@ -1,0 +1,207 @@
+---
+// KELİME TESTİ: "şu kelime Kur'an'da şu kadar geçer" iddialarını okurun kendisinin denetlemesi için.
+// Kelime ve sayma kuralı seçilir; sayı ve geçtiği bütün yerler listelenir; her biri okuyucuda o kelime
+// işaretli olarak açılır. Sayılar bu sayfada hesaplanmaz, değiştirilmez: "kelime sayıları" konusunun
+// sayım verisinden gelir (src/lib/kelime-verisi.ts).
+import Temel from '../../layouts/Temel.astro';
+import { kelimeVerisi } from '../../lib/kelime-verisi';
+import { sureAdi } from '../../lib/kuran';
+import { yol } from '../../lib/yollar';
+
+const veri = await kelimeVerisi();
+const say = (k: (typeof veri.kelimeler)[number], turler: string[]) =>
+  k.gruplar.filter((g) => turler.includes(g.tur)).reduce((t, g) => t + g.bicimler.reduce((u, b) => u + b.y.reduce((v, y) => v + y[3], 0), 0), 0);
+const sureler = Object.fromEntries([...new Set(veri.kelimeler.flatMap((k) => k.gruplar.flatMap((g) => g.bicimler.flatMap((b) => b.y.map((y) => y[0])))))].map((s) => [s, sureAdi(s)]));
+const paket = JSON.stringify({ ...veri, sureler, okuyucu: yol('/kitaplik/kuran/') }).replace(/</g, '\\u003c');
+---
+
+<Temel baslik="Kelime testi" aciklama="Kur'an'da bir kelimenin kaç kez geçtiğini kendin say: kelimeyi ve sayma kuralını seç, geçtiği her yeri mushaf sayfasında gör." durum={veri.kelimeler.length ? 'taslak' : 'onayli'}>
+  <nav class="ekmek" aria-label="Konum"><a href={yol('/kitaplik/')}>Kitaplık</a> › Kelime testi</nav>
+  <header class="sayfa-basligi">
+    <h1>Kelime testi: kendin say</h1>
+    <p>Bir kelime ve bir sayma kuralı seç. Kaç kez geçtiğini ve geçtiği her yeri gör; birine dokun, mushaf sayfasında o kelime işaretli açılsın. “Sonraki yer” ile baştan sona hepsini gezebilirsin.</p>
+  </header>
+
+  {
+    veri.kelimeler.length === 0 ? (
+      <p class="bos-durum">Bu bölüm hazırlanıyor. Sayım verisi ilahiyatçı onayından geçince burada yayımlanacak.</p>
+    ) : (
+      <div class="test" data-kelime-testi>
+        <fieldset>
+          <legend>1 · Kelime</legend>
+          <div class="dugmeler" data-kelimeler>
+            {veri.kelimeler.map((k, sira) => <button type="button" data-kelime={k.id} aria-pressed={sira === 0 ? 'true' : 'false'}>{k.ad} <small>{k.okunus}</small></button>)}
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>2 · Sayma kuralı</legend>
+          <div class="dugmeler" data-kurallar>
+            {veri.kurallar.map((k, sira) => <button type="button" data-kural={k.id} aria-pressed={sira === 0 ? 'true' : 'false'}>{k.ad} <small>{k.aciklama}</small></button>)}
+          </div>
+        </fieldset>
+
+        <section class="sonuc" aria-live="polite" hidden data-sonuc>
+          <p class="sayi"><strong data-sayi></strong><span data-sayi-yazisi></span></p>
+          <p class="iddia" data-iddia></p>
+          <a class="basla" data-basla href="#">İlk geçtiği yerden başla, sayfa sayfa say</a>
+        </section>
+
+        <section class="yerler" hidden data-yerler aria-labelledby="yerler-baslik">
+          <h2 id="yerler-baslik">Geçtiği yerler</h2>
+          <p class="aciklama">Sure sure sıralıdır. Parantez içindeki sayı, kelimenin o ayette kaç kez geçtiğini gösterir.</p>
+          <div data-liste></div>
+        </section>
+
+        <noscript><p class="bos-durum">Kelimeleri tek tek gezmek için tarayıcıda JavaScript açık olmalı. Sayılar aşağıdaki tablodadır.</p></noscript>
+
+        <section class="tablo-bolumu">
+          <h2>Bütün sayılar yan yana</h2>
+          <div class="tablo-kutusu">
+            <table>
+              <thead>
+                <tr><th scope="col">Kelime</th>{veri.kurallar.map((k) => <th scope="col">{k.ad}</th>)}<th scope="col">Yaygın iddia</th></tr>
+              </thead>
+              <tbody>
+                {veri.kelimeler.map((k) => (
+                  <tr>
+                    <th scope="row">{k.ad} <small>({k.okunus})</small></th>
+                    {veri.kurallar.map((kural) => <td>{say(k, kural.turler)}</td>)}
+                    <td>{k.iddia ?? '–'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {veri.kaynakNotu && <p class="aciklama">{veri.kaynakNotu}</p>}
+          {veri.konuAdresi && <p class="aciklama"><a href={yol(veri.konuAdresi)}>Bu sayılar nasıl bulundu, kurala göre neden değişiyor? Konu sayfasına git.</a></p>}
+        </section>
+        <script type="application/json" data-veri set:html={paket}></script>
+      </div>
+    )
+  }
+</Temel>
+
+<script>
+  import type { KelimeVerisi } from '../../lib/kelime-verisi';
+
+  const kok = document.querySelector<HTMLElement>('[data-kelime-testi]');
+  if (kok) {
+    const veri = JSON.parse(kok.querySelector('[data-veri]')!.textContent!) as KelimeVerisi & { sureler: Record<string, string>; okuyucu: string };
+    const parametreler = new URLSearchParams(location.search);
+    let kelime = veri.kelimeler.find((k) => k.id === parametreler.get('k')) ?? veri.kelimeler[0]!;
+    let kural = veri.kurallar.find((k) => k.id === parametreler.get('kr')) ?? veri.kurallar[0]!;
+    const sec = <T extends Element>(s: string) => kok.querySelector<T>(s)!;
+
+    function ciz() {
+      for (const d of kok!.querySelectorAll<HTMLElement>('[data-kelime]')) d.setAttribute('aria-pressed', String(d.dataset.kelime === kelime.id));
+      for (const d of kok!.querySelectorAll<HTMLElement>('[data-kural]')) d.setAttribute('aria-pressed', String(d.dataset.kural === kural.id));
+      const gecisler = kelime.gruplar.filter((g) => kural.turler.includes(g.tur)).flatMap((g) => g.bicimler.flatMap((b) => b.y.map((y) => ({ sure: y[0], ayet: y[1], sayfa: y[2], kez: y[3] }))));
+      // Aynı ayette iki ayrı biçim geçebilir: ayet başına topla
+      const ayetler = new Map<string, { sure: number; ayet: number; sayfa: number; kez: number }>();
+      for (const g of gecisler) {
+        const a = ayetler.get(`${g.sure}:${g.ayet}`);
+        if (a) a.kez += g.kez; else ayetler.set(`${g.sure}:${g.ayet}`, { ...g });
+      }
+      const sirali = [...ayetler.values()].sort((a, b) => a.sure - b.sure || a.ayet - b.ayet);
+      const toplam = sirali.reduce((t, a) => t + a.kez, 0);
+      const ek = `?k=${encodeURIComponent(kelime.id)}&kr=${encodeURIComponent(kural.id)}`;
+      const adres = (a: { sure: number; ayet: number; sayfa: number }) => `${veri.okuyucu}${a.sayfa}/${ek}#a-${a.sure}-${a.ayet}`;
+
+      sec<HTMLElement>('[data-sonuc]').hidden = false;
+      sec('[data-sayi]').textContent = String(toplam);
+      sec('[data-sayi-yazisi]').textContent = ` kez · ${kelime.ad} (${kelime.okunus}) · ${kural.ad}: ${kural.aciklama.toLocaleLowerCase('tr')}`;
+      const iddia = sec<HTMLElement>('[data-iddia]');
+      iddia.textContent = '';
+      if (kelime.iddia !== undefined) {
+        iddia.append(`Yaygın iddia: ${kelime.iddia}. Bu kuralla sayım: ${toplam}. ${toplam === kelime.iddia ? 'İkisi aynı.' : 'İkisi farklı; başka kuralı dene.'} `);
+        if (kelime.iddiaKaynak) {
+          const a = document.createElement('a');
+          a.href = kelime.iddiaKaynak.url; a.rel = 'noopener external'; a.textContent = `İddianın kaynağı: ${kelime.iddiaKaynak.ad}`;
+          iddia.append(a);
+        }
+      }
+      const basla = sec<HTMLAnchorElement>('[data-basla]');
+      basla.hidden = sirali.length === 0;
+      if (sirali[0]) basla.href = adres(sirali[0]);
+
+      const liste = sec<HTMLElement>('[data-liste]');
+      liste.textContent = '';
+      sec<HTMLElement>('[data-yerler]').hidden = sirali.length === 0;
+      let grup: HTMLElement | undefined, sonSure = 0, sira = 0;
+      for (const a of sirali) {
+        if (a.sure !== sonSure) {
+          sonSure = a.sure;
+          const kutu = document.createElement('div');
+          kutu.className = 'sure';
+          const ad = document.createElement('strong');
+          ad.textContent = veri.sureler[a.sure] ?? String(a.sure);
+          grup = document.createElement('span');
+          kutu.append(ad, grup);
+          liste.append(kutu);
+        }
+        const b = document.createElement('a');
+        b.href = adres(a);
+        b.textContent = a.kez > 1 ? `${a.ayet} (${a.kez})` : String(a.ayet);
+        b.title = `${veri.sureler[a.sure]} ${a.ayet} · ${sira + 1}.${a.kez > 1 ? `–${sira + a.kez}.` : ''} geçiş · sayfa ${a.sayfa}`;
+        sira += a.kez;
+        grup!.append(b);
+      }
+      history.replaceState(null, '', ek);
+    }
+    kok.addEventListener('click', (olay) => {
+      const d = (olay.target as Element).closest<HTMLElement>('[data-kelime], [data-kural]');
+      if (!d) return;
+      if (d.dataset.kelime) kelime = veri.kelimeler.find((k) => k.id === d.dataset.kelime)!;
+      if (d.dataset.kural) kural = veri.kurallar.find((k) => k.id === d.dataset.kural)!;
+      ciz();
+    });
+    ciz();
+  }
+</script>
+
+<style>
+  .ekmek { font-size: .85rem; color: var(--metin-soluk); margin-bottom: var(--b3); }
+  .ekmek a { text-underline-offset: 3px; }
+  .test { display: grid; gap: var(--b5); }
+  fieldset { margin: 0; padding: 0; border: 0; display: grid; gap: var(--b3); min-width: 0; }
+  legend { padding: 0; font: 700 .78rem var(--yazi-arayuz); letter-spacing: .08em; text-transform: uppercase; color: var(--ikincil); margin-bottom: var(--b2); }
+  .dugmeler { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  .dugmeler button {
+    display: grid; gap: 1px; justify-items: start; min-height: var(--dokunma); padding: var(--b2) var(--b4); cursor: pointer; text-align: left;
+    font: 600 .95rem var(--yazi-arayuz); color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap);
+  }
+  .dugmeler small { font: 500 .74rem var(--yazi-arayuz); color: var(--metin-soluk); }
+  .dugmeler button:hover { border-color: var(--vurgu); }
+  .dugmeler button[aria-pressed="true"] { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  .dugmeler button[aria-pressed="true"] small { color: inherit; opacity: .85; }
+
+  .sonuc { display: grid; gap: var(--b3); justify-items: start; padding: var(--b5); background: var(--vurgu-yumusak); border-radius: var(--yaricap-buyuk); }
+  .sonuc[hidden], .yerler[hidden] { display: none; }
+  .sayi { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--b2); font: 1rem/1.4 var(--yazi-arayuz); }
+  .sayi strong { font: 800 clamp(2.6rem, 9vw, 4rem)/1 var(--yazi-arayuz); color: var(--vurgu); font-variant-numeric: tabular-nums; }
+  .iddia { font-size: .92rem; color: var(--metin-soluk); }
+  .iddia :global(a) { color: var(--vurgu); text-underline-offset: 3px; }
+  .basla {
+    display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--b5); text-decoration: none;
+    font: 700 .95rem var(--yazi-arayuz); color: var(--vurgu-metin); background: var(--vurgu); border-radius: var(--yaricap-dugme);
+  }
+  .yerler, .tablo-bolumu { display: grid; gap: var(--b3); }
+  h2 { font-size: 1.2rem; }
+  .aciklama { font-size: .88rem; color: var(--metin-soluk); }
+  .aciklama a { color: var(--vurgu); text-underline-offset: 3px; }
+  [data-liste] { display: grid; gap: var(--b2); }
+  [data-liste] :global(.sure) { display: grid; grid-template-columns: 7.5em 1fr; gap: var(--b3); align-items: start; padding: var(--b2) 0; border-bottom: 1px solid var(--cizgi); font-size: .9rem; }
+  [data-liste] :global(.sure > span) { display: flex; flex-wrap: wrap; gap: 6px; }
+  [data-liste] :global(a) {
+    display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 var(--b2);
+    font: 600 .85rem var(--yazi-arayuz); font-variant-numeric: tabular-nums; text-decoration: none;
+    color: var(--vurgu); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap);
+  }
+  [data-liste] :global(a:hover) { border-color: var(--vurgu); background: var(--vurgu-yumusak); }
+  .tablo-kutusu { overflow-x: auto; border: 1px solid var(--cizgi); border-radius: var(--yaricap); }
+  table { width: 100%; border-collapse: collapse; font: .88rem var(--yazi-arayuz); font-variant-numeric: tabular-nums; background: var(--yuzey); }
+  th, td { padding: var(--b2) var(--b3); text-align: right; border-bottom: 1px solid var(--cizgi); white-space: nowrap; }
+  th:first-child { text-align: left; }
+  thead th { font-size: .76rem; color: var(--metin-soluk); background: var(--yuzey-2); }
+  tbody th small { font-weight: 400; color: var(--metin-soluk); }
+</style>

@@ -6,11 +6,11 @@ bolum: "kelam"
 durum: "incelemede"
 sira: 18
 kisaCevap: >-
-  Âlimlere göre en büyük ve kalıcı mucizesi Kur'an'dır. Kur'an, gece yolculuğunu da anar; çoğunluğun
-  yorumuna göre Ay'ın yarılmasını da bildirir. Suyun çoğalması, az yemeğin kalabalığa yetmesi, hurma
-  kütüğünün inlemesi sahih hadislerle gelir. Mağaradaki güvercinler ve Kisrâ'nın sarayının sarsılması
-  gibi çok sevilen bazı anlatılar ise zayıftır; bazılarına uydurma denmiştir. Bu sayfa her anlatıyı
-  kaynağının gücüne göre ayırır.
+  Peygamberimizin en büyük mucizesi Kur'an'dır: Araplara benzerini getirmeleri için meydan okudu,
+  getiremediler. Bu mucize bugün de elimizdedir. Kur'an ayrıca gece yolculuğunu anar, yenilen Rumların
+  galip geleceğini önceden haber verir. Ay'ın yarılması, suyun parmaklarının arasından kaynaması, az
+  yemeğin kalabalığı doyurması ve hurma kütüğünün inlemesi sahih hadislerle gelir. Hadis âlimleri her
+  anlatıyı tek tek tartmış, sağlamını zayıfından ayırmıştır.
 gorsel:
   tur: "ozel"
   bilesen: "MucizeKartlari"
@@ -18,11 +18,12 @@ gorsel:
   veri:
     baslik: "Hangi anlatı nereye dayanıyor?"
     aciklama: >-
-      Bir grup seç; kartlar kaynağının gücüne göre ayrılsın. Bir kart iki grupta birden olabilir.
+      En sağlam kaynaktan başlayarak dizildi. Bir grup seç, kartlar süzülsün; bir kart iki grupta birden
+      olabilir.
     gruplar:
       - id: "kuran"
         ad: "Kur'an'da geçen"
-        aciklama: "Bir ayetin andığı olaylar. Ayetin yorumu tartışmalıysa kartta yazar."
+        aciklama: "Bir ayetin andığı olaylar. Farklı yorum varsa kartta yazar."
       - id: "sahih"
         ad: "Sahih hadiste geçen"
         aciklama: "Buhârî veya Müslim'in Sahîh'inde yer alan rivayetler."
@@ -232,10 +233,11 @@ ayetler:
     asama: "Kalıcı mucize"
     ozet: "İnsanların ve cinlerin birleşse de Kur'an'ın benzerini getiremeyeceğini bildirir."
     aciklama: >-
-      İbn Kesîr ayeti şöyle açıklar: Bütün insanlar ve cinler toplansa, birbirine destek de olsa, bunun
-      benzerini getirmeye güçleri yetmez. İbn Hacer, Peygamberimizin mucizelerinin en meşhurunun Kur'an
-      olduğunu, çünkü Araplara onunla meydan okuduğunu ve onların buna karşılık veremediğini yazar.
-      Peygamberimiz de kendisine verileni “vahiy” diye tanıtır.
+      Peygamberimizin en meşhur mucizesi Kur'an'dır. İbn Hacer sebebini şöyle açıklar: Araplar sözü en
+      güzel söyleyen, söze en çok gücü yeten insanlardı. Peygamberimiz onlara Kur'an'ınki gibi bir sure
+      getirmeleri için meydan okudu; getiremediler. İbn Kesîr de ayeti şöyle açıklar: Bütün insanlar ve
+      cinler toplansa, birbirine destek de olsa, bunun benzerini getirmeye güçleri yetmez. Peygamberimiz
+      de kendisine verileni “vahiy” diye tanıtır.
     aciklamaAtiflari:
       - kaynak: "ibn-kesir"
         yer: "c. 5, s. 117"
@@ -272,12 +274,17 @@ ayetler:
     asama: "Ay'ın yarılması"
     ozet: "Kıyametin yaklaştığını ve Ay'ın yarıldığını bildirir."
     aciklama: >-
-      Çoğunluk ayeti, Peygamberimiz zamanında olmuş bir olay diye anlar. İbn Kesîr bunun sahih senetli
-      mütevâtir hadislerle (çok sayıda yoldan gelen haberle) sabit olduğunu ve âlimlerin bunda
-      birleştiğini söyler. Oysa Kurtubî, “henüz olmadı, kıyamete yakın olacak” diyenleri de aktarır;
-      Mâverdî'nin bunu çoğunluğun görüşü saydığını bile not eder. Kurtubî, Râzî ve İbn Hacer ise olayın
-      gerçekleştiği görüşünü tercih eder.
+      Ay, Peygamberimiz zamanında yarıldı; İbn Hacer çoğunluğun ayeti böyle anladığını ve bunun daha doğru
+      olduğunu yazar. İbn Kesîr olayın sahih senetli mütevâtir hadislerle (çok sayıda yoldan gelen
+      haberle) sabit olduğunu söyler ve onu “parlak mucizelerden biri” sayar. Kurtubî ve Râzî de aynı
+      görüştedir. Ayeti kıyamete yakın olacak bir yarılma diye anlayanlar da vardır; bu yorum Derin
+      bölümündedir.
     aciklamaAtiflari:
+      - kaynak: "fethul-bari"
+        yer: "c. 7, s. 186"
+        url: "https://shamela.ws/book/1673/4014"
+        alinti: >-
+          لَكِنْ ذَهَبَ بَعْضُ أَهْلِ الْعِلْمِ مِنَ الْقُدَمَاءِ أَنَّ الْمُرَادَ بِقَوْلِهِ: ﴿وَانْشَقَّ الْقَمَرُ﴾ أَيْ سَيَنْشَقُّ كَمَا قَالَ تَعَالَى: ﴿أَتَى أَمْرُ اللَّهِ﴾ أَيْ سَيَأْتِي، وَالنُّكْتَةُ فِي ذَلِكَ إِرَادَةُ الْمُبَالَغَةِ فِي تَحَقُّقِ وُقُوعِ ذَلِكَ، فَنُزِّلَ مَنْزِلَةَ الْوَاقِعِ. وَالَّذِي ذَهَبَ إِلَيْهِ الْجُمْهُورُ أَصَحُّ كَمَا جَزَمَ بِهِ ابْنُ مَسْعُودٍ، وَحُذَيْفَةُ وَغَيْرُهُمَا
       - kaynak: "ibn-kesir"
         yer: "c. 7, s. 472"
         url: "https://shamela.ws/book/8473/3970"
@@ -287,27 +294,18 @@ ayetler:
         yer: "c. 17, s. 126"
         url: "https://shamela.ws/book/20855/6393"
         alinti: >-
-          وَقَالَ قَوْمٌ: لَمْ يَقَعِ انْشِقَاقُ الْقَمَرِ بَعْدُ وَهُوَ مُنْتَظَرٌ، أَيِ اقْتَرَبَ قِيَامُ السَّاعَةِ وَانْشِقَاقُ الْقَمَرِ، وَأَنَّ السَّاعَةَ إِذَا قَامَتِ انْشَقَّتِ السَّمَاءُ بِمَا فِيهَا مِنَ الْقَمَرِ وَغَيْرِهِ. وَكَذَا قَالَ الْقُشَيْرِيُّ. وَذَكَرَ الْمَاوَرْدِيُّ: أَنَّ هَذَا قَوْلُ الْجُمْهُورِ، وَقَالَ: لِأَنَّهُ إِذَا انْشَقَّ مَا بَقِيَ أَحَدٌ إِلَّا رَآهُ، لِأَنَّهُ آيَةٌ وَالنَّاسُ فِي الْآيَاتِ سَوَاءٌ
-      - kaynak: "kurtubi"
-        yer: "c. 17, s. 126"
-        url: "https://shamela.ws/book/20855/6393"
-        alinti: >-
           وَقَدْ ثَبَتَ بِنَقْلِ الْآحَادِ الْعُدُولِ أَنَّ الْقَمَرَ انْشَقَّ بِمَكَّةَ، وَهُوَ ظَاهِرُ التَّنْزِيلِ، وَلَا يَلْزَمُ أَنْ يَسْتَوِيَ النَّاسُ فِيهَا، لِأَنَّهَا كَانَتْ آيَةً لَيْلِيَّةً
       - kaynak: "razi"
         yer: "c. 29, s. 288"
         url: "https://shamela.ws/book/23635/5366"
         alinti: "وَقَالَ بَعْضُ الْمُفَسِّرِينَ الْمُرَادُ سَيَنْشَقُّ، وَهُوَ بَعِيدٌ"
-      - kaynak: "fethul-bari"
-        yer: "c. 7, s. 186"
-        url: "https://shamela.ws/book/1673/4014"
-        alinti: >-
-          لَكِنْ ذَهَبَ بَعْضُ أَهْلِ الْعِلْمِ مِنَ الْقُدَمَاءِ أَنَّ الْمُرَادَ بِقَوْلِهِ: ﴿وَانْشَقَّ الْقَمَرُ﴾ أَيْ سَيَنْشَقُّ كَمَا قَالَ تَعَالَى: ﴿أَتَى أَمْرُ اللَّهِ﴾ أَيْ سَيَأْتِي، وَالنُّكْتَةُ فِي ذَلِكَ إِرَادَةُ الْمُبَالَغَةِ فِي تَحَقُّقِ وُقُوعِ ذَلِكَ، فَنُزِّلَ مَنْزِلَةَ الْوَاقِعِ. وَالَّذِي ذَهَبَ إِلَيْهِ الْجُمْهُورُ أَصَحُّ كَمَا جَزَمَ بِهِ ابْنُ مَسْعُودٍ، وَحُذَيْفَةُ وَغَيْرُهُمَا
   - ref: "30:2-4"
     asama: "Gelecek haberi"
     ozet: "Yenilen Rumların birkaç yıl içinde yeneceğini haber verir."
     aciklama: >-
-      İbn Kesîr'e göre Rumlar, yenilgilerinden dokuz yıl sonra Farsları yendi; ayetteki “bid‘” kelimesi de
-      Arapçada üç ile dokuz arasını anlatır. Bu tür haberlere “haberî mucize” denir.
+      Ayet, Rumlar yenilmişken onların birkaç yıl içinde galip geleceğini bildirdi. İbn Kesîr'e göre dokuz
+      yıl sonra Rumlar Farsları yendi; ayetteki “bid‘” kelimesi de Arapçada üç ile dokuz arasını anlatır.
+      Bu tür haberlere “haberî mucize” denir.
     aciklamaAtiflari:
       - kaynak: "ibn-kesir"
         yer: "c. 6, s. 303"
@@ -335,19 +333,23 @@ adimlarBasligi: "Delil: bu olayları nereden biliyoruz?"
 hukumAdimlari:
   - dayanak: "ayet"
     metin: >-
-      En güçlü dayanak Kur'an'dır. Bir olay ayette açıkça geçiyorsa haberin kendisi tartışılmaz;
-      tartışılan ancak ayetin nasıl anlaşılacağıdır. Ay'ın yarılması bunun örneğidir.
+      En güçlü delil Kur'an'ın kendisidir. Diğer mucizeleri orada bulunanlar gördü; Kur'an ise bugün de
+      okunabilir. İbn Kesîr onu “bütün mucizelerden büyük” diye niteler: Sözün ustaları onun tek bir
+      suresine bile karşılık verememiştir.
     atiflar:
-      - kaynak: "fethul-bari"
-        yer: "c. 7, s. 186"
-        url: "https://shamela.ws/book/1673/4014"
+      - kaynak: "ibn-kesir"
+        yer: "c. 6, s. 287"
+        url: "https://shamela.ws/book/8473/3192"
         alinti: >-
-          لَكِنْ ذَهَبَ بَعْضُ أَهْلِ الْعِلْمِ مِنَ الْقُدَمَاءِ أَنَّ الْمُرَادَ بِقَوْلِهِ: ﴿وَانْشَقَّ الْقَمَرُ﴾ أَيْ سَيَنْشَقُّ كَمَا قَالَ تَعَالَى: ﴿أَتَى أَمْرُ اللَّهِ﴾ أَيْ سَيَأْتِي، وَالنُّكْتَةُ فِي ذَلِكَ إِرَادَةُ الْمُبَالَغَةِ فِي تَحَقُّقِ وُقُوعِ ذَلِكَ، فَنُزِّلَ مَنْزِلَةَ الْوَاقِعِ. وَالَّذِي ذَهَبَ إِلَيْهِ الْجُمْهُورُ أَصَحُّ كَمَا جَزَمَ بِهِ ابْنُ مَسْعُودٍ، وَحُذَيْفَةُ وَغَيْرُهُمَا
+          وقد جاءهم بالكتاب العزيز الذي لا يأتيه الباطل من بين يديه، ولا من خلفه تنزيل من حكيم حميد، الذي هو أعظم من كل معجزة، إذ عجزت الفصحاء والبلغاء عن معارضته، بل عن معارضة عشر سور من مثله، بل عن معارضة سورة منه
+      - kaynak: "fethul-bari"
+        yer: "c. 6, s. 582"
+        url: "https://shamela.ws/book/1673/3776"
+        alinti: "وَمِنْ أَظْهَرِ مُعْجِزَاتِ الْقُرْآنِ إِبْقَاؤُهُ مَعَ اسْتِمْرَارِ الْإِعْجَازِ"
   - dayanak: "hadis"
     metin: >-
-      Sonra sahih hadisler gelir. İbn Hacer bunları da tek kefeye koymaz: Hurma kütüğü ve Ay'ın yarılması
-      o kadar çok yoldan gelir ki hadis uzmanına kesin bilgi verir. Çakıl taşlarının tesbihi ise tek ve
-      zayıf bir yolla gelir. Ceylanın selamı için hiçbir senet bulamadığını söyler.
+      Ardından sahih hadisler gelir. Hurma kütüğünün inlemesi ve Ay'ın yarılması o kadar çok yoldan
+      aktarılmıştır ki İbn Hacer'e göre bu yolları inceleyen hadis âlimlerine kesin bilgi verir.
     atiflar:
       - kaynak: "fethul-bari"
         yer: "c. 6, s. 592"
@@ -356,24 +358,26 @@ hukumAdimlari:
           وَالَّذِي أَقُولُ إِنَّهَا كُلُّهَا مُشْتَهِرَةٌ عِنْدَ النَّاسِ، وَأَمَّا مِنْ حَيْثُ الرِّوَايَةِ فَلَيْسَتْ عَلَى حَدٍّ سَوَاءٍ، فَإِنَّ حَنِينَ الْجِذْعِ وَانْشِقَاقَ الْقَمَرِ نُقِلَ كُلٌّ مِنْهُمَا نَقْلًا مُسْتَفِيضًا يُفِيدُ الْقَطْعَ عِنْدَ مَنْ يَطَّلِعُ عَلَى طُرُقِ ذَلِكَ مِنْ أَئِمَّةِ الْحَدِيثِ دُونَ غَيْرِهِمْ مِمَّنْ لَا مُمَارَسَةَ لَهُ فِي ذَلِكَ. وَأَمَّا تَسْبِيحُ الْحَصَى فَلَيْسَتْ لَهُ إِلَّا هَذِهِ الطَّرِيقُ الْوَاحِدَةُ مَعَ ضَعْفِهَا، وَأَمَّا تَسْلِيمُ الْغَزَالَةِ فَلَمْ نَجِدْ لَهُ إِسْنَادًا لَا مِنْ وَجْهٍ قَوِيٍّ وَلَا مِنْ وَجْهٍ ضَعِيفٍ
   - dayanak: "akil"
     metin: >-
-      Tek tek rivayetler kesinlik vermese bile, toplamı bir şey söyler. Kādî İyâz ve İbn Hacer şöyle
-      düşünür: Bir insanın cömertliğini anlatan onlarca küçük haberin her biri tek başına kesin değildir,
-      ama hepsi birlikte onun cömert olduğunu gösterir. Mucize haberlerinin toplamı da böyledir.
+      Haberlerin toplamı da kesin bilgi verir. İbn Hacer şu örneği kullanır: Hâtim'in cömertliğini ve
+      Ali'nin cesaretini, tek tek küçük haberlerin toplamından kesin olarak biliriz. Peygamberimizin
+      elinde birçok olağanüstü olayın görüldüğü de aynı yolla kesindir. Kādî İyâz da aynı şeyi söyler:
+      Olayların her biri ayrı ayrı bu dereceye ulaşmasa da hepsi birlikte ulaşır.
     atiflar:
-      - kaynak: "es-sifa"
-        yer: "c. 1, s. 254"
-        url: "https://shamela.ws/book/1753/262"
-        alinti: >-
-          قَدْ جَرَى عَلَى يَدَيْهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ آيَاتٌ وَخَوارِقُ عَادَاتٍ إنْ لم يبلغا وَاحِدٌ مِنْهَا مُعَيَّنًا الْقَطْعَ فَيَبْلُغُهَا جَمِيعُهَا
       - kaynak: "fethul-bari"
         yer: "c. 6, s. 582"
         url: "https://shamela.ws/book/1673/3776"
         alinti: >-
           وَمَجْمُوعُ ذَلِكَ يُفِيدُ الْقَطْعَ بِأَنَّهُ ظَهَرَ عَلَى يَدِهِ ﷺ مِنْ خَوَارِقِ الْعَادَاتِ شَيْءٌ كَثِيرٌ، كَمَا يُقْطَعُ بِوُجُودِ جُودِ حَاتِمٍ وَشَجَاعَةِ عَلِيٍّ، وَإِنْ كَانَتْ أَفْرَادُ ذَلِكَ ظَنِّيَّةً وَرَدَتْ مَوْرِدَ الْآحَادِ
+      - kaynak: "es-sifa"
+        yer: "c. 1, s. 254"
+        url: "https://shamela.ws/book/1753/262"
+        alinti: >-
+          قَدْ جَرَى عَلَى يَدَيْهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ آيَاتٌ وَخَوارِقُ عَادَاتٍ إنْ لم يبلغا وَاحِدٌ مِنْهَا مُعَيَّنًا الْقَطْعَ فَيَبْلُغُهَا جَمِيعُهَا
   - dayanak: "akil"
     metin: >-
-      Olayların bir kısmı kalabalık önünde geçer. Kādî İyâz, bunları anlatana hiçbir sahâbînin karşı
-      çıkmadığına, oysa onların başka konularda birbirini düzelttiğine dikkat çeker.
+      Olayların bir kısmı kalabalık önünde geçti. Kādî İyâz, bunları anlatana hiçbir sahâbînin karşı
+      çıkmadığına, oysa onların başka konularda birbirini düzelttiğine dikkat çeker. Ona göre orada
+      bulunup susanların susması, onay demektir.
     atiflar:
       - kaynak: "es-sifa"
         yer: "c. 1, s. 256"
@@ -381,6 +385,14 @@ hukumAdimlari:
         alinti: >-
           وَلَمْ يُؤْثَرْ عَنْ أَحَد مِنَ الصَّحَابَةِ مُخَالَفَةٌ لِلرَّاوِي فِيمَا حَكَاهُ وَلَا إِنْكَارٌ عَمَّا ذُكِرَ عَنْهُمْ أَنَّهُمْ رَأوْهُ، كَمَا رَوَاهُ فَسُكُوتُ السَّاكِتِ مِنْهُمْ كَنُطْقِ، النَّاطِقِ، إِذْ هُمُ الْمُنَزَّهُونَ عَنِ السَّكُوتِ عَلَى بَاطِلٍ وَالمُدَاهَنَةِ فِي كَذِبٍ
 bolumler:
+  - baslik: "Sahih hadislerde anlatılanlar"
+    katman: "aciklama"
+    metin: >-
+      Aşağıdaki hadislerin hepsi Buhârî'nin Sahîh'indedir. Ortak bir yönleri göze çarpar: Çoğu bir gösteri
+      değil, bir ihtiyaç ânıdır. Susuz kalan bir topluluk, üç gündür aç insanlar, kuraklıktan kırılan
+      hayvanlar… Hendek'te yemeği dağıtan Peygamberimizin kendisi de karnına taş bağlamıştır.
+    hadisler: ["parmaklardan-su-buhari-3576", "hendek-yemegi-buhari-4101", "hurma-kutugu-buhari-3584", "yagmur-duasi-buhari-1013", "ay-yarildi-buhari-3636"]
+    atiflar: []
   - baslik: "Mucize ne demek?"
     katman: "aciklama"
     metin: >-
@@ -400,27 +412,22 @@ bolumler:
       - kaynak: "bakkal-hissi-mucize-2025"
         yer: "özet ve sonuç bölümü"
         url: "https://dergipark.org.tr/en/pub/akdenizilahiyatdergisi/issue/91335/1664718"
-  - baslik: "Sahih hadislerde anlatılanlar"
+  - baslik: "Âlimler sağlamı zayıftan nasıl ayırdı?"
     katman: "aciklama"
     metin: >-
-      Bu rivayetlerde ortak bir yön göze çarpar: Çoğu bir gösteri değil, bir ihtiyaç ânıdır. Susuz kalan
-      bir topluluk, üç gündür aç insanlar, kuraklıktan kırılan hayvanlar… Hendek'te yemeği dağıtan
-      Peygamberimizin kendisi de karnına taş bağlamıştır.
-    hadisler: ["parmaklardan-su-buhari-3576", "hendek-yemegi-buhari-4101", "hurma-kutugu-buhari-3584", "yagmur-duasi-buhari-1013"]
-    atiflar: []
-  - baslik: "Sevilen ama sağlam olmayan anlatılar"
-    katman: "aciklama"
-    metin: >-
-      Kitaplarda ve ilahilerde karşına çıkabilecek bazı anlatıları hadis âlimleri zayıf ya da uydurma
-      bulmuştur. Mağaradaki güvercinler, Kisrâ'nın sarayı, konuşan keler, ceylanın selamı bunlardandır.
-      Bunu ilk söyleyenler dine dışarıdan bakanlar değil, Zehebî, İbn Kesîr, İbn Hacer gibi âlimlerin
-      kendileridir.
+      Hadis âlimleri, çok sevdikleri Peygamberleri hakkındaki güzel anlatıları bile elekten geçirdi. İbn
+      Kesîr, güneşin geri dönmesi rivayetini incelerken, Peygamberimizin değerini çok yüce saydığını, yine
+      de yalnız sahih bulduğunu söyleyeceğini belirtir.
 
-      Zayıf demek “kesin yalan” demek değildir; “Peygamberimizin hayatında olduğunu güvenle söyleyemeyiz”
-      demektir. Uydurma ise ona ait gibi anlatılamaz. İbn Kesîr, güneşin geri dönmesi rivayetini
-      incelerken, Peygamberimizin değerini çok yüce saydığını, yine de yalnız sahih bulduğunu
-      söyleyeceğini belirtir. Ayrıntılar Derin bölümündedir.
+      Bu elekten geçemeyenler de bellidir: Mağaradaki güvercinler, Kisrâ'nın sarayı, konuşan keler,
+      ceylanın selamı… Zehebî, İbn Kesîr ve İbn Hacer gibi âlimler bunların zayıf ya da senetsiz olduğunu
+      açıkça yazmıştır. Biz de onları delil diye sunmuyoruz; her birinin hükmü Derin bölümündedir.
     atiflar:
+      - kaynak: "el-bidaye"
+        yer: "c. 8, s. 569"
+        url: "https://shamela.ws/book/4445/4746"
+        alinti: >-
+          هَذَا الْحَدِيثُ ضَعِيفٌ وَمُنْكَرٌ مِنْ جَمِيعِ طُرُقِهِ، فَلَا تَخْلُو وَاحِدَةٌ مِنْهَا عَنْ شِيعِيٍّ وَمَجْهُولِ الْحَالِ، وَشِيعِيٍّ وَمَتْرُوكٍ
       - kaynak: "tarihul-islam"
         yer: "c. 1, s. 491"
         url: "https://shamela.ws/book/35100/828"
@@ -429,45 +436,103 @@ bolumler:
         yer: "c. 4, s. 454"
         url: "https://shamela.ws/book/4445/2172"
         alinti: "وَهَذَا حَدِيثٌ غَرِيبٌ جِدًّا مِنْ هَذَا الْوَجْهِ"
-      - kaynak: "el-bidaye"
-        yer: "c. 8, s. 569"
-        url: "https://shamela.ws/book/4445/4746"
+      - kaynak: "fethul-bari"
+        yer: "c. 6, s. 592"
+        url: "https://shamela.ws/book/1673/3786"
         alinti: >-
-          هَذَا الْحَدِيثُ ضَعِيفٌ وَمُنْكَرٌ مِنْ جَمِيعِ طُرُقِهِ، فَلَا تَخْلُو وَاحِدَةٌ مِنْهَا عَنْ شِيعِيٍّ وَمَجْهُولِ الْحَالِ، وَشِيعِيٍّ وَمَتْرُوكٍ
-  - baslik: "İstenip de verilmeyen mucizeler"
+          وَالَّذِي أَقُولُ إِنَّهَا كُلُّهَا مُشْتَهِرَةٌ عِنْدَ النَّاسِ، وَأَمَّا مِنْ حَيْثُ الرِّوَايَةِ فَلَيْسَتْ عَلَى حَدٍّ سَوَاءٍ، فَإِنَّ حَنِينَ الْجِذْعِ وَانْشِقَاقَ الْقَمَرِ نُقِلَ كُلٌّ مِنْهُمَا نَقْلًا مُسْتَفِيضًا يُفِيدُ الْقَطْعَ عِنْدَ مَنْ يَطَّلِعُ عَلَى طُرُقِ ذَلِكَ مِنْ أَئِمَّةِ الْحَدِيثِ دُونَ غَيْرِهِمْ مِمَّنْ لَا مُمَارَسَةَ لَهُ فِي ذَلِكَ. وَأَمَّا تَسْبِيحُ الْحَصَى فَلَيْسَتْ لَهُ إِلَّا هَذِهِ الطَّرِيقُ الْوَاحِدَةُ مَعَ ضَعْفِهَا، وَأَمَّا تَسْلِيمُ الْغَزَالَةِ فَلَمْ نَجِدْ لَهُ إِسْنَادًا لَا مِنْ وَجْهٍ قَوِيٍّ وَلَا مِنْ وَجْهٍ ضَعِيفٍ
+  - baslik: "Mucize isteyenlere Kur'an ne dedi?"
     katman: "aciklama"
     metin: >-
-      Kur'an, Mekkelilerin mucize isteklerinin geri çevrildiğini de açıkça anlatır. İbn Abbas'tan gelen
-      rivayete göre Safâ tepesinin altına çevrilmesini istediler. Peygamberimize, “Olursa ve yine
-      inanmazlarsa öncekiler gibi helâk edilirler” denildi; o da beklemeyi, onlara zaman tanımayı seçti.
+      Ankebût 51, mucize isteyenlere, kendilerine okunan Kitab'ın yetip yetmediğini sorar. İbn Kesîr'e
+      göre bu Kitap zaten bütün mucizelerden büyüktür.
 
-      Ankebût 51 ise mucize isteyenlere, kendilerine okunan Kitab'ın yetip yetmediğini sorar. İbn Kesîr bu
-      Kitab'ı “bütün mucizelerden büyük” diye niteler.
-    ayetler: ["17:59", "29:50-51"]
+      Mekkeliler Safâ tepesinin altına çevrilmesini de istediler; Kur'an bu isteklerin karşılanmadığını
+      açıkça anlatır. İbn Abbas'tan gelen rivayete göre Peygamberimize, “Olursa ve yine inanmazlarsa
+      öncekiler gibi helâk edilirler” denildi. O da beklemeyi, onlara zaman tanımayı seçti.
+    ayetler: ["29:50-51", "17:59"]
     hadisler: []
     atiflar:
       - kaynak: "ibn-kesir"
-        yer: "c. 5, s. 90"
-        url: "https://shamela.ws/book/8473/2501"
+        yer: "c. 6, s. 287"
+        url: "https://shamela.ws/book/8473/3192"
         alinti: >-
-          سأل أهل مكة النبي ﷺ أن يجعل لهم الصفا ذهبًا، وأن ينحي الجبال عنهم فيزرعوا، فقيل له: إن شئت أن نستأني بهم، وإن شئت أن نُؤتيهم الذي سألوا، فإن كفروا أهلكوا كما أهلكتُ من كان قبلهم من الأمم: قال: "لا بل استأن بهم
+          وقد جاءهم بالكتاب العزيز الذي لا يأتيه الباطل من بين يديه، ولا من خلفه تنزيل من حكيم حميد، الذي هو أعظم من كل معجزة، إذ عجزت الفصحاء والبلغاء عن معارضته، بل عن معارضة عشر سور من مثله، بل عن معارضة سورة منه
       - kaynak: "ibn-kesir"
         yer: "c. 6, s. 287"
         url: "https://shamela.ws/book/8473/3192"
         alinti: >-
           فإنه لو علم أنكم تهتدون لأجابكم إلى سؤالكم؛ لأن ذلك سهل عليه، يسير لديه، ولكنه يعلم منكم أنما قصدكم التعنت والامتحان، فلا يجيبكم إلى ذلك
       - kaynak: "ibn-kesir"
-        yer: "c. 6, s. 287"
-        url: "https://shamela.ws/book/8473/3192"
+        yer: "c. 5, s. 90"
+        url: "https://shamela.ws/book/8473/2501"
         alinti: >-
-          وقد جاءهم بالكتاب العزيز الذي لا يأتيه الباطل من بين يديه، ولا من خلفه تنزيل من حكيم حميد، الذي هو أعظم من كل معجزة، إذ عجزت الفصحاء والبلغاء عن معارضته، بل عن معارضة عشر سور من مثله، بل عن معارضة سورة منه
+          سأل أهل مكة النبي ﷺ أن يجعل لهم الصفا ذهبًا، وأن ينحي الجبال عنهم فيزرعوا، فقيل له: إن شئت أن نستأني بهم، وإن شئت أن نُؤتيهم الذي سألوا، فإن كفروا أهلكوا كما أهلكتُ من كان قبلهم من الأمم: قال: "لا بل استأن بهم
   - baslik: "Diğer sahih rivayetler"
     katman: "derin"
     metin: >-
       Yemeğin tesbihi, Mekke'de selam veren taş, Kudüs'ün gözünün önüne getirilmesi ve Bedir'de düşman
       ileri gelenlerinin düşeceği yerlerin gösterilmesi de Buhârî veya Müslim'de yer alır.
-    hadisler: ["ay-yarildi-buhari-3636", "yemegin-tesbihi-buhari-3579", "kudus-gosterildi-buhari-3886", "selam-veren-tas-muslim-2277", "bedir-olum-yerleri-muslim-1779", "vahiy-mucizesi-buhari-4981"]
+    hadisler: ["yemegin-tesbihi-buhari-3579", "kudus-gosterildi-buhari-3886", "selam-veren-tas-muslim-2277", "bedir-olum-yerleri-muslim-1779", "vahiy-mucizesi-buhari-4981"]
     atiflar: []
+  - baslik: "Ay'ın yarılması: ayet nasıl anlaşıldı?"
+    katman: "derin"
+    metin: >-
+      Olay ayette geçtiği için haberin kendisi tartışılmaz; tartışılan, ayetin nasıl anlaşılacağıdır.
+      Çoğunluk “Ay yarıldı” diye anlar. Kurtubî, “henüz olmadı, kıyamete yakın olacak” diyenleri de
+      aktarır; Mâverdî'nin bunu çoğunluğun görüşü saydığını da not eder. İbn Kesîr ise âlimlerin, olayın
+      Peygamberimiz zamanında gerçekleştiğinde birleştiğini söyler. Kurtubî, Râzî ve İbn Hacer de olayın
+      gerçekleştiği görüşünü tercih eder.
+
+      İbn Hacer, başka ülkelerden bu konuda hiçbir şey aktarılmadığını açıkça yazar. Âlimlerin buna
+      verdiği cevaplar neden kayıt bulunmayabileceğini açıklar; olayın bağımsız bir kanıtı olarak
+      sunulmaz. İnternette dolaşan “NASA Ay'ın yarıldığını doğruladı” iddiası için güvenilir bir kaynak
+      bulamadık; bu yüzden onu delil olarak kullanmıyoruz.
+    atiflar:
+      - kaynak: "fethul-bari"
+        yer: "c. 7, s. 186"
+        url: "https://shamela.ws/book/1673/4014"
+        alinti: >-
+          لَكِنْ ذَهَبَ بَعْضُ أَهْلِ الْعِلْمِ مِنَ الْقُدَمَاءِ أَنَّ الْمُرَادَ بِقَوْلِهِ: ﴿وَانْشَقَّ الْقَمَرُ﴾ أَيْ سَيَنْشَقُّ كَمَا قَالَ تَعَالَى: ﴿أَتَى أَمْرُ اللَّهِ﴾ أَيْ سَيَأْتِي، وَالنُّكْتَةُ فِي ذَلِكَ إِرَادَةُ الْمُبَالَغَةِ فِي تَحَقُّقِ وُقُوعِ ذَلِكَ، فَنُزِّلَ مَنْزِلَةَ الْوَاقِعِ. وَالَّذِي ذَهَبَ إِلَيْهِ الْجُمْهُورُ أَصَحُّ كَمَا جَزَمَ بِهِ ابْنُ مَسْعُودٍ، وَحُذَيْفَةُ وَغَيْرُهُمَا
+      - kaynak: "kurtubi"
+        yer: "c. 17, s. 126"
+        url: "https://shamela.ws/book/20855/6393"
+        alinti: >-
+          وَقَالَ قَوْمٌ: لَمْ يَقَعِ انْشِقَاقُ الْقَمَرِ بَعْدُ وَهُوَ مُنْتَظَرٌ، أَيِ اقْتَرَبَ قِيَامُ السَّاعَةِ وَانْشِقَاقُ الْقَمَرِ، وَأَنَّ السَّاعَةَ إِذَا قَامَتِ انْشَقَّتِ السَّمَاءُ بِمَا فِيهَا مِنَ الْقَمَرِ وَغَيْرِهِ. وَكَذَا قَالَ الْقُشَيْرِيُّ. وَذَكَرَ الْمَاوَرْدِيُّ: أَنَّ هَذَا قَوْلُ الْجُمْهُورِ، وَقَالَ: لِأَنَّهُ إِذَا انْشَقَّ مَا بَقِيَ أَحَدٌ إِلَّا رَآهُ، لِأَنَّهُ آيَةٌ وَالنَّاسُ فِي الْآيَاتِ سَوَاءٌ
+      - kaynak: "kurtubi"
+        yer: "c. 17, s. 126"
+        url: "https://shamela.ws/book/20855/6393"
+        alinti: >-
+          وَقَدْ ثَبَتَ بِنَقْلِ الْآحَادِ الْعُدُولِ أَنَّ الْقَمَرَ انْشَقَّ بِمَكَّةَ، وَهُوَ ظَاهِرُ التَّنْزِيلِ، وَلَا يَلْزَمُ أَنْ يَسْتَوِيَ النَّاسُ فِيهَا، لِأَنَّهَا كَانَتْ آيَةً لَيْلِيَّةً
+      - kaynak: "ibn-kesir"
+        yer: "c. 7, s. 472"
+        url: "https://shamela.ws/book/8473/3970"
+        alinti: >-
+          قد كان هذا في زمان رسول الله ﷺ، كما ثبت ذلك في الأحاديث المتواترة بالأسانيد الصحيحة. وقد ثبت في الصحيح عن ابن مسعود أنه قال: "خمس قد مضين: الروم، والدخان، واللزام، والبطشة، والقمر". وهذا أمر متفق عليه بين العلماء أي انشقاق القمر قد وقع في زمان النبي ﷺ وأنه كان إحدى المعجزات الباهرات
+      - kaynak: "razi"
+        yer: "c. 29, s. 288"
+        url: "https://shamela.ws/book/23635/5366"
+        alinti: "وَقَالَ بَعْضُ الْمُفَسِّرِينَ الْمُرَادُ سَيَنْشَقُّ، وَهُوَ بَعِيدٌ"
+      - kaynak: "fethul-bari"
+        yer: "c. 7, s. 186"
+        url: "https://shamela.ws/book/1673/4014"
+        alinti: >-
+          وَلَكِنْ لَمْ يُنْقَلْ عَنْ أَحَدٍ مِنْ أَهْلِ الْأَرْضِ شَيْءٌ مِنْ ذَلِكَ، فَالِاقْتِصَارُ حِينَئِذٍ عَلَى أَنَّ الْجَوَابَ الَّذِي ذَكَرَهُ الْخَطَّابِيُّ وَمَنْ تَبِعَهُ أَوْضَحُ
+  - baslik: "Rivayetlerin dereceleri"
+    katman: "derin"
+    metin: >-
+      İbn Hacer, meşhur mucize rivayetlerini tek kefeye koymaz. Hurma kütüğü ve Ay'ın yarılması çok yoldan
+      gelir; bu kesinlik, rivayet yollarını inceleyen uzmanlar için geçerlidir. Çakıl taşlarının tesbihi
+      tek ve zayıf bir yolla gelir. Ceylanın selamı için hiçbir senet bulamadığını söyler.
+
+      Zayıf demek “kesin yalan” demek değildir; “Peygamberimizin hayatında olduğunu güvenle söyleyemeyiz”
+      demektir. Uydurma ise ona ait gibi anlatılamaz.
+    atiflar:
+      - kaynak: "fethul-bari"
+        yer: "c. 6, s. 592"
+        url: "https://shamela.ws/book/1673/3786"
+        alinti: >-
+          وَالَّذِي أَقُولُ إِنَّهَا كُلُّهَا مُشْتَهِرَةٌ عِنْدَ النَّاسِ، وَأَمَّا مِنْ حَيْثُ الرِّوَايَةِ فَلَيْسَتْ عَلَى حَدٍّ سَوَاءٍ، فَإِنَّ حَنِينَ الْجِذْعِ وَانْشِقَاقَ الْقَمَرِ نُقِلَ كُلٌّ مِنْهُمَا نَقْلًا مُسْتَفِيضًا يُفِيدُ الْقَطْعَ عِنْدَ مَنْ يَطَّلِعُ عَلَى طُرُقِ ذَلِكَ مِنْ أَئِمَّةِ الْحَدِيثِ دُونَ غَيْرِهِمْ مِمَّنْ لَا مُمَارَسَةَ لَهُ فِي ذَلِكَ. وَأَمَّا تَسْبِيحُ الْحَصَى فَلَيْسَتْ لَهُ إِلَّا هَذِهِ الطَّرِيقُ الْوَاحِدَةُ مَعَ ضَعْفِهَا، وَأَمَّا تَسْلِيمُ الْغَزَالَةِ فَلَمْ نَجِدْ لَهُ إِسْنَادًا لَا مِنْ وَجْهٍ قَوِيٍّ وَلَا مِنْ وَجْهٍ ضَعِيفٍ
   - baslik: "Mağaranın ağzında ne vardı?"
     katman: "derin"
     metin: >-
@@ -633,19 +698,16 @@ itirazlar:
       olduğunu söylüyor (Ankebût 50). İsrâ 59 da mucizelerin gönderilmediğini söylüyor. Öyleyse
       hadislerdeki su, yemek ve kütük anlatıları sonradan eklenmiş olmasın?
     cevap: >-
-      Bu, en ciddi itirazdır ve Müslüman âlimlerin içinden de dile getirilmiştir. Ali Bakkal'ın
-      aktardığına göre Muhammed Abduh ve Reşîd Rızâ, Peygamberimizin Kur'an dışında hissî mucizesi
-      olmadığını savunmuştur.
+      Hayır. Bu ayetler, inkârcıların şart koşarak istediği mucizeleri anlatır; her türlü olağanüstü olayı
+      değil. Râzî ve İbn Kesîr İsrâ 59'u, Safâ'nın altın olması gibi isteklerle açıklar. Hadislerdeki
+      olayların çoğu ise inkârcıyı ikna için değil, inananların arasında ve bir sıkıntı ânında olur: Susuz
+      kalana su, aç kalana yemek.
 
-      Klasik cevap şudur: Bu ayetler, inkârcıların şart koşarak istediği mucizeleri anlatır; her türlü
-      olağanüstü olayı değil. Râzî ve İbn Kesîr İsrâ 59'u, Safâ'nın altın olması gibi isteklerle açıklar.
-      Hadislerdeki olayların çoğu ise inkârcıyı ikna için değil, inananların arasında ve bir sıkıntı
-      ânında olur. Bakkal da benzer bir ayrım yapar: Hidayet, yani ikna amaçlı hissî mucize yoktur; yardım
-      (nusret) amaçlı olanlar çoktur.
+      Çağdaş araştırmacı Ali Bakkal da aynı ayrımı yapar: İkna (hidayet) amaçlı hissî mucize yoktur;
+      yardım (nusret) amaçlı olanlar çoktur. Böylece ayetlerle hadisler çelişmez, birbirini tamamlar.
 
-      Cevabın sınırı: Ay'ın yarılması bu ayrıma tam uymaz, çünkü rivayetlere göre Mekkelilerin isteği
-      üzerine olmuştur. Klasik âlimler olayı ayet ve hadislere dayanarak yine de kabul eder; Reşîd Rızâ
-      ise, isteklere hep olumsuz cevap verilmesini gerekçelerinden biri sayarak reddeder.
+      Bu soruyu Müslüman âlimlerden soranlar da olmuştur; onların görüşü ve Ay'ın yarılmasının bu
+      ayrımdaki yeri Derin bölümündedir.
     atiflar:
       - kaynak: "razi"
         yer: "c. 20, s. 359"
@@ -662,14 +724,16 @@ itirazlar:
         url: "https://dergipark.org.tr/en/pub/akdenizilahiyatdergisi/issue/91335/1664718"
   - itiraz: "Ay gerçekten yarılsaydı bütün dünya görürdü. Neden başka milletlerin kayıtlarında yok?"
     cevap: >-
-      Bu soru yeni değildir; Râzî, Kādî İyâz ve İbn Hacer onu kitaplarında tartışır. Verdikleri cevaplar
-      şunlardır: Olay gece ve kısa bir anda oldu, insanların çoğu uykuda ya da evindeydi. Ay her yerde
-      aynı anda görünmez. Râzî, tarihçilerin bunu tutulma gibi bir şey sanıp yazmamış olabileceğini ekler.
+      Çünkü olay gece oldu ve onu isteyen küçük bir topluluğa gösterildi. İnsanların çoğu uykuda ya da
+      evindeydi. Üstelik Ay her yerde aynı anda görünmez: Bir ülkede doğmuşken başka bir ülkede henüz
+      doğmamıştır.
 
-      Cevabın sınırı: Bunlar neden kayıt bulunmayabileceğini açıklar, olayı bağımsız olarak kanıtlamaz.
-      İbn Hacer de başka ülkelerden bu konuda hiçbir şey aktarılmadığını açıkça söyler. İnternette dolaşan
-      “NASA Ay'ın yarıldığını doğruladı” iddiası için güvenilir bir kaynak bulamadık; bu yüzden delil
-      olarak kullanmıyoruz. Bu olaya inanmanın dayanağı ayet ve hadistir.
+      Bu soru yeni değildir; Râzî, Kādî İyâz ve İbn Hacer onu yüzyıllar önce kitaplarında cevaplamıştır.
+      Râzî, gökyüzünü izleyenlerin bunu tutulma gibi bir şey sanıp yazmadığını ekler. Ona göre bu olayın
+      en güçlü delili Kur'an'dır.
+
+      Cevabın sınırı: Başka ülkelerden bir kayıt aktarılmamıştır; olaya inanmanın dayanağı ayet ve
+      hadistir.
     hadisler: ["ay-yarildi-buhari-3636"]
     atiflar:
       - kaynak: "razi"
@@ -694,31 +758,37 @@ itirazlar:
           وَلَكِنْ لَمْ يُنْقَلْ عَنْ أَحَدٍ مِنْ أَهْلِ الْأَرْضِ شَيْءٌ مِنْ ذَلِكَ، فَالِاقْتِصَارُ حِينَئِذٍ عَلَى أَنَّ الْجَوَابَ الَّذِي ذَكَرَهُ الْخَطَّابِيُّ وَمَنْ تَبِعَهُ أَوْضَحُ
   - itiraz: "Her din kendi kurucusu için mucize anlatır. Bunlara neden inanalım?"
     cevap: >-
-      Haklı bir soru; bu yüzden anlatıları tek tek tartmak gerekir. Hadis âlimleri de tam bunu yapmış,
-      sevdikleri Peygamber hakkındaki rivayetleri bile zayıf ve uydurma diye elemiştir. Geriye kalanlar
-      için iki gerekçe sunarlar: aynı olayların birçok yoldan gelmesi ve kalabalık önünde geçtiği hâlde
-      itiraz edilmemesi.
+      Çünkü en büyük delil geçmişte kalmış bir anlatı değil, bugün elinde tutabileceğin bir kitaptır. İbn
+      Hacer, Peygamberimizin en meşhur mucizesinin Kur'an olduğunu söyler; onu açıp kendin
+      değerlendirebilirsin.
 
-      Cevabın sınırı: Bu gerekçeler, hadis aktarımına baştan güvenmeyen birini tek başına ikna
-      etmeyebilir. İbn Hacer de bu kesinliğin, rivayet yollarını inceleyen uzmanlar için geçerli olduğunu
-      belirtir. Klasik âlimlerin peygamberliğin temel delili olarak önce Kur'an'ı göstermesi bundan dolayı
-      önemlidir.
+      Diğer mucizeler için de “inan, geç” denmemiştir. Hadis âlimleri rivayetleri tek tek tartmış,
+      sevdikleri Peygamber hakkındaki anlatıları bile zayıf ya da uydurma diye elemiştir. Geriye kalanlar
+      için iki gerekçe sunarlar: Aynı olay birçok yoldan gelir ve kalabalık önünde geçtiği hâlde kimse
+      itiraz etmez.
+
+      Cevabın sınırı: Bu iki gerekçe, hadis aktarımına baştan güvenmeyen birini tek başına ikna
+      etmeyebilir; bu yüzden önce Kur'an gelir.
     atiflar:
-      - kaynak: "es-sifa"
-        yer: "c. 1, s. 256"
-        url: "https://shamela.ws/book/1753/264"
-        alinti: >-
-          وَلَمْ يُؤْثَرْ عَنْ أَحَد مِنَ الصَّحَابَةِ مُخَالَفَةٌ لِلرَّاوِي فِيمَا حَكَاهُ وَلَا إِنْكَارٌ عَمَّا ذُكِرَ عَنْهُمْ أَنَّهُمْ رَأوْهُ، كَمَا رَوَاهُ فَسُكُوتُ السَّاكِتِ مِنْهُمْ كَنُطْقِ، النَّاطِقِ، إِذْ هُمُ الْمُنَزَّهُونَ عَنِ السَّكُوتِ عَلَى بَاطِلٍ وَالمُدَاهَنَةِ فِي كَذِبٍ
-      - kaynak: "fethul-bari"
-        yer: "c. 6, s. 592"
-        url: "https://shamela.ws/book/1673/3786"
-        alinti: >-
-          وَالَّذِي أَقُولُ إِنَّهَا كُلُّهَا مُشْتَهِرَةٌ عِنْدَ النَّاسِ، وَأَمَّا مِنْ حَيْثُ الرِّوَايَةِ فَلَيْسَتْ عَلَى حَدٍّ سَوَاءٍ، فَإِنَّ حَنِينَ الْجِذْعِ وَانْشِقَاقَ الْقَمَرِ نُقِلَ كُلٌّ مِنْهُمَا نَقْلًا مُسْتَفِيضًا يُفِيدُ الْقَطْعَ عِنْدَ مَنْ يَطَّلِعُ عَلَى طُرُقِ ذَلِكَ مِنْ أَئِمَّةِ الْحَدِيثِ دُونَ غَيْرِهِمْ مِمَّنْ لَا مُمَارَسَةَ لَهُ فِي ذَلِكَ. وَأَمَّا تَسْبِيحُ الْحَصَى فَلَيْسَتْ لَهُ إِلَّا هَذِهِ الطَّرِيقُ الْوَاحِدَةُ مَعَ ضَعْفِهَا، وَأَمَّا تَسْلِيمُ الْغَزَالَةِ فَلَمْ نَجِدْ لَهُ إِسْنَادًا لَا مِنْ وَجْهٍ قَوِيٍّ وَلَا مِنْ وَجْهٍ ضَعِيفٍ
       - kaynak: "fethul-bari"
         yer: "c. 6, s. 582"
         url: "https://shamela.ws/book/1673/3776"
         alinti: >-
           وَأَشْهَرُ مُعْجِزَاتِ النَّبِيِّ ﷺ الْقُرْآنُ لِأَنَّهُ ﷺ تَحَدَّى بِهِ الْعَرَبَ - وَهُمْ أَفْصَحُ النَّاسِ لِسَانًا وَأَشَدُّهُمُ اقْتِدَارًا عَلَى الْكَلَامِ - بِأَنْ يَأْتُوا بِسُورَةٍ مِثْلِهِ فَعَجَزُوا
+      - kaynak: "fethul-bari"
+        yer: "c. 6, s. 582"
+        url: "https://shamela.ws/book/1673/3776"
+        alinti: "وَمِنْ أَظْهَرِ مُعْجِزَاتِ الْقُرْآنِ إِبْقَاؤُهُ مَعَ اسْتِمْرَارِ الْإِعْجَازِ"
+      - kaynak: "fethul-bari"
+        yer: "c. 6, s. 592"
+        url: "https://shamela.ws/book/1673/3786"
+        alinti: >-
+          وَالَّذِي أَقُولُ إِنَّهَا كُلُّهَا مُشْتَهِرَةٌ عِنْدَ النَّاسِ، وَأَمَّا مِنْ حَيْثُ الرِّوَايَةِ فَلَيْسَتْ عَلَى حَدٍّ سَوَاءٍ، فَإِنَّ حَنِينَ الْجِذْعِ وَانْشِقَاقَ الْقَمَرِ نُقِلَ كُلٌّ مِنْهُمَا نَقْلًا مُسْتَفِيضًا يُفِيدُ الْقَطْعَ عِنْدَ مَنْ يَطَّلِعُ عَلَى طُرُقِ ذَلِكَ مِنْ أَئِمَّةِ الْحَدِيثِ دُونَ غَيْرِهِمْ مِمَّنْ لَا مُمَارَسَةَ لَهُ فِي ذَلِكَ. وَأَمَّا تَسْبِيحُ الْحَصَى فَلَيْسَتْ لَهُ إِلَّا هَذِهِ الطَّرِيقُ الْوَاحِدَةُ مَعَ ضَعْفِهَا، وَأَمَّا تَسْلِيمُ الْغَزَالَةِ فَلَمْ نَجِدْ لَهُ إِسْنَادًا لَا مِنْ وَجْهٍ قَوِيٍّ وَلَا مِنْ وَجْهٍ ضَعِيفٍ
+      - kaynak: "es-sifa"
+        yer: "c. 1, s. 256"
+        url: "https://shamela.ws/book/1753/264"
+        alinti: >-
+          وَلَمْ يُؤْثَرْ عَنْ أَحَد مِنَ الصَّحَابَةِ مُخَالَفَةٌ لِلرَّاوِي فِيمَا حَكَاهُ وَلَا إِنْكَارٌ عَمَّا ذُكِرَ عَنْهُمْ أَنَّهُمْ رَأوْهُ، كَمَا رَوَاهُ فَسُكُوتُ السَّاكِتِ مِنْهُمْ كَنُطْقِ، النَّاطِقِ، إِذْ هُمُ الْمُنَزَّهُونَ عَنِ السَّكُوتِ عَلَى بَاطِلٍ وَالمُدَاهَنَةِ فِي كَذِبٍ
 tefsirler:
   - mufessir: "İbn Kesîr (ö. h. 774) · Tefsîru'l-Kur'âni'l-azîm"
     ozet: >-
@@ -796,8 +866,9 @@ gorusler:
   - sahip: "Tek mucize Kur'an diyenler"
     gorus: >-
       Önceki peygamberlerin hissî mucizeleri vardır, ama Peygamberimizin mucizesi yalnız Kur'an'dır.
-      Bakkal bu görüşte Muhammed Abduh, Reşîd Rızâ ve İzzet Derveze gibi isimleri sayar. (Bu görüşleri
-      kendi eserlerinden değil, Bakkal'ın aktarımından verdik.)
+      Bakkal bu görüşte Muhammed Abduh, Reşîd Rızâ ve İzzet Derveze gibi isimleri sayar. Reşîd Rızâ,
+      mucize isteklerine hep olumsuz cevap verilmesini gerekçelerinden biri sayarak Ay'ın yarılmasını da
+      reddeder. (Bu görüşleri kendi eserlerinden değil, Bakkal'ın aktarımından verdik.)
     atiflar:
       - kaynak: "bakkal-hissi-mucize-2025"
         yer: "s. 27 ve sonuç bölümü"
@@ -814,7 +885,9 @@ gorusler:
     gorus: >-
       Mucizeleri amacına göre ayırır: ikna, yardım ve helâk. Ona göre Peygamberimizin ikna amaçlı hissî
       mucizesi yoktur, ama yardım amaçlı olanları çoktur. Böylece hem Kur'an'daki olumsuz cevaplar hem de
-      sahih hadisler birlikte anlaşılır.
+      sahih hadisler birlikte anlaşılır. Ay'ın yarılması bu ayrıma tam uymaz, çünkü rivayetlere göre
+      Mekkelilerin isteği üzerine olmuştur; klasik âlimler olayı ayet ve hadislere dayanarak yine de kabul
+      eder.
     atiflar:
       - kaynak: "bakkal-hissi-mucize-2025"
         yer: "sonuç bölümü"

@@ -6,18 +6,18 @@ bolum: "sorular"
 durum: "incelemede"
 sira: 9
 kisaCevap: >-
-  Sahih hadise göre Medine'de hastalanan küçük bir göçebe gruba, develerin sütünden ve idrarından
-  içmeleri söylendi. Bu, o çevrede bilinen bir tedaviydi; ibadet ya da herkese yönelik bir emir olarak
-  anlatılmaz. Mezhepler idrarın temizliğinde ve tedavide kullanımında ayrıldı. Bugün içilmemeli: Dünya
-  Sağlık Örgütü, MERS virüsü nedeniyle deve idrarı içmekten kaçınılmasını istiyor. Kanserde yararı da
-  gösterilemedi.
+  Medine'de hastalanan küçük bir göçebe grup Hz. Peygamber'den süt istedi. O da onları develerin
+  yanına gönderdi; süt ve idrar içmelerini söyledi. Sahih hadise göre iyileştiler. Deve idrarı o çağda
+  bilinen bir ilaçtı. Hadis bir hasta grubunun tedavisini anlatır; herkese içme emri vermez. Bugün ise
+  içilmemeli: Dünya Sağlık Örgütü, MERS virüsü nedeniyle deve idrarından kaçınılmasını istiyor;
+  izlenen kanser hastalarında da yarar görülmedi.
 gorsel:
   tur: "ozel"
   bilesen: "OGunBugun"
   ad: "“O gün / bugün” kartları"
   veri:
     baslik: "O gün ve bugün"
-    aciklama: "Aynı soruya iki ayrı zamandan bak: Medine'deki olay ve bugünkü tıp."
+    aciklama: "Medine'deki olay kendi çağının tıbbıyla anlaşılır; bugünün hastası bugünün tıbbına gider."
     uyari:
       baslik: "Bugün içilmemeli"
       metin: >-
@@ -73,7 +73,7 @@ gorsel:
               url: "https://shamela.ws/book/21739/79"
         bugun:
           metin: >-
-            MERS'in çiğ deve ürünleriyle bulaşması muhtemel sayılıyor. 20 hastanın 2'sinde bruselloz gelişti.
+            MERS'in çiğ deve ürünleriyle bulaşması olası sayılıyor. 20 hastanın 2'sinde bruselloz gelişti.
           kaynaklar:
             - ad: "Dünya Sağlık Örgütü, MERS bilgi notu"
               url: >-
@@ -115,9 +115,9 @@ hukumAdimlari:
           وَذَكَرَ ابْنُ إِسْحَاقَ فِي الْمَغَازِي أَنَّ قُدُومَهُمْ كَانَ بَعْدَ غَزْوَةِ ذِي قَرَدٍ وَكَانَتْ فِي جُمَادَى الْآخِرَةِ سَنَةَ سِتٍّ
   - dayanak: "hadis"
     metin: >-
-      Rivayetlerin toplamı bağlamı gösterir. Kendileri süt istemiştir; “Biz sütle geçinen insanlardık,
-      ekin insanı değildik” derler. Bir rivayette yalnız süt geçer. Ama idrarın anıldığı rivayetler de
-      sahihtir, yani “idrar hiç yoktu” demek doğru olmaz.
+      Süt isteyen, hastaların kendisiydi. “Biz sütle geçinen insanlardık, ekin insanı değildik” dediler.
+      Hz. Peygamber de onları develerin yanına gönderdi. Rivayetlerin birinde yalnız süt geçer,
+      diğerlerinde süt ve idrar birlikte anılır.
     hadisler: ["ureyneliler-sut-istedi-buhari-3018", "ureyneliler-yalniz-sut-buhari-5685"]
     atiflar:
       - kaynak: "buhari"
@@ -159,9 +159,9 @@ hukumAdimlari:
           وَالْمَشْهُورُ مِنْ مَذْهَبِنَا الْجَزْمُ بِنَجَاسَتِهِمَا […] وَاحْتَجَّ أَصْحَابُنَا بِقَوْلِ اللَّهِ تعالي (ويحرم عليهم الخبائث) وَالْعَرَبُ تَسْتَخْبِثُ هَذَا […] وَالْجَوَابُ عَنْ حَدِيثِ أَنَسٍ أَنَّهُ كَانَ لِلتَّدَاوِي وَهُوَ جَائِزٌ بِجَمِيعِ النَّجَاسَاتِ سِوَى الْخَمْرِ
   - dayanak: "kiyas"
     metin: >-
-      Tedavi izninin de sınırları konuşulmuştur. Ebû Hanîfe'ye göre bu olay o kişilere özgüdür; şifası
-      kesin olmayan bir haramla tedavi olunmaz. Nevevî'nin aktardığı Şâfiî görüşünde, yerini tutacak temiz
-      bir ilaç bulunmamalı ve bunu tıbbı bilen biri söylemelidir.
+      Tedavide kullanmaya koşul koyan fakihler vardır. Ebû Hanîfe'ye göre bu olay o kişilere özgüdür;
+      şifası kesin olmayan bir haramla tedavi olunmaz. Nevevî'nin aktardığı Şâfiî görüşünde ise iki koşul
+      vardır: yerini tutacak temiz bir ilaç bulunmayacak ve bunu tıbbı bilen biri söyleyecek.
     atiflar:
       - kaynak: "bedaius-sanai"
         yer: "c. 1, s. 62"
@@ -180,9 +180,8 @@ hukumAdimlari:
           قَالَ أَصْحَابُنَا وَإِنَّمَا يَجُوزُ ذَلِكَ إذَا كَانَ الْمُتَدَاوِي عَارِفًا بِالطِّبِّ يَعْرِفُ أَنَّهُ لَا يَقُومُ غَيْرُ هَذَا مَقَامَهُ أَوْ أَخْبَرَهُ بِذَلِكَ طَبِيبٌ مُسْلِمٌ عَدْلٌ
   - dayanak: "veri"
     metin: >-
-      Bugünkü tıbbî bilgi bu tabloya yeni bir şey ekler. Dünya Sağlık Örgütü insanlardan deve idrarı
-      içmekten kaçınmalarını ister; yapılan klinik gözlemde de yarar görülmemiştir. Bu bir fetva değil,
-      sağlık bilgisidir.
+      Bugünkü tıbbın sözü nettir. Dünya Sağlık Örgütü insanlardan deve idrarı içmekten kaçınmalarını
+      ister. İzlenen 20 kanser hastasının hiçbirinde de klinik yarar görülmemiştir.
     atiflar:
       - kaynak: "dso-mers-salgin-haberi-2025"
         yer: "24 Aralık 2025, tavsiye bölümü"
@@ -202,11 +201,35 @@ hukumAdimlari:
           no scientific evidence to support it.
         alintiDili: "en"
 bolumler:
+  - baslik: "O günün tıbbında deve idrarı"
+    metin: >-
+      Deve idrarı o çağda bilinen bir ilaçtı. Tâbiîn âlimi Zührî, Müslümanların onunla tedavi olduğunu ve
+      bunda sakınca görmediğini söyler. İbnü'l-Münzir de deve idrarının öteden beri ilaçlarda
+      kullanıldığını belirtir.
+
+      Hekimler de onu tanıyordu. İbn Kayyim'in naklettiğine göre İbn Sînâ, deve sütünü karında sıvı
+      toplanmasına (istiskā) karşı yararlı bulur; Arap diyarında zorunluluktan bu sütle yaşayan bir
+      topluluğun iyileştiğini anlatır. İdrarların en yararlısının da çöl devesininki olduğunu söyler.
+      Bunlar kendi çağının tıp bilgisidir; bugünkü anlamda denenmiş, güvenliği ölçülmüş ilaçlar değildir.
+    atiflar:
+      - kaynak: "buhari"
+        yer: "no: 5781 (c. 7, s. 140)"
+        url: "https://shamela.ws/book/1681/8650"
+        alinti: "قَدْ كَانَ الْمُسْلِمُونَ يَتَدَاوَوْنَ بِهَا فَلَا يَرَوْنَ بِذَلِكَ بَأْسًا"
+      - kaynak: "fethul-bari"
+        yer: "c. 1, s. 338"
+        url: "https://shamela.ws/book/1673/824"
+        alinti: >-
+          وَمَنْ زَعَمَ أَنَّ هَذَا خَاصٌّ بِأُولَئِكَ الْأَقْوَامِ فَلَمْ يُصِبْ، إِذِ الْخَصَائِصُ لَا تَثْبُتُ إِلَّا بِدَلِيلٍ، قَالَ: وَفِي تَرْكِ أَهْلِ الْعِلْمِ بَيْعَ النَّاسِ أَبْعَارَ الْغَنَمِ فِي أَسْوَاقِهِمْ وَاسْتِعْمَالَ أَبْوَالِ الْإِبِلِ فِي أَدْوِيَتِهِمْ قَدِيمًا وَحَدِيثًا مِنْ غَيْرِ نَكِيرٍ دَلِيلٌ عَلَى طَهَارَتِهَا
+      - kaynak: "zadul-mead"
+        yer: "c. 4, s. 44"
+        url: "https://shamela.ws/book/21713/1555"
+        alinti: >-
+          قَالَ صَاحِبُ " الْقَانُونِ ": وَلَا يُلْتَفَتُ إِلَى مَا يُقَالُ: مِنْ أَنَّ طَبِيعَةَ اللَّبَنِ مُضَادَّةٌ لِعِلَاجِ الِاسْتِسْقَاءِ. قَالَ: وَاعْلَمْ أَنَّ لَبَنَ النُّوقِ دَوَاءٌ نَافِعٌ لِمَا فِيهِ مِنَ الْجَلَاءِ بِرِفْقٍ، وَمَا فِيهِ مِنْ خَاصِّيَّةٍ وَأَنَّ هَذَا اللَّبَنَ شَدِيدُ الْمَنْفَعَةِ، فَلَوْ أَنَّ إِنْسَانًا أَقَامَ عَلَيْهِ بَدَلَ الْمَاءِ وَالطَّعَامِ شُفِيَ بِهِ، وَقَدْ جُرِّبَ ذَلِكَ فِي قَوْمٍ دُفِعُوا إِلَى بِلَادِ الْعَرَبِ فَقَادَتْهُمُ الضَّرُورَةُ إِلَى ذَلِكَ فَعُوفُوا. وَأَنْفَعُ الْأَبْوَالِ: بَوْلُ الْجَمَلِ الْأَعْرَابِيِّ، وَهُوَ النَّجِيبُ، انْتَهَى
   - baslik: "Bugün: neden içilmemeli?"
     metin: >-
       MERS, 2012'de tanımlanan ve develerden insana geçebilen bir virüsün yol açtığı solunum hastalığıdır.
-      Dünya Sağlık Örgütü'ne bildirilen vakaların yaklaşık %37'si ölmüştür. Örgüt, hafif vakalar gözden
-      kaçabildiği için gerçek oranın daha düşük olabileceğini de belirtir. Ruhsatlı bir aşısı ya da özel
+      Dünya Sağlık Örgütü'ne bildirilen vakaların yaklaşık %37'si ölmüştür. Ruhsatlı bir aşısı ya da özel
       ilacı henüz yoktur.
 
       Örgütün Aralık 2025 duyurusu açıktır: insanlar çiğ deve sütü ve deve idrarı içmekten kaçınmalıdır.
@@ -239,38 +262,13 @@ bolumler:
           Individuals at greater risk of developing severe disease should avoid contact with camels, handling
           or drinking raw camel milk or camel urine, or eating meat that has not been properly cooked.
         alintiDili: "en"
-  - baslik: "O günün tıbbında deve idrarı"
-    metin: >-
-      Deve idrarı yalnız bu olaya özgü değildi. Tâbiîn âlimi Zührî, Müslümanların onunla tedavi olduğunu
-      ve bunda sakınca görmediğini söyler. İbnü'l-Münzir de deve idrarının öteden beri ilaçlarda
-      kullanıldığını belirtir.
-
-      Hekimler de onu tanıyordu. İbn Kayyim'in naklettiğine göre İbn Sînâ, deve sütünü karında sıvı
-      toplanmasına (istiskā) karşı yararlı bulur ve idrarların en yararlısının çöl devesininki olduğunu
-      söyler. Bunlar kendi çağının tıp bilgisidir; bugünkü anlamda denenmiş, güvenliği ölçülmüş ilaçlar
-      değildir.
-    atiflar:
-      - kaynak: "buhari"
-        yer: "no: 5781 (c. 7, s. 140)"
-        url: "https://shamela.ws/book/1681/8650"
-        alinti: "قَدْ كَانَ الْمُسْلِمُونَ يَتَدَاوَوْنَ بِهَا فَلَا يَرَوْنَ بِذَلِكَ بَأْسًا"
-      - kaynak: "fethul-bari"
-        yer: "c. 1, s. 338"
-        url: "https://shamela.ws/book/1673/824"
-        alinti: >-
-          وَمَنْ زَعَمَ أَنَّ هَذَا خَاصٌّ بِأُولَئِكَ الْأَقْوَامِ فَلَمْ يُصِبْ، إِذِ الْخَصَائِصُ لَا تَثْبُتُ إِلَّا بِدَلِيلٍ، قَالَ: وَفِي تَرْكِ أَهْلِ الْعِلْمِ بَيْعَ النَّاسِ أَبْعَارَ الْغَنَمِ فِي أَسْوَاقِهِمْ وَاسْتِعْمَالَ أَبْوَالِ الْإِبِلِ فِي أَدْوِيَتِهِمْ قَدِيمًا وَحَدِيثًا مِنْ غَيْرِ نَكِيرٍ دَلِيلٌ عَلَى طَهَارَتِهَا
-      - kaynak: "zadul-mead"
-        yer: "c. 4, s. 44"
-        url: "https://shamela.ws/book/21713/1555"
-        alinti: >-
-          قَالَ صَاحِبُ " الْقَانُونِ ": وَلَا يُلْتَفَتُ إِلَى مَا يُقَالُ: مِنْ أَنَّ طَبِيعَةَ اللَّبَنِ مُضَادَّةٌ لِعِلَاجِ الِاسْتِسْقَاءِ. قَالَ: وَاعْلَمْ أَنَّ لَبَنَ النُّوقِ دَوَاءٌ نَافِعٌ لِمَا فِيهِ مِنَ الْجَلَاءِ بِرِفْقٍ، وَمَا فِيهِ مِنْ خَاصِّيَّةٍ وَأَنَّ هَذَا اللَّبَنَ شَدِيدُ الْمَنْفَعَةِ، فَلَوْ أَنَّ إِنْسَانًا أَقَامَ عَلَيْهِ بَدَلَ الْمَاءِ وَالطَّعَامِ شُفِيَ بِهِ، وَقَدْ جُرِّبَ ذَلِكَ فِي قَوْمٍ دُفِعُوا إِلَى بِلَادِ الْعَرَبِ فَقَادَتْهُمُ الضَّرُورَةُ إِلَى ذَلِكَ فَعُوفُوا. وَأَنْفَعُ الْأَبْوَالِ: بَوْلُ الْجَمَلِ الْأَعْرَابِيِّ، وَهُوَ النَّجِيبُ، انْتَهَى
   - baslik: "Hastalıkları neydi?"
     katman: "derin"
     metin: >-
       Kesin bilinmiyor. İbn Hacer rivayetleri birleştirir: önce açlıktan bitkin ve çok zayıftılar;
       toparlandıktan sonra şikâyet ettikleri ise Medine hummasıydı. İbn Kayyim hastalığın istiskā olduğunu
-      savunur. Bugünden geriye dönüp kesin teşhis koymak mümkün görünmüyor. Bu yüzden iyileşmenin ne
-      kadarının sütten ve beslenmeden, ne kadarının başka bir şeyden geldiğini de bilemeyiz.
+      savunur. Bugünden geriye dönüp kesin teşhis koymak mümkün görünmüyor. İyileşmenin ne kadarının
+      sütten ve beslenmeden, ne kadarının başka bir şeyden geldiği de bilinmiyor.
     atiflar:
       - kaynak: "fethul-bari"
         yer: "c. 1, s. 337"
@@ -300,7 +298,8 @@ bolumler:
 
       İkinci görüş bile kendiliğinden “herkes içsin” sonucunu vermez. Nitekim Ebû Hanîfe, Hz. Peygamber'in
       o kişilerin şifasını vahiyle bildiğini kabul eder ve tam da bu yüzden aynı şeyin başkaları için
-      söylenemeyeceği sonucuna varır.
+      söylenemeyeceği sonucuna varır. Bu tavsiyeyi vahye dayandıranlar iyileşmeyi o kişilere ve o
+      hastalığa özgü bir bilgiyle açıklayabilir; bunu bugün tarihî verilerle sınamak mümkün değildir.
     atiflar:
       - kaynak: "mukaddime-ibn-haldun"
         yer: "c. 1, s. 651"
@@ -326,10 +325,11 @@ bolumler:
       bakteri hastalığı) gelişti. Hastalar idrarı sütle karıştırarak içiyordu; bu yüzden enfeksiyonun
       hangisinden geldiği ayırt edilemez. Çalışma da küçüktür ve karşılaştırma grubu yoktur.
 
-      MERS konusunda da dürüst olmak gerekir: 2019'da yayımlanan bir araştırma mektubu, doğal yolla
-      enfekte develerin idrarında virüsün genetik izini bulamadığını bildirdi. Dünya Sağlık Örgütü de
-      idrarla bulaşmayı kesin değil, “muhtemel dolaylı yol” diye anlatır. Uyarı kanıtlanmış bir bulaşmaya
-      değil, ağır bir hastalığa karşı ihtiyata dayanır.
+      MERS konusunda ayrıntı şudur: 2019'da yayımlanan bir araştırma mektubu, doğal yolla enfekte
+      develerin idrarında virüsün genetik izini bulamadığını bildirdi. Dünya Sağlık Örgütü de idrarla
+      dolaylı bulaşmayı kesin değil, olası bir yol diye anlatır. Uyarı kanıtlanmış bir bulaşmaya değil,
+      ağır bir hastalığa karşı ihtiyata dayanır. Örgüt, hafif vakalar gözden kaçabildiği için MERS'te
+      gerçek ölüm oranının bildirilen %37'den düşük olabileceğini de belirtir.
     atiflar:
       - kaynak: "emhj-deve-idrari-2023"
         yer: "29(8): 657-663, tartışma"
@@ -362,6 +362,15 @@ bolumler:
         alinti: >-
           Human infection occurs from direct contact with camels and possibly indirectly through the handling
           or consumption of camel-related raw products or secretions (e.g. milk and urine).
+        alintiDili: "en"
+      - kaynak: "dso-mers-bilgi-notu"
+        yer: "24 Aralık 2026 sürümü, “Key facts”"
+        url: >-
+          https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)
+        alinti: >-
+          Approximately 37% of MERS cases reported to WHO have died, but this is likely an overestimation as
+          surveillance systems may miss mild or asymptomatic MERS cases. There is currently no specific
+          treatment or vaccine licensed for MERS
         alintiDili: "en"
   - baslik: "Olayın sonundaki ağır ceza"
     katman: "derin"
@@ -423,18 +432,23 @@ itirazlar:
       Bir peygamber hastalara nasıl idrar içirir? Allah'tan haber alan biri, bunun zararlı olabileceğini
       bilmez miydi?
     cevap: >-
-      Bu olay sahih hadiste var; onu gizlemek ya da “yalnız süttü” diye geçiştirmek doğru olmaz. Ama ne
-      olduğuna da bakmak gerekir. Develer o insanların hayatıydı, idrarı da o çağda ilaç olarak
-      biliniyordu. İbn Haldûn'a göre bu tür tavsiyeler vahiy değil, dönemin âdetidir; Peygamber tıp
-      öğretmek için gönderilmemiştir. Bu bakışla olay, eldeki imkânla hastaya yardım etmektir. Hadise göre
-      hastalar da iyileşmiştir.
+      Hastalar süt istedi, develerin yanına gönderildi ve hadise göre iyileşti. Develer o insanların
+      hayatıydı; deve idrarı da o çağın bilinen ilacıydı. İbn Kayyim'in nakline göre hekim İbn Sînâ da
+      ondan yararlı diye söz eder. Olay, o günün imkânıyla hastaya yardım etmektir.
 
-      Cevabın sınırı şu: herkes İbn Haldûn gibi düşünmez. İbn Kayyim bu tavsiyeleri vahye dayandırır. Bu
-      görüşte olanlar iyileşmeyi o kişilere ve o hastalığa özgü bir bilgi olarak açıklayabilir; fakat bunu
-      bugün tarihî verilerle sınamak mümkün değildir. İki görüş de kabul edilse, hadis bugünün hastasına
-      verilmiş bir reçete olmaz.
+      İbn Haldûn bunu şöyle açıklar: Hz. Peygamber tıp öğretmek için değil, dini öğretmek için
+      gönderilmiştir; rivayetlerdeki tıp vahiy değil, Arapların alışılmış uygulamasıdır. İbn Kayyim ise bu
+      tavsiyeleri vahye dayandırır. Ebû Hanîfe'ye göre Hz. Peygamber o kişilerin şifasını vahiyle
+      bilmişti; aynı şey başkaları için söylenemez.
+
+      İdrarın anıldığı rivayetler sahihtir; olayı “yalnız süttü” diye geçiştirmeyiz.
     hadisler: []
     atiflar:
+      - kaynak: "zadul-mead"
+        yer: "c. 4, s. 44"
+        url: "https://shamela.ws/book/21713/1555"
+        alinti: >-
+          قَالَ صَاحِبُ " الْقَانُونِ ": وَلَا يُلْتَفَتُ إِلَى مَا يُقَالُ: مِنْ أَنَّ طَبِيعَةَ اللَّبَنِ مُضَادَّةٌ لِعِلَاجِ الِاسْتِسْقَاءِ. قَالَ: وَاعْلَمْ أَنَّ لَبَنَ النُّوقِ دَوَاءٌ نَافِعٌ لِمَا فِيهِ مِنَ الْجَلَاءِ بِرِفْقٍ، وَمَا فِيهِ مِنْ خَاصِّيَّةٍ وَأَنَّ هَذَا اللَّبَنَ شَدِيدُ الْمَنْفَعَةِ، فَلَوْ أَنَّ إِنْسَانًا أَقَامَ عَلَيْهِ بَدَلَ الْمَاءِ وَالطَّعَامِ شُفِيَ بِهِ، وَقَدْ جُرِّبَ ذَلِكَ فِي قَوْمٍ دُفِعُوا إِلَى بِلَادِ الْعَرَبِ فَقَادَتْهُمُ الضَّرُورَةُ إِلَى ذَلِكَ فَعُوفُوا. وَأَنْفَعُ الْأَبْوَالِ: بَوْلُ الْجَمَلِ الْأَعْرَابِيِّ، وَهُوَ النَّجِيبُ، انْتَهَى
       - kaynak: "mukaddime-ibn-haldun"
         yer: "c. 1, s. 651"
         url: "https://shamela.ws/book/12320/649"
@@ -453,14 +467,13 @@ itirazlar:
   - itiraz: >-
       Hadis sahihse deve idrarı içmek sünnettir. Dünya Sağlık Örgütü'nün sözü hadisin önüne geçirilemez.
     cevap: >-
-      Hadisin sahih olması, herkese içmesini emrettiği anlamına gelmez. Ebû Hanîfe olayı o kişilere özgü
-      sayar. Caiz görenlerden Nevevî bile iki koşul aktarır: temiz bir seçenek bulunmayacak ve tıbbı bilen
-      biri gerekli görecek. Bugün tıp, yararını göstermediği gibi risk uyarısı da yapıyor. Yani içmemek
-      hadisi reddetmek değil, fakihlerin andığı koşulları ciddiye almaktır.
+      Hadis sahihtir; ama herkese “için” demez, bir hasta grubunun tedavisini anlatır. Ebû Hanîfe olayı o
+      kişilere özgü sayar. Tedaviyi caiz görenlerden Nevevî iki koşul aktarır: temiz bir seçenek
+      bulunmayacak ve tıbbı bilen biri gerekli görecek. Bugün Dünya Sağlık Örgütü kaçınmayı istiyor.
+      Öyleyse içmemek hadisi reddetmek değil, fakihlerin andığı koşulları ciddiye almaktır.
 
-      Bu cevabın da sınırı var: İbnü'l-Münzir “o kişilere özeldi” görüşünü kabul etmez, idrarı temiz sayan
-      mezhepler de vardır. Fakat bir şeyin temiz sayılması, sağlığa zararsız veya yararlı olduğunu
-      göstermez.
+      İbnü'l-Münzir “o kişilere özeldi” görüşünü kabul etmez, idrarı temiz sayan mezhepler de vardır;
+      fakat bir şeyin temiz sayılması, sağlığa yararlı ya da zararsız olduğunu göstermez.
     atiflar:
       - kaynak: "bedaius-sanai"
         yer: "c. 1, s. 62"
@@ -494,7 +507,8 @@ gorusAyriligi:
     İki ayrı soru vardır: deve idrarı temiz midir ve tedavi için içilebilir mi? İbn Rüşd ayrılığın iki
     kaynağını sayar: Ureyneliler hadisi gibi metinlerin nasıl anlaşıldığı ve hayvan idrarının
     insanınkine kıyas edilip edilmeyeceği. Aşağıdaki görüşler klasik kaynaklardandır; bugünkü sağlık
-    risklerini bilerek verilmiş hükümler değildir.
+    risklerini bilerek verilmiş hükümler değildir. Sayfadaki sağlık uyarısı da fetva değil, sağlık
+    bilgisidir.
   atiflar:
     - kaynak: "bidayetul-muctehid"
       yer: "c. 1, s. 87"

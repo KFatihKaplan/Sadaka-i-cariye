@@ -56,3 +56,26 @@ sistemKoyu.addEventListener('change', () => uygula(tasarimSecimi(), temaSecimi()
 for (const dugme of document.querySelectorAll('[data-tema-dugmesi]')) {
   dugme.addEventListener('click', () => temaAyarla(kok.dataset.tema === 'koyu' ? 'acik' : 'koyu'));
 }
+
+// ---------------------------------------------------------------- MEAL SEÇİMİ
+// Ayetlerin altındaki ve okuyucudaki "İzmirli / Elmalılı" düğmeleri. Seçim bütün sayfalarda geçerlidir.
+const MEAL_ANAHTARI = 'gorunum-meal';
+/** Seçili mealin kimliği; seçim yoksa sayfadaki ilk düğmenin meali (sitenin varsayılanı). */
+export function mealSecimi(): string | undefined {
+  return kok.dataset.meal ?? document.querySelector<HTMLElement>('[data-meal-sec]')?.dataset.mealSec;
+}
+function mealDugmeleriniIsaretle() {
+  const secili = mealSecimi();
+  for (const dugme of document.querySelectorAll<HTMLElement>('[data-meal-sec]')) dugme.setAttribute('aria-pressed', String(dugme.dataset.mealSec === secili));
+}
+export function mealAyarla(kimlik: string) {
+  yaz(MEAL_ANAHTARI, kimlik);
+  kok.dataset.meal = kimlik;
+  mealDugmeleriniIsaretle();
+  document.dispatchEvent(new CustomEvent('meal-degisti'));
+}
+document.addEventListener('click', (olay) => {
+  const dugme = (olay.target as Element).closest<HTMLElement>('[data-meal-sec]');
+  if (dugme?.dataset.mealSec) mealAyarla(dugme.dataset.mealSec);
+});
+mealDugmeleriniIsaretle();

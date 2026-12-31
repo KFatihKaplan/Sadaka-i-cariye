@@ -6,11 +6,10 @@ bolum: "sorular"
 durum: "incelemede"
 sira: 12
 kisaCevap: >-
-  Kur’an’da oğul kızın iki katını alır; bu açık bir hükümdür. Ama kural “kadın hep yarım alır”
-  değildir. Pay; yakınlığa, kuşağa ve kimlerle birlikte mirasçı olunduğuna göre değişir: anne babayla
-  eşit, kız amcadan fazla alabilir. Âlimler ikiye bir oranının hikmetini en çok, evin geçiminin ve
-  mehrin erkeğe yüklenmesiyle açıklar. Kadının malı ise kendisinde kalır. Bugün geçimi kadın da
-  paylaşıyorsa soru ciddidir; aşağıda ele aldık.
+  Câhiliye düzeninde mirası yetişkin erkekler alırdı; Kur’an kadına da kız çocuğuna da kesin pay
+  verdi. Payı yalnız cinsiyet belirlemez; yakınlık ve kuşak da belirler: anne babayla eşit, kız
+  amcasından fazla alabilir. Oğul ise kızın iki katını alır. Müfessirler bunu en çok geçim yüküyle
+  açıklar: evin geçimi ve mehir erkeğin borcudur, kadının malı kendisinde kalır.
 gorsel:
   tur: "ozel"
   bilesen: "MirasPaylari"
@@ -21,132 +20,15 @@ gorsel:
       Bir aile seç, payları gör. Her örnekte borçların ve vasiyetin ödendiği, geride yalnız sayılan
       kişilerin kaldığı varsayılır.
     gruplar:
-      - id: "az"
-        ad: "Erkek fazla"
-      - id: "esit"
-        ad: "Eşit"
       - id: "fazla"
         ad: "Kadın fazla"
+      - id: "esit"
+        ad: "Eşit"
+      - id: "az"
+        ad: "Erkek fazla"
       - id: "ihtilaf"
         ad: "Âlimler ayrılıyor"
     durumlar:
-      - id: "ogul-kiz"
-        grup: "az"
-        etiket: "Oğul ve kız"
-        tablolar:
-          - baslik: "Geride bir oğul, bir kız kaldı"
-            payda: 3
-            paylar:
-              - kim: "Oğul"
-                cins: "erkek"
-                pay: 2
-              - kim: "Kız"
-                cins: "kadin"
-                pay: 1
-        sonuc: >-
-          Erkek kardeş, kız kardeşinin iki katını alır. En sık konuşulan durum budur. Nisâ 11’e dayanır; görüş
-          birliği vardır.
-        kaynaklar:
-          - ad: "İbnü’l-Münzir, el-İcmâ‘ s. 69"
-            url: "https://shamela.ws/book/12445/68"
-          - ad: "Bidâyetü’l-müctehid 4/125"
-            url: "https://shamela.ws/book/21739/813"
-      - id: "esler"
-        grup: "az"
-        etiket: "Karı ve koca"
-        tablolar:
-          - baslik: "Kadın öldü: kocası ve bir oğlu kaldı"
-            payda: 4
-            paylar:
-              - kim: "Koca"
-                cins: "erkek"
-                pay: 1
-              - kim: "Oğul"
-                cins: "erkek"
-                pay: 3
-          - baslik: "Erkek öldü: karısı ve bir oğlu kaldı"
-            payda: 8
-            paylar:
-              - kim: "Karı"
-                cins: "kadin"
-                pay: 1
-              - kim: "Oğul"
-                cins: "erkek"
-                pay: 7
-        sonuc: >-
-          Çocuk varsa koca dörtte bir, karı sekizde bir alır. Çocuk yoksa pay yarıya ve dörtte bire çıkar;
-          oran yine ikiye birdir. Nisâ 12’ye dayanır.
-        kaynaklar:
-          - ad: "Bidâyetü’l-müctehid 4/127"
-            url: "https://shamela.ws/book/21739/815"
-          - ad: "el-İcmâ‘ s. 71"
-            url: "https://shamela.ws/book/12445/70"
-      - id: "anne-baba"
-        grup: "esit"
-        etiket: "Anne ve baba"
-        tablolar:
-          - baslik: "Geride anne, baba ve bir oğul kaldı"
-            payda: 6
-            paylar:
-              - kim: "Anne"
-                cins: "kadin"
-                pay: 1
-              - kim: "Baba"
-                cins: "erkek"
-                pay: 1
-              - kim: "Oğul"
-                cins: "erkek"
-                pay: 4
-        sonuc: "Ölenin oğlu varsa anne ile baba eşittir: ikisi de altıda bir alır. Nisâ 11’de böyle geçer."
-        kaynaklar:
-          - ad: "Bidâyetü’l-müctehid 4/127"
-            url: "https://shamela.ws/book/21739/815"
-      - id: "ana-bir"
-        grup: "esit"
-        etiket: "Ana bir kardeşler"
-        tablolar:
-          - baslik: "Geride ana bir erkek ve kız kardeş ile amca kaldı"
-            payda: 6
-            paylar:
-              - kim: "Ana bir erkek kardeş"
-                cins: "erkek"
-                pay: 1
-              - kim: "Ana bir kız kardeş"
-                cins: "kadin"
-                pay: 1
-              - kim: "Amca"
-                cins: "erkek"
-                pay: 4
-                not: "kalanı alır"
-        sonuc: >-
-          Anneleri aynı, babaları ayrı kardeşlerde erkeğin fazlası yoktur; üçte biri eşit bölüşürler. Nisâ
-          12’ye dayanır.
-        kaynaklar:
-          - ad: "el-İcmâ‘ s. 72"
-            url: "https://shamela.ws/book/12445/71"
-          - ad: "el-Muğnî 6/282"
-            url: "https://shamela.ws/book/8463/2604"
-          - ad: "Buhârî 6732"
-            url: "https://shamela.ws/book/1681/10051"
-      - id: "kiz-baba"
-        grup: "esit"
-        etiket: "Kız ve baba"
-        tablolar:
-          - baslik: "Geride bir kız ve baba kaldı"
-            payda: 6
-            paylar:
-              - kim: "Kız"
-                cins: "kadin"
-                pay: 3
-                not: "yarı"
-              - kim: "Baba"
-                cins: "erkek"
-                pay: 3
-                not: "altıda bir + kalan"
-        sonuc: "Kız yarıyı alır. Baba önce altıda birini, sonra kalanı alır; toplamda ikisi eşitlenir."
-        kaynaklar:
-          - ad: "el-Muğnî 6/277"
-            url: "https://shamela.ws/book/8463/2599"
       - id: "sad-kizlari"
         grup: "fazla"
         etiket: "Sa‘d’ın kızları"
@@ -168,8 +50,8 @@ gorsel:
                 pay: 5
                 not: "kalanı alır"
         sonuc: >-
-          Kızların her biri amcadan fazla alır. Hz. Peygamber’in uyguladığı bir paylaşımdır. Önce malın
-          hepsini amca almıştı.
+          Malın hepsini amca almıştı. Hz. Peygamber payları geri verdirdi: kızların her biri amcadan fazla
+          aldı.
         kaynaklar:
           - ad: "Tirmizî 2092"
             url: "https://shamela.ws/book/7895/3661"
@@ -241,6 +123,123 @@ gorsel:
             url: "https://shamela.ws/book/8463/2603"
           - ad: "6/282"
             url: "https://shamela.ws/book/8463/2604"
+      - id: "anne-baba"
+        grup: "esit"
+        etiket: "Anne ve baba"
+        tablolar:
+          - baslik: "Geride anne, baba ve bir oğul kaldı"
+            payda: 6
+            paylar:
+              - kim: "Anne"
+                cins: "kadin"
+                pay: 1
+              - kim: "Baba"
+                cins: "erkek"
+                pay: 1
+              - kim: "Oğul"
+                cins: "erkek"
+                pay: 4
+        sonuc: "Ölenin oğlu varsa anne ile baba eşittir: ikisi de altıda bir alır. Nisâ 11’de böyle geçer."
+        kaynaklar:
+          - ad: "Bidâyetü’l-müctehid 4/127"
+            url: "https://shamela.ws/book/21739/815"
+      - id: "ana-bir"
+        grup: "esit"
+        etiket: "Ana bir kardeşler"
+        tablolar:
+          - baslik: "Geride ana bir erkek ve kız kardeş ile amca kaldı"
+            payda: 6
+            paylar:
+              - kim: "Ana bir erkek kardeş"
+                cins: "erkek"
+                pay: 1
+              - kim: "Ana bir kız kardeş"
+                cins: "kadin"
+                pay: 1
+              - kim: "Amca"
+                cins: "erkek"
+                pay: 4
+                not: "kalanı alır"
+        sonuc: >-
+          Anneleri aynı, babaları ayrı kardeşlerde erkeğin fazlası yoktur; üçte biri eşit bölüşürler. Nisâ
+          12’ye dayanır.
+        kaynaklar:
+          - ad: "el-İcmâ‘ s. 72"
+            url: "https://shamela.ws/book/12445/71"
+          - ad: "el-Muğnî 6/282"
+            url: "https://shamela.ws/book/8463/2604"
+          - ad: "Buhârî 6732"
+            url: "https://shamela.ws/book/1681/10051"
+      - id: "kiz-baba"
+        grup: "esit"
+        etiket: "Kız ve baba"
+        tablolar:
+          - baslik: "Geride bir kız ve baba kaldı"
+            payda: 6
+            paylar:
+              - kim: "Kız"
+                cins: "kadin"
+                pay: 3
+                not: "yarı"
+              - kim: "Baba"
+                cins: "erkek"
+                pay: 3
+                not: "altıda bir + kalan"
+        sonuc: "Kız yarıyı alır. Baba önce altıda birini, sonra kalanı alır; toplamda ikisi eşitlenir."
+        kaynaklar:
+          - ad: "el-Muğnî 6/277"
+            url: "https://shamela.ws/book/8463/2599"
+      - id: "ogul-kiz"
+        grup: "az"
+        etiket: "Oğul ve kız"
+        tablolar:
+          - baslik: "Geride bir oğul, bir kız kaldı"
+            payda: 3
+            paylar:
+              - kim: "Oğul"
+                cins: "erkek"
+                pay: 2
+              - kim: "Kız"
+                cins: "kadin"
+                pay: 1
+        sonuc: >-
+          Erkek kardeş, kız kardeşinin iki katını alır. En sık konuşulan durum budur. Nisâ 11’e dayanır; görüş
+          birliği vardır.
+        kaynaklar:
+          - ad: "İbnü’l-Münzir, el-İcmâ‘ s. 69"
+            url: "https://shamela.ws/book/12445/68"
+          - ad: "Bidâyetü’l-müctehid 4/125"
+            url: "https://shamela.ws/book/21739/813"
+      - id: "esler"
+        grup: "az"
+        etiket: "Karı ve koca"
+        tablolar:
+          - baslik: "Kadın öldü: kocası ve bir oğlu kaldı"
+            payda: 4
+            paylar:
+              - kim: "Koca"
+                cins: "erkek"
+                pay: 1
+              - kim: "Oğul"
+                cins: "erkek"
+                pay: 3
+          - baslik: "Erkek öldü: karısı ve bir oğlu kaldı"
+            payda: 8
+            paylar:
+              - kim: "Karı"
+                cins: "kadin"
+                pay: 1
+              - kim: "Oğul"
+                cins: "erkek"
+                pay: 7
+        sonuc: >-
+          Çocuk varsa koca dörtte bir, karı sekizde bir alır. Çocuk yoksa pay yarıya ve dörtte bire çıkar;
+          oran yine ikiye birdir. Nisâ 12’ye dayanır.
+        kaynaklar:
+          - ad: "Bidâyetü’l-müctehid 4/127"
+            url: "https://shamela.ws/book/21739/815"
+          - ad: "el-İcmâ‘ s. 71"
+            url: "https://shamela.ws/book/12445/70"
       - id: "koca-anne-baba"
         grup: "ihtilaf"
         etiket: "Koca, anne, baba"
@@ -303,8 +302,8 @@ ayetler:
     asama: "Çocuklar, anne, baba"
     ozet: "Çocukların, annenin ve babanın paylarını belirler."
     aciklama: >-
-      Oğul ile kız birlikteyse oran ikiye birdir. Tek kız yarıyı alır. Ölenin çocuğu varsa anneye de
-      babaya da altıda bir verilir. Yani aynı ayette hem ikiye bir hem eşitlik vardır. Ayetin sonunda
+      Tek kız malın yarısını alır. Oğul ile kız birlikteyse oran ikiye birdir. Ölenin çocuğu varsa anneye
+      de babaya da altıda bir verilir. Yani aynı ayette hem eşitlik hem ikiye bir vardır. Ayetin sonunda
       insanın, anne babasından mı çocuklarından mı daha çok yarar göreceğini bilemeyeceği hatırlatılır.
       İbn Kesîr bunu şöyle anlar: yarar ikisinden de umulur, bu yüzden ikisine de pay verilmiştir.
     aciklamaAtiflari:
@@ -437,6 +436,24 @@ hukumAdimlari:
         url: "https://shamela.ws/book/12445/71"
         alinti: "فإن ترك أخا وأختا من أمه، فالثلث بينهما سواء، لا فضل للذكر منهما على الأنثى"
 hikmetler:
+  - baslik: "Savaşana değil, yakına"
+    metin: >-
+      Eski düzende mirası savaşabilen alıyordu. İbn Kesîr’in İbn Abbas’tan aktardığına göre payları
+      duyunca bazıları şaşırdı: “Kadına, kıza, küçük çocuğa mı verilecek? Hiçbiri savaşmaz, ganimet
+      getirmez!” Yeni ölçü güç değil, akrabalık bağı oldu. Bugün “neden yarım?” diye sorulan ayet, ilk
+      duyanların bir kısmına “neden kadına da?” diye sordurmuştu.
+    hadisler: ["eski-miras-duzeni-buhari-4578"]
+    atiflar:
+      - kaynak: "ibn-kesir"
+        yer: "c. 2, s. 226"
+        url: "https://shamela.ws/book/8473/1008"
+        alinti: >-
+          لما نزلت الفرائض التي فَرَضَ الله فيها ما فرض، للولد الذكر والأنثى والأبوين، كرهها الناس أو بعضهم وقالوا: تُعطَى المرأة الربع أو الثمن وتعطى البنت النصف. ويعطى الغلام الصغير. وليس أحد من هؤلاء يقاتل القوم، ولا يحوز الغنيمة
+      - kaynak: "kurtubi"
+        yer: "c. 5, s. 58"
+        url: "https://shamela.ws/book/20855/1728"
+        alinti: >-
+          إِنَّ أَهْلَ الْجَاهِلِيَّةِ كَانُوا لَا يُوَرِّثُونَ إِلَّا مَنْ لَاقَى الْحُرُوبَ وَقَاتَلَ الْعَدُوَّ، فَنَزَلَتِ الْآيَةُ تَبْيِينًا أَنَّ لِكُلِّ صَغِيرٍ وَكَبِيرٍ حَظَّهُ
   - baslik: "Alacağın kadar, yükün kadar"
     metin: >-
       Müfessirlerin en çok andığı sebep geçim yüküdür. İbn Kesîr, erkeğin aileyi geçindirme, çalışıp
@@ -447,8 +464,6 @@ hikmetler:
       sünnet ve icma ile temellendirir. İbnü’l-Münzir de malı olmayan küçük çocukların geçiminin babaya
       ait olduğunda görüş birliği aktarır. Elmalılı, kadının payının yarım olmasını özellikle erkeğin
       mehir ve nafaka ödemesine bağlar; kadının malının ise kendisine kalması gerektiğini yazar.
-
-      Bu bir hikmet açıklamasıdır. Nisâ 11 gerekçe olarak nafakayı anmaz; hüküm ayetin kendisine dayanır.
     atiflar:
       - kaynak: "ibn-kesir"
         yer: "c. 2, s. 225"
@@ -478,46 +493,26 @@ hikmetler:
         url: "https://archive.org/download/Elmalili-Tefsiri/4-Nisa.pdf"
         alinti: "kadının malı kendine kalmalı"
         alintiDili: "tr"
-  - baslik: "Savaşana değil, yakına"
-    metin: >-
-      Eski düzende mirası savaşabilen alıyordu. İbn Kesîr’in İbn Abbas’tan aktardığına göre payları
-      duyunca bazıları şaşırdı: “Kadına, kıza, küçük çocuğa mı verilecek? Hiçbiri savaşmaz, ganimet
-      getirmez!” Yeni ölçü güç değil, akrabalık bağı oldu. Bugün “neden yarım?” diye sorulan ayet, ilk
-      duyanların bir kısmına “neden kadına da?” diye sordurmuştu.
-    hadisler: ["eski-miras-duzeni-buhari-4578"]
-    atiflar:
-      - kaynak: "ibn-kesir"
-        yer: "c. 2, s. 226"
-        url: "https://shamela.ws/book/8473/1008"
-        alinti: >-
-          لما نزلت الفرائض التي فَرَضَ الله فيها ما فرض، للولد الذكر والأنثى والأبوين، كرهها الناس أو بعضهم وقالوا: تُعطَى المرأة الربع أو الثمن وتعطى البنت النصف. ويعطى الغلام الصغير. وليس أحد من هؤلاء يقاتل القوم، ولا يحوز الغنيمة
-      - kaynak: "kurtubi"
-        yer: "c. 5, s. 58"
-        url: "https://shamela.ws/book/20855/1728"
-        alinti: >-
-          إِنَّ أَهْلَ الْجَاهِلِيَّةِ كَانُوا لَا يُوَرِّثُونَ إِلَّا مَنْ لَاقَى الْحُرُوبَ وَقَاتَلَ الْعَدُوَّ، فَنَزَلَتِ الْآيَةُ تَبْيِينًا أَنَّ لِكُلِّ صَغِيرٍ وَكَبِيرٍ حَظَّهُ
 itirazlar:
   - itiraz: >-
       Bugün kadın da çalışıyor, evi birlikte geçindiriyor, hatta bazen tek başına. Gerekçe geçim yüküyse
       artık yok. O hâlde ikiye bir neden sürsün?
     cevap: >-
-      Bu en güçlü itirazdır ve anlattığı durum gerçektir. Nafakasını hiç görmeyen, kardeşine de kendisi
-      bakan bir kadına “senin yükün az” demek doğru olmaz.
+      Fıkıhta yük bugün de erkektedir: kadın zengin bile olsa evin geçimi kocanın borcudur. Kadın katkı
+      yapıyorsa kendi rızasıyla yapıyordur. Pay ile yük bir bütündür; erkek payını alıp yükünü bırakırsa
+      haksızlık eder. Elmalılı, görevini yapmayan ve kadının malına göz diken erkeği sert biçimde
+      eleştirir.
 
-      Klasik cevap iki adımdır. Birincisi, hüküm nafaka gerekçesiyle değil açık ayetle konmuştur; hikmetin
-      bir olayda görünmemesi hükmü kaldırmaz. İkincisi, fıkıhta yük hâlâ erkektedir: kadın zengin bile
-      olsa evin geçimi kocanın borcudur. Kadın katkı yapıyorsa kendi rızasıyla yapıyordur. Yani sistem bir
-      bütün olarak işlerse denge kurar; erkek payını alıp yükünü bırakırsa haksızlık doğar. Elmalılı da
-      görevini yapmayan, kadının malına göz diken erkeği sert biçimde eleştirir.
-
-      Kapı da bütünüyle kapalı değildir. Diyanet’in 2024 tarihli hutbesine göre mirasçılar, karşılıklı
+      Eşit bölüşmenin yolu da açıktır. Diyanet’in 2024 tarihli hutbesine göre mirasçılar, karşılıklı
       rızayla malı diledikleri gibi, dolayısıyla eşit de bölüşebilir. Anne baba da hayattayken bağış
-      yapabilir.
+      yapabilir; Din İşleri Yüksek Kurulu’na göre bunda esas olan eşit davranmaktır.
 
-      Cevabın sınırı şudur: rıza herkesin iyi niyetine bağlıdır ve haksızlığa uğrayan kadını kendiliğinden
-      korumaz. Bazı Müslümanlar bu yüzden yasada eşitlik ister. Tunus’ta 2018’de böyle bir tasarı
-      önerildi, isteyene eski düzeni seçme hakkı da tanınacaktı; Nahda partisi Kur’an’a aykırı bularak
-      karşı çıktı.
+      Anlattığın durum gerçektir. Nafakasını hiç görmeyen, kardeşine de kendisi bakan bir kadına “senin
+      yükün az” demek doğru olmaz. Fakat hüküm açık ayete dayanır; Nisâ 11 gerekçe olarak nafakayı anmaz.
+      Bu yüzden klasik fıkıhta, hikmetin bir olayda görünmemesi hükmü kaldırmaz.
+
+      Cevabın sınırı: rıza herkesin iyi niyetine bağlıdır, haksızlığa uğrayan kadını kendiliğinden
+      korumaz; bazı Müslümanlar bu yüzden yasada eşitlik ister (Tunus örneği Derin katmanda).
     hadisler: ["cocuklar-arasinda-adalet-buhari-2587"]
     atiflar:
       - kaynak: "el-mugni"
@@ -537,31 +532,32 @@ itirazlar:
           de meşru görmüştür
         alintiDili: "tr"
       - kaynak: "diyk-miras-fetvalari"
+        yer: "9 Nisan 2025 tarihli cevap"
+        url: >-
+          https://kurul.diyanet.gov.tr/tr/fetva/insanin-hayatta-iken-cocuklari-arasinda-ayrim-yaparak/0198bbcb-a2f2-7a05-9a91-4e49b07acb98
+        alinti: "Anne ve babanın hayattayken çocuklarına mal bağışlamasında eşit davranması esastır"
+        alintiDili: "tr"
+      - kaynak: "diyk-miras-fetvalari"
         yer: "12 Temmuz 2017 tarihli cevap"
         url: >-
           https://kurul.diyanet.gov.tr/tr/fetva/tasinmaz-mallar-miras-kaldiginda-kiz-ve-erkek-evlat-bunlari-esit-olarak-mi-paylasirlar-/0193c42d-92fa-7a76-480e-a4e08bc6dd97
         alinti: "erkek ile kız evlatlar mirası ikili birli paylaşırlar"
         alintiDili: "tr"
-      - kaynak: "hrw-tunus-2018"
-        yer: "6 Eylül 2018"
-        url: "https://www.hrw.org/news/2018/09/06/tunisia-ennahda-rejects-inheritance-equality"
-        alinti: "allowed people to opt out of the equality rule"
-        alintiDili: "en"
   - itiraz: >-
       “Kadının eşit ya da fazla aldığı otuzdan çok durum var, az aldığı yalnız dört” deniyor. Bu bir göz
       boyama değil mi?
     cevap: >-
-      Sayım, Salâhuddin Sultan’ın çalışmasına dayanır ve çok paylaşılır. Tek tek örnekler gerçektir; bir
-      kısmını yukarıda gösterdik.
+      Örnekler gerçektir; bir kısmını yukarıda tek tek gösterdik. Gösterdikleri şey de sağlamdır: cinsiyet
+      tek ölçü değildir. Kur’an bazı yerlerde kadınla erkeği eşit tutar, yakın olan kadını uzak erkeğin
+      önüne koyar.
 
-      Ama itiraz haklıdır: durum saymak, sıklık ölçmek değildir. Geride hem oğul hem kız bırakmak sıradan
-      bir durumdur ve payın ikiye bir olduğu yer tam da burasıdır. Ayrıca “fazla aldığı” örneklerde kadın
-      çoğu kez daha yakın akrabadır: kız ile amca aynı derecede değildir. Aynı derecedeki oğul ile kızda,
-      karı ile kocada oran ikiye birdir.
+      Sayım, Salâhuddin Sultan’ın çalışmasına dayanır ve çok paylaşılır. Ona yaslanmıyoruz, çünkü itirazın
+      haklı bir yanı var: durum saymak, sıklık ölçmek değildir. Geride hem oğul hem kız bırakmak sıradan
+      bir durumdur ve orada pay ikiye birdir. Kadının fazla aldığı örneklerde de kadın çoğu kez daha yakın
+      akrabadır; kız ile amca aynı derecede değildir.
 
-      Örneklerin gösterdiği şey daha dar ama sağlamdır: cinsiyet tek ölçü değildir. Kur’an bazı yerlerde
-      kadınla erkeği eşit tutar, yakın olan kadını uzak erkeğin önüne koyar. Bu, “eşitsizlik yok” demek
-      değildir.
+      Cevabın sınırı: aynı derecedeki oğul ile kızda, karı ile kocada oran ikiye birdir; örnekler “hiç
+      fark yok” demek değildir.
     atiflar:
       - kaynak: "islamonline-miras"
         yer: "Salâhuddin Sultan’dan aktarım"
@@ -581,16 +577,17 @@ itirazlar:
           وَأَجْمَعُوا عَلَى أَنَّ فَرْضَ الْأَبَوَيْنِ مِنْ مِيرَاثِ ابْنِهِمَا إِذَا كَانَ لِلِابْنِ وَلَدٌ أَوْ وَلَدُ ابْنٍ السُّدُسَ
   - itiraz: "Bazı ailelerde payları toplayınca bütünü aşıyor. Kur’an’da hesap hatası mı var?"
     cevap: >-
-      Bu yeni bir buluş değildir; Hz. Ömer döneminde fark edilmiştir. Ayetler her mirasçının payını ayrı
-      ayrı bildirir. Hepsi bir araya geldiğinde nasıl davranılacağını tek tek saymaz. İbn Abbas bunu
-      çarpıcı bir sözle dile getirir: kum tanelerini sayan Allah, bir malda iki yarı ve bir üçte bir
-      koymuş olamaz.
+      Hayır. Ayetler her mirasçının payını ayrı ayrı bildirir; hepsi bir araya geldiğinde nasıl
+      davranılacağını tek tek saymaz. Bu durum daha Hz. Ömer döneminde fark edilmiş ve çözülmüştür.
 
       Çoğunluk payları orantılı olarak azaltır; buna avl denir. İbn Kudâme bunu, malı borcuna yetmeyen
       kişinin alacaklılarına benzetir: hepsinin hakkı gerçektir, eldeki mal aralarında oranla bölünür. İbn
-      Abbas ise bazı mirasçılara öncelik verir. Her iki yol da çelişki değil, uygulama sorunu görür.
+      Abbas ise bazı mirasçılara öncelik verir ve bunu çarpıcı bir sözle savunur: kum tanelerini sayan
+      Allah, bir malda iki yarı ve bir üçte bir koymuş olamaz. İbn Kudâme kendi devrinde İbn Abbas’ın
+      görüşünü savunan kimse bilmediğini yazar. Her iki yol da burada çelişki değil, uygulama sorunu
+      görür.
 
-      Dürüst olan şudur: bu çözüm ayette açıkça yazılı değildir, sahâbe içtihadıdır.
+      Cevabın sınırı: avl ayette açıkça yazılı değildir, sahâbe içtihadıdır.
     atiflar:
       - kaynak: "el-mugni"
         yer: "c. 6, s. 282"
@@ -655,23 +652,46 @@ bolumler:
           وَلَوْ كَانَ مَكَانَهُمْ أَخَوَاتٌ مِنْ أَبَوَيْنِ أَوْ مِنْ أَبٍ، فُرِضَ لَهُنَّ الثُّلُثَانِ، وَعَالَتْ الْمَسْأَلَةُ إلَى عَشْرَةٍ، فِي قَوْلِ الْجَمِيعِ، إلَّا فِي قَوْلِ ابْنِ عَبَّاسٍ وَمَنْ تَابَعَهُ، مِمَّنْ لَا يَرَى الْعَوْلَ
   - baslik: "Asıl yara: hiç verilmeyen pay"
     metin: >-
-      Pek çok kadının derdi payın yarım olması değil, hiç gelmemesidir. Mısır’ın Sohag ve Kına illeri için
-      aktarılan bir araştırmada kadınların yüzde 95,5’inin hakkı olan mirası alamadığı bildirilir.
-      Araştırmanın aslını görmedik; oran bir hukuk dergisinin aktarımıdır ve başka yerlere genellenemez.
+      Bugün pek çok kadının derdi payın yarım olması değil, hiç gelmemesidir. Diyanet’in hutbesi kız
+      çocuklarına hakkını tam vermemeyi, evlendikleri için mirastan mahrum bırakmayı “zulüm” diye niteler.
+      Kadına payını vermemek, dinin verdiği hakkı çiğnemektir.
 
-      Bu, dinin verdiği payı da çiğnemektir. Diyanet’in hutbesi kız çocuklarına hakkını tam vermemeyi,
-      evlendikleri için mirastan mahrum bırakmayı “zulüm” diye niteler.
+      Bir hukuk dergisinin aktardığı araştırmaya göre Mısır’ın Sohag ve Kına illerinde kadınların yüzde
+      95,5’i hakkı olan mirası alamıyor.
+    atiflar:
+      - kaynak: "diyanet-hutbe-miras"
+        yer: "hutbe metni"
+        url: "https://diyanet.gov.tr/icerik/49638"
+        alinti: "Kız çocuklarına haklarını tam vermemek"
+        alintiDili: "tr"
+      - kaynak: "legal-agenda-misir"
+        yer: "“ridva” bölümü"
+        url: "https://english.legal-agenda.com/?p=19805"
+        alinti: "95.5% of women in the governorates of Sohag and Qena do not receive their proper"
+        alintiDili: "en"
+  - baslik: "Mısır’daki oran hakkında"
+    katman: "derin"
+    metin: >-
+      Yüzde 95,5 oranı Sohag ve Kına illeri içindir. Araştırmanın aslını görmedik; oran bir hukuk
+      dergisinin aktarımıdır ve başka yerlere genellenemez.
     atiflar:
       - kaynak: "legal-agenda-misir"
         yer: "“ridva” bölümü"
         url: "https://english.legal-agenda.com/?p=19805"
         alinti: "95.5% of women in the governorates of Sohag and Qena do not receive their proper"
         alintiDili: "en"
-      - kaynak: "diyanet-hutbe-miras"
-        yer: "hutbe metni"
-        url: "https://diyanet.gov.tr/icerik/49638"
-        alinti: "Kız çocuklarına haklarını tam vermemek"
-        alintiDili: "tr"
+  - baslik: "Tunus’taki eşitlik tartışması"
+    katman: "derin"
+    metin: >-
+      Bazı Müslümanlar mirasta eşitliğin yasayla sağlanmasını ister. Tunus’ta 2018’de böyle bir tasarı
+      önerildi; isteyene eski düzeni seçme hakkı da tanınacaktı. Nahda partisi tasarıya Kur’an’a aykırı
+      bularak karşı çıktı.
+    atiflar:
+      - kaynak: "hrw-tunus-2018"
+        yer: "6 Eylül 2018"
+        url: "https://www.hrw.org/news/2018/09/06/tunisia-ennahda-rejects-inheritance-equality"
+        alinti: "allowed people to opt out of the equality rule"
+        alintiDili: "en"
   - baslik: "Aynı ayet, iki hesap: koca, anne, baba"
     katman: "derin"
     metin: >-
@@ -733,7 +753,7 @@ bolumler:
         yer: "s. 76"
         url: "https://shamela.ws/book/12445/75"
         alinti: "وأجمعوا على أنه لا وصية لوارث إلا أن يجيز ذلك"
-  - baslik: "Savunmayacağımız gerekçeler"
+  - baslik: "Eski kitaplardaki başka gerekçeler"
     katman: "derin"
     metin: >-
       Eski kitaplarda başka açıklamalar da vardır. Râzî, nafakanın yanında erkeğin yaratılışça ve akılca

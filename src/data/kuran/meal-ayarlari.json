@@ -1,9 +1,10 @@
 {
-  "_aciklama": "Bu dosya ELLE düzenlenir. Meal metinleri burada değil, betiğin ürettiği meal.json içindedir. 'secili': sitede gösterilen meal. 'durum' alanını 'onayli' yapmak, mealin canlı sitede görünmesine izin verir; bunu yalnız site sahibi yapar. 'kesmeYerine': kaynak sitenin kesme işareti (') yerine kullandığı işaret; betik onu kesmeye çevirir (ham metin meal.json'da 'ham' alanında aynen durur).",
+  "_aciklama": "Bu dosya ELLE düzenlenir. Meal metinleri burada değil, betiğin ürettiği meal-tam/<meal>.json dosyalarındadır. 'secili': sitede ilk gösterilen meal (okur düğmeyle diğerine geçebilir). 'kisaAd': düğmede görünen ad. 'durum' alanını 'onayli' yapmak, mealin canlı sitede görünmesine izin verir; bunu yalnız site sahibi yapar. 'kesmeYerine': kaynak sitenin kesme işareti (') yerine kullandığı işaret; betik onu kesmeye çevirir (ham metin meal-tam dosyasında 'h' alanında aynen durur). 'notlar': bir mealin bir ayetine düşülen ve sitede o ayetin altında gösterilen not; 'eksikTaramasi' işaretli olanlar Elmalılı karşılaştırmasından (arastirma/lisans/elmalili-karsilastirma.json) betikle eklendi.",
   "secili": "izmirli",
   "mealler": {
     "izmirli": {
       "ad": "İsmail Hakkı İzmirli",
+      "kisaAd": "İzmirli",
       "kunye": "İsmail Hakkı İzmirli (ö. 1946), Meânî-i Kur'ân (ilk baskı: İstanbul 1927)",
       "adres": "https://www.kuranmeali.com/",
       "sayfadakiKimlik": "ismailhakkiizmirli",
@@ -13,11 +14,12 @@
     },
     "elmalili": {
       "ad": "Elmalılı Muhammed Hamdi Yazır (özgün meal)",
+      "kisaAd": "Elmalılı",
       "kunye": "Elmalılı Muhammed Hamdi Yazır (ö. 1942), Hak Dini Kur'an Dili (ilk baskı: İstanbul 1935-1938), özgün meal",
       "adres": "https://www.kuranmeali.com/",
       "sayfadakiKimlik": "elmaliliorj",
       "durum": "taslak",
-      "dogrulama": "Dijital metin kuranmeali.com'dan alındı. İlk baskıyı esas alan 2021 tenkitli neşirle karşılaştırıldı: kelimeler aynı, farklar imlâ düzeyinde. Nahl 67 karşılaştırılmadı. İlk baskının sayfa görüntülerine ulaşılamadı."
+      "dogrulama": "Dijital metin kuranmeali.com'dan alındı. 31.12.2026'da 70 ayet, Türkiye Yazma Eserler Kurumu'nun 2021 tenkitli neşriyle (ilk baskı ile üç yazma nüshayı karşılaştıran neşir) karşılaştırıldı: metin Elmalılı'nın özgün mealidir, sadeleştirilmiş değildir; 56 ayette fark yok ya da yalnız imlâ düzeyinde, 13 ayette kelime farkı var. Ancak dijital metinde en az 26 ayette kelime ya da cümle parçası düşmüştür; bu ayetler sitede notla işaretlidir ve ilk baskıdan tamamlanmalıdır. Liste tam olmayabilir. İlk baskının sayfa görüntülerine ulaşılamadı. Ayrıntı: arastirma/lisans/elmalili-karsilastirma.json."
     }
   },
   "duzeltmeler": [
@@ -26,7 +28,7 @@
       "ayet": "2:219",
       "bul": "iksindbüyük",
       "koy": "ikisinde büyük",
-      "gerekce": "Dijital kopyadaki dizgi bozukluğu. İlk baskıyı esas alan tenkitli neşirde (Türkiye Yazma Eserler Kurumu, 2021) 'ikisinde büyük' yazar."
+      "gerekce": "Dijital kopyadaki dizgi bozukluğu. Tenkitli neşirde (Türkiye Yazma Eserler Kurumu, 2021) 'ikisinde büyük' yazar."
     }
   ],
   "notlar": [
@@ -39,6 +41,186 @@
       "meal": "izmirli",
       "ayet": "2:219",
       "not": "Ayetin “düşünesiniz diye” anlamındaki sonu bu mealde bir sonraki ayetin (2:220) başına alınmıştır."
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "2:224",
+      "not": "Bu mealde ayetin bir bölümünün karşılığı yer almıyor (“Allah …” diye biten son cümle). 2021 tenkitli neşrine göre (1. cilt, s. 846) ilk baskıda da böyledir.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "2:286",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 8 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 1. cilt, s. 1042.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "4:109",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 7 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 2. cilt, s. 429.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "4:141",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 8 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 2. cilt, s. 463.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "5:5",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 12 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 2. cilt, s. 534.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "5:48",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 10 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 2. cilt, s. 635.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "5:49",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 8 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 2. cilt, s. 636.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "5:64",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 11 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 2. cilt, s. 659.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "6:4",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 8 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 2. cilt, s. 801.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "8:60",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 10 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 3. cilt, s. 271.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "9:64",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 8 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 3. cilt, s. 420.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "9:79",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 8 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 3. cilt, s. 424.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "10:4",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 12 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 3. cilt, s. 491.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "10:95",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (“tekzib” ibaresi). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 3. cilt, s. 551.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "14:36",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 2 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 3. cilt, s. 783.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "16:38",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 9 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 3. cilt, s. 842.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "17:12",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 11 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 3. cilt, s. 903.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "20:130",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 3 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 4. cilt, s. 107.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "22:5",
+      "not": "Bu mealde ayetin bir bölümünün karşılığı yer almıyor (“sonra bir nutfeden”). 2021 tenkitli neşrine göre (4. cilt, s. 139) ilk baskıda da böyledir.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "22:17",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 9 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 4. cilt, s. 144.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "22:50",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 2 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 4. cilt, s. 162.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "23:14",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 5 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 4. cilt, s. 177.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "23:34",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 9 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 4. cilt, s. 195.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "24:3",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 10 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 4. cilt, s. 207.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "26:94",
+      "not": "Bu mealde ayetin bir bölümünün karşılığı yer almıyor (“ve azgınlar”). 2021 tenkitli neşrine göre (4. cilt, s. 339) ilk baskıda da böyledir.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "26:151",
+      "not": "Bu mealde ayetin bir bölümünün karşılığı yer almıyor (neşrin dipnotuna göre ilk baskıda da böyle). 2021 tenkitli neşrine göre (4. cilt, s. 343) ilk baskıda da böyledir.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "28:6",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (“Hâmân” adı). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 4. cilt, s. 410.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "37:54",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (ikinci cümle, yaklaşık 7 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 4. cilt, s. 694.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "41:38",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (yaklaşık 2 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 4. cilt, s. 821.",
+      "eksikTaramasi": true
+    },
+    {
+      "meal": "elmalili",
+      "ayet": "89:20",
+      "not": "Eksik: elimizdeki dijital metinde bu ayetin bir bölümünün karşılığı düşmüş görünüyor (ayetin ilk yarısı, yaklaşık 7 kelime). Diğer meale bakın. İlk baskıdan (1935-1938) tamamlanması gerekiyor; karşılaştırılan yer: 2021 tenkitli neşri, 6. cilt, s. 412.",
+      "eksikTaramasi": true
     }
   ]
 }

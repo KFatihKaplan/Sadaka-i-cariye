@@ -137,7 +137,7 @@ const konu = {
   durum: 'incelemede',
   sira: 1,
   kisaCevap:
-    'Yasak bir anda değil, adım adım geldi. Tefsirlerde aktarılan yaygın sıraya göre önce Bakara 219 içkinin günahının faydasından büyük olduğunu bildirdi, sonra Nisâ 43 sarhoşken namaza yaklaşmayı yasakladı, en sonunda Mâide 90-91 “ondan kaçının” emriyle içkiyi kesin olarak haram kıldı. Mekke\'de inen Nahl 67\'yi bu sıranın ilk adımı sayanlar da saymayanlar da vardır.',
+    `İnsanlar içkiye alışkındı; bu yüzden yasak bir anda değil, adım adım geldi. Önce Bakara 219 içkinin günahının faydasından büyük olduğunu bildirdi. Sonra Nisâ 43 sarhoşken namaza yaklaşmayı yasakladı. En sonunda Mâide 90-91 “ondan kaçının” emriyle içkiyi kesin olarak haram kıldı. Ayet gerekçesini de söyler: şeytan içki ve kumarla insanların arasına düşmanlık ve kin sokmak, onları Allah'ı anmaktan ve namazdan alıkoymak ister. Yasak duyurulunca içkiler döküldü, Medine sokaklarında aktı.`,
   gorsel: { tur: 'zaman-cizgisi' },
   dayanaklar: ['ayet', 'hadis', 'icma', 'kiyas'],
   etiketler: ['içki', 'tedric', 'nesih', 'haram'],
@@ -149,11 +149,11 @@ const konu = {
       asama: 'Öncesi (Mekke)',
       ozet: 'Hurma ve üzümden elde edilenleri nimet olarak anar; yasak içermez.',
       aciklama:
-        'Ayet Mekke\'de inmiştir ve içkiyi yasaklamaz. Buradaki “seker” kelimesinin anlamı tartışılmıştır. Kurtubî\'nin aktardığına göre çoğunluk onu sarhoş edici içki olarak anlar; İbn Kesîr de ayetin, içkinin yasaklanmadan önce mubah olduğunu gösterdiğini söyler. Taberî ise “seker”in hurma ve üzümden elde edilen helal içecekler olduğu görüşünü tercih eder; ona göre ayet içkiden söz etmez ve neshedilmiş de değildir. Bu yüzden Nahl 67\'yi yasağın “ilk adımı” saymak herkesin paylaştığı bir görüş değildir.',
-      aciklamaAtiflari: [atif('tefsir', 'kurtubi-16-67-cumhur-ve-nesih'), atif('tefsir', 'ibn-kesir-16-67-mubahlik-sonra-tahrim'), atif('tefsir', 'taberi-16-67-diger-gorusler-ve-tercih')],
+        `Ayet Mekke'de, içki yasağından önce inmiştir; hurma ve üzümden elde edilenleri nimet olarak anar. Elmalılı ince bir noktaya dikkat çeker: içki burada “güzel rızık”tan ayrı anılmış, böylece güzel bir şey olmadığı sezdirilmiştir. Kurtubî'nin aktardığına göre çoğunluk ayetteki “seker” kelimesini sarhoş edici içki olarak anlar; Taberî ise helal içecekler olarak yorumlar.`,
+      aciklamaAtiflari: [elmalili('a4'), atif('tefsir', 'ibn-kesir-16-67-mubahlik-sonra-tahrim'), atif('tefsir', 'kurtubi-16-67-cumhur-ve-nesih'), atif('tefsir', 'taberi-16-67-diger-gorusler-ve-tercih')],
       inisOlayi: {
         metin:
-          'Bu ayet için bir iniş olayı rivayeti bulunamadı: Vâhidî\'nin Esbâbü\'n-nüzûl\'ünde Nahl 67 için kayıt yoktur. Taberî, ayetin içki haram kılınmadan önce indiğine dair İbn Abbas\'tan bir rivayet aktarır; bu bir iniş olayı değil, ayetin yorumudur.',
+          `Taberî, İbn Abbas'tan bu ayetin içki haram kılınmadan önce indiğini aktarır. Bu bir iniş olayı değil, ayetin yorumudur; Vâhidî'nin Esbâbü'n-nüzûl'ünde Nahl 67 için kayıt yoktur.`,
         atiflar: [rivayet('taberi-nahl-67-ibn-abbas', 'taberi')],
       },
     },
@@ -162,8 +162,8 @@ const konu = {
       asama: 'Uyarı',
       ozet: 'İçkide büyük günah ve bazı faydalar bulunduğunu, günahının daha büyük olduğunu bildirir.',
       aciklama:
-        'Müfessirlerin çoğuna göre bu ayet içkiyi yermiş, ama henüz haram kılmamıştır. İbn Kesîr ayetin kesin yasağa zemin hazırladığını, hükmü açıkça söylemeyip ima ettiğini belirtir. Taberî\'nin naklettiğine göre ayet inince bir grup “büyük günah vardır” sözü sebebiyle içkiden uzaklaşmış, bir grup ise “faydalar vardır” sözüne dayanarak içmeyi sürdürmüştür. Buna karşılık Cessâs ve Râzî, ayetin tek başına içkinin haramlığına delil olduğunu savunur.',
-      aciklamaAtiflari: [atif('tefsir', 'kurtubi-2-219-haram-kildi-mi'), atif('tefsir', 'ibn-kesir-2-219-hazirlayici-ayet'), atif('tefsir', 'taberi-2-219-yasaktan-once'), atif('tefsir', 'cessas-2-219-tek-basina-yeterli'), atif('tefsir', 'razi-2-219-tahrime-delalet')],
+        `Bu ayet içkinin günahının faydasından büyük olduğunu bildirir. İbn Kesîr'e göre ayet kesin yasağa zemin hazırlamıştır; çünkü içkinin zararı akılla ve dinle ilgilidir, faydası bunu karşılamaz. Taberî'nin naklettiğine göre ayet inince bir grup “büyük günah vardır” sözü sebebiyle içkiden uzaklaşmış, bir grup ise “faydalar vardır” sözüne dayanarak içmeyi sürdürmüştür. Müfessirlerin çoğuna göre kesin haramlık Mâide'deki ayetle gelmiştir; Cessâs ve Râzî ise bu ayeti de haramlığın delili sayar.`,
+      aciklamaAtiflari: [atif('tefsir', 'ibn-kesir-2-219-hazirlayici-ayet'), atif('tefsir', 'taberi-2-219-yasaktan-once'), atif('tefsir', 'kurtubi-2-219-haram-kildi-mi'), atif('tefsir', 'cessas-2-219-tek-basina-yeterli'), atif('tefsir', 'razi-2-219-tahrime-delalet')],
       inisOlayi: {
         metin:
           'Hz. Ömer\'in “Allah\'ım, içki hakkında bize yeterli bir açıklama yap” diye dua ettiği, bunun üzerine önce bu ayetin, sonra Nisâ 43\'ün, en sonunda Mâide\'deki ayetlerin indiği rivayet edilir. Vâhidî ayrıca Hz. Ömer, Muâz b. Cebel ve ensardan bir grubun “İçki ve kumar hakkında bize fetva ver; çünkü bunlar aklı giderir, malı yok eder” dediklerini ve ayetin bunun üzerine indiğini nakleder.',
@@ -177,8 +177,8 @@ const konu = {
       asama: 'Kısıtlama',
       ozet: 'Sarhoşken namaza yaklaşmayı yasaklar.',
       aciklama:
-        'Bu ayetle kısıtlanan içkinin kendisi değil, sarhoş halde namazdır. Taberî ve İbn Kesîr\'in Katâde\'den naklettiğine göre bundan sonra namaz vakitleri geldiğinde sarhoşluktan kaçınılırdı. Mücâhid ve Katâde bu hükmün, içkinin haram kılınmasıyla neshedildiğini söyler. Kurtubî başka görüşleri de aktarır: İbn Abbas\'a göre ayet Mâide 6 ile neshedilmiştir; Dahhâk ise ayetteki sarhoşluğu uyku sersemliği olarak yorumlar ve bu yoruma göre nesih yoktur. İbn Kesîr, ayetin sarhoşluğun büsbütün yasaklanacağına üstü kapalı bir işaret taşıyabileceğini bir ihtimal olarak ekler.',
-      aciklamaAtiflari: [atif('tefsir', 'taberi-4-43-yasak-ve-nesih'), atif('tefsir', 'ibn-kesir-4-43-ima-yoluyla'), atif('tefsir', 'kurtubi-4-43-nesih-ihtilafi')],
+        `İkinci adımda sarhoş hâlde namaz yasaklandı. Taberî ve İbn Kesîr'in Katâde'den naklettiğine göre bundan sonra namaz vakitleri geldiğinde sarhoşluktan kaçınılırdı. İbn Kesîr burada sarhoşluğun büsbütün yasaklanacağına üstü kapalı bir işaret de bulunabileceğini söyler: günde beş vakit namazla yükümlü olan biri, içki içerse namazı her zaman vaktinde kılamaz. Mücâhid ve Katâde'ye göre bu hüküm, içkinin haram kılınmasıyla neshedilmiştir (yerini yeni hükme bırakmıştır).`,
+      aciklamaAtiflari: [atif('tefsir', 'taberi-4-43-yasak-ve-nesih'), atif('tefsir', 'ibn-kesir-4-43-ima-yoluyla')],
       inisOlayi: {
         metin:
           'İçki henüz yasaklanmamışken bir davette içki içildiği, ardından akşam namazında imamın Kâfirûn sûresini karıştırarak okuduğu ve ayetin bunun üzerine indiği rivayet edilir.',
@@ -207,25 +207,13 @@ const konu = {
     {
       dayanak: 'ayet',
       metin:
-        'Yasak bir anda gelmedi. Kurtubî, içkinin adım adım (tedricen) ve birçok olay üzerine haram kılındığını, çünkü insanların ona düşkün olduğunu söyler. İbn Kesîr\'in aktardığına göre İbn Ömer, Şa\'bî, Mücâhid, Katâde ve başkaları sırayı şöyle verir: önce Bakara 219, sonra Nisâ 43, sonra Mâide\'deki ayet.',
+        `Kurtubî, içkinin adım adım (tedricen) ve birçok olay üzerine haram kılındığını, çünkü insanların ona düşkün olduğunu söyler. İbn Kesîr'in aktardığına göre İbn Ömer, Şa'bî, Mücâhid, Katâde ve başkaları sırayı şöyle verir: önce Bakara 219, sonra Nisâ 43, sonra Mâide'deki ayet.`,
       atiflar: [atif('tefsir', 'kurtubi-5-90-tedric'), atif('tefsir', 'ibn-kesir-2-219-ilk-ayet')],
     },
     {
       dayanak: 'ayet',
       metin:
-        'Nahl 67\'nin bu sıradaki yeri tartışmalıdır. Onu başa koyan dört adımlı anlatım Râzî\'de “dediler ki” kaydıyla ve senetsiz geçer; Elmalılı da Bakara 219 tefsirinde aynı dört ayetli sırayı verir. Buna karşılık taradığımız sayfalarda Taberî, İbn Kesîr ve Kurtubî sıralamayı Bakara 219 ile başlatır. Şa\'bî\'den nakledilen “içki hakkında dört ayet indi” sözü ise farklı bir sıra verir: Bakara 219, sonra Nahl 67, sonra Mâide\'nin iki ayeti.',
-      atiflar: [atif('tefsir', 'razi-2-219-dort-ayet-ve-hikmet'), elmalili('a1'), atif('tefsir', 'taberi-2-219-sabi-dort-ayet')],
-    },
-    {
-      dayanak: 'hadis',
-      metin: 'İbn Abbas, Bakara 219 ve Nisâ 43\'ü Mâide\'deki ayetin neshettiğini söyler. Bu söz Hz. Peygamber\'e değil, İbn Abbas\'a aittir.',
-      hadisler: ['nesh-ibn-abbas-ebu-davud-3672'],
-      atiflar: [],
-    },
-    {
-      dayanak: 'ayet',
-      metin:
-        'Mâide 90-91\'de hüküm birkaç ifadeyle pekiştirilir. Cessâs üçünü ayrı ayrı delil sayar: “şeytan işi pislik (rics)” nitelemesi, “ondan kaçının” emri ve “vazgeçin” anlamındaki “artık vazgeçtiniz mi?” sorusu. Kurtubî, yasaklama ve alıkoyma kipiyle gelen bu ifadenin haram kılmanın en güçlü şekli olduğunu söyler.',
+        `Mâide 90-91 içkiyi kesin olarak haram kıldı. Kurtubî, bu ayetteki yasaklama ve alıkoyma kipinin haram kılmanın en güçlü şekli olduğunu söyler. Cessâs üç ifadeyi ayrı ayrı delil sayar: “şeytan işi pislik (rics)” nitelemesi, “ondan kaçının” emri ve “vazgeçin” anlamındaki “artık vazgeçtiniz mi?” sorusu. Kurtubî, Hz. Ömer'in bu soruya “Vazgeçtik” diye karşılık verdiğini aktarır.`,
       atiflar: [atif('tefsir', 'cessas-5-90-uc-lafiz'), atif('tefsir', 'kurtubi-5-90-ictinab-emri')],
     },
     {
@@ -236,52 +224,81 @@ const konu = {
       atiflar: [],
     },
     {
+      dayanak: 'hadis',
+      metin: `Sahâbî İbn Abbas, Bakara 219 ve Nisâ 43'ü Mâide'deki ayetin neshettiğini söyler: son söz Mâide'nindir.`,
+      hadisler: ['nesh-ibn-abbas-ebu-davud-3672'],
+      atiflar: [],
+    },
+    {
       dayanak: 'icma',
       metin:
-        'Üzümden yapılan sarhoş edici içkinin (hamr) azının da çoğunun da haram olduğunda âlimler görüş birliği içindedir. İbnü\'l-Münzir, İbn Abdülber, İbn Rüşd ve İbn Kudâme bu icmâı aktarır. İbn Kudâme, üzerinde icmâ edilenin kabarıp köpüğünü atan üzüm suyu olduğunu ayrıca belirtir; diğer içeceklerde görüş ayrılığı vardır.',
+        `Üzümden yapılan sarhoş edici içkinin (hamr) azının da çoğunun da haram olduğunda âlimler görüş birliği (icmâ) içindedir. İbn Rüşd, diğer içeceklerin sarhoş eden miktarının haram olduğunda da icmâ bulunduğunu belirtir.`,
       atiflar: [atif('fikih', 'ibn-munzir-hamr-icma'), atif('fikih', 'ibn-abdilber-uzum-hamri-icma'), atif('fikih', 'ibn-rusd-ittifak-ve-ihtilaf'), atif('fikih', 'ibn-kudame-hamr-icma')],
     },
     {
       dayanak: 'hadis',
       metin:
-        'Üzüm dışındaki sarhoş edici içecekler için hadislere başvurulur: “Sarhoşluk veren her şey hamrdır ve sarhoşluk veren her şey haramdır” ve “Çoğu sarhoşluk veren şeyin azı da haramdır.” Mâlikî, Şâfiî ve Hanbelî kaynakları her sarhoş edici içeceğin azını da haram sayar.',
+        `Hadisler hükmü üzümle sınırlı bırakmaz: “Sarhoşluk veren her şey hamrdır ve sarhoşluk veren her şey haramdır” ve “Çoğu sarhoşluk veren şeyin azı da haramdır.” Mâlikî, Şâfiî ve Hanbelî kaynakları her sarhoş edici içeceğin azını da haram sayar. Hanefî mezhebinde Ebû Hanîfe'nin bu konudaki görüşü farklıdır; ama İbn Âbidîn'in aktardığına göre fetva, bal, incir ve benzerlerinden yapılan içeceklerin azını da haram sayan İmam Muhammed'in görüşüne göredir.`,
       hadisler: ['her-sarhos-edici-hamrdir-muslim-2003', 'cogu-sarhos-edenin-azi-ebu-davud-3681'],
-      atiflar: [atif('fikih', 'ibn-abdilber-kafi-azi-da-haram'), atif('fikih', 'ibn-kudame-her-sarhos-edici')],
+      atiflar: [atif('fikih', 'ibn-abdilber-kafi-azi-da-haram'), atif('fikih', 'ibn-kudame-her-sarhos-edici'), atif('fikih', 'ibn-rusd-ittifak-ve-ihtilaf'), atif('fikih', 'ibn-abidin-fetva-imam-muhammed')],
     },
     {
       dayanak: 'kiyas',
       metin:
-        'Hükmün diğer içeceklere kıyasla taşınıp taşınmayacağı da tartışılmıştır. Nevevî, ayetin bildirdiği gerekçenin (Allah\'ı anmaktan ve namazdan alıkoyma) bütün sarhoş edicilerde bulunduğunu, bu yüzden hükmün hepsine yürütülmesi gerektiğini söyler. Hanefî kaynağı el-Hidâye bu genellemeye karşı çıkar: hamrın haramlığı bir illete bağlanmaz, dolayısıyla hüküm diğerlerine geçmez. İbn Kayyim ise “Her sarhoş edici hamrdır” hadisi varken kıyasa gerek olmadığını savunur.',
-      atiflar: [atif('fikih', 'nevevi-iskar-illeti-kiyas'), atif('fikih', 'hidaye-hukum-tasinmaz'), atif('fikih', 'ibn-kayyim-nas-yeter')],
+        `Nevevî aynı sonuca kıyasla da varır: ayetin bildirdiği gerekçe (Allah'ı anmaktan ve namazdan alıkoyma) bütün sarhoş edicilerde bulunur, öyleyse hüküm hepsine yürütülmelidir. Hanefî kaynağı el-Hidâye bu kıyası kabul etmez; tartışması Derin bölümündedir.`,
+      atiflar: [atif('fikih', 'nevevi-iskar-illeti-kiyas'), atif('fikih', 'hidaye-hukum-tasinmaz')],
     },
   ],
   hikmetler: [
-    {
-      baslik: 'Aklı ve toplumu korumak',
-      metin:
-        'Mâide 91 yasağın neyi gözettiğini kendisi söyler: şeytan içki ve kumarla insanların arasına düşmanlık ve kin sokmak, onları Allah\'ı anmaktan ve namazdan alıkoymak ister. İbn Kesîr, Nahl 67\'nin akıl sahiplerine seslenerek bitmesinden hareketle, sarhoş edici içeceklerin bu ümmete akıllarını korumak için haram kılındığını söyler; Bakara 219\'daki zararın da akıl ve dinle ilgili olduğunu belirtir.',
-      atiflar: [atif('tefsir', 'kurtubi-5-90-ictinab-emri'), atif('tefsir', 'ibn-kesir-16-67-mubahlik-sonra-tahrim'), atif('tefsir', 'ibn-kesir-2-219-hazirlayici-ayet')],
-    },
     {
       baslik: 'Neden bir anda değil?',
       metin:
         'Râzî\'nin Kaffâl\'den aktardığına göre insanlar içkiye alışmıştı ve ondan çok yararlanıyordu; bir defada yasaklansaydı bu onlara ağır gelirdi, bu yüzden yasak yumuşak bir sırayla geldi. Kurtubî de yasağın adım adım ve birçok olay üzerine gelmesini insanların içkiye düşkünlüğüyle açıklar.',
       atiflar: [atif('tefsir', 'razi-2-219-dort-ayet-ve-hikmet'), atif('tefsir', 'kurtubi-5-90-tedric')],
     },
+    {
+      baslik: 'Aklı ve toplumu korumak',
+      metin:
+        'Mâide 91 yasağın neyi gözettiğini kendisi söyler: şeytan içki ve kumarla insanların arasına düşmanlık ve kin sokmak, onları Allah\'ı anmaktan ve namazdan alıkoymak ister. İbn Kesîr, Nahl 67\'nin akıl sahiplerine seslenerek bitmesinden hareketle, sarhoş edici içeceklerin bu ümmete akıllarını korumak için haram kılındığını söyler; Bakara 219\'daki zararın da akıl ve dinle ilgili olduğunu belirtir.',
+      atiflar: [atif('tefsir', 'kurtubi-5-90-ictinab-emri'), atif('tefsir', 'ibn-kesir-16-67-mubahlik-sonra-tahrim'), atif('tefsir', 'ibn-kesir-2-219-hazirlayici-ayet')],
+    },
   ],
   itirazlar: [
     {
       itiraz: 'Önce serbest bırakıp sonra yasaklamak bir çelişki, bir fikir değişikliği değil mi?',
       cevap:
-        'Kaynaklar bunu fikir değişikliği olarak değil, bilinçli bir sıralama olarak anlatır. İlk ayetler içkiyi övmez, helal de ilan etmez: Bakara 219 günahının faydasından büyük olduğunu söyler; İbn Kesîr\'e göre bu ayet kesin yasağa zemin hazırlamış, hükmü açıkça söylemeyip ima etmiştir. Kaffâl ve Kurtubî sıralamanın gerekçesini insanların alışkanlığıyla açıklar. İbn Abbas ise önceki iki ayeti Mâide\'deki ayetin neshettiğini, yani hükmünü kaldırdığını söyler.\n\nBu cevabın sınırı da vardır: herkes “önce serbestti” demez. Cessâs ve Râzî\'ye göre içki zaten Bakara 219 ile haram kılınmıştı; Taberî\'ye göre de Nahl 67 içkiden hiç söz etmez. Yani “serbest bırakıldı” ifadesinin kendisi tartışmalıdır.',
+        `Hayır; kaynaklar bunu bilinçli bir sıralama olarak anlatır. Râzî'nin Kaffâl'den aktardığı açıklama şudur: Allah, insanların içkiye alıştığını ve bir defada yasaklansa bunun onlara ağır geleceğini biliyordu; bu yüzden yasağı yumuşak bir sırayla getirdi. Adımların yönü de hep aynıdır: Bakara 219 günahının faydasından büyük olduğunu bildirir, Nisâ 43 sarhoşken namazı yasaklar, Mâide 90-91 kesin olarak haram kılar. İbn Kesîr'e göre Bakara 219 kesin yasağa zemin hazırlayan ayettir. İbn Abbas da önceki iki ayeti Mâide'deki ayetin neshettiğini, yani hükmünü kaldırdığını söyler.\n\n“Önce serbestti” ifadesinde ise âlimler birleşmez: İbn Kesîr yasaktan önce içkinin mubah olduğunu söyler, Cessâs ve Râzî Bakara 219'u zaten haramlığın delili sayar, Taberî'ye göre Nahl 67 içkiden hiç söz etmez.`,
       hadisler: ['nesh-ibn-abbas-ebu-davud-3672'],
-      atiflar: [atif('tefsir', 'ibn-kesir-2-219-hazirlayici-ayet'), atif('tefsir', 'razi-2-219-dort-ayet-ve-hikmet'), atif('tefsir', 'cessas-2-219-tek-basina-yeterli'), atif('tefsir', 'taberi-16-67-diger-gorusler-ve-tercih')],
+      atiflar: [atif('tefsir', 'razi-2-219-dort-ayet-ve-hikmet'), atif('tefsir', 'ibn-kesir-2-219-hazirlayici-ayet'), atif('tefsir', 'ibn-kesir-16-67-mubahlik-sonra-tahrim'), atif('tefsir', 'cessas-2-219-tek-basina-yeterli'), atif('tefsir', 'razi-2-219-tahrime-delalet'), atif('tefsir', 'taberi-16-67-diger-gorusler-ve-tercih')],
     },
     {
       itiraz: 'Ayette “haram kılındı” denmiyor, yalnızca “ondan kaçının” deniyor. O hâlde içki gerçekten haram mı?',
       cevap:
-        'Müfessirler bu farkı görmüş ve tersine yorumlamıştır. Kurtubî\'ye göre ölü hayvan, kan ve domuz etinin haramlığı haber kipiyle, içkininki ise yasaklama ve alıkoyma kipiyle gelmiştir; bu, haram kılmanın en güçlü ve en pekiştirilmiş şeklidir. Cessâs üç ifadeyi ayrı ayrı delil sayar: “şeytan işi pislik” nitelemesi ancak yasak olan için kullanılır, “ondan kaçının” kaçınmayı zorunlu kılan bir emirdir, “artık vazgeçtiniz mi?” ise “vazgeçin” demektir. Buna, üzümden yapılan içkinin azının da çoğunun da haram olduğu konusundaki icmâ eklenir.',
+        'Evet, haramdır; müfessirlere göre bu ifade daha hafif değil, daha güçlüdür. Kurtubî\'ye göre ölü hayvan, kan ve domuz etinin haramlığı haber kipiyle, içkininki ise yasaklama ve alıkoyma kipiyle gelmiştir; bu, haram kılmanın en güçlü ve en pekiştirilmiş şeklidir. Cessâs üç ifadeyi ayrı ayrı delil sayar: “şeytan işi pislik” nitelemesi ancak yasak olan için kullanılır, “ondan kaçının” kaçınmayı zorunlu kılan bir emirdir, “artık vazgeçtiniz mi?” ise “vazgeçin” demektir. Buna, üzümden yapılan içkinin azının da çoğunun da haram olduğu konusundaki icmâ eklenir.',
       atiflar: [atif('tefsir', 'kurtubi-5-90-ictinab-emri'), atif('tefsir', 'cessas-5-90-uc-lafiz'), atif('fikih', 'ibn-munzir-hamr-icma')],
+    },
+  ],
+  bolumler: [
+    {
+      baslik: "Nahl 67 bu sıranın ilk adımı mı?",
+      katman: 'derin',
+      metin:
+        `Nahl 67'nin sıradaki yeri tartışmalıdır. Onu başa koyan dört adımlı anlatım Râzî'de “dediler ki” kaydıyla ve senetsiz geçer; Elmalılı da Bakara 219 tefsirinde aynı dört ayetli sırayı verir. Buna karşılık taradığımız sayfalarda Taberî, İbn Kesîr ve Kurtubî sıralamayı Bakara 219 ile başlatır. Şa'bî'den nakledilen “içki hakkında dört ayet indi” sözü ise farklı bir sıra verir: Bakara 219, sonra Nahl 67, sonra Mâide'nin iki ayeti.\n\nAyetteki “seker” kelimesinin anlamı da tartışılmıştır. Kurtubî'nin aktardığına göre çoğunluk onu sarhoş edici içki olarak anlar; İbn Kesîr de ayetin, içkinin yasaklanmadan önce mubah olduğunu gösterdiğini söyler. Taberî ise “seker”in hurma ve üzümden elde edilen helal içecekler olduğu görüşünü tercih eder; ona göre ayet içkiden söz etmez ve neshedilmiş de değildir. Bu yüzden Nahl 67'yi yasağın “ilk adımı” saymak herkesin paylaştığı bir görüş değildir.`,
+      atiflar: [atif('tefsir', 'razi-2-219-dort-ayet-ve-hikmet'), elmalili('a1'), atif('tefsir', 'taberi-2-219-sabi-dort-ayet'), atif('tefsir', 'kurtubi-16-67-cumhur-ve-nesih'), atif('tefsir', 'ibn-kesir-16-67-mubahlik-sonra-tahrim'), atif('tefsir', 'taberi-16-67-diger-gorusler-ve-tercih')],
+    },
+    {
+      baslik: 'Nisâ 43 neshedildi mi?',
+      katman: 'derin',
+      metin:
+        `Mücâhid ve Katâde, Nisâ 43'teki hükmün içkinin haram kılınmasıyla neshedildiğini söyler. Kurtubî başka görüşleri de aktarır: İbn Abbas'a göre ayet Mâide 6 ile neshedilmiştir; Dahhâk ise ayetteki sarhoşluğu uyku sersemliği olarak yorumlar ve bu yoruma göre nesih yoktur.`,
+      atiflar: [atif('tefsir', 'taberi-4-43-yasak-ve-nesih'), atif('tefsir', 'kurtubi-4-43-nesih-ihtilafi')],
+    },
+    {
+      baslik: 'Hüküm diğer içeceklere kıyasla mı taşınır?',
+      katman: 'derin',
+      metin:
+        `Nevevî, ayetin bildirdiği gerekçenin bütün sarhoş edicilerde bulunduğunu, bu yüzden hükmün hepsine yürütülmesi gerektiğini söyler. Hanefî kaynağı el-Hidâye bu genellemeye karşı çıkar: hamrın haramlığı bir illete (gerekçeye) bağlanmaz, dolayısıyla hüküm diğerlerine geçmez. İbn Kayyim ise “Her sarhoş edici hamrdır” hadisi varken kıyasa gerek olmadığını savunur.`,
+      atiflar: [atif('fikih', 'nevevi-iskar-illeti-kiyas'), atif('fikih', 'hidaye-hukum-tasinmaz'), atif('fikih', 'ibn-kayyim-nas-yeter')],
     },
   ],
   tefsirler: [
@@ -324,8 +341,8 @@ const konu = {
   ],
   gorusAyriligi: {
     metin:
-      'Dört mezhep, üzümden yapılan sarhoş edici içkinin azının da çoğunun da haram olduğunda ve her içeceğin sarhoş eden miktarının haram olduğunda birleşir. Ayrılık, üzüm dışındaki içeceklerin sarhoş etmeyen az miktarındadır. İbn Rüşd\'ün aktardığına göre Hicaz fakihlerinin ve hadisçilerin çoğu bunların azını da haram sayar; aralarında Ebû Hanîfe\'nin de bulunduğu Iraklı âlimler ise bu içeceklerde haram olanın içeceğin kendisi değil, sarhoşluk olduğunu söylemiştir. Hanefî mezhebinin kendi kaynakları bu genel aktarımdan daha ayrıntılıdır.',
-    atiflar: [atif('fikih', 'ibn-rusd-ittifak-ve-ihtilaf')],
+      'Dört mezhep, üzümden yapılan sarhoş edici içkinin azının da çoğunun da haram olduğunda ve her içeceğin sarhoş eden miktarının haram olduğunda birleşir. Ayrılık, üzüm dışındaki içeceklerin sarhoş etmeyen az miktarındadır. İbn Rüşd\'ün aktardığına göre Hicaz fakihlerinin ve hadisçilerin çoğu bunların azını da haram sayar; aralarında Ebû Hanîfe\'nin de bulunduğu Iraklı âlimler ise bu içeceklerde haram olanın içeceğin kendisi değil, sarhoşluk olduğunu söylemiştir. İbn Kudâme de üzerinde icmâ edilenin kabarıp köpüğünü atan üzüm suyu olduğunu, diğer içeceklerde görüş ayrılığı bulunduğunu belirtir. Hanefî mezhebinin kendi kaynakları bu genel aktarımdan daha ayrıntılıdır.',
+    atiflar: [atif('fikih', 'ibn-rusd-ittifak-ve-ihtilaf'), atif('fikih', 'ibn-kudame-hamr-icma')],
   },
   mezhepler: [
     {

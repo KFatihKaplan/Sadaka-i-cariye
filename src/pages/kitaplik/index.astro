@@ -1,5 +1,37 @@
 ---
-import BolumSayfasi from '../../components/konu/BolumSayfasi.astro';
+// KİTAPLIK: Kur'an okuyucu ve kelime testi.
+import Temel from '../../layouts/Temel.astro';
+import Kart from '../../components/ortak/Kart.astro';
+import { kelimeVerisi } from '../../lib/kelime-verisi';
+import { SAYFA_SAYISI } from '../../lib/kuran';
+import { yol } from '../../lib/yollar';
+import { BOLUMLER } from '../../site';
+
+const bolum = BOLUMLER.find((b) => b.id === 'kitaplik')!;
+const kelimeTestiVar = (await kelimeVerisi()).kelimeler.length > 0;
 ---
 
-<BolumSayfasi bolum="kitaplik" />
+<Temel baslik={bolum.ad} aciklama={bolum.aciklama}>
+  <header class="sayfa-basligi">
+    <h1>{bolum.ad}</h1>
+    <p>{bolum.aciklama}</p>
+  </header>
+  <div class="izgara">
+    <Kart href={yol('/kitaplik/kuran/')} bolum="kitaplik" ustEtiket="Okuyucu">
+      <h3>Kur'an oku</h3>
+      <p>Mushaf düzeninde {SAYFA_SAYISI} sayfa: Arapça metin ve meal yan yana, kitap gibi çevirerek.</p>
+    </Kart>
+    {
+      kelimeTestiVar && (
+        <Kart href={yol('/kitaplik/kelime-testi/')} bolum="kitaplik" ustEtiket="Kendin dene">
+          <h3>Kelime testi</h3>
+          <p>“Gün kelimesi 365 kez geçer” gibi iddiaları kendin say: geçtiği her yeri mushaf sayfasında gör.</p>
+        </Kart>
+      )
+    }
+  </div>
+</Temel>
+
+<style>
+  p { color: var(--metin-soluk); font-size: .95rem; }
+</style>

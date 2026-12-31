@@ -1,0 +1,1280 @@
+{
+ "aciklama": "Hicrî ilk yüzyıla (yaklaşık MS 622-719) tarihlenen ya da tarihlenme ihtimali olan Kur'an el yazmaları. Her “ozgun_metin” indirilen dosyadan betikle kesilmiştir (HTML etiketleri, dipnot numaraları ve etiket ayıklamanın bıraktığı fazla boşluklar çıkarıldı; PDF'lerde satır sonu tirelemeleri birleştirildi; “[…]” atlanan yeri gösterir). “nusha” alanı aynı yazmaya ait kayıtları gruplar; “tur”: kunye | kapsam | tarih | metin | sinir | kiyas. Yüzde hesaplarının kime ait olduğu her kayıtta “notlar”da yazılıdır.",
+ "uretim": {
+  "tarih": "2026-12-31",
+  "betik": "nushalar-topla.mjs (oturumun geçici klasöründe çalıştırıldı; depoya eklenmedi)",
+  "indirilenler": "arastirma/kuranin-korunmasi/indirilen/nusha-*"
+ },
+ "kaynak_guvenilirligi": [
+  {
+   "kaynak": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi)",
+   "not": "Birincil akademik katalog; karbon sonuçlarını IntCal20 ile yeniden kalibre eder, bu yüzden aralıklar 2019 yayınındakinden bir iki yıl farklıdır."
+  },
+  {
+   "kaynak": "Marx – Jocham 2019 (Brill)",
+   "not": "Hakemli akademik yayın; karbon-14 sonuçlarının asıl kaynağı."
+  },
+  {
+   "kaynak": "British Library kataloğu",
+   "not": "Kurumun kendi kaydı."
+  },
+  {
+   "kaynak": "Islamic Awareness",
+   "not": "Müslüman savunma amaçlı site; bilgiyi akademik yayınlardan dipnotla aktarır ama yüzde hesapları ve “1. yüzyıl” başlıkları kendi değerlendirmesidir. Her kayıtta dayandığı yayın “dogrulama” alanında belirtildi; o yayınlar ayrıca açılmadı."
+  },
+  {
+   "kaynak": "Hikem 4/1 (2026) kitap incelemesi ve IQSA blog yazısı",
+   "not": "Altıkulaç'ın telifli kitabı için ikincil kaynaklar; inceleme yazarının bazı ifadeleri öteki aktarımlarla çelişiyor (bkz. uyarilar)."
+  }
+ ],
+ "kayitlar": [
+  {
+   "id": "genel-noseda-83",
+   "nusha": "genel",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “Concise List Of Arabic Manuscripts Of The Qur'ān Attributable To The First Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "§1 Introduction",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/hijazi",
+   "dil": "en",
+   "ozgun_metin": "Noseda compared the contents of the Qur'an in the ḥijāzī manuscripts with the equivalent pages of the so-called King Fuʾād edition, and remarkably, was able to conclude that 83% of the entire Qur'anic text was represented in these manuscripts",
+   "turkce_aktarim": "Sergio Noja Noseda, hicazî yazılı (en erken dönem) el yazmalarının içeriğini Kral Fuad (Kahire) baskısının sayfalarıyla karşılaştırmış ve Kur'an metninin tamamının %83'ünün bu yazmalarda temsil edildiği sonucuna varmıştır.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: S. Noja Noseda, “Note Esterne In Margin Al 1° Volume Dei ‘Materiali Per Un'edizione Critica Del Corano’”, 2000 (sayfanın 7 numaralı dipnotu). Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Hesap Noseda'ya aittir; yalnız parşömen üzerine hicazî yazmaları kapsar. Noseda'nın yazısı açılamadı."
+  },
+  {
+   "id": "genel-ia-96",
+   "nusha": "genel",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “Concise List Of Arabic Manuscripts Of The Qur'ān Attributable To The First Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "§5 Conclusions",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/hijazi",
+   "dil": "en",
+   "ozgun_metin": "The total (unique) text of the Qur'an in the manuscripts is found to be ~96.1% which is close to the value ~83% as obtained by Noseda. […] Total number of verses present in Qur'an manuscripts (this study) 6236 verses 6059 verses ~97.1 % Total text of the Qur'an present in manuscripts (this study) 604 pages ~580.4 pages (equivalent) ~96.1 %",
+   "turkce_aktarim": "Sitenin kendi hesabına göre hicrî 1. yüzyıla atfedilebilen yazmalar birlikte Kur'an metninin yaklaşık %96,1'ini (604 sayfalık Medine Mushafı'na göre ~580,4 sayfa; 6236 ayetin 6059'u, ~%97,1) içerir; Noseda'nın %83'lük sonucu yalnız hicazî parşömenlerle sınırlıydı.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi. Hesap sitenin KENDİ hesabıdır (hakemli yayın değil); sayfa “son güncelleme: 3 Nisan 2019” diyor ve kendini “çalışma belgesi” olarak niteliyor.",
+   "notlar": "Bu oran, listedeki her yazmanın gerçekten 1. yüzyıla ait olduğu varsayımına dayanır; sayfa bazılarının 2. yüzyılın başına uzanabileceğini kendisi söyler (bkz. genel-ia-ihtiyat). Sitede kullanılırsa “Islamic Awareness'in hesabına göre” diye verilmeli."
+  },
+  {
+   "id": "genel-ia-sure-sirasi",
+   "nusha": "genel",
+   "tur": "metin",
+   "eser": "Islamic Awareness, “Concise List Of Arabic Manuscripts Of The Qur'ān Attributable To The First Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "§4, Table II sonrası",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/hijazi",
+   "dil": "en",
+   "ozgun_metin": "Based on the manuscripts and folios that have been published, the following sūrahs are represented: 1-110 and 114, meaning the sūrahs 111-113 are unrepresented in these manuscripts […] A total of 330 times we observe a continuous changeover from one sūrah to another in thirty three of the fifty manuscripts. In each and every one of these 330 changeovers, the sequence of sūrahs is identical to the modern printed text.",
+   "turkce_aktarim": "Yayımlanmış varaklara göre bu yazmalarda 1-110 ve 114. sureler temsil edilir; 111-113. sureler yoktur (114 sureden 111'i). Elli yazmanın otuz üçünde bir sureden ötekine kesintisiz geçiş 330 kez görülür ve bunların hepsinde sure sırası bugünkü basılı metinle aynıdır.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi. Sayım sitenin kendi sayımıdır (hakemli yayın değil).",
+   "notlar": "Tablodaki yazma sayısı: “fifty manuscripts” (elli). San'a palimpsestinin ALT metni bu sayımın dışındadır; site aynı yerde alt metnin sure geçişlerinin standart sırayı izlemediğini de yazar."
+  },
+  {
+   "id": "genel-ia-ihtiyat",
+   "nusha": "genel",
+   "tur": "sinir",
+   "eser": "Islamic Awareness, “Concise List Of Arabic Manuscripts Of The Qur'ān Attributable To The First Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "§1 ve §2 sonu",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/hijazi",
+   "dil": "en",
+   "ozgun_metin": "There is only one dated manuscript of the Qur'an from the 1st century of hijra and two from the 2nd century, forcing specialists to look elsewhere for comparative material. […] It is of course entirely possible, even probable, that some of the manuscripts listed below may extend to the early second century of hijra",
+   "turkce_aktarim": "Sınır: hicrî 1. yüzyıldan üzerinde tarih bulunan yalnız bir Kur'an yazması vardır; ötekiler yazı biçimi, karbon-14 vb. ile tarihlenir. Site, listelediği yazmalardan bazılarının hicrî 2. yüzyılın başına uzanmasının “mümkün, hatta muhtemel” olduğunu kendisi belirtir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi.",
+   "notlar": ""
+  },
+  {
+   "id": "genel-ia-kiyas",
+   "nusha": "genel",
+   "tur": "kiyas",
+   "eser": "Islamic Awareness, “Concise List Of Arabic Manuscripts Of The Qur'ān Attributable To The First Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "§5 Conclusions",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/hijazi",
+   "dil": "en",
+   "ozgun_metin": "Quite simply, there is no other work from Late Antiquity that comes close to the Qur'an in terms of the number of their earliest manuscripts including textual content.",
+   "turkce_aktarim": "Sitenin değerlendirmesi: Geç Antik Çağ'dan, en erken yazmalarının sayısı ve içerdikleri metin bakımından Kur'an'a yaklaşan başka bir eser yoktur.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi. Bu cümle sitenin kendi yargısıdır; dipnotunda (209) dayanak olarak gösterdiği yayın açılmadı.",
+   "notlar": "Savunma amaçlı bir sitenin yargısı; bağımsız bir karşılaştırmalı çalışmayla doğrulanmadı. Akademik karşılığı için bkz. genel-marx-2000."
+  },
+  {
+   "id": "genel-marx-2000",
+   "nusha": "genel",
+   "tur": "kapsam",
+   "eser": "Michael Josef Marx – Tobias J. Jocham, “Radiocarbon (14C) Dating of Qurʾān Manuscripts”, Qurʾān Quotations Preserved on Papyrus Documents, 7th-10th Centuries içinde (ed. A. Kaplony – M. Marx), Leiden: Brill 2019, s. 188-221",
+   "yer": "s. 212",
+   "url": "https://corpuscoranicum.de/pdf/Radiocarbon_Dating_of_Quran_Manuscripts.pdf",
+   "dil": "en",
+   "ozgun_metin": "Due to a quite impressive number of textual witnesses—a first list of fragments from European collections, without consideration of auction sales, and the still-unknown manuscript collection of Sanaa count more than 2,000 folios (= 4,000 pages)—the Qurʾān is presumed to be a historically rather well-documented text.",
+   "turkce_aktarim": "Corpus Coranicum projesinin yöneticisi Marx ve Jocham'a göre metin tanıklarının sayısı etkileyicidir: yalnız Avrupa koleksiyonlarındaki parçaların ilk listesi (müzayede satışları ve henüz bilinmeyen San'a koleksiyonu hesaba katılmadan) 2000'den fazla varak (4000 sayfa) tutar; bu yüzden Kur'an tarihsel olarak oldukça iyi belgelenmiş bir metin sayılır.",
+   "dogrulama": "Bölümün PDF’i Corpus Coranicum sitesinden indirildi (sunucu ~98 KB’ta kestiği için aralık istekleriyle tamamlandı; boyut Content-Length ile aynı: 3 597 279 bayt), pdftotext ile metne çevrilip betikle kesildi; satır sonu tirelemeleri birleştirildi. Birincil akademik kaynak. DOI: 10.1163/9789004376977_007 (Crossref’ten doğrulandı).",
+   "notlar": "Dipnot 61 bu sayının “yaklaşık MS 750'ye kadar tarihlenebilen parçalar” için olduğunu belirtir (Marx 2015b: 430-435). Aynı bölümün s. 215'inde “en az 2000 varak, ilk iki yüzyıla yayılan” ifadesi geçer. Yani sayı yalnız hicrî 1. yüzyılı değil, yaklaşık ilk 130 yılı kapsar."
+  },
+  {
+   "id": "genel-marx-ozet",
+   "nusha": "genel",
+   "tur": "tarih",
+   "eser": "Michael Josef Marx – Tobias J. Jocham, “Radiocarbon (14C) Dating of Qurʾān Manuscripts”, Qurʾān Quotations Preserved on Papyrus Documents, 7th-10th Centuries içinde (ed. A. Kaplony – M. Marx), Leiden: Brill 2019, s. 188-221",
+   "yer": "s. 188 (bölüm özeti)",
+   "url": "https://corpuscoranicum.de/pdf/Radiocarbon_Dating_of_Quran_Manuscripts.pdf",
+   "dil": "en",
+   "ozgun_metin": "According to 14C measurements, the four Qurʾān fragments University Library Tübingen Ma VI 165, Berlin State Library We. II 1913 and ms. or. fol. 4313, and University Library Leiden Cod. or. 14.545b/c are older than had been presumed due to their paleographical characteristics.",
+   "turkce_aktarim": "Karbon-14 ölçümlerine göre dört Kur'an parçası (Tübingen Ma VI 165, Berlin We. II 1913 ve ms. or. fol. 4313, Leiden Cod. or. 14.545b/c) yazı özelliklerine bakılarak sanıldığından daha eskidir.",
+   "dogrulama": "Bölümün PDF’i Corpus Coranicum sitesinden indirildi (sunucu ~98 KB’ta kestiği için aralık istekleriyle tamamlandı; boyut Content-Length ile aynı: 3 597 279 bayt), pdftotext ile metne çevrilip betikle kesildi; satır sonu tirelemeleri birleştirildi. Birincil akademik kaynak. DOI: 10.1163/9789004376977_007 (Crossref’ten doğrulandı).",
+   "notlar": "Bölümün özet paragrafı."
+  },
+  {
+   "id": "genel-marx-dort-buyuk",
+   "nusha": "genel",
+   "tur": "tarih",
+   "eser": "Michael Josef Marx – Tobias J. Jocham, “Radiocarbon (14C) Dating of Qurʾān Manuscripts”, Qurʾān Quotations Preserved on Papyrus Documents, 7th-10th Centuries içinde (ed. A. Kaplony – M. Marx), Leiden: Brill 2019, s. 188-221",
+   "yer": "s. 211",
+   "url": "https://corpuscoranicum.de/pdf/Radiocarbon_Dating_of_Quran_Manuscripts.pdf",
+   "dil": "en",
+   "ozgun_metin": "By means of 14C measurements, four Qurʾān fragments of vast text size (see Table 6.1) have turned out to be manuscripts of the 7th and the early 8th centuries. Without the radiocarbon dating procedure, the Tübingen manuscript and the Leiden fragment (together with Bibliothèque nationale Arabe 331) would most probably have been classified as manuscripts of the 8th century.",
+   "turkce_aktarim": "Karbon-14 ölçümüyle, geniş metin içeren dört Kur'an parçasının 7. yüzyıl ve 8. yüzyıl başına ait olduğu ortaya çıkmıştır. Karbon testi olmasaydı Tübingen yazması ile Leiden parçası (Paris Arabe 331 ile birlikte) büyük ihtimalle 8. yüzyıla tarihlenecekti.",
+   "dogrulama": "Bölümün PDF’i Corpus Coranicum sitesinden indirildi (sunucu ~98 KB’ta kestiği için aralık istekleriyle tamamlandı; boyut Content-Length ile aynı: 3 597 279 bayt), pdftotext ile metne çevrilip betikle kesildi; satır sonu tirelemeleri birleştirildi. Birincil akademik kaynak. DOI: 10.1163/9789004376977_007 (Crossref’ten doğrulandı).",
+   "notlar": "Tablo 6.1'in başlığı: “Four large fragments of Qurʾānic Codices on parchment before 770CE”."
+  },
+  {
+   "id": "genel-marx-yazi-sirasi",
+   "nusha": "genel",
+   "tur": "tarih",
+   "eser": "Michael Josef Marx – Tobias J. Jocham, “Radiocarbon (14C) Dating of Qurʾān Manuscripts”, Qurʾān Quotations Preserved on Papyrus Documents, 7th-10th Centuries içinde (ed. A. Kaplony – M. Marx), Leiden: Brill 2019, s. 188-221",
+   "yer": "s. 214",
+   "url": "https://corpuscoranicum.de/pdf/Radiocarbon_Dating_of_Quran_Manuscripts.pdf",
+   "dil": "en",
+   "ozgun_metin": "the results of carbon dating of fourteen Qurʾān manuscripts—thirteen fragments on parchment and one papyrus, displayed in the following Table 6.2—suggest a correlation between script style and carbon age. Arranged in numerical order of the obtained measurements, starting with the highest date on top, the Ḥiǧāzī script is attested to as being oldest, followed by Kūfī, with a period where manuscripts of both styles would mingle.",
+   "turkce_aktarim": "Karbonla tarihlenen on dört Kur'an yazması (on üç parşömen, bir papirüs) yazı biçimi ile karbon yaşı arasında bir bağ gösterir: en eski olan hicazî yazıdır, onu kûfî izler; arada iki üslubun birlikte görüldüğü bir dönem vardır.",
+   "dogrulama": "Bölümün PDF’i Corpus Coranicum sitesinden indirildi (sunucu ~98 KB’ta kestiği için aralık istekleriyle tamamlandı; boyut Content-Length ile aynı: 3 597 279 bayt), pdftotext ile metne çevrilip betikle kesildi; satır sonu tirelemeleri birleştirildi. Birincil akademik kaynak. DOI: 10.1163/9789004376977_007 (Crossref’ten doğrulandı).",
+   "notlar": "Tablo 6.2 (s. 216) on dört yazmayı sıralar; ilk sekiz satır: Birmingham 1572a 568–645; San'a DAM 01-27.1 606–649; Berlin ms. or. fol. 4313 606–652; San'a DAM 01-29.1 633–665; Tübingen Ma VI 165 649–675; Leiden Cod. or. 14.545a 652–763; Leiden 14.545b/c 652–763; Leiden Or. 8264 (papirüs) 653–766. Sonraki satırlar (Berlin We. II 1913 662–765, We. II 1919 670–769, Leiden Or. 6814 680–798, Stuttgart, Münih) PDF'ten metne çevrilirken sütunları kaydığı için buraya yalnız bilgi olarak yazıldı; birebir alıntı sayılmamalı."
+  },
+  {
+   "id": "genel-marx-kiraat-siniri",
+   "nusha": "genel",
+   "tur": "sinir",
+   "eser": "Michael Josef Marx – Tobias J. Jocham, “Radiocarbon (14C) Dating of Qurʾān Manuscripts”, Qurʾān Quotations Preserved on Papyrus Documents, 7th-10th Centuries içinde (ed. A. Kaplony – M. Marx), Leiden: Brill 2019, s. 188-221",
+   "yer": "s. 214",
+   "url": "https://corpuscoranicum.de/pdf/Radiocarbon_Dating_of_Quran_Manuscripts.pdf",
+   "dil": "en",
+   "ozgun_metin": "At least to date, no manuscript before 800 CE has been found that would perfectly match one of the canonized seven readings.",
+   "turkce_aktarim": "Sınır: şimdiye kadar MS 800'den önceye ait olup yedi kanonik kıraatten biriyle (harekesiyle, okunuş ayrıntılarıyla) birebir örtüşen bir yazma bulunmamıştır.",
+   "dogrulama": "Bölümün PDF’i Corpus Coranicum sitesinden indirildi (sunucu ~98 KB’ta kestiği için aralık istekleriyle tamamlandı; boyut Content-Length ile aynı: 3 597 279 bayt), pdftotext ile metne çevrilip betikle kesildi; satır sonu tirelemeleri birleştirildi. Birincil akademik kaynak. DOI: 10.1163/9789004376977_007 (Crossref’ten doğrulandı).",
+   "notlar": "Bu cümle iskelet metinle (resm) değil, okuyuş ayrıntılarıyla (kıraat) ilgilidir: erken yazmalar noktasız ve harekesizdir; yedi kıraat ise 10. yüzyılda İbn Mücâhid'in tasnifidir. Yanlış anlaşılmaya açık olduğu için bağlamıyla verilmeli."
+  },
+  {
+   "id": "genel-altikulac-iqsa",
+   "nusha": "genel",
+   "tur": "metin",
+   "eser": "Ahmed Shaker, “Tayyar Altıkulaç and His Contributions to Qur’ānic Manuscript Studies”, International Qur’anic Studies Association (IQSA) blogu, 26 Haziran 2017",
+   "yer": "“Altıkulaç’s observations…” paragrafı",
+   "url": "https://iqsaweb.org/tag/tayyar-altikulac",
+   "dil": "en",
+   "ozgun_metin": "Almost all these codices that have reached us are from the second half of the 1 st century or the first half of the 2 nd century AH (i.e. the Umayyad period; 661-750 CE). […] There is no difference among them in terms of sūrah s, the arrangement of āyah s within the s ūrah s and their sequence. Nevertheless, some minor rasm variants and scribal errors have been observed.",
+   "turkce_aktarim": "Altıkulaç'ın incelediği mushaflar hakkındaki gözlemleri (Shaker'ın özetiyle): bize ulaşan bu mushafların neredeyse hepsi hicrî 1. yüzyılın ikinci yarısına veya 2. yüzyılın ilk yarısına (Emevî dönemi, 661-750) aittir. Aralarında sureler, ayetlerin sure içindeki düzeni ve sırası bakımından fark yoktur; bununla birlikte bazı küçük imla (resm) farkları ve kâtip hataları görülür.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi. İKİNCİ EL: Altıkulaç'ın Mesâhif-i Kadîme kitabının özeti (yazının 8 numaralı dipnotu); kitap açılamadı.",
+   "notlar": "Aynı paragraf mushafları Hz. Osman'ın şehirlere gönderdiği nüshalarla ilişkilendirir (Taşkent ve Kahire–Kûfe; Topkapı ve San'a–Medine; TİEM 457 ve St. Petersburg E-20–Basra; Londra Or. 2165 ve Paris Arabe 328–Şam) ve bunların ya o nüshalardan ya da onlardan çoğaltılanlardan kopyalandığını söyler."
+  },
+  {
+   "id": "genel-altikulac-hikem",
+   "nusha": "genel",
+   "tur": "metin",
+   "eser": "Sebahattin Erdoğan, “Günümüze Ulaşan Mesâhif-i Kadîme: İlk Mushaflar Üzerine Bir İnceleme, Tayyar Altıkulaç” (kitap incelemesi), Hikem 4/1 (2026), 71-79",
+   "yer": "s. 73",
+   "url": "https://dergipark.org.tr/tr/download/article-file/5698479",
+   "dil": "tr",
+   "ozgun_metin": "Yazar yaptığı incelemelerde mezkûr mushaf ve nüshaların günümüz teknolojisiyle yazılan mushaflarla -nüans farkları ve basit imlâ hataları hariç- aynı olduğunu […] elimizde bulunan altı mushafın iddia edildiği gibi Hz. Osman’ın istinsah ettirdiği mushaflar olmadığını, olsa olsa altı mushaftan istinsah ettirilmiş olabileceğini söylemektedir.",
+   "turkce_aktarim": "İncelemeye göre Altıkulaç, ele aldığı mushaf ve nüshaların bugün basılan mushaflarla (nüans farkları ve basit imla hataları dışında) aynı olduğunu söyler. Ayrıca eldeki altı mushafın, iddia edildiği gibi Hz. Osman'ın yazdırdığı mushaflar olmadığını, olsa olsa onlardan çoğaltılmış olabileceğini belirtir.",
+   "dogrulama": "DergiPark PDF’i indirildi, pdftotext ile metne çevrilip betikle kesildi. İKİNCİ EL: Altıkulaç’ın kitabı (Mesâhif-i Kadîme, Ankara: DİB 2021) telifli ve çevrimiçi bulunamadı; görüşleri bu incelemenin aktardığı kadarıyla kaydedildi.",
+   "notlar": "Altıkulaç'tan dipnot: Mesâhif-i Kadîme, s. 24-25 (incelemenin 1. dipnotu). İncelemenin sonuç bölümünde (s. 78) Altıkulaç'a göre bu mushafların “zaman itibarıyla en erken hicrî birinci asrın sonu veya ikinci asrın başında” yazılmış olabileceği, gerekçenin de nokta ve harekeler olduğu aktarılır."
+  },
+  {
+   "id": "topkapi-cc-kunye",
+   "nusha": "Topkapı Mushafı (İstanbul, Topkapı Sarayı Müzesi, H.S. 44/32; eski no. H.S. 194)",
+   "tur": "kunye",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Istanbul, Topkapı Sarayı Müzesi: H.S. 44/32” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/52",
+   "dil": "en",
+   "ozgun_metin": "410 fol. + 3 fol.; Writing surface: parchment; ancient Shelfmark: H.S.194, shelfmark today: H.S. 44/32; Text: Q 1-114 (?); 18 lines per page; Dimensions: 460 x 400 mm; Script style: kūfī; Estimated date of production: 1st (7th) to 2nd (8th) centuries according to Karatay 1962",
+   "turkce_aktarim": "Parşömen; 410 + 3 varak; eski envanter no. H.S. 194, bugünkü H.S. 44/32; metin Kur'an 1-114 (?); sayfada 18 satır; 460 x 400 mm; kûfî yazı. Karatay'ın 1962 kataloğuna göre tahminen hicrî 1.-2. (MS 7.-8.) yüzyılda yazılmıştır.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "Kayıt, Karatay'ın Türkçe katalog maddesini de aktarır: “Tahminen I-II. asırda istinsah edilmiştir… III. Halife Hz. ʿOsmān’ın şehadeti esnasında okuduğu kelâmı kadim olduğu anlaşılıyor” (1811-12 tarihli sonradan eklenmiş kayda dayanarak). Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/52/page/1v . Önerilen atıf: Michael Marx (with assistance from Esra Gözeler, Tobias J. Jocham, Tuba Karaşahin and Jens Sauer), \"Topkapı Palace Museum (Topkapı Sarayı Müzesi): H.S. 44/32 [= Karatay 1]\", transliteration: Laura Hinrichsen, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "topkapi-cc-kapsam",
+   "nusha": "Topkapı Mushafı (İstanbul, Topkapı Sarayı Müzesi, H.S. 44/32; eski no. H.S. 194)",
+   "tur": "kapsam",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Istanbul, Topkapı Sarayı Müzesi: H.S. 44/32” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/52",
+   "dil": "de",
+   "ozgun_metin": "Die 408 Blätter, von denen einige nur teilweise erhalten sind (wie z.B. fol. 1) enthalten – mit Ausnahme von Q 5: 3-8 und Q 17: 17-33 – den vollständigen Text des Korans. Der fehlende Text würde auf zwei Blätter passen, so dass die Handschrift ursprünglich wahrscheinlich 410 fol. umfasste.",
+   "turkce_aktarim": "Bazıları yalnız kısmen korunmuş 408 varak, Mâide 5:3-8 ve İsrâ 17:17-33 dışında Kur'an'ın tam metnini içerir. Eksik metin iki varağa sığar; yani yazma başlangıçta muhtemelen 410 varaktı.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "İpucundaki “408 varak, 2 varak eksik, 18 satır” bu kayıtla doğrulanır. Yüzde hesabı (“%99'dan fazla”) Islamic Awareness'e aittir (bkz. topkapi-ia). Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/52/page/1v . Önerilen atıf: Michael Marx (with assistance from Esra Gözeler, Tobias J. Jocham, Tuba Karaşahin and Jens Sauer), \"Topkapı Palace Museum (Topkapı Sarayı Müzesi): H.S. 44/32 [= Karatay 1]\", transliteration: Laura Hinrichsen, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "topkapi-cc-tarih",
+   "nusha": "Topkapı Mushafı (İstanbul, Topkapı Sarayı Müzesi, H.S. 44/32; eski no. H.S. 194)",
+   "tur": "tarih",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Istanbul, Topkapı Sarayı Müzesi: H.S. 44/32” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/52",
+   "dil": "de",
+   "ozgun_metin": "Bereits Ṣalāhaddīn al-Munaǧǧid hielt die Zuschreibung der Handschrift für legendenhaft […] Schriftstil und Schreibungen deuten auf das 8. Jh., so dass die frühe Abbasidenzeit als Entstehungszeit angesetzt werden soll",
+   "turkce_aktarim": "Sınır: Salâhaddin el-Müneccid bu yazmanın Hz. Osman'a nispetini daha önce efsane saymıştı. Corpus Coranicum'a göre yazı üslubu ve imla 8. yüzyıla işaret eder; yazılış zamanı olarak erken Abbasî dönemi kabul edilmelidir.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "Yöntem: paleografi (Déroche tipolojisinde kûfî C.I; karş. Déroche, The Abbasid Tradition, s. 36, 60). Karbon-14 testi yapılmamıştır. Bu tarih, Islamic Awareness'in “1. yüzyıl sonu / 2. yüzyıl başı” ve Karatay'ın “I-II. asır” tahmininden daha geçtir: Emevîlerin sonu–Abbasîlerin başı (MS 750 dolayı) hicrî 2. yüzyılın ilk yarısına düşer. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/52/page/1v . Önerilen atıf: Michael Marx (with assistance from Esra Gözeler, Tobias J. Jocham, Tuba Karaşahin and Jens Sauer), \"Topkapı Palace Museum (Topkapı Sarayı Müzesi): H.S. 44/32 [= Karatay 1]\", transliteration: Laura Hinrichsen, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "topkapi-cc-altikulac-hata",
+   "nusha": "Topkapı Mushafı (İstanbul, Topkapı Sarayı Müzesi, H.S. 44/32; eski no. H.S. 194)",
+   "tur": "metin",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Istanbul, Topkapı Sarayı Müzesi: H.S. 44/32” katalog kaydı",
+   "yer": "paleography alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/52",
+   "dil": "en",
+   "ozgun_metin": "According to the evaluation of Munadjdjid, neither this Muṣḥaf nor the Muṣḥafs located in Tashkent, al-Mashhad al-Ḥusayn in Cairo and in the Museum of Turkish and Islamic Works in Istanbul were the Muṣḥafs attributed to Caliph ʿUthmān; however considering the differences in their script, the centuries when they were copied and their different dimensions, they must have been copied from the Muṣḥafs attributed to Caliph ʿUthmān. For this reason, each of them was called the (Muṣḥaf ʿUthmān) […] The Muṣḥaf contains a small number of mistakes which may be attributed to the scribes.",
+   "turkce_aktarim": "Altıkulaç'ın neşrinden (Corpus Coranicum'un alıntısıyla): Müneccid'in değerlendirmesine göre ne bu mushaf ne de Taşkent, Kahire el-Meşhedü'l-Hüseynî ve İstanbul TİEM'deki mushaflar Hz. Osman'ın mushaflarıdır; yazı farkları, yazıldıkları yüzyıllar ve farklı ebatları dikkate alınırsa onlardan kopyalanmış olmalıdırlar ve bu yüzden her birine “Osman Mushafı” denmiştir. Mushafta kâtiplere atfedilebilecek az sayıda hata vardır.",
+   "dogrulama": "Corpus Coranicum API kaydının “paleography” alanından betikle kesildi. Alıntılar Altıkulaç, al-Muṣḥaf al-Sharif (İstanbul: IRCICA 2007) s. 80 ve devamından; Altıkulaç'ın neşri doğrudan açılmadı (ikinci el).",
+   "notlar": "Kayıt, Altıkulaç'ın saydığı kâtip hatalarından örnekler verir (ör. 2:57'de bir kelimenin sayfa sonu ve başında tekrarı, 14:16'da bir harfin düşmesi). Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/52/page/1v . Önerilen atıf: Michael Marx (with assistance from Esra Gözeler, Tobias J. Jocham, Tuba Karaşahin and Jens Sauer), \"Topkapı Palace Museum (Topkapı Sarayı Müzesi): H.S. 44/32 [= Karatay 1]\", transliteration: Laura Hinrichsen, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "topkapi-ia",
+   "nusha": "Topkapı Mushafı (İstanbul, Topkapı Sarayı Müzesi, H.S. 44/32; eski no. H.S. 194)",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “The “Qur'ān Of ʿUthmān” At The Topkapi Museum, Istanbul, Turkey, From 1st / 2nd Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date; Size & Folios; History",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/topkapi.html",
+   "dil": "en",
+   "ozgun_metin": "Date Late 1st century / early 2nd century of hijra […] Total number of folios: 408. Only two folios are missing. The extant folios contain more than 99% of the text of the Qur'an. […] Did this Qur'an belong to the third caliph ʿUthmān? The answer is no.",
+   "turkce_aktarim": "Tarih: hicrî 1. yüzyılın sonu / 2. yüzyılın başı. 408 varak; yalnız iki varak eksik; eldeki varaklar Kur'an metninin %99'undan fazlasını içerir. “Bu Kur'an üçüncü halife Osman'a mı aitti? Hayır.”",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: T. Altıkulaç, al-Muṣḥaf al-Sharif Attributed to ʿUthmān bin ʿAffān (The Copy at the Topkapı Palace Museum), İstanbul: IRCICA 2007; Ṣ. al-Munajjid, Dirāsāt fī Tārīkh al-Khaṭṭ al-ʿArabī, 1972. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yüzde hesabı Islamic Awareness'e aittir. Sayfa, yazı, tezhip ve harekelemenin Emevî dönemine (1. yüzyıl sonu / 2. yüzyıl başı) ait olduğunu söyler; Corpus Coranicum ise erken Abbasî dönemini (8. yüzyıl) önerir (bkz. topkapi-cc-tarih)."
+  },
+  {
+   "id": "topkapi-altikulac-hikem",
+   "nusha": "Topkapı Mushafı (İstanbul, Topkapı Sarayı Müzesi, H.S. 44/32; eski no. H.S. 194)",
+   "tur": "tarih",
+   "eser": "Sebahattin Erdoğan, “Günümüze Ulaşan Mesâhif-i Kadîme: İlk Mushaflar Üzerine Bir İnceleme, Tayyar Altıkulaç” (kitap incelemesi), Hikem 4/1 (2026), 71-79",
+   "yer": "s. 75",
+   "url": "https://dergipark.org.tr/tr/download/article-file/5698479",
+   "dil": "tr",
+   "ozgun_metin": "bu mushafın en iyimser ihtimalle noktalama ameliyesinin yapıldığı tarihten sonra yani hicrî ikinci asrın ilk çeyreğinde yazıldığını belirtmektedir. […] yazar Kur’ân’ın korunmuşluk iddiasının en fazla bu mushafta karşılığını bulduğunu, basit kâtip hatalarını saymazsak elimizdeki mushaflar ile bu Mushaf’ın bire bir örtüştüğünü belirtmektedir.",
+   "turkce_aktarim": "İncelemeye göre Altıkulaç, Topkapı Mushafı'nın Hz. Osman'a ait olmadığını; üzerindeki nokta ve harekeler nedeniyle en iyimser ihtimalle hicrî 2. yüzyılın ilk çeyreğinde yazıldığını söyler. Kur'an'ın korunmuşluğunun en çok bu mushafta karşılık bulduğunu, basit kâtip hataları sayılmazsa bugünkü mushaflarla bire bir örtüştüğünü belirtir.",
+   "dogrulama": "DergiPark PDF’i indirildi, pdftotext ile metne çevrilip betikle kesildi. İKİNCİ EL: Altıkulaç’ın kitabı (Mesâhif-i Kadîme, Ankara: DİB 2021) telifli ve çevrimiçi bulunamadı; görüşleri bu incelemenin aktardığı kadarıyla kaydedildi.",
+   "notlar": "DİKKAT: İpucunda Topkapı için “birinci asrın ikinci yarısı veya ikinci asrın ilk yarısı (Mesâhif-i Kadîme s. 217)” deniyordu; bu inceleme aynı ifadeyi TİEM 457 için aktarır, Topkapı için “hicrî ikinci asrın ilk çeyreği” der. Aynı paragrafta hat karşılaştırmasının “hicrî ikinci asrın sonlarına ait olduğu görüşünü güçlendirdiği” de yazılıdır (inceleme yazarının cümlesi; kitapla karşılaştırılmalı). İncelemenin 10. dipnotu sayfa aralığını “196-131” diye verir (dizgi hatası olmalı). Kitap görülmeden kesin ifade kullanılmamalı."
+  },
+  {
+   "id": "tiem457-ia-tarih",
+   "nusha": "TİEM 457 (İstanbul, Türk ve İslam Eserleri Müzesi, Env. 457)",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “The “Qur'ān Of ʿUthmān” At The Türk ve İslam Eserleri Müzesi (Turkish and Islamic Art Museum), Istanbul, Turkey, From 1st / 2nd Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/tiem457.html",
+   "dil": "en",
+   "ozgun_metin": "Interestingly, on the last folio (no. 439) of the manuscript is written in kufic script “ katabahu ʿ Uthmān bin ʿ Affān fī sanat thalathyn ” (“ʿUthmān bin ʿAffān wrote in the year 30 AH”). However, the script and ornamentation negates this possibility. […] Dr. Altikulaç considers this manuscript to be from second half of 1st century or first half of 2nd century hijra",
+   "turkce_aktarim": "Son varakta (439) kûfî yazıyla “Bunu Osman b. Affân 30 yılında yazdı” ibaresi vardır; ancak yazı ve süsleme bu ihtimali ortadan kaldırır. Altıkulaç yazmayı hicrî 1. yüzyılın ikinci yarısına veya 2. yüzyılın ilk yarısına tarihler.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: T. Altıkulaç, al-Muṣḥaf al-Sharif Attributed to ʿUthmān bin ʿAffān (The Copy at the Museum of Turkish and Islamic Art), İstanbul: IRCICA 2007; Ṣ. al-Munajjid 1972. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yöntem: paleografi ve süsleme; karbon-14 yok. Sayfa, Müneccid'in de yazmayı Hz. Osman dönemine ait saymadığını, 1. yüzyılın ikinci yarısına tarihlediğini ve “gördüğümüz en eski mushaf” dediğini; Altıkulaç'a göre nüshanın Basra mushafı geleneğinden olduğunu ve nokta/hareke bakımından yedi/on kıraatten hiçbiriyle tam örtüşmediğini aktarır."
+  },
+  {
+   "id": "tiem457-ia-kunye",
+   "nusha": "TİEM 457 (İstanbul, Türk ve İslam Eserleri Müzesi, Env. 457)",
+   "tur": "kunye",
+   "eser": "Islamic Awareness, “The “Qur'ān Of ʿUthmān” At The Türk ve İslam Eserleri Müzesi…” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Size & Folios; Script & Ornamentation",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/tiem457.html",
+   "dil": "en",
+   "ozgun_metin": "Total number of folios: 439. Only 17 folios are missing out of which 14 folios are restored by a later hand, by Dāwūd bin ʿAlī al-Kaylānī on 3rd December, 1437 CE. […] The other three missing folios are the ones after folio nos. 9, 215, 406. Size: 32 cm x 23 cms. […] The manuscript is written on gazelle skin. […] There are 15 lines per folio except three folios",
+   "turkce_aktarim": "Toplam 439 varak. Yalnız 17 varak eksiktir; bunların 14'ü 3 Aralık 1437'de Dâvûd b. Ali el-Keylânî tarafından sonradan yazılarak tamamlanmış, öteki üçü (9, 215 ve 406. varaklardan sonrakiler) kayıptır. Ebat 32 x 23 cm; ceylan derisi; üç varak dışında sayfada 15 satır.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: T. Altıkulaç 2007 (TİEM neşri). Dayanak yayın ayrıca açılmadı.",
+   "notlar": "İpucundaki “439 varak, 3 varak eksik, 15 satır” ile uyumlu; ancak özgün 14 varağın daha sonradan (kâğıda) yeniden yazıldığı eklenmeli: özgün metinden eksik olan 17 varaktır. Hikem incelemesi varak sayısını 438 verir (bkz. tiem457-hikem)."
+  },
+  {
+   "id": "tiem457-hikem",
+   "nusha": "TİEM 457 (İstanbul, Türk ve İslam Eserleri Müzesi, Env. 457)",
+   "tur": "tarih",
+   "eser": "Sebahattin Erdoğan, “Günümüze Ulaşan Mesâhif-i Kadîme: İlk Mushaflar Üzerine Bir İnceleme, Tayyar Altıkulaç” (kitap incelemesi), Hikem 4/1 (2026), 71-79",
+   "yer": "s. 76",
+   "url": "https://dergipark.org.tr/tr/download/article-file/5698479",
+   "dil": "tr",
+   "ozgun_metin": "438 varaktan oluşan mushaf Haziran 1914’te Ayasofya Kütüphanesinden intikal ettirilmiştir. […] Mushaftaki 14 varak sonradan yazılmıştır. […] TİEM Mushafı üzerinde ‘‘Hz. Osmân tarafından yazıldı.’’ ibaresine rağmen yazara göre hicrî birinci asrın ikinci yarısına veya ikinci asrın birinci yarısına aittir.",
+   "turkce_aktarim": "İncelemeye göre: mushaf 438 varaktır, 14 varağı sonradan yazılmıştır. Üzerindeki “Hz. Osman tarafından yazıldı” ibaresine rağmen Altıkulaç'a göre hicrî 1. yüzyılın ikinci yarısına veya 2. yüzyılın ilk yarısına aittir.",
+   "dogrulama": "DergiPark PDF’i indirildi, pdftotext ile metne çevrilip betikle kesildi. İKİNCİ EL: Altıkulaç’ın kitabı (Mesâhif-i Kadîme, Ankara: DİB 2021) telifli ve çevrimiçi bulunamadı; görüşleri bu incelemenin aktardığı kadarıyla kaydedildi.",
+   "notlar": "Aynı paragraf: Altıkulaç nüshayı Basra'ya gönderilen mushafla uyumlu bulur; Hz. Osman'a nispet edilen mushafların en eskisi olduğu değerlendirmesini yapar; bugünkü mushaflarla örtüştüğünü belirtir (Mesâhif-i Kadîme s. 231-255). Varak sayısı farkı: IA 439, inceleme 438."
+  },
+  {
+   "id": "tiem457-isam",
+   "nusha": "TİEM 457 (İstanbul, Türk ve İslam Eserleri Müzesi, Env. 457)",
+   "tur": "kapsam",
+   "eser": "İSAM (TDV İslâm Araştırmaları Merkezi), yayın tanıtım sayfası: “The Manuscript of the Holy Qur’an Attributed to ʿUthmān b. ʿAffān: Turkish and Islamic Works Museum Manuscript (Facsimile)”, haz. Tayyar Altıkulaç",
+   "yer": "About",
+   "url": "https://www.isam.org.tr/en/publication/the-manuscript-of-the-holy-qur-an-attributed-to-uthman-b-affan-turkish-and-islamic-works-museum-manuscript-facsimile",
+   "dil": "en",
+   "ozgun_metin": "However, being known as the oldest copies, Topkapi Palace Museum and Museum oof Turkish and Islamic Arts and al-Mashhad al-Ḥusaynī bi-al-Qāhirah copies’ are accepted near-complete (each one is missing only a few pages).",
+   "turkce_aktarim": "Yayıncının tanıtımına göre en eski nüshalar olarak bilinen Topkapı Sarayı Müzesi, Türk ve İslam Eserleri Müzesi ve Kahire el-Meşhedü'l-Hüseynî nüshaları neredeyse tam kabul edilir (her birinde yalnız birkaç sayfa eksiktir).",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (yazım hataları kaynaktaki gibi bırakıldı). Kurumsal tanıtım metni; akademik değerlendirme değil.",
+   "notlar": "Aynı metin Taşkent, Paris, St. Petersburg ve Londra nüshalarının eksik olduğunu (biri Kur'an'ın üçte biri, öteki dörtte biri) söyler."
+  },
+  {
+   "id": "kahire-cc",
+   "nusha": "Kahire Mushafı (el-Meşhedü'l-Hüseynî nüshası; bugün Kahire, el-Mektebetü'l-Merkeziyye li'l-Mahtûtâti'l-İslâmiyye)",
+   "tur": "tarih",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Kairo, al-Maktaba al-Markaziyya li-l-Maḫṭūṭāt al-Islāmiyya: Großer Korankodex” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/170",
+   "dil": "de",
+   "ozgun_metin": "1087 fol. on parchment; […] Dimensions: 680 x 570mm; Script style: kūfī D; Estimated date of production: 700-800. […] Die heute in der ägyptischen Zentralbibliothek der islamischen Stiftungen aufbewahrte Monumentalhandschrift könnte im 8.Jahrhundert entstanden sein, worauf Schriftstil und Ornamente hindeuten. Gegen eine Datierung in die Zeit des dritten Kalifen ʿUṯmān (gest. 656) spricht der Schriftstil, der für die Handschriften des zweiten islamischen Jahrhunderts typisch ist.",
+   "turkce_aktarim": "Parşömen, 1087 varak; 680 x 570 mm; kûfî D; tahminî yazılış tarihi MS 700-800. Corpus Coranicum'a göre bu anıtsal yazma, yazı üslubu ve süslemelerinin gösterdiği üzere 8. yüzyılda yazılmış olabilir; üçüncü halife Osman'ın (ö. 656) zamanına tarihlenmesine, hicrî 2. yüzyıl yazmalarına özgü yazı üslubu engeldir.",
+   "dogrulama": "Corpus Coranicum API kaydı indirildi (yanıt ~98 KB'ta kesik geldiği için “catalogue_entry” alanı betikte düzenli ifadeyle ayıklandı; alanın kendisi tamdır). Birincil akademik kaynak.",
+   "notlar": "Kayda göre yazmanın geçmişi yaklaşık 1200 yılına (Medresetü'l-Fâzıliyye) kadar izlenebiliyor; 19. yüzyılda Hüseyin Camii'ne, 2004-2007 arasında bugünkü kütüphaneye geçmiş; toplam ağırlığı yaklaşık 80 kg. Kayıt “Hz. Osman'a atfedilen yazmaların birçoğu gerçekten çok eskidir, ancak şimdiye kadar kodikolojik ve paleografik bakımdan pek incelenmemiştir” der. Karbon-14 yok. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/170/page/1r . Önerilen atıf: Michael Marx (with assistance from Tobias J. Jocham and Jens Sauer), \"Central Library of Islamic Manuscripts ( المكتبة المركزية للمخطوطات الاسلامية): unknown call number\", transliteration: Laura Hinrichsen, Elahe Shahpasand, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "kahire-ia",
+   "nusha": "Kahire Mushafı (el-Meşhedü'l-Hüseynî nüshası; bugün Kahire, el-Mektebetü'l-Merkeziyye li'l-Mahtûtâti'l-İslâmiyye)",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “The “Qur'ān Of ʿUthmān” At The Al-Hussein Mosque, Cairo, Egypt, From 1st / 2nd Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date; Size & Folios",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/hussein",
+   "dil": "en",
+   "ozgun_metin": "Therefore, it can be said that this is one of the oldest copies of the Qur'an written in Egypt in the second half of 1st century hijra. This dating is also endorsed by Dr. Altikulaç, the editor of the facsimile edition, as well as others. […] Total number of folios: 1087. Only 4 folios are missing (after folios nos. 100, 637, 883, 1051) […] The height of the muṣḥaf is 40 cm and weighs 80 kgs. The extant folios contain more than 99% of the text of the Qur'an.",
+   "turkce_aktarim": "Müneccid'e göre nüsha büyük ihtimalle Mısır valisi Abdülaziz b. Mervân'ın emriyle yazılmıştır; dolayısıyla hicrî 1. yüzyılın ikinci yarısında Mısır'da yazılmış en eski Kur'an nüshalarından biridir ve bu tarihlendirmeyi Altıkulaç da benimser. 1087 varak; yalnız 4 varak eksik (bazıları sonradan tamamlanmış); yükseklik 40 cm, ağırlık 80 kg; eldeki varaklar metnin %99'undan fazlasını içerir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: T. Altıkulaç, al-Muṣḥaf al-Sharif Attributed to ʿUthmān bin ʿAffān (The Copy at al-Mashhad al-Husayni in Cairo), İstanbul: IRCICA 2009; Ṣ. al-Munajjid 1972; B. Moritz, Arabic Palaeography, 1905. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yüzde hesabı Islamic Awareness'e aittir. Sayfa, nüshanın Hz. Osman'ın gönderdiği mushaflardan biri olmadığını (Müneccid, Suad Mâhir) da yazar; ebat 57 x 68 cm, sayfada 12 satır. Corpus Coranicum daha geç bir tarih (700-800) verir (bkz. kahire-cc)."
+  },
+  {
+   "id": "kahire-hikem",
+   "nusha": "Kahire Mushafı (el-Meşhedü'l-Hüseynî nüshası; bugün Kahire, el-Mektebetü'l-Merkeziyye li'l-Mahtûtâti'l-İslâmiyye)",
+   "tur": "tarih",
+   "eser": "Sebahattin Erdoğan, “Günümüze Ulaşan Mesâhif-i Kadîme: İlk Mushaflar Üzerine Bir İnceleme, Tayyar Altıkulaç” (kitap incelemesi), Hikem 4/1 (2026), 71-79",
+   "yer": "s. 76",
+   "url": "https://dergipark.org.tr/tr/download/article-file/5698479",
+   "dil": "tr",
+   "ozgun_metin": "Sonradan yapılan eklemelerle beraber 1087 varaktan oluşan […] imla hataları sebebiyle Hz. Osman Mushafı olmadığı ancak yazım ve noktalama işaretlendiğinin bulunmaması sebebiyle hicrî I. asrın ilk yarısında yazıldığı kanaati hâkimdir.",
+   "turkce_aktarim": "İncelemeye göre nüsha sonradan yapılan eklemelerle birlikte 1087 varaktır. İmla hataları nedeniyle Hz. Osman Mushafı değildir; ancak nokta ve hareke bulunmadığı için hicrî 1. yüzyılın ilk yarısında yazıldığı kanaati hâkimdir.",
+   "dogrulama": "DergiPark PDF’i indirildi, pdftotext ile metne çevrilip betikle kesildi. İKİNCİ EL: Altıkulaç’ın kitabı (Mesâhif-i Kadîme, Ankara: DİB 2021) telifli ve çevrimiçi bulunamadı; görüşleri bu incelemenin aktardığı kadarıyla kaydedildi.",
+   "notlar": "DİKKAT: “I. asrın ilk yarısı” ifadesi inceleme yazarınındır ve Islamic Awareness'in Altıkulaç'tan aktardığı “1. yüzyılın ikinci yarısı” ile çelişir; kitap (Mesâhif-i Kadîme s. 256-286) görülmeden kullanılmamalı. İnceleme, nüshanın Kûfe'ye gönderilen mushafla uyumlu olduğunu da aktarır. Aynı incelemede (s. 77) Hz. Ali'ye nispet edilen ayrı bir “el-Meşhedü'l-Hüseynî” nüshası (508 varak, noktasız, hicrî I. asır) da anılır; ikisi karıştırılmamalı."
+  },
+  {
+   "id": "taskent-ia-tarih",
+   "nusha": "Taşkent (Semerkant) Mushafı (Taşkent, Özbekistan; 1905 Pisarev tıpkıbasımı)",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “The “Qur'ān Of ʿUthmān” At Tashkent (Samarqand), Uzbekistan, From 2nd Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/samarqand",
+   "dil": "en",
+   "ozgun_metin": "Date 2nd century hijra or 8th century CE. […] More recently, Déroche had assigned a date to the second half of the eighth century […] The carbon-dating of a folio from this manuscript was carried out at Oxford. The result showed a 68% probability of a date between 640 CE and 765 CE, and a 95% probability of a date between 595 CE and 855 CE.",
+   "turkce_aktarim": "Tarih: hicrî 2. / MS 8. yüzyıl. Déroche yazmayı 8. yüzyılın ikinci yarısına tarihler. Bir varağın Oxford'da yapılan karbon-14 testi %68 olasılıkla 640-765, %95 olasılıkla 595-855 aralığını vermiştir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: A. N. Shebunin 1891; A. Jeffery – I. Mendelsohn 1942; F. Déroche 1999/2004; E. A. Rezvan 2000 (karbon sonucu: Christie's kataloğu / Rezvan aktarımı). Dayanak yayın ayrıca açılmadı.",
+   "notlar": "SINIR: Bu nüsha kaynakların çoğuna göre hicrî 1. yüzyıla ait DEĞİLDİR; karbon aralığı çok geniştir (595-855) ve Hz. Osman dönemini ne doğrular ne dışlar. Sayfa, Shebunin'in 2. yüzyıl başı, Jeffery'nin 9. yüzyıl başı tarihlerini ve Rezvan'ın paleografik olarak 8./9. yüzyıl dönümünü önerdiğini de aktarır."
+  },
+  {
+   "id": "taskent-ia-kunye",
+   "nusha": "Taşkent (Semerkant) Mushafı (Taşkent, Özbekistan; 1905 Pisarev tıpkıbasımı)",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “The “Qur'ān Of ʿUthmān” At Tashkent (Samarqand)…” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Size & Folios; History",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/samarqand",
+   "dil": "en",
+   "ozgun_metin": "Total number of folios: 378 = 353 (Pisarev's facsimile edition) […] Out of 353 folios in the facsimile edition, 69 are torn out, or lost folios are substituted by paper leaves of equal size. Only 15 folios are complete, the rest are more or less damaged and mended with paper. […] Tayyar Altıkulaç estimated this manuscript originally comprised 950 folios. […] Approximately one third of the Qur'an from which these massive folios originate - “the ʿUthmān Qur'an” - is housed in Tashkent, Uzbekistan.",
+   "turkce_aktarim": "Bilinen toplam 378 varak (353'ü 1905 tıpkıbasımında). Tıpkıbasımdaki 353 varağın 69'u kopuk ya da kâğıtla tamamlanmış; yalnız 15'i tam, kalanı hasarlı. Altıkulaç başlangıçta yaklaşık 950 varak olduğunu tahmin eder. Kur'an'ın yaklaşık üçte biri Taşkent'tedir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: S. I. Pisarev tıpkıbasımı 1905; T. Altıkulaç. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Ebat 53 x 68 cm. Sayfa, 1905 tıpkıbasımında silik yerlerin mürekkeple yeniden çekilmesinin hatalara yol açtığını ve araştırmacıların bu yüzden temkinli davrandığını yazar."
+  },
+  {
+   "id": "taskent-cc",
+   "nusha": "Taşkent (Semerkant) Mushafı (Taşkent, Özbekistan; 1905 Pisarev tıpkıbasımı)",
+   "tur": "kunye",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Berlin, Staatsbibliothek: Faksimiledruck des Samarkand-Kodex, Sankt Petersburg 1905” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/141",
+   "dil": "en",
+   "ozgun_metin": "353 fol. on parchment; Shelfmark: gr.2\" Zu 5956; Qurʾānic Text: Q 2:7-43:11 (incomplete); 9-12 lines per page; Dimensions: 680 x 530mm.",
+   "turkce_aktarim": "Parşömen, 353 varak (1905 tıpkıbasımı); metin Bakara 2:7 – Zuhruf 43:11 (eksikli); sayfada 9-12 satır; 680 x 530 mm.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "Kaydın yapılandırılmış alanları: tarih “700 - 800”, yazı “kūfī C.I”. Yani Corpus Coranicum da nüshayı MS 8. yüzyıla koyar. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/141/page/0 . Önerilen atıf: Michael Marx, \"Staatsbibliothek zu Berlin: gr.2\" Zu 5956\", in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "taskent-hikem",
+   "nusha": "Taşkent (Semerkant) Mushafı (Taşkent, Özbekistan; 1905 Pisarev tıpkıbasımı)",
+   "tur": "sinir",
+   "eser": "Sebahattin Erdoğan, “Günümüze Ulaşan Mesâhif-i Kadîme: İlk Mushaflar Üzerine Bir İnceleme, Tayyar Altıkulaç” (kitap incelemesi), Hikem 4/1 (2026), 71-79",
+   "yer": "s. 75",
+   "url": "https://dergipark.org.tr/tr/download/article-file/5698479",
+   "dil": "tr",
+   "ozgun_metin": "Taşkent Mushafı’nın Hz. Osman’ın beldelere gönderdiği mushaflardan biri olmadığı gibi, onun şehit edildiği anda okuduğu mushafta olmadığını belirtmektedir.",
+   "turkce_aktarim": "İncelemeye göre Altıkulaç, Taşkent Mushafı'nın ne Hz. Osman'ın şehirlere gönderdiği mushaflardan biri ne de şehit edildiği sırada okuduğu mushaf olduğunu; bunu kâtip hataları ve imla usulüyle gerekçelendirdiğini belirtir.",
+   "dogrulama": "DergiPark PDF’i indirildi, pdftotext ile metne çevrilip betikle kesildi. İKİNCİ EL: Altıkulaç’ın kitabı (Mesâhif-i Kadîme, Ankara: DİB 2021) telifli ve çevrimiçi bulunamadı; görüşleri bu incelemenin aktardığı kadarıyla kaydedildi.",
+   "notlar": "Devamında: nüsha en iyi ihtimalle Kûfe mushafıyla ilişkilidir (Mesâhif-i Kadîme s. 172-196)."
+  },
+  {
+   "id": "londra-bl-katalog",
+   "nusha": "Londra, British Library Or. 2165 (+ Paris BnF Arabe 328e + Kuveyt LNS 19 CA ab)",
+   "tur": "kunye",
+   "eser": "British Library, Archives and Manuscripts Catalogue, kayıt 032-003309717 (Or 2165)",
+   "yer": "Scope & Content; Extent; Date Range",
+   "url": "https://searcharchives.bl.uk/catalog/032-003309717",
+   "dil": "en",
+   "ozgun_metin": "Reference (shelfmark): Or 2165 Title: Qur'ān Scope & Content: Contains Sūrah 7:40 - Sūrah 9:96; Sūrah 10: 9 - Sūrah 39:48; Sūrah 40:63 - Sūrah 43:71 […] Extent: Codex; ff. 121 […] Date Range: 8th century",
+   "turkce_aktarim": "British Library'nin kendi katalog kaydı: Or 2165, Kur'an; içerik A'râf 7:40 – Tevbe 9:96, Yûnus 10:9 – Zümer 39:48, Mü'min 40:63 – Zuhruf 43:71; 121 varak; tarih: 8. yüzyıl.",
+   "dogrulama": "Katalog sayfası curl ile indirildi, metin betikle kesildi. Kurumun kendi kaydı (birincil).",
+   "notlar": "SINIR: Kütüphane yazmayı 8. yüzyıla (hicrî 1. yüzyılın sonu – 2. yüzyıl) tarihler; “hicrî 30-85” tarihi Dutton'ın önerisidir (bkz. londra-ia-tarih)."
+  },
+  {
+   "id": "londra-cc",
+   "nusha": "Londra, British Library Or. 2165 (+ Paris BnF Arabe 328e + Kuveyt LNS 19 CA ab)",
+   "tur": "tarih",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “London, British Library: Or. 2165” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/12",
+   "dil": "de",
+   "ozgun_metin": "121 fol. on parchment; Shelfmark: Or. 2165; Qurʾānic Text: Q 7:42-9:95, Q 10:9-39:47, Q 40:61-43:71; 24 lines per page; Dimensions: 216 x 318 mm; Script style: ḥiǧāzī II; Estimated date of production: Before 750. […] Die archaische Orthographie unterstützt die frühe Datierung der Handschrift: Bei einer Untersuchung des ersten Blattes durch Sergio Noja Noseda ergaben sich 16 orthographische Differenzen zur Kairiner Standardausgabe, die ausnahmslos in der Differenz des fehlenden Alifs zur Schreibung von /ā/ bestehen",
+   "turkce_aktarim": "Parşömen, 121 varak; sayfada 24 satır; 216 x 318 mm; hicazî II yazı; tahminî yazılış tarihi: 750'den önce. Arkaik imla erken tarihlendirmeyi destekler: Noseda ilk varağı incelediğinde Kahire standart baskısına göre 16 imla farkı bulmuştur ve bunların hepsi /ā/ sesini gösteren elifin yazılmamasından ibarettir.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "Bugünkü metinle ilişki bakımından önemli: sayılan farkların tamamı uzun “a” için elif yazılıp yazılmamasıdır (imla), kelime farkı değildir (Déroche–Noja, Sources, s. XXIV'ten aktarım). Karbon-14 yok. Kayda göre Kuveyt'teki iki varak (LNS 19 CA) aynı mushaftandır. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/12/page/1r . Önerilen atıf: Michael Marx (with assistance from Salome Beridze), \"The British Library: Or. 2165\", transliteration: Salome Beridze, Sabrina Cimiotti, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "londra-ia-tarih",
+   "nusha": "Londra, British Library Or. 2165 (+ Paris BnF Arabe 328e + Kuveyt LNS 19 CA ab)",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “Codex B. L. Or. 2165 – A Qur'ānic Manuscript From 1st Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/ms2165.html",
+   "dil": "en",
+   "ozgun_metin": "For reasons which remain unelaborated, Martin Lings and Yasin Safadi dated B. L. Or. 2165 to the late 2nd century of hijra (i.e., 8th century CE). […] Based on the similarity between Arabe 328a and B. L. Or. 2165, Dutton suggests re–dating this manuscript to the time just before the Umayyad Caliph Walid (r. 86–96 AH), i.e., within the period 30–85 AH with the latter end of this time scale being safer.",
+   "turkce_aktarim": "Lings ve Safadi yazmayı (gerekçe göstermeden) hicrî 2. yüzyılın sonuna tarihlemişti. Dutton, Paris Arabe 328a ile benzerliğine dayanarak Emevî halifesi Velîd'den (h. 86-96) hemen önceye, yani hicrî 30-85 arasına tarihlemeyi önerir ve bu aralığın geç ucunun daha güvenli olduğunu söyler.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: Y. Dutton, “Some Notes on the British Library's ‘Oldest Qur'an Manuscript’ (Or. 2165)”, Journal of Qur'anic Studies 6/1 (2004); I. A. Rabb, JQS 8/2 (2006); M. Lings – Y. H. Safadi, The Qur'ān, 1976. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yöntem: paleografi ve kıraat/imla karşılaştırması; karbon-14 yok. Dutton'ın makalesi açılamadı (ikinci el). Sayfa, Grohmann ve Noseda'nın 1. yüzyıl, Karabacek'in 8. yüzyıl başı tarihlerini ve Rabb'ın nüshanın kanonik olmayan Hımsî okuyuşu yansıttığı tespitini de aktarır."
+  },
+  {
+   "id": "londra-ia-kapsam",
+   "nusha": "Londra, British Library Or. 2165 (+ Paris BnF Arabe 328e + Kuveyt LNS 19 CA ab)",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “Codex B. L. Or. 2165 – A Qur'ānic Manuscript From 1st Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Size & Folios",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/ms2165.html",
+   "dil": "en",
+   "ozgun_metin": "Total number of folios are 128 = 121 (B. L. Or. 2165, British Library, London) […] These 128 folios contain about 57% of the total text of the Qur'an",
+   "turkce_aktarim": "Toplam 128 varak (121'i British Library'de; 6'sı Paris Arabe 328e, biri Kuveyt'te çift varak). Bu 128 varak Kur'an metninin yaklaşık %57'sini içerir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yüzde hesabı Islamic Awareness'e aittir. İpucundaki “%59” bu sayfada yok: sayfa %57 der; aynı sitenin “Concise List” sayfası (Figure 4 açıklaması) Or. 2165 için “~%53” verir. Parşömen 31,5 x 21,5 cm."
+  },
+  {
+   "id": "hind-ofisi-hikem",
+   "nusha": "Londra “Hind Ofisi” Mushafı (British Library, India Office koleksiyonu; Or. 2165'ten AYRI bir nüsha)",
+   "tur": "kapsam",
+   "eser": "Sebahattin Erdoğan, “Günümüze Ulaşan Mesâhif-i Kadîme: İlk Mushaflar Üzerine Bir İnceleme, Tayyar Altıkulaç” (kitap incelemesi), Hikem 4/1 (2026), 71-79",
+   "yer": "s. 77",
+   "url": "https://dergipark.org.tr/tr/download/article-file/5698479",
+   "dil": "tr",
+   "ozgun_metin": "Fiziki durum itibarıyla nüsha 181 varaktan oluşmakta 75 sûre tam olarak, 22 sûre eksik ayetlerle birlikte yer alırken 17 sûre hiç bulunmamaktadır. Dolayısıyla Mushaf’taki mevcut varlık % 52 ye tekabül etmektedir.",
+   "turkce_aktarim": "İncelemeye göre Altıkulaç'ın ele aldığı Londra “Hind Ofisi” mushafı 181 varaktır; 75 sure tam, 22 sure eksik ayetlerle bulunur, 17 sure hiç yoktur; mevcut kısım Kur'an'ın %52'sine denk gelir.",
+   "dogrulama": "DergiPark PDF’i indirildi, pdftotext ile metne çevrilip betikle kesildi. İKİNCİ EL: Altıkulaç’ın kitabı (Mesâhif-i Kadîme, Ankara: DİB 2021) telifli ve çevrimiçi bulunamadı; görüşleri bu incelemenin aktardığı kadarıyla kaydedildi.",
+   "notlar": "Bu, Or. 2165 değildir (Or. 2165: 121 varak). Tarihlendirme incelemede verilmemiştir; ilk yüzyıla ait olduğu bu kaynakla söylenemez. Karıştırılmaması için kaydedildi (Mesâhif-i Kadîme s. 329-343)."
+  },
+  {
+   "id": "paris-cc",
+   "nusha": "Codex Parisino-petropolitanus (Paris BnF Arabe 328a-b + St. Petersburg Marcel 18 + Vatikan Vat. Ar. 1605/1 + Londra Khalili KFQ 60)",
+   "tur": "kapsam",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Paris, Bibliothèque nationale de France: Arabe 328 (a)” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/13",
+   "dil": "de",
+   "ozgun_metin": "Zusammen mit Arabe 328 (a) und Arabe 328 (b), bilden die Fragmente Sankt-Petersburg der Handschrift Marcel 18 (fol. 1-24 = Marcel 18/1 und fol. 45-46 = Marcel 18/3), Vatikan Vat. Ar. 1605/1 (1. fol.) und Khalili Collections KFQ 60 (1 fol.) ein bedeutendes frühes Kodexfragment von 98 Blättern (= 45% des Gesamttextes), das vor 750 n.Chr. zu datieren ist.",
+   "turkce_aktarim": "Arabe 328 (a) ve (b), St. Petersburg Marcel 18'in ilgili varakları, Vatikan Vat. Ar. 1605/1 (1 varak) ve Khalili KFQ 60 (1 varak) birlikte 98 varaklık önemli bir erken mushaf parçası oluşturur (toplam metnin %45'i); bu parça MS 750'den önceye tarihlenmelidir.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "Kayıt, adı Déroche'un verdiğini (La transmission écrite du Coran…, Leiden/Boston 2009) ve kitabın beş ayrı kâtip elini (s. 26-50, 185-194), imlayı ve Mısır baskısıyla karşılaştırmalı metin farklarını (s. 102-108) ele aldığını belirtir. Kaydın alanları: 56 varak (yalnız 328a), 240 x 330 mm, sayfada 22-26 satır, hicazî I, köken: Fustât. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/13/page/1r . Önerilen atıf: Michael Marx (with assistance from Tobias J. Jocham), \"Bibliothèque nationale de France: Arabe 328 (a)\", transliteration: Elahe Shahpasand, Raheleh Shahpasand, Azam Shahpasand, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "paris-ia",
+   "nusha": "Codex Parisino-petropolitanus (Paris BnF Arabe 328a-b + St. Petersburg Marcel 18 + Vatikan Vat. Ar. 1605/1 + Londra Khalili KFQ 60)",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “Codex Parisino-Petropolitanus – A Qur'ānic Manuscript From 1st Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date; Size & Folios; Script",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/arabe328a.html",
+   "dil": "en",
+   "ozgun_metin": "Déroche has studied this manuscript in detail and suggested it be dated to the third quarter of the 1st / 7th century CE. […] Originally this Qur'an would have contained around 210-220 folios. The extant folios contain about 46% of the text of the Qur'an […] The codex is written by five copyists each with their own characteristic writing.",
+   "turkce_aktarim": "Déroche yazmayı ayrıntılı inceleyip hicrî 1. / MS 7. yüzyılın üçüncü çeyreğine tarihlemeyi önermiştir. Mushaf başlangıçta yaklaşık 210-220 varaktı; eldeki (98) varak Kur'an metninin yaklaşık %46'sını içerir. Beş ayrı kâtip tarafından yazılmıştır.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: F. Déroche, La transmission écrite du Coran dans les débuts de l'islam: Le codex Parisino-petropolitanus, Leiden: Brill 2009 (sayfanın 1 ve 11. dipnotları). Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yöntem: paleografi/kodikoloji; karbon-14 yok. Déroche'un kitabı açılamadı (Brill erişimi kapalı); ipucundaki “s. 177” doğrulanamadı. Corpus Coranicum aynı kodeks için daha ihtiyatlı “750'den önce” der (bkz. paris-cc). Toplam 98 = 56 (Arabe 328a) + 14 (328b) + 26 (Marcel 18/1) + 1 (Vatikan) + 1 (Khalili)."
+  },
+  {
+   "id": "paris-hikem",
+   "nusha": "Codex Parisino-petropolitanus (Paris BnF Arabe 328a-b + St. Petersburg Marcel 18 + Vatikan Vat. Ar. 1605/1 + Londra Khalili KFQ 60)",
+   "tur": "tarih",
+   "eser": "Sebahattin Erdoğan, “Günümüze Ulaşan Mesâhif-i Kadîme: İlk Mushaflar Üzerine Bir İnceleme, Tayyar Altıkulaç” (kitap incelemesi), Hikem 4/1 (2026), 71-79",
+   "yer": "s. 77-78",
+   "url": "https://dergipark.org.tr/tr/download/article-file/5698479",
+   "dil": "tr",
+   "ozgun_metin": "70 varaktan oluşan mushafın normalin yaklaşık %32 sine tekabül ettiğini dile getirmektedir. […] varlığı hicrî birinci asrın sonlarında yazıldığı kanaatini uyandırmaktadır.",
+   "turkce_aktarim": "İncelemeye göre Altıkulaç'ın neşre hazırladığı Paris Mushafı 70 varaktır ve Kur'an'ın yaklaşık %32'sine denk gelir; üzerindeki nokta/hareke benzeri işaretler hicrî 1. yüzyılın sonlarında yazıldığı kanaatini uyandırır.",
+   "dogrulama": "DergiPark PDF’i indirildi, pdftotext ile metne çevrilip betikle kesildi. İKİNCİ EL: Altıkulaç’ın kitabı (Mesâhif-i Kadîme, Ankara: DİB 2021) telifli ve çevrimiçi bulunamadı; görüşleri bu incelemenin aktardığı kadarıyla kaydedildi.",
+   "notlar": "70 varak yalnız Paris'teki kısımdır (Arabe 328a 56 + 328b 14); St. Petersburg ve öteki parçalarla 98 varak / ~%45-46 olur. Altıkulaç'a göre nüsha Şam'a gönderilen mushaftan çoğaltılmıştır (Mesâhif-i Kadîme s. 387-408)."
+  },
+  {
+   "id": "sana1-cc",
+   "nusha": "San'a palimpsesti (Codex Ṣanʿāʾ I: Dâru'l-Mahtûtât DAM 01-27.1 + el-Mektebetü'ş-Şarkiyye + müzayede varakları)",
+   "tur": "tarih",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Dār al-Maḫṭūṭāt: DAM 01-27.1” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/117",
+   "dil": "de",
+   "ozgun_metin": "Andere Fragmente wie das Blatt, das heute in der Davids Samling in Kopenhagen aufbewahrt wird, und andere in Privatsammlungen aufbewahrte Einzelblätter, stammen aus dem selben Korankodex, der nach Schriftform und Radiokarbondatierungen (Sadeghi 2012 und Robin 2015) mit großer Sicherheit vor 700 zu datieren ist.",
+   "turkce_aktarim": "Bugün Kopenhag David Koleksiyonu'ndaki varak ve özel koleksiyonlardaki tek varaklar da aynı mushaftandır; bu mushaf yazı biçimine ve karbon-14 tarihlendirmelerine (Sadeghi 2012, Robin 2015) göre büyük bir kesinlikle 700'den önceye tarihlenmelidir.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "Kaydın alanları: 38 varak (yalnız DAM 01-27.1), 280 x 370 mm, sayfada 26-35 satır, yazı ḥiǧāzī / ḥiǧāzī IV. Palimpsest: alt metin silinip üzerine yeniden Kur'an yazılmıştır. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/117/page/1r . Önerilen atıf: Michael Marx (with assistance from Salome Beridze, Tobias J. Jocham and Jens Sauer), \"Dār al-Maḫṭūṭāt (دار المخطوطات House of Manuscripts): DAM 01-27.1\", transliteration: Hadiya Gurtmann, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "sana1-marx-alt-metin",
+   "nusha": "San'a palimpsesti (Codex Ṣanʿāʾ I: Dâru'l-Mahtûtât DAM 01-27.1 + el-Mektebetü'ş-Şarkiyye + müzayede varakları)",
+   "tur": "metin",
+   "eser": "Michael Josef Marx – Tobias J. Jocham, “Radiocarbon (14C) Dating of Qurʾān Manuscripts”, Qurʾān Quotations Preserved on Papyrus Documents, 7th-10th Centuries içinde (ed. A. Kaplony – M. Marx), Leiden: Brill 2019, s. 188-221",
+   "yer": "s. 214",
+   "url": "https://corpuscoranicum.de/pdf/Radiocarbon_Dating_of_Quran_Manuscripts.pdf",
+   "dil": "en",
+   "ozgun_metin": "The Ḥiǧāzī DAM 01-27.1 (palimpsest) shows in the lower layer considerable deviations from the Qurʾān text as we know it today, recalling to us variations types known from the reports about non-canonical variant reading in Muslim exegetical sources.",
+   "turkce_aktarim": "SINIR: Hicazî yazılı DAM 01-27.1'in (palimpsest) alt katmanı, bugün bildiğimiz Kur'an metninden kayda değer sapmalar gösterir; bunlar İslam tefsir kaynaklarında kanonik olmayan kıraatler hakkında aktarılan türden farkları hatırlatır.",
+   "dogrulama": "Bölümün PDF’i Corpus Coranicum sitesinden indirildi (sunucu ~98 KB’ta kestiği için aralık istekleriyle tamamlandı; boyut Content-Length ile aynı: 3 597 279 bayt), pdftotext ile metne çevrilip betikle kesildi; satır sonu tirelemeleri birleştirildi. Birincil akademik kaynak. DOI: 10.1163/9789004376977_007 (Crossref’ten doğrulandı).",
+   "notlar": "Üst metin standart (Osmanî) metindir. Alt metnin sahabe mushaflarıyla ilişkisi için mevcut alintilar.json'daki “sadeghi” ve “sanaa-karbon” kayıtlarına bakınız. Tablo 6.2'de DAM 01-27.1 için üç ölçümün (1440±16, 1404±16, 1439±16 BP) birleşik aralığı 606–649 olarak verilir."
+  },
+  {
+   "id": "sana1-ia-kapsam",
+   "nusha": "San'a palimpsesti (Codex Ṣanʿāʾ I: Dâru'l-Mahtûtât DAM 01-27.1 + el-Mektebetü'ş-Şarkiyye + müzayede varakları)",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “Codex Ṣanʿāʾ I – A Qur'ānic Manuscript From Mid–1st Century Of Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Contents girişi",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/soth",
+   "dil": "en",
+   "ozgun_metin": "The codex now contains 81 folios […] The extant folios contain about 41% of the text of the Qur'an",
+   "turkce_aktarim": "Mushafın bilinen varakları bugün 81'dir (San'a el-Mektebetü'ş-Şarkiyye 40 + DAM 01-27.1 36 + müzayedelerde satılan tek varaklar). Eldeki varaklar Kur'an metninin yaklaşık %41'ini içerir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: B. Sadeghi – M. Goudarzi, “Ṣanʿāʾ 1 and the Origins of the Qurʾān”, Der Islam 87 (2012); R. Hamdoun (yüksek lisans tezi, el-Mektebetü'ş-Şarkiyye varakları). Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yüzde hesabı Islamic Awareness'e aittir ve ÜST metin içindir (standart metin)."
+  },
+  {
+   "id": "sana1-ia-karbon",
+   "nusha": "San'a palimpsesti (Codex Ṣanʿāʾ I: Dâru'l-Mahtûtât DAM 01-27.1 + el-Mektebetü'ş-Şarkiyye + müzayede varakları)",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “Codex Ṣanʿāʾ I – A Qur'ānic Manuscript From Mid–1st Century Of Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "History Of The Manuscript",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/soth",
+   "dil": "en",
+   "ozgun_metin": "According to Sadeghi and Bergmann, the results indicated that the parchment had a 68% (1σ) probability of belonging to the period between 614 CE to 656 CE. It had a 95% (2σ) probability of belonging to the period between 578 CE and 669 CE. […] Radiocarbon analyses of folios combinely date the codex to 606–649 CE with 95.4% probability.",
+   "turkce_aktarim": "Sadeghi ve Bergmann'a göre (Arizona Üniversitesi AMS laboratuvarı) parşömen %68 olasılıkla 614-656, %95 olasılıkla 578-669 arasına aittir. Corpus Coranicum projesinde üç varağın birleşik karbon tarihi %95,4 olasılıkla 606-649'dur.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: B. Sadeghi – U. Bergmann, “The Codex of a Companion of the Prophet and the Qurʾān of the Prophet”, Arabica 57 (2010); Marx – Jocham 2019. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Karbon tarihi parşömenin (dolayısıyla alt metnin yazıldığı derinin) yaşını verir. Sayfa, Sadeghi'nin “parşömenin 646'dan eski olma olasılığı %75,1” hesabını ve alt metnin sahabe dönemine, üst metnin Osmanî geleneğe ait olduğu sonucunu da aktarır. Mevcut alintilar.json'da “sanaa-lab” ve “sanaa-lyon” kayıtları başka laboratuvarların tutarsız sonuçlarını içerir; birlikte verilmeli."
+  },
+  {
+   "id": "birmingham-cc",
+   "nusha": "Birmingham, Cadbury Research Library, Mingana Islamic Arabic 1572a (+ Paris BnF Arabe 328c)",
+   "tur": "tarih",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Birmingham, Cadbury Research Library: Islamic Arabic 1572a” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/2278",
+   "dil": "en",
+   "ozgun_metin": "2 fol.; Writing surface: parchment; Shelfmark: Islamic Arabic 1572a; Lines per page: 22-30; Dimensions: 245 x 333 mm; Qurʾānic Text: Q Q 18:17-31, Q 19:91 - Q 20:40; Script style: ḥiǧāzī/kūfī B.Ia; Estimated date of production: 632-660 (?). […] The parchment of Islamic Arabic 1572a was dated by the University of Oxford (Radiocarbon Accelerator Unit) by C14 measurement: 1456, 21 BP (= before present), according to the calibration of Intcal 2020 this corresponds to the period 578-646 CE (95.4%). […] Islamic Arabic 1572a, together with 16 fol. of Arabe 328 (c), once belonged to one Qur'anic codex",
+   "turkce_aktarim": "Parşömen, 2 varak; sayfada 22-30 satır; 245 x 333 mm; metin Kehf 18:17-31 ve Meryem 19:91 – Tâhâ 20:40; tahminî yazılış tarihi 632-660 (?). Parşömen Oxford Üniversitesi Radyokarbon Hızlandırıcı Birimi'nde ölçülmüştür: 1456±21 BP; IntCal 2020 kalibrasyonuna göre MS 578-646 (%95,4). Bu iki varak, Paris Arabe 328 (c)'nin 16 varağıyla birlikte tek bir mushafa aitti.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "Üniversitenin 2015'te duyurduğu aralık 568-645'tir (eski kalibrasyon; mevcut alintilar.json “bham-tarih”); Corpus Coranicum aynı ölçümü IntCal20 ile 578-646 olarak verir. Kayda göre yazma muhtemelen Fustât'taki Amr b. Âs Camii deposundan gelir. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/2278/page/1r . Önerilen atıf: Michael Marx (with assistance from Tobias J. Jocham), \"Cadbury Research Library (University of Birmingham): Islamic Arabic 1572a\", transliteration: Salome Beridze, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "birmingham-ia-kapsam",
+   "nusha": "Birmingham, Cadbury Research Library, Mingana Islamic Arabic 1572a (+ Paris BnF Arabe 328c)",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “Codex Arabe 328c – A Qur'anic Manuscript From 1st Century Of Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Size & Folios",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/m1572",
+   "dil": "en",
+   "ozgun_metin": "Total number of folios are 18 = 16 […] The extant folios contain ~8.3% of the text of the Qur'an.",
+   "turkce_aktarim": "Mushafın bilinen varakları 18'dir (16'sı Paris Arabe 328c, 2'si Birmingham). Eldeki varaklar Kur'an metninin yaklaşık %8,3'ünü içerir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: F. Déroche, Catalogue des manuscrits arabes, 1983; A. Fedeli (Birmingham varaklarının Arabe 328c ile aynı mushaftan olduğunun tespiti). Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yüzde hesabı Islamic Awareness'e aittir. Birmingham'daki kısım yalnız 2 varaktır (4 sayfa)."
+  },
+  {
+   "id": "tubingen-cc-kunye",
+   "nusha": "Tübingen, Universitätsbibliothek Ma VI 165",
+   "tur": "kunye",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Tübingen, Universitätsbibliothek: Ma VI 165” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/107",
+   "dil": "en",
+   "ozgun_metin": "77 fol. on parchment, Shelfmark: Ma VI 165; Qurʾānic Text: Q 17:35- Q 36:57; 18-21 lines per page; Dimensions: 195 x 153mm; Script style: kūfī, type B.Ia; Estimated date of production: 650-700 (?).",
+   "turkce_aktarim": "Parşömen, 77 varak; metin İsrâ 17:35 – Yâsîn 36:57; sayfada 18-21 satır; 195 x 153 mm; kûfî B.Ia; tahminî yazılış tarihi 650-700 (?).",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "Kûfî B.Ia: Déroche tipolojisinde hicazîye yakın erken kûfî. Köken: Şam (Wetzstein koleksiyonu). Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/107/page/1r . Önerilen atıf: Michael Marx (with assistance from Salome Beridze and Tobias J. Jocham), \"Universitätsbibliothek Tübingen: Ma VI 165\", transliteration: Salome Beridze, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "tubingen-cc-karbon",
+   "nusha": "Tübingen, Universitätsbibliothek Ma VI 165",
+   "tur": "tarih",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Tübingen, Universitätsbibliothek: Ma VI 165” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/107",
+   "dil": "en",
+   "ozgun_metin": "The combined carbon dating result is 1355,14 BP corresponding to the interval 648-674 CE obtained (OxCal 2020). […] Under the hypothesis that the time span between parchment production and the achievement of the manuscript was not too large, Ma VI 165 appears as a document of the 7th century.",
+   "turkce_aktarim": "Üç varaktan (23, 28, 37) alınan örneklerin birleşik karbon tarihi 1355±14 BP'dir ve MS 648-674 aralığına karşılık gelir (OxCal 2020). Parşömenin üretimi ile yazmanın tamamlanması arasındaki sürenin çok uzun olmadığı varsayımıyla Ma VI 165 bir 7. yüzyıl belgesidir.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "Tek tek varak sonuçları kayıtta: 23. varak 641-686 ve 643-773; 28. varak 605-669; 37. varak 658-705 ve 738-775. Marx–Jocham 2019 (Tablo 6.2) ve Tübingen Üniversitesi'nin duyurusu aynı birleşik sonucu eski kalibrasyonla 649-675 verir (mevcut alintilar.json “tubingen”). Parşömen koyun derisidir (ZooMS analizi). Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/107/page/1r . Önerilen atıf: Michael Marx (with assistance from Salome Beridze and Tobias J. Jocham), \"Universitätsbibliothek Tübingen: Ma VI 165\", transliteration: Salome Beridze, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "tubingen-ia-kapsam",
+   "nusha": "Tübingen, Universitätsbibliothek Ma VI 165",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “Codex M a VI 165 – A Qur'ānic Manuscript From The 1st Century Hijra At The Universitätsbibliothek Tübingen, Germany” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Size & Folios",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/tubingen",
+   "dil": "en",
+   "ozgun_metin": "This manuscript has 77 folios, containing continuous text of the Qur'an from 17:35 to 36:57. This constitutes about 26.2% of the total text of the Qur'an",
+   "turkce_aktarim": "77 varak, İsrâ 17:35'ten Yâsîn 36:57'ye kesintisiz metin; bu, Kur'an metninin yaklaşık %26,2'sidir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yüzde hesabı Islamic Awareness'e aittir. Hikem incelemesi Altıkulaç'tan “75 varak (154 sayfa), yaklaşık %25” aktarır (s. 78)."
+  },
+  {
+   "id": "leiden-14545a-cc",
+   "nusha": "Leiden Or. 14.545a (Codex Marcel 5'in parçası: St. Petersburg Marcel 5 + Paris Arabe 335 + Leiden 14.545a + …)",
+   "tur": "tarih",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Sankt Petersburg, Russische Nationalbibliothek: Marcel 5” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/888",
+   "dil": "en",
+   "ozgun_metin": "This fragment originally belonged to the same codex from al-Fusṭāṭ (Old-Cairo) as six other sister fragments: Arabe 335 (Paris), Cod. Or. 14.545 a (Leiden), A 6958 (Chicago), KFQ 50 (Khalil Collections London), E 16264 K (University of Pennsylvania Museum Philadelphia) and MS.276 (Museum of Islamic Art, Doḥa, Qatar). […] he radiocarbon analysis carried out on the Leiden Frgment Cod. Or. 14.545 a dates the codex between 652-763 AD (with the probability of 95,4%).",
+   "turkce_aktarim": "St. Petersburg Marcel 5, Fustât (Eski Kahire) kökenli aynı mushafın altı kardeş parçasıyla birliktedir: Paris Arabe 335, Leiden Cod. Or. 14.545 a, Chicago A 6958, Londra Khalili KFQ 50, Philadelphia E 16264 K ve Doha MS.276. Leiden parçası üzerinde yapılan karbon-14 analizi mushafı %95,4 olasılıkla MS 652-763 arasına tarihler.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "Islamic Awareness (Codex Marcel 5 sayfası) toplam 35 varak sayar ve aynı aralığın iç dağılımını “%89,3 olasılıkla 652-694, %6,1 olasılıkla 747-763” diye verir (Marx–Jocham verisinden). İpucundaki “Leiden Or. 14.545” tek bir nüsha değildir: 14.545a bu mushafa, 14.545b ve c ise Arabe 331 mushafına aittir. Alıntının başındaki “T” harfi kaynakta ayrı yazıldığı için kesim “he…” ile başlar. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/888/page/1r . Önerilen atıf: Valery V. Polosin (1939-2014)/Michael Marx (with assistance from Salome Beridze), \"The National Library of Russia (Российская национaльная библиотeка): Marcel 5\", transliteration: Salome Beridze, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "leiden-14545bc-ia",
+   "nusha": "Leiden Or. 14.545b-c (Codex Arabe 331'in parçası: Paris BnF Arabe 331 + St. Petersburg Marcel 3 + Leiden 14.545b-c + …)",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “Codex Arabe 331 – A Qur'ānic Manuscript From 1st Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/arabe331",
+   "dil": "en",
+   "ozgun_metin": "Folio 1 of Leiden Or. 14.545b has been dated to 652-765 CE with 95.4% probability, with that range being broken down into a 81.1% probability that it dates to between 652 and 715 CE and a 14.3% probability that it dates to between 744 and 765 CE. […] Folio 1 of Leiden Or. 14.545c has been dated to 650-765 CE with 95.4% probability, with that range being broken down into a 83.7% probability that it dates to between 650 and 714 CE and a 11.7% probability that it dates to between 744 and 765 CE.",
+   "turkce_aktarim": "Leiden Or. 14.545b'nin 1. varağı %95,4 olasılıkla 652-765'e tarihlenmiştir (%81,1 olasılıkla 652-715, %14,3 olasılıkla 744-765). Or. 14.545c'nin 1. varağı %95,4 olasılıkla 650-765'e tarihlenmiştir (%83,7 olasılıkla 650-714, %11,7 olasılıkla 744-765).",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: M. J. Marx – T. J. Jocham 2019 (Tablo 6.2: Leiden Cod. or. 14.545b/c birleşik 652–763). Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Ölçümler Corpus Coranicum (Coranica) projesinde yapılmıştır. Aralığın küçük ama sıfır olmayan bir kısmı 8. yüzyılın ortasına düşer; “kesin 1. yüzyıl” denmemeli. Marx–Jocham bu parçanın (Arabe 331 ile birlikte) karbon testi olmasa 8. yüzyıla tarihleneceğini söyler (bkz. genel-marx-dort-buyuk)."
+  },
+  {
+   "id": "arabe331-ia-kunye",
+   "nusha": "Leiden Or. 14.545b-c (Codex Arabe 331'in parçası: Paris BnF Arabe 331 + St. Petersburg Marcel 3 + Leiden 14.545b-c + …)",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “The Qur'anic Manuscripts (dizin sayfası)” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "First Century Hijra listesi, “Codex Arabe 331”",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/",
+   "dil": "en",
+   "ozgun_metin": "This manuscript has 88 folios = 56 (Arabe 331, Bibliothèque Nationale, Paris) […] The extant folios contain ~28.5% of the text of the Qur'an.",
+   "turkce_aktarim": "Codex Arabe 331'in bilinen varakları 88'dir (56'sı Paris'te; kalanı St. Petersburg, Leiden, Chicago, Philadelphia ve bir müzayedede). Eldeki varaklar Kur'an metninin yaklaşık %28,5'ini içerir.",
+   "dogrulama": "Dizin sayfası curl ile indirildi, metin betikle kesildi. Yüzde hesabı sitenin kendi hesabıdır.",
+   "notlar": "Corpus Coranicum Arabe 331 kaydı (id 32): 59 varak, kûfî B.Ia, tarih alanı “650 - 750”, köken Fustât."
+  },
+  {
+   "id": "leiden-or8264-marx",
+   "nusha": "Leiden Or. 8264 (papirüs parçası)",
+   "tur": "tarih",
+   "eser": "Michael Josef Marx – Tobias J. Jocham, “Radiocarbon (14C) Dating of Qurʾān Manuscripts”, Qurʾān Quotations Preserved on Papyrus Documents, 7th-10th Centuries içinde (ed. A. Kaplony – M. Marx), Leiden: Brill 2019, s. 188-221",
+   "yer": "s. 216 (Tablo 6.2, 8. satır)",
+   "url": "https://corpuscoranicum.de/pdf/Radiocarbon_Dating_of_Quran_Manuscripts.pdf",
+   "dil": "en",
+   "ozgun_metin": "8 Leiden Or. 8264 (papyrus) 1324, 24 653–766",
+   "turkce_aktarim": "Leiden Or. 8264 (papirüs üzerine Kur'an parçası): karbon yaşı 1324±24 BP; karşılık geldiği aralık MS 653-766.",
+   "dogrulama": "Bölümün PDF’i Corpus Coranicum sitesinden indirildi (sunucu ~98 KB’ta kestiği için aralık istekleriyle tamamlandı; boyut Content-Length ile aynı: 3 597 279 bayt), pdftotext ile metne çevrilip betikle kesildi; satır sonu tirelemeleri birleştirildi. Birincil akademik kaynak. DOI: 10.1163/9789004376977_007 (Crossref’ten doğrulandı).",
+   "notlar": "Tablo satırı; PDF'ten metne çevrilmiş hâliyle kesildi. Papirüs üzerine Kur'an parçaları nadirdir; bu tek bir küçük parçadır."
+  },
+  {
+   "id": "leiden-or6814-cc",
+   "nusha": "Leiden Or. 6814",
+   "tur": "sinir",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Leiden, Universiteitsbibliotheek: Or. 6814” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/522",
+   "dil": "en",
+   "ozgun_metin": "39 fol.; Writing surface: parchment; Shelfmark: Or. 6814; […] Script style: kūfī B.II; Estimated date of production: 700-900. […] Both results can be combined to the following result: 1252,17 BP with intervals according to IntCal 2020: 677-749 CE, 757-779 CE, 787-829 CE",
+   "turkce_aktarim": "Leiden Or. 6814: parşömen, 39 varak; kûfî B.II; tahminî yazılış tarihi 700-900. İki örneğin birleşik karbon sonucu 1252±17 BP; IntCal 2020'ye göre 677-749, 757-779 veya 787-829.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "SINIR: Bu nüsha hicrî 1. yüzyıla güvenle atfedilemez (aralık MS 829'a kadar uzanır). Videoda ilk yüzyıl listesinde anıldığı için kaydedildi; listeye alınmamalı ya da “1.-2. yüzyıl” diye verilmeli. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/522/page/1r . Önerilen atıf: Michael Marx (with assistance from Sabrina Cimiotti and Tobias J. Jocham), \"Universiteitsbibliotheek Leiden: Or. 6814\", in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "berlin-1913-cc-kunye",
+   "nusha": "Berlin, Staatsbibliothek Wetzstein II 1913 (Ahlwardt 305) (+ Paris BnF Arabe 6087)",
+   "tur": "kapsam",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Berlin, Staatsbibliothek: Wetzstein II 1913 (Ahlwardt 305)” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/163",
+   "dil": "en",
+   "ozgun_metin": "210 fol. on parchment; Shelfmark: Wetzstein II 1913; Qurʾānic text: Q 2:30-21:112, Q 22:18-24:33, Q 24:51-27:84, Q 34:47-74:1, Q 78:35-90:18; 20-23 lines per page; Dimensions: 340 x 270mm; Script style: kūfī type B.Ia; Estimated date of production: before 710 (?). […] It contains ca. 85% of the Qurʾānic text, the complete codex once presumably comprised 245-250 fol.",
+   "turkce_aktarim": "Parşömen, 210 varak; metin Bakara 2:30 – Enbiyâ 21:112, Hac 22:18 – Nûr 24:33, Nûr 24:51 – Neml 27:84, Sebe 34:47 – Müddessir 74:1, Nebe 78:35 – Beled 90:18; sayfada 20-23 satır; 340 x 270 mm; kûfî B.Ia; tahminî yazılış tarihi 710'dan önce (?). Kur'an metninin yaklaşık %85'ini içerir; tam mushaf muhtemelen 245-250 varaktı.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "%85 hesabı Corpus Coranicum'a aittir. Yazmayı Johann Wetzstein Şam'da satın almıştır; Paris Arabe 6087 (6 varak) büyük ihtimalle aynı mushaftandır. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/163/page/1r . Önerilen atıf: Michael Marx (with assistance from Salome Beridze, Jens Sauer and Karina Söhl), \"Staatsbibliothek zu Berlin: Wetzstein II 1913 (Ahlwardt 305)\", transliteration: Nora Reifenstein, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "berlin-1913-cc-karbon",
+   "nusha": "Berlin, Staatsbibliothek Wetzstein II 1913 (Ahlwardt 305) (+ Paris BnF Arabe 6087)",
+   "tur": "tarih",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Berlin, Staatsbibliothek: Wetzstein II 1913 (Ahlwardt 305)” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/163",
+   "dil": "en",
+   "ozgun_metin": "The three measurements combined have a carbon age of 1307,13 BP, the calibrated calendar years give two possible intervals: 663-703 CE and 740-774 CE. […] These results suggest either a date before ca. 710 CE or during the second half of the 8th century. Since kūfī B.Ia is a fairly early attested script style (e.g., Tübingen Ma VI 165), a production before 710 seems to be possible, although mentioned carbon dating results also allow a much later date, between ca. 740 and 780 CE.",
+   "turkce_aktarim": "Üç varağın birleşik karbon yaşı 1307±13 BP'dir; kalibre edilmiş takvim yılı olarak iki olası aralık çıkar: MS 663-703 ve 740-774. Sonuçlar ya yaklaşık 710'dan önceyi ya da 8. yüzyılın ikinci yarısını gösterir. Kûfî B.Ia erken belgelenen bir üslup olduğundan 710'dan önce yazılmış olması mümkündür; ancak karbon sonuçları yaklaşık 740-780 arasında çok daha geç bir tarihe de izin verir.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "SINIR: Bu nüsha için “kesin 1. yüzyıl” denemez; kaynak iki ihtimali de açık bırakır. Marx–Jocham 2019 (eski kalibrasyon) birleşik aralığı 662–765 verir; Islamic Awareness bunun iç dağılımını “%72,8 olasılıkla 662-714, %22,6 olasılıkla 745-765” diye aktarır. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/163/page/1r . Önerilen atıf: Michael Marx (with assistance from Salome Beridze, Jens Sauer and Karina Söhl), \"Staatsbibliothek zu Berlin: Wetzstein II 1913 (Ahlwardt 305)\", transliteration: Nora Reifenstein, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "berlin-4313-cc",
+   "nusha": "Berlin, Staatsbibliothek Ms. or. fol. 4313 + Kahire, Dâru'l-Kütüb “Qāf 47”",
+   "tur": "tarih",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Berlin, Staatsbibliothek zu Berlin: Ms. or. fol. 4313” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/15",
+   "dil": "en",
+   "ozgun_metin": "7 fol. on parchment; Shelfmark: Ms. or. fol. 4313 (VOHD 17, A, 1, 1); 18 lines per page; Dimensions: 393 x 262mm; Script style: ḥiǧāzī (close to type II); Estimated date of production: before 680 (?). […] Radiocarbon measurements of two parchment samples from fol. 2 (1422.19 BP, according to calibration by Oxcal 2020: 602-654 with 95.4% probability) and fol. 5 (1424.19 BP, according to calibration by Oxcal 2020: 602-653 with 95.4% probability) have shown that the manuscript can be dated to before around 680 […] The two radiocarbon dates can be summarised as one value, 1423.14 BP (605-651).",
+   "turkce_aktarim": "Parşömen, 7 varak; sayfada 18 satır; 393 x 262 mm; hicazî (II. tipe yakın); tahminî yazılış tarihi 680'den önce (?). İki parşömen örneğinin karbon ölçümü (2. varak: 1422±19 BP, 602-654; 5. varak: 1424±19 BP, 602-653; ikisi de %95,4) yazmanın yaklaşık 680'den önceye tarihlenebileceğini göstermiştir. İki sonuç tek değerde birleştirilebilir: 1423±14 BP (605-651).",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "Marx–Jocham 2019 Tablo 6.2 aynı ölçümü eski kalibrasyonla 606–652 verir. Kayda göre bu 7 varak, Bernhard Moritz'in terekesinden 1939'da alınmıştır ve Mısır Millî Kütüphanesi'ndeki başka bir parçayla (Qāf 47) aynı mushaftandır; o parça bugün erişilebilir değildir, siyah-beyaz fotoğrafları Bergsträsser arşivindedir. İpucunda “Berlin (Wetzstein II 1913, Ms. or. fol. 4313)” birlikte anılmıştı; bunlar iki AYRI mushaftır. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/15/page/1r . Önerilen atıf: Michael Marx (with assistance from Salome Beridze and Tobias J. Jocham), \"Staatsbibliothek zu Berlin: Ms. or. fol. 4313 (VOHD 17, A, 1, 1)\", transliteration: Laura Hinrichsen, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "kaf47-cc",
+   "nusha": "Berlin, Staatsbibliothek Ms. or. fol. 4313 + Kahire, Dâru'l-Kütüb “Qāf 47”",
+   "tur": "kunye",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Gotthelf-Bergsträßer-Archiv: Kairo, Nationalbibliothek: qāf 47” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/73",
+   "dil": "de",
+   "ozgun_metin": "Zusammen mit den Berliner Blättern bilden sie ein 38 fol. umfassendes Kodex-Fragment aus dem 7. Jahrhundert.",
+   "turkce_aktarim": "Kahire parçası (31 varak), Berlin'deki yapraklarla birlikte 7. yüzyıla ait 38 varaklık bir mushaf parçası oluşturur.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "Kaydın alanları: 31 varak, tarih “640 - 680”, yazı ḥiǧāzī II. Islamic Awareness aynı mushaf için 36 varak (29 + 7) ve “metnin ~%16'sı” der; varak sayımı kaynaklar arasında farklıdır (36 / 38; Berlin kaydı Kahire parçasını 33 varak sayar). Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/73/page/1r . Önerilen atıf: Michael Marx (with assistance from Salome Beridze, Tobias J. Jocham and Jens Sauer), \"Khedivial Library, today: Egyptian National Library and Archives (دار الكتب والوثائق القومية): \"qāf 47 (ق ٤٧ )\" (Gotthelf Bergsträßer archives)\", transliteration: Laura Hinrichsen, in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "medine1a-ia",
+   "nusha": "Topkapı “Medine” Mushafı (İstanbul, Topkapı Sarayı Müzesi M 1 = “Saray Medina 1a”)",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “Codex Topkapı Sarayı Medina 1a – A Qur'ān Located At Topkapı Sarayı Museum, Istanbul, From 1st / 2nd Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date; Size & Folios",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/medina1a",
+   "dil": "en",
+   "ozgun_metin": "Date Late 1st / early 2nd century of hijra […] Total number of folios: 391. This constitutes ~100% of the total text of the Qurʾān, including two folios written in a latter hand",
+   "turkce_aktarim": "Tarih: hicrî 1. yüzyılın sonu / 2. yüzyılın başı. Toplam 391 varak; bu, sonradan yazılmış iki varak dahil Kur'an metninin yaklaşık %100'üdür.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: T. Altıkulaç, Mushaf-ı Şerif (Topkapı Sarayı Müzesi Kütüphanesi Medine nr. 1), İstanbul: IRCICA 2020; H. Sidky 2020. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yöntem: paleografi; karbon-14 yok. Sayfa nüshayı “Kur'an'ın en erken tam nüshası” diye niteler (sitenin yargısı) ve en az dört, belki altı farklı el tarafından yazıldığını söyler. Corpus Coranicum daha geç bir tahmin verir (bkz. medine1a-cc)."
+  },
+  {
+   "id": "medine1a-cc",
+   "nusha": "Topkapı “Medine” Mushafı (İstanbul, Topkapı Sarayı Müzesi M 1 = “Saray Medina 1a”)",
+   "tur": "tarih",
+   "eser": "Corpus Coranicum – Manuscripta Coranica (Berlin-Brandenburg Bilimler Akademisi), “Topkapı Palace Museum: “Saray Medina 1a” [= Karatay 3]” katalog kaydı",
+   "yer": "catalogue_entry alanı",
+   "url": "https://api.corpuscoranicum.de/api/data/manuscripts/56",
+   "dil": "en",
+   "ozgun_metin": "391 fol.; Writing surface: parchment; Shelfmark: M. 1; Text: 15-19 lines per page; Dimensions: 240 x 320 mm; Script style: kūfī (six different hads); Estimated date of production: 700-800 [2nd (8th) to 3rd (9th) centuries, according to Karatay 1962 see below]. […] This almost complete codex of the Qurʾān was mentioned for the first time by Gotthelf Bergsträßer",
+   "turkce_aktarim": "Parşömen, 391 varak; Topkapı M. 1; sayfada 15-19 satır; 240 x 320 mm; kûfî (altı farklı el); tahminî yazılış tarihi 700-800 (Karatay 1962'ye göre hicrî 2.-3. / MS 8.-9. yüzyıl). Neredeyse tam olan bu mushaftan ilk kez Bergsträsser söz etmiştir.",
+   "dogrulama": "Corpus Coranicum sitesinin kullandığı API kaydı curl ile indirildi; “catalogue_entry” alanından betikle kesildi (HTML etiketleri çıkarıldı). Birincil akademik kaynak.",
+   "notlar": "SINIR: Corpus Coranicum'un tahmini MS 700-800'dür; yani nüsha 1. yüzyılın en sonu ile 2. yüzyıl arasına konur. Bergsträsser arşivindeki fotoğraflar 308 varaktır; Karatay ve Altıkulaç 391 varak sayar. Okur için sayfa (tek sayfa uygulaması; içerik bu API kaydından gelir): https://corpuscoranicum.de/en/manuscripts/56/page/1v . Önerilen atıf: Michael Marx (with assistance from Hadiya Gurtmann, Esra Gözeler, Tuba Karaşahin and Jens Sauer), \"Topkapı Palace Museum (Topkapı Sarayı Müzesi): \"Saray Medina 1a\" (Gotthelf Bergsträßer archives) [= Karatay 3]\", in: Manuscripta Coranica, published by Berlin-Brandenburgische Akademie der Wissenschaften, edited by Michael Marx."
+  },
+  {
+   "id": "medine1a-hikem",
+   "nusha": "Topkapı “Medine” Mushafı (İstanbul, Topkapı Sarayı Müzesi M 1 = “Saray Medina 1a”)",
+   "tur": "tarih",
+   "eser": "Sebahattin Erdoğan, “Günümüze Ulaşan Mesâhif-i Kadîme: İlk Mushaflar Üzerine Bir İnceleme, Tayyar Altıkulaç” (kitap incelemesi), Hikem 4/1 (2026), 71-79",
+   "yer": "s. 76",
+   "url": "https://dergipark.org.tr/tr/download/article-file/5698479",
+   "dil": "tr",
+   "ozgun_metin": "hicrî birinci asrın ikinci yarısında maharetleri birbirinden farklı 4 ayrı kâtip tarafından yazılmıştır. […] kadim mushaflar içerinde en fazla kâtip sehvinin bulunduğu nüshadır.",
+   "turkce_aktarim": "İncelemeye göre Altıkulaç'ın tespiti: mushaf hicrî 1. yüzyılın ikinci yarısında, becerileri birbirinden farklı dört ayrı kâtip tarafından yazılmıştır; tam bir mushaftır ve eski mushaflar içinde en çok kâtip hatası bulunan nüshadır.",
+   "dogrulama": "DergiPark PDF’i indirildi, pdftotext ile metne çevrilip betikle kesildi. İKİNCİ EL: Altıkulaç’ın kitabı (Mesâhif-i Kadîme, Ankara: DİB 2021) telifli ve çevrimiçi bulunamadı; görüşleri bu incelemenin aktardığı kadarıyla kaydedildi.",
+   "notlar": "Devamında: nüsha Medine kıraat imamları Nâfi‘ ve Ebû Ca‘fer ile tam uyumludur; nokta işaretleri ve kâtip hatalarının çokluğu nedeniyle Hz. Osman'ın yazdırdığı mushaflardan biri değildir (Mesâhif-i Kadîme s. 290-329). Fahreddin Paşa tarafından Medine'den İstanbul'a getirilmiştir."
+  },
+  {
+   "id": "mia24145-ia",
+   "nusha": "Kahire, İslam Sanatları Müzesi MIA 24145 (“MEFİ Mushafı”)",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “Codex MIA 24145 – An Early Qur'ān At The Museum Of Islamic Art, Cairo, 1st / 2nd Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date; Folios & Size",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/codexmia24145",
+   "dil": "en",
+   "ozgun_metin": "Date 1st / 2nd century of hijra […] This manuscript has 281 folios. The codex originally may have contained close to 325 folios. According to Altıkulaç's estimate, close to 40 leaves may have disappeared. The extant folios contain about 87% of the text of the Qurʾān",
+   "turkce_aktarim": "Tarih: hicrî 1./2. yüzyıl. 281 varak; mushaf başlangıçta 325 varağa yakın olabilir (Altıkulaç'ın tahminine göre 40'a yakın varak kayıp). Eldeki varaklar Kur'an metninin yaklaşık %87'sini içerir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: T. Altıkulaç, al-Muṣḥaf al-Sharīf (Museum of Islamic Art, Cairo), İstanbul: IRCICA 2014. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yüzde hesabı Islamic Awareness'e aittir. 38 x 40 cm, sayfada 17-18 satır. Karbon-14 yok."
+  },
+  {
+   "id": "mia24145-hikem",
+   "nusha": "Kahire, İslam Sanatları Müzesi MIA 24145 (“MEFİ Mushafı”)",
+   "tur": "tarih",
+   "eser": "Sebahattin Erdoğan, “Günümüze Ulaşan Mesâhif-i Kadîme: İlk Mushaflar Üzerine Bir İnceleme, Tayyar Altıkulaç” (kitap incelemesi), Hikem 4/1 (2026), 71-79",
+   "yer": "s. 78",
+   "url": "https://dergipark.org.tr/tr/download/article-file/5698479",
+   "dil": "tr",
+   "ozgun_metin": "Kûfî hatla yazılmış ve 282 varaktan oluşmaktadır. […] Günümüzde okunan mushaflarda %15 oranında eksik sayfaları bulunan mushaf […] Hattat Prof. Dr. Muhittin Serin'in dönemin hat özellikleri muvacehesinde yaptığı değerlendirmeye göre mushaf hicrî birinci asrın sonlarında Emeviler devrinde yazılmıştır.",
+   "turkce_aktarim": "İncelemeye göre: kûfî hatla yazılmış, 282 varak; bugünkü mushafa göre yaklaşık %15'i eksik. Hattat Prof. Dr. Muhittin Serin'in dönemin hat özelliklerine dayanan değerlendirmesine göre hicrî 1. yüzyılın sonlarında, Emevîler devrinde yazılmıştır.",
+   "dogrulama": "DergiPark PDF’i indirildi, pdftotext ile metne çevrilip betikle kesildi. İKİNCİ EL: Altıkulaç’ın kitabı (Mesâhif-i Kadîme, Ankara: DİB 2021) telifli ve çevrimiçi bulunamadı; görüşleri bu incelemenin aktardığı kadarıyla kaydedildi.",
+   "notlar": "Varak sayısı: IA 281, inceleme 282. İncelemeye göre nüsha Medine Mushafı'yla birebir uyuşur (Mesâhif-i Kadîme s. 420-444)."
+  },
+  {
+   "id": "meshed-ia",
+   "nusha": "Meşhed Mushafı (Codex Mashhad: Meşhed, Âstân-ı Kuds Kütüphanesi MS 18 + MS 4116)",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “Codex Mashhad – An Early Qur'ān In Ibn Masʿūd's Arrangement Of Sūrahs, 1st Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date; Folios & Size",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/codexmashhad",
+   "dil": "en",
+   "ozgun_metin": "The combined radiocarbon dating gives 95.4% probability between 660–772 CE […] This manuscript has 251 folios = 122 (MS 18, Āstān-i Quds Library, Mashhad) + 129 (MS 4116, Āstān-i Quds Library, Mashhad). The extant folios contain >90% of the text of the Qur'an ignoring the folios that contain a later kufic hand used in emendations.",
+   "turkce_aktarim": "İki varağın üç laboratuvarda yapılan birleşik karbon tarihi %95,4 olasılıkla MS 660-772'dir. 251 varak (MS 18: 122 + MS 4116: 129); sonradan kûfî elle yapılan eklemeler sayılmazsa eldeki varaklar Kur'an metninin %90'ından fazlasını içerir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: M. Karimi-Nia, “A New Document in the Early History of the Qurʾān: Codex Mashhad”, Journal of Islamic Manuscripts 10 (2019) ve Codex Mashhad tıpkıbasımı (2022). Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Sayfa aralığın iç dağılımını şöyle verir: %53,7 olasılıkla 660-687; kalanı 743-772. Önemli özellik: sureler başlangıçta İbn Mes'ûd'a nispet edilen sırayla yazılmış, sonradan Osmanî sıraya göre düzeltilmiştir; metnin kendisi (resm) Osmanî metindir. Karimi-Nia'nın yayını açılmadı."
+  },
+  {
+   "id": "sana-ali-ia",
+   "nusha": "San'a “Hz. Ali” Mushafı (San'a, Mescidü'ş-Şehîdeyn / el-Câmiu'l-Kebîr; iki cilt)",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “The “Qur'ān Of ʿAlī b. Abī Ṭālib” (The Ṣanʿāʾ Muṣḥaf) From 1st / 2nd Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date; Size & Folios; History",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/alisanaa",
+   "dil": "en",
+   "ozgun_metin": "According to Dr. Tayyar Altikulaç, the editor of facsimile edition, the method of dotting and vowelling among other characteristics of this manuscript suggests a second half of the 1st century AH date. He adds that according to Ismāʿīl b. ʿAlī al-Akwaʿ, President of the General Organization of Antiquities and Libraries, Yemen, this manuscript was probably copied in the 2nd century AH. […] Total number of folios: 275. The extant folios contain about 86% of the text of the Qur'an […] Did this Qur'an belong to him? The answer is no.",
+   "turkce_aktarim": "Altıkulaç'a göre nokta ve hareke yöntemi gibi özellikler hicrî 1. yüzyılın ikinci yarısını düşündürür; Yemenli yetkili İsmail b. Ali el-Ekva'a göre ise nüsha muhtemelen hicrî 2. yüzyılda yazılmıştır. 275 varak; eldeki varaklar Kur'an metninin yaklaşık %86'sını içerir. “Bu Kur'an ona (Hz. Ali'ye) mi aitti? Hayır.”",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: T. Altıkulaç, al-Muṣḥaf al-Sharīf Attributed to ʿAlī b. Abī Ṭālib (The Copy of Ṣanʿāʾ), İstanbul: IRCICA 2011. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yüzde hesabı Islamic Awareness'e aittir. 34 x 36 cm. Sayfa, hattat Muhittin Serin'in de 2. yüzyıl önerdiğini aktarır. Karbon-14 yok. Bu nüsha San'a palimpsestinden (DAM 01-27.1) tamamen ayrıdır."
+  },
+  {
+   "id": "sana-ali-hikem",
+   "nusha": "San'a “Hz. Ali” Mushafı (San'a, Mescidü'ş-Şehîdeyn / el-Câmiu'l-Kebîr; iki cilt)",
+   "tur": "tarih",
+   "eser": "Sebahattin Erdoğan, “Günümüze Ulaşan Mesâhif-i Kadîme: İlk Mushaflar Üzerine Bir İnceleme, Tayyar Altıkulaç” (kitap incelemesi), Hikem 4/1 (2026), 71-79",
+   "yer": "s. 77",
+   "url": "https://dergipark.org.tr/tr/download/article-file/5698479",
+   "dil": "tr",
+   "ozgun_metin": "bu mushafta yaklaşık olarak 81 varak eksiktir. […] noktalama ve ta‘şir işaretleri onun hicrî birinci asrın son çeyreğinde yazılma ihtimalini kuvvetlendirmiştir. […] sonuç itibarıyla bu mushafın Hz. Ali veya Hz. Osman’a nispetini doğru bulmamıştır.",
+   "turkce_aktarim": "İncelemeye göre: mushafta yaklaşık 81 varak eksiktir; nokta ve ta‘şîr (on ayet) işaretleri hicrî 1. yüzyılın son çeyreğinde yazılmış olma ihtimalini güçlendirir; Altıkulaç nüshanın Hz. Ali'ye veya Hz. Osman'a nispetini doğru bulmaz.",
+   "dogrulama": "DergiPark PDF’i indirildi, pdftotext ile metne çevrilip betikle kesildi. İKİNCİ EL: Altıkulaç’ın kitabı (Mesâhif-i Kadîme, Ankara: DİB 2021) telifli ve çevrimiçi bulunamadı; görüşleri bu incelemenin aktardığı kadarıyla kaydedildi.",
+   "notlar": "Aynı yerde: kâtip hatası yalnız iki yerdedir; nüsha Medine Mushafı'na yakındır (Mesâhif-i Kadîme s. 345-375)."
+  },
+  {
+   "id": "dam-0125-ia",
+   "nusha": "San'a, Dâru'l-Mahtûtât DAM 01-25.1",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “Concise List Of Arabic Manuscripts Of The Qur'ān Attributable To The First Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Table I, “DAM 01-25.1” satırı",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/hijazi",
+   "dil": "en",
+   "ozgun_metin": "DAM 01-25.1 Parchment Vertical 33.5 x 26 Ḥijāzī 21–27 29 1-2; 7-8; 10-11; 17-20; 24; 26; 33; 39; 41-46 Yes: 543-643 CE, 95.4% confidence level.",
+   "turkce_aktarim": "DAM 01-25.1: parşömen, dikey, 33,5 x 26 cm, hicazî, sayfada 21-27 satır, 29 varak; karbon-14: MS 543-643 (%95,4 güven düzeyi).",
+   "dogrulama": "Sayfa curl ile indirildi; tablo satırı betikle kesildi (hücreler boşlukla ayrılmış düz metin hâlinde). İKİNCİ EL: karbon sonucunun dayandığı yayın (sayfanın 49. dipnotu; C. Robin 2015 olmalı) açılmadı.",
+   "notlar": "Islamic Awareness'e göre Fâtiha'yı içeren bilinen en eski yazmadır (Fâtiha'dan hemen sonra Bakara gelir). Corpus Coranicum kaydı (id 116): 30 çok hasarlı varak, hicazî I, “muhtemelen 7. yüzyıl”. Aralığın büyük kısmı Hz. Peygamber'in vefatından (632) öncesine düşer; bu, parşömenin yaşıdır."
+  },
+  {
+   "id": "dam-0129-ia",
+   "nusha": "San'a, Dâru'l-Mahtûtât DAM 01-29.1",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “Codex Ṣanʿāʾ DAM 01-29.1 – A Qur'ānic Manuscript From 1st Century Of Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date; Size & Folios; Contents",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/yem1b",
+   "dil": "en",
+   "ozgun_metin": "The combined results give the date 633-665 CE with a confidence level (2σ) of 95.4%. […] The codex consists of 35 folios […] The total content of the Qur'an in this codex is ~22%",
+   "turkce_aktarim": "İki varağın (ETH Zürih, Corpus Coranicum projesi) birleşik karbon tarihi %95,4 güvenle MS 633-665'tir. Mushaf 35 varaktır ve Kur'an metninin yaklaşık %22'sini içerir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: M. J. Marx – T. J. Jocham 2019 (Tablo 6.2: San'a DAM 01-29.1, 633–665); C. Robin 2015 (Lyon ölçümü). Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Birleşik aralık Marx–Jocham Tablo 6.2'de aynen geçer (PDF'te görüldü). Yüzde hesabı Islamic Awareness'e aittir. Sayfa, 13. varağın Lyon'daki ayrı ölçümünü de verir: %68 olasılıkla 603-662. Hicazî yazı; en az iki kâtip."
+  },
+  {
+   "id": "dam-2033-ia",
+   "nusha": "San'a, Dâru'l-Mahtûtât DAM 20-33.1 (“Büyük Emevî Mushafı”)",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “The “Great Umayyad Qur'ān” (Codex Ṣanʿāʾ DAM 20-33.1) From The Time Of Caliph Al-Walīd, Late 1st Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date; Size & Folios",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/yem1f",
+   "dil": "en",
+   "ozgun_metin": "Hans-Caspar Graf von Bothmer dated it to the last decade of the 1st century of hijra, around 710 - 715 CE, in the reign of the Umayyad caliph al-Walīd. However, the radiocarbon dating of this manuscript suggests an earlier date between 657 and 690 CE. […] It had c. 520 folios. But only 25(?) of them survive.",
+   "turkce_aktarim": "Von Bothmer, yazı, süsleme ve tezhibe dayanarak nüshayı hicrî 1. yüzyılın son on yılına, Emevî halifesi Velîd dönemine (MS 710-715 dolayı) tarihlemiştir; karbon-14 tarihlendirmesi ise daha erken bir tarihe, 657-690 arasına işaret eder. Mushaf yaklaşık 520 varaktı; bunlardan yalnız 25 (?) kadarı günümüze ulaşmıştır.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: H.-C. Graf von Bothmer, “Architekturbilder im Koran”, Pantheon 45 (1987) ve von Bothmer – Ohlig – Puin 1999. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "SINIR: Sayfa, Bloom ve Blair'in Emevî tarihlendirmesini eleştirdiğini ve Grabar'ın yöntem eleştirisini de aktarır. Kûfî yazılı bilinen en erken Kur'an yazması sayılır; 51 x 47 cm. Küçük bir parçadır (25 varak)."
+  },
+  {
+   "id": "tiem-se321-ia",
+   "nusha": "İstanbul, TİEM ŞE 321 (“Şam Emevî Mushafı”; Şam Evrakı)",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “The “Umayyad Codex of Damascus” (Codex TIEM ŞE 321) – 1st Century Of Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date; Size & Folios",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/yem1n",
+   "dil": "en",
+   "ozgun_metin": "He dates it to the time after 72 AH / 691-692 CE or more probably during the last quater of the 1st (early 8th) century AH. […] The codex has 78 folios",
+   "turkce_aktarim": "Déroche nüshayı (tezhip, yazı, forma yapısı ve Kubbetü's-Sahre mozaikleriyle ilişkili süslemelere dayanarak) h. 72 / MS 691-692'den sonraya, daha büyük ihtimalle hicrî 1. yüzyılın son çeyreğine tarihler. Mushaf 78 varaktır.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: F. Déroche, Qur'ans of the Umayyads, Leiden: Brill 2014. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yöntem: sanat tarihi ve paleografi; karbon-14 yok. Sitenin dizin sayfası aynı nüsha için “33+ varak” der; nüshanın kendi sayfasında 78 yazıyor (site içi tutarsızlık). 24 x 19,5 cm."
+  },
+  {
+   "id": "marcel13-ia",
+   "nusha": "St. Petersburg Marcel 13 (+ Marcel 11, 15 + Paris Arabe 330c; “Fustât Emevî Mushafı”)",
+   "tur": "kapsam",
+   "eser": "Islamic Awareness, “The “Umayyad Codex of Fusṭāṭ” (Codex Marcel 13) – 1st Century Of Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date; Size & Folios",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/fustat1",
+   "dil": "en",
+   "ozgun_metin": "Déroche is of the opinion that this copy may have been one of those that were sent by al-Hajjaj to many cities including Fusṭāṭ that contained reformed orthography. […] Total number of folios are 73 […] The extant folios contain ~30% of the text of the Qur'an.",
+   "turkce_aktarim": "Déroche'a göre bu nüsha, Haccâc'ın Fustât dahil birçok şehre gönderdiği, imlası düzeltilmiş nüshalardan biri olabilir. Toplam 73 varak; eldeki varaklar Kur'an metninin yaklaşık %30'unu içerir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: F. Déroche, Qur'ans of the Umayyads, 2014. Dayanak yayın ayrıca açılmadı.",
+   "notlar": "Yüzde hesabı Islamic Awareness'e aittir. Corpus Coranicum Marcel 13 kaydı (id 150): 42 varak, tarih alanı “660 - 750”. Karbon-14 yok."
+  },
+  {
+   "id": "is1615-ia",
+   "nusha": "Dublin, Chester Beatty Library Is. 1615 I (+ Doha MS.68, 69, 70, 699 + Houston özel koleksiyon)",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “Codex Is. 1615 I – A Qur'ānic Manuscript From 1st Century Hijra” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "Date; Size & Folios",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/soth3",
+   "dil": "en",
+   "ozgun_metin": "Recently, fragments from five folios of Is. 1615 I have been radiocarbon dated by the ETH, Zürich (Switzerland), under the auspices of the Corpus Coranicum project. The combined results give the date 591-643 CE with a confidence level (2σ) of 95.4%. […] Total number of folios are 47 = 32",
+   "turkce_aktarim": "Is. 1615 I'in beş varağından alınan parçalar ETH Zürih'te karbonla tarihlenmiştir; birleşik sonuç %95,4 güvenle MS 591-643'tür. Mushafın bilinen varakları 47'dir (32'si Dublin'de).",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: Corpus Coranicum projesi ölçümü (sayfanın 1. dipnotu; yayın ayrıntısı açılmadı). Dayanak yayın ayrıca açılmadı.",
+   "notlar": "DİKKAT: Corpus Coranicum'un kendi Is 1615 I kaydında (id 377) karbon sonucu yer almıyor (carbon_dating alanı boş, tarih alanı “750”); kayıt Arberry'nin 1967 kataloğundaki eski tarihlendirmeyi (“4/10th century”) aktarır. Karbon sonucu burada yalnız Islamic Awareness aktarımıyla kayıtlıdır; birincil yayından doğrulanmalı."
+  },
+  {
+   "id": "kayrevan-r38-ia",
+   "nusha": "Kayrevan (Rakkāde İslam Sanatı Millî Müzesi) R 38",
+   "tur": "tarih",
+   "eser": "Islamic Awareness, “Radiocarbon (Carbon-14) Dating Of The Manuscripts Of The Qur'ān” (web sayfası; Müslüman savunma amaçlı site, akademik yayınları dipnotla aktarır)",
+   "yer": "§ XV. MS. R. 38",
+   "url": "https://www.islamic-awareness.org/quran/text/mss/radio.html",
+   "dil": "en",
+   "ozgun_metin": "This monumental Qur'an kept at the Musée National d’Art Islamique in Raqqada, comprises 210 folios […] This manuscript was subject to radiocarbon analysis at the Christian-Albrechts-Universität at Kiel, and has been dated to 656–675 CE with 68% probability, and 648–691 CE with 95.6% probability.",
+   "turkce_aktarim": "Rakkāde İslam Sanatı Millî Müzesi'ndeki bu anıtsal Kur'an 210 varaktır. Kiel Üniversitesi'nde yapılan karbon-14 analizi %68 olasılıkla 656-675, %95,6 olasılıkla 648-691 tarihini vermiştir.",
+   "dogrulama": "Sayfa curl ile indirildi, metin betikle kesildi (HTML etiketleri ve dipnot numaraları çıkarıldı). İKİNCİ EL: site kendi araştırması değil, aktarım yapıyor; dayandırdığı yayın: F. Déroche, Qur'ans of the Umayyads, 2014 (sayfanın 62-63. dipnotları). Dayanak yayın ayrıca açılmadı.",
+   "notlar": "SINIR: Aynı paragrafta Déroche'un nüshayı üslup bakımından 8. yüzyılın ilk yarısına (Emevîlerin sonu, 750'den önce) yerleştirdiği yazılıdır; yani karbon sonucu ile üslup tarihi arasında fark vardır. Kapsam yüzdesi verilmemiştir."
+  }
+ ],
+ "ipuclari": {
+  "uyari": "Bu bölüm KAYNAK DEĞİLDİR; yalnız nereye bakılacağını gösterir. YouTube'un otomatik Türkçe altyazısından (konuşma tanıma) çıkarıldı; adlar ve sayılar hatalı duyulmuş olabilir. Tam döküm: arastirma/kuranin-korunmasi/indirilen/video-dokum.txt",
+  "video": {
+   "url": "https://www.youtube.com/watch?v=Xq3zUTy9M-s",
+   "baslik": "KUR’AN DEĞİŞTİRİLMEDİ",
+   "kanal": "Altay Cem MERİÇ",
+   "sure_saniye": 5459,
+   "bolumler": "00:00 Giriş · 01:21 Akli Deliller · 43:05 Yazma Kur'anlar · 1:12:23 Tahrif olsaydı nasıl ispatlanırdı? · 1:17:23 Karbon testi ve diğer konular",
+   "tanitilan_kitap": "Peygamberliğin İspatı: Haber Delili (videoda adı böyle geçiyor; telifli, açılmadı)"
+  },
+  "videoda_gecen_nushalar": [
+   {
+    "dakika": "0:47-0:48",
+    "ad": "Topkapı Mushafı",
+    "iddia": "yalnız iki varak eksik",
+    "durum": "doğrulandı: topkapi-cc-kapsam"
+   },
+   {
+    "dakika": "0:49-0:50",
+    "ad": "TİEM Mushafı (TİEM 457)",
+    "iddia": "bugünkü mushafın 582 sayfasına denk; Altıkulaç: Hz. Osman dönemi değil; birinci asrın ikinci yarısı / ikinci asrın ilk yarısı; kâtip hatası yok",
+    "durum": "tarih doğrulandı (tiem457-ia-tarih, tiem457-hikem); “582 sayfa” ve “hiç kâtip hatası yok” doğrulanamadı"
+   },
+   {
+    "dakika": "0:51",
+    "ad": "TİEM ŞE 321",
+    "iddia": "karbon testi yapılmamış",
+    "durum": "bkz. tiem-se321-ia"
+   },
+   {
+    "dakika": "0:51-0:53",
+    "ad": "Birmingham (Mingana) nüshası",
+    "iddia": "karbon testi; Hz. Osman'ın çoğaltmasından önceye ait olabilir",
+    "durum": "bkz. birmingham-cc; videoda geçen “dört yaprak / 60 sayfa” ifadeleri doğrulanmadı (Birmingham'daki kısım 2 varaktır; Paris Arabe 328c ile 18 varak)"
+   },
+   {
+    "dakika": "0:53",
+    "ad": "Londra Mushafı (British Library Or. 2165)",
+    "iddia": "Kur'an'ın %59'u; 356 sayfaya denk",
+    "durum": "kaynakta %57 (IA) / ~%53 (IA listesi); bkz. londra-ia-kapsam"
+   },
+   {
+    "dakika": "0:53-0:54",
+    "ad": "Paris Mushafı (Codex Parisino-petropolitanus)",
+    "iddia": "%46; 277 sayfaya denk",
+    "durum": "bkz. paris-ia, paris-cc (%45-46)"
+   },
+   {
+    "dakika": "0:54",
+    "ad": "Codex Marcel 5; “Codex Arabica 333” (muhtemelen Arabe 331)",
+    "iddia": "Fransa'daki mushaflar",
+    "durum": "bkz. leiden-14545a-cc, arabe331-ia-kunye"
+   },
+   {
+    "dakika": "0:55",
+    "ad": "Dublin Mushafı (Chester Beatty Is. 1615 I)",
+    "iddia": "karbon %95,4 ihtimalle 591-643",
+    "durum": "yalnız IA aktarımıyla: is1615-ia"
+   },
+   {
+    "dakika": "0:55-0:56",
+    "ad": "Tübingen Mushafı",
+    "iddia": "Kur'an'ın %26'sı; karbon %95 ihtimalle 649-675",
+    "durum": "doğrulandı: tubingen-cc-karbon, tubingen-ia-kapsam"
+   },
+   {
+    "dakika": "0:56-0:57",
+    "ad": "Berlin “1913” ve “1919” (Wetzstein II 1913, We. II 1919)",
+    "iddia": "karbon testi iki ayrı tarih aralığı veriyor (%59 ve %36 gibi oranlar)",
+    "durum": "We. II 1913: berlin-1913-cc-karbon; We. II 1919 için Marx–Jocham tablosunda 670–769 görülüyor, ayrı kayıt açılmadı"
+   },
+   {
+    "dakika": "0:57",
+    "ad": "San'a “meşhur” mushafı (Hz. Ali'ye nispet edilen)",
+    "iddia": "Kur'an'ın %86'sı; 520 sayfaya denk",
+    "durum": "bkz. sana-ali-ia"
+   },
+   {
+    "dakika": "0:58",
+    "ad": "Codex San'a I; DAM 01-25.1; 01-27.1; 01-29.1 (%22); 20-33.1 (karbon 657-690)",
+    "iddia": "çoğu Birmingham nüshasıyla aynı eskilikte",
+    "durum": "bkz. sana1-*, dam-0125-ia, dam-0129-ia, dam-2033-ia"
+   },
+   {
+    "dakika": "0:59",
+    "ad": "DAM 01-28.1; Leiden 14.545a ve 14.545b; Leiden Or. 8264 (653-715?); Leiden Or. 6814",
+    "iddia": "karbon testleri",
+    "durum": "bkz. leiden-*; Or. 8264 için kaynakta aralık 653–766; Or. 6814 ilk yüzyıla atfedilemez"
+   },
+   {
+    "dakika": "0:59-1:00",
+    "ad": "Taşkent Mushafı",
+    "iddia": "bugünkü mushafın üçte biri; karbon testi Emevîlerden Abbasîlerin ilk yıllarına geniş bir aralık",
+    "durum": "bkz. taskent-ia-tarih (595-855)"
+   },
+   {
+    "dakika": "1:00",
+    "ad": "Codex Marcel 19; Codex Marcel 13 (%30, 181 sayfa)",
+    "iddia": "Rusya'daki mushaflar",
+    "durum": "Marcel 13: marcel13-ia; Marcel 19 için ayrı kayıt açılmadı (IA dizini: 15 varak, ~%6,8)"
+   },
+   {
+    "dakika": "1:01",
+    "ad": "Kahire Mushafı (1087 varak, 602 sayfaya denk); Dâru'l-Kütüb 139; “MEFİ” (Kahire İslam Sanatları Müzesi, 513 sayfa); el-Meşhedü'l-Hüseynî (Hz. Ali'ye nispet edilen)",
+    "iddia": "Altıkulaç: birinci asrın ikinci yarısı",
+    "durum": "bkz. kahire-*, mia24145-*"
+   },
+   {
+    "dakika": "1:02",
+    "ad": "Qāf 47 (karbon %95 ihtimalle 606-652); Codex MIA 24145 (%85-87); Tunus R 38 (648-691); Tunus “20 no'lu” (657-764)",
+    "iddia": "karbon sonuçları",
+    "durum": "bkz. berlin-4313-cc, mia24145-ia, kayrevan-r38-ia; R 20 (Seyyide Ümmü Melâl Mushafı) için IA radyokarbon sayfası Lyon 650–764 ve Kiel 671–773 (%95) veriyor; aynı yerde vakıf kaydının hicrî 5. yüzyıl başına ait olduğu ve Déroche’a göre yazının bundan yaklaşık iki yüzyıl önceye (yani MS 9. yüzyıla) ait göründüğü yazılı. Karbon sonucu ile yazı üslubu çelişiyor; ilk yüzyıl listesine konmamalı, kayıt açılmadı"
+   },
+   {
+    "dakika": "1:04-1:05",
+    "ad": "Toplam",
+    "iddia": "karbon testi yapılmış 24, yapılmamış 20 mushaf; “ilk 100 yıla nispet edilen 44 yazma metin ve 7 tek varak”; birlikte Kur'an'ın tamamını içeriyorlar; “iki üç yıla bir mushaf”",
+    "durum": "DOĞRULANAMADI: sayılar tanıtılan kitabın kendi sayımı. Kaynaklarda bulunan karşılıklar: IA listesi 50 yazma / ~%96,1 (genel-ia-96, genel-ia-sure-sirasi); Noseda %83; Marx–Jocham “2000'den fazla varak (yaklaşık 750'ye kadar)”"
+   },
+   {
+    "dakika": "1:05-1:07",
+    "ad": "Altıkulaç ve Hamidullah alıntıları",
+    "iddia": "ilk asırlardan ulaşan mushaflarla bugünküler arasında basit imla farkları ve sınırlı kâtip hataları dışında tam birlik",
+    "durum": "anlamca doğrulandı (ikinci el): genel-altikulac-iqsa, genel-altikulac-hikem; videodaki uzun alıntının birebir metni kitaptan doğrulanamadı"
+   }
+  ],
+  "videoda_gecen_arastirmacilar": [
+   "Tayyar Altıkulaç",
+   "François Déroche",
+   "Yasin Dutton",
+   "Hans-Caspar von Bothmer",
+   "Muhammed Hamidullah"
+  ]
+ },
+ "bulunamayanlar": [
+  {
+   "konu": "KURAMER, “Hz. Osman'a Nispet Edilen Mushaflar” PDF'i (ipucundaki adres)",
+   "neden": "Adres 404 veriyor (site yeniden kurulmuş); Wayback Machine o sırada hizmet dışıydı (503) ve arşiv kaydı sorgusu boş döndü. Yerine Hikem incelemesi, IQSA yazısı ve İSAM tanıtım sayfası kullanıldı."
+  },
+  {
+   "konu": "Tayyar Altıkulaç, Günümüze Ulaşan Mesâhif-i Kadîme (Ankara: DİB 2021) tam metni; ipucundaki s. 217, 226, 236, 303-304",
+   "neden": "Telifli; çevrimiçi yasal tam metin bulunamadı. Altıkulaç'ın görüşleri İKİNCİ ELDEN kaydedildi: Hikem 4/1 (2026) kitap incelemesi, IQSA (2017) özeti, Corpus Coranicum'un Topkapı kaydındaki İngilizce alıntılar ve Islamic Awareness aktarımları. İpucundaki sayfa numaraları doğrulanamadı."
+  },
+  {
+   "konu": "François Déroche, La transmission écrite du Coran… Le codex Parisino-petropolitanus (Brill 2009), ipucundaki s. 177",
+   "neden": "Brill sayfası otomatik isteğe boş yanıt (202) verdi; kütüphane katalog sayfası (ÖAW) 403. Déroche'un “1. yüzyılın üçüncü çeyreği” tarihlendirmesi yalnız Islamic Awareness aktarımıyla kayıtlı; Corpus Coranicum aynı kodeks için “750'den önce” diyor."
+  },
+  {
+   "konu": "Yasin Dutton, “Some Notes on the British Library's ‘Oldest Qur'an Manuscript’ (Or. 2165)”, JQS 6/1 (2004)",
+   "neden": "Makale açılmadı (ücretli). “h. 30-85” tarihlendirmesi Islamic Awareness aktarımıyla kayıtlı (londra-ia-tarih)."
+  },
+  {
+   "konu": "Sadeghi–Bergmann (Arabica 2010) ve Sadeghi–Goudarzi (Der Islam 2012) tam metinleri; Karimi-Nia (Codex Mashhad, 2019); Déroche, Qur'ans of the Umayyads (2014); Noseda'nın %83 hesabını verdiği yazı",
+   "neden": "Ücretli/erişilemedi; bu yayınlara dayanan bilgiler ikinci elden (Islamic Awareness, Corpus Coranicum) alındı ve kayıtlarda belirtildi."
+  },
+  {
+   "konu": "Corpus Coranicum'un tam el yazması listesi ve toplam sayısı",
+   "neden": "Site tek sayfa uygulaması; liste API'si (…/manuscripts/archives) sunucu tarafında ~98 KB'ta kesik dönüyor (ayrıştırılamadı). Tek tek kayıtlar (…/api/data/manuscripts/<id>) ve ayet bazlı listeler alınabildi; bunlardan 646 kayıt başlığı görüldü ama tam sayı ve yüzyıllara dağılım çıkarılamadı. İpucundaki “7:43, manuscripts/12” adresi Or. 2165 kaydına (id 12) karşılık geliyor."
+  },
+  {
+   "konu": "Kurumların kendi sayfaları: BnF Gallica/Archives et manuscrits (Arabe 328), Staatsbibliothek zu Berlin (Wetzstein II 1913, Ms. or. fol. 4313), Leiden Üniversitesi (Or. 14.545), British Library blog/koleksiyon sayfası",
+   "neden": "Süre sınırı nedeniyle ayrı ayrı aranmadı; denenen Leiden haber adresi ilgisiz sayfa döndürdü. British Library için kurumun katalog kaydı (londra-bl-katalog) alındı; Berlin, Tübingen, Leiden, Paris ve Birmingham için Corpus Coranicum kayıtları (kurumlarla ortak yürütülen karbon ölçümlerini içerir) kullanıldı. Birmingham ve Tübingen üniversitelerinin kendi duyuruları mevcut alintilar.json'da zaten var (bham-*, tubingen)."
+  },
+  {
+   "konu": "Topkapı (H.S. 44/32), TİEM 457, Kahire, Topkapı Medine 1a, MIA 24145, San'a “Hz. Ali” mushafı için karbon-14 sonucu",
+   "neden": "Bulunamadı; kaynaklara göre bu büyük ve neredeyse tam nüshaların hiçbirine karbon testi yapılmamış, tarihleri yalnız yazı üslubu ve süslemeye dayanıyor. (Tam ya da tama yakın nüshalar içinde karbon sonucu olanlar: Berlin We. II 1913 ve Meşhed.)"
+  },
+  {
+   "konu": "Bugünkü metinle kelime kelime karşılaştırma sonuçları (her nüsha için)",
+   "neden": "Yalnız genel yargılar bulundu (Altıkulaç: imla farkları ve kâtip hataları dışında aynı; Noseda: Or. 2165'in ilk varağında 16 fark, hepsi elif yazımı). Nüsha bazında sayısal döküm veren açık erişimli kaynak açılamadı. Ortak atayı gösteren imla çalışması için mevcut alintilar.json'daki van-putten kayıtlarına bakınız."
+  }
+ ],
+ "uyarilar": [
+  {
+   "konu": "Topkapı Mushafı'nın tarihi",
+   "ipucu": "Altıkulaç, Mesâhif-i Kadîme s. 217: “birinci asrın ikinci yarısı veya ikinci asrın ilk yarısı”",
+   "kaynakta": "Kitap açılamadı. Hikem incelemesi bu ifadeyi TİEM 457 için aktarıyor; Topkapı için “en iyimser ihtimalle hicrî ikinci asrın ilk çeyreği” diyor (ve bir cümlede “ikinci asrın sonları”). Corpus Coranicum: yazı ve imla 8. yüzyıla, erken Abbasî dönemine işaret ediyor. Karatay 1962: tahminen I-II. asır. Islamic Awareness: 1. yüzyıl sonu / 2. yüzyıl başı. Karbon-14 yok.",
+   "oneri": "Topkapı Mushafı “hicrî 1. yüzyıl” diye sunulmamalı; “hicrî 2. yüzyılın ilk yarısı (MS 8. yüzyıl), bazı araştırmacılara göre 1. yüzyılın sonu” denebilir. 408 varak, 2 varak eksik, 18 satır doğrulandı.",
+   "kayitlar": [
+    "topkapi-cc-tarih",
+    "topkapi-altikulac-hikem",
+    "topkapi-ia",
+    "topkapi-cc-kunye"
+   ]
+  },
+  {
+   "konu": "TİEM 457 eksik varak sayısı",
+   "ipucu": "439 varak, 3 varak eksik, 15 satır",
+   "kaynakta": "Islamic Awareness (Altıkulaç neşrinden): 439 varak; özgün metinden 17 varak eksik, bunların 14'ü 1437'de sonradan yazılarak tamamlanmış, 3'ü kayıp; 15 satır. Hikem incelemesi: 438 varak, 14 varak sonradan.",
+   "oneri": "“3 varak eksik” yerine “3 varak kayıp, 14 varak 15. yüzyılda yeniden yazılmış” denmeli.",
+   "kayitlar": [
+    "tiem457-ia-kunye",
+    "tiem457-hikem"
+   ]
+  },
+  {
+   "konu": "Londra Or. 2165 kapsamı ve tarihi",
+   "ipucu": "128 varak, metnin yaklaşık %59'u; Dutton h. 30-85",
+   "kaynakta": "Islamic Awareness: 128 varak ≈ %57 (aynı sitenin liste sayfası: ~%53). British Library kataloğu: 121 varak, “8. yüzyıl”. Corpus Coranicum: “750'den önce”. Dutton'ın h. 30-85 önerisi yalnız ikinci elden; kendisi de aralığın geç ucunu daha güvenli buluyor.",
+   "oneri": "%59 kullanılmamalı; “yaklaşık %53-57 (Islamic Awareness hesabı)” denmeli. Tarih için kütüphanenin “8. yüzyıl” kaydı ile Dutton'ın önerisi birlikte verilmeli.",
+   "kayitlar": [
+    "londra-ia-kapsam",
+    "londra-bl-katalog",
+    "londra-cc",
+    "londra-ia-tarih"
+   ]
+  },
+  {
+   "konu": "Paris (Codex Parisino-petropolitanus) kapsamı ve tarihi",
+   "ipucu": "98 varak, yaklaşık %46; Déroche s. 177",
+   "kaynakta": "98 varak doğrulandı; oran Islamic Awareness'te ~%46, Corpus Coranicum'da %45. Corpus Coranicum tarihi “750'den önce” diye veriyor; Déroche'un “1. yüzyılın üçüncü çeyreği” önerisi ikinci elden. Hikem incelemesindeki “70 varak, %32” yalnız Paris'teki kısım (Altıkulaç neşri) içindir; Altıkulaç'a göre tarih “hicrî birinci asrın sonları”.",
+   "oneri": "Yüzde için “%45-46” ve hesabın kime ait olduğu yazılmalı; s. 177 doğrulanamadı.",
+   "kayitlar": [
+    "paris-cc",
+    "paris-ia",
+    "paris-hikem"
+   ]
+  },
+  {
+   "konu": "Kahire (el-Meşhedü'l-Hüseynî) Mushafı'nın tarihi",
+   "ipucu": "(videoda) Altıkulaç: birinci asrın ikinci yarısı",
+   "kaynakta": "Islamic Awareness: Müneccid ve Altıkulaç'a göre 1. yüzyılın ikinci yarısı. Hikem incelemesi: “hicrî I. asrın ilk yarısı” (çelişkili; muhtemelen inceleme yazarının hatası). Corpus Coranicum: MS 700-800, yazı hicrî 2. yüzyıl yazmalarına özgü. Karbon-14 yok.",
+   "oneri": "Üç görüş birlikte verilmeli; “1. yüzyıla ait” kesin ifadesi kaynaklarca desteklenmiyor.",
+   "kayitlar": [
+    "kahire-cc",
+    "kahire-ia",
+    "kahire-hikem"
+   ]
+  },
+  {
+   "konu": "Taşkent (Semerkant) Mushafı",
+   "ipucu": "Bakılacak nüshalar listesinde ilk yüzyıl adayı olarak anıldı",
+   "kaynakta": "Kaynakların hepsi MS 8. yüzyıl (hicrî 2. yüzyıl) veya sonrası diyor: Déroche 8. yüzyılın ikinci yarısı; Corpus Coranicum 700-800; karbon-14 %95 olasılıkla 595-855 (çok geniş). Altıkulaç: Hz. Osman'ın mushafı değil. Kur'an'ın yaklaşık üçte biri.",
+   "oneri": "İlk yüzyıl nüshaları arasında sayılmamalı; “Hz. Osman'a nispet edilen ama 8. yüzyıla tarihlenen nüsha” olarak anılabilir.",
+   "kayitlar": [
+    "taskent-ia-tarih",
+    "taskent-cc",
+    "taskent-hikem"
+   ]
+  },
+  {
+   "konu": "Berlin: Wetzstein II 1913 ile Ms. or. fol. 4313",
+   "ipucu": "“Berlin (Wetzstein II 1913, Ms. or. fol. 4313)” tek madde olarak verildi",
+   "kaynakta": "İki ayrı mushaf. We. II 1913: 210 varak, metnin ~%85'i; karbon iki aralık veriyor (663-703 veya 740-774) ve Corpus Coranicum 710'dan önceyi “mümkün” sayarken 740-780'i de açık bırakıyor. Ms. or. fol. 4313: yalnız 7 varak (Kahire Qāf 47 ile birlikte 36-38 varak, ~%16), karbon 605-651/606-652.",
+   "oneri": "We. II 1913 için “1. yüzyılın ikinci yarısı ya da 2. yüzyılın ortası” denmeli; kesinlik 4313/Qāf 47 parçasında.",
+   "kayitlar": [
+    "berlin-1913-cc-kunye",
+    "berlin-1913-cc-karbon",
+    "berlin-4313-cc",
+    "kaf47-cc"
+   ]
+  },
+  {
+   "konu": "Leiden Or. 14.545",
+   "ipucu": "Tek nüsha gibi anıldı",
+   "kaynakta": "Üç parça, iki ayrı mushaf: 14.545a → Codex Marcel 5 (35 varak); 14.545b-c → Codex Arabe 331 (88 varak, ~%28,5). İkisi de 652-763/765 aralığında; olasılığın büyük kısmı 652-715'te, küçük bir kısmı 744-765'te.",
+   "oneri": "Leiden'deki kısım yalnız birkaç varaktır; asıl gövdeler Paris ve St. Petersburg'da.",
+   "kayitlar": [
+    "leiden-14545a-cc",
+    "leiden-14545bc-ia",
+    "arabe331-ia-kunye"
+   ]
+  },
+  {
+   "konu": "Karbon-14 aralıklarında bir iki yıllık farklar",
+   "ipucu": "—",
+   "kaynakta": "Aynı ölçüm iki kalibrasyonla veriliyor: Marx–Jocham 2019 / üniversite duyuruları (eski eğri) ve Corpus Coranicum kayıtları (IntCal20). Tübingen 649-675 ↔ 648-674; Birmingham 568-645 ↔ 578-646; Berlin 4313 606-652 ↔ 605-651; We. II 1913 662-765 ↔ 663-703 / 740-774.",
+   "oneri": "Sitede tek bir kaynağın rakamı seçilip kaynak adıyla verilmeli; ikisi karıştırılmamalı.",
+   "kayitlar": [
+    "tubingen-cc-karbon",
+    "birmingham-cc",
+    "berlin-4313-cc",
+    "berlin-1913-cc-karbon",
+    "genel-marx-yazi-sirasi"
+   ]
+  },
+  {
+   "konu": "Toplam sayı ve birlikte kapsam",
+   "ipucu": "(videoda) ilk 100 yıla nispet edilen 44 yazma + 7 tek varak; birlikte Kur'an'ın tamamı",
+   "kaynakta": "Bu sayılar doğrulanamadı. Bulunanlar: Islamic Awareness listesi (2019) 50 yazma, birlikte metnin ~%96,1'i (6236 ayetin 6059'u; 111-113. sureler yok) — sitenin kendi hesabı ve bazı yazmaların 2. yüzyıl başına uzanabileceğini kendisi söylüyor; Noseda: hicazî parşömenler metnin %83'ü; Marx–Jocham: yaklaşık 750'ye kadar tarihlenebilen 2000'den fazla varak.",
+   "oneri": "“Kur'an'ın tamamı” yerine kaynaklı oranlar (%83 Noseda; ~%96 Islamic Awareness) kullanılmalı.",
+   "kayitlar": [
+    "genel-noseda-83",
+    "genel-ia-96",
+    "genel-ia-sure-sirasi",
+    "genel-ia-ihtiyat",
+    "genel-marx-2000"
+   ]
+  },
+  {
+   "konu": "Neredeyse tam nüshaların hiçbiri güvenle ilk yüzyıla tarihlenmiyor",
+   "ipucu": "Site sahibinin beklentisi: metnin neredeyse tamamını içeren erken nüshalar",
+   "kaynakta": "Tama yakın nüshalar (Topkapı H.S. 44/32, TİEM 457, Kahire, Topkapı Medine 1a, MIA 24145, San'a “Hz. Ali”) karbonla tarihlenmemiş; paleografik tarihleri “1. yüzyıl sonu – 2. yüzyıl” arasında ve araştırmacıya göre değişiyor (Corpus Coranicum genellikle MS 700-800 diyor). Karbonla güvenle 7. yüzyıla konanlar ise parça hâlinde: Tübingen (~%26), Qāf 47/Berlin 4313 (~%16), DAM 01-29.1 (~%22), San'a palimpsesti (~%41), Birmingham/Arabe 328c (~%8). Arada duranlar: Berlin We. II 1913 (~%85; 663-703 veya 740-774) ve Meşhed (>%90; 660-772).",
+   "oneri": "Güçlü ve doğru ifade: “7. yüzyıla karbonla tarihlenen onlarca parça birlikte metnin büyük bölümünü kapsıyor; hicrî 1.-2. yüzyıl dönümünden de neredeyse tam nüshalar var.” “Hicrî 1. yüzyıldan tam nüsha var” ifadesi kaynaklarla desteklenmiyor.",
+   "kayitlar": [
+    "topkapi-cc-tarih",
+    "kahire-cc",
+    "medine1a-cc",
+    "berlin-1913-cc-karbon",
+    "meshed-ia",
+    "tubingen-cc-karbon"
+   ]
+  },
+  {
+   "konu": "San'a palimpsestinin alt metni",
+   "ipucu": "“San'a (DAM 01-27.1) üst ve alt metin”",
+   "kaynakta": "Üst metin standart metindir; alt metin bugünkü metinden kayda değer farklar gösterir (Marx–Jocham) ve sure sırası da farklıdır. Karbon tarihi (578-669; 606-649) parşömene, dolayısıyla alt metnin dönemine aittir.",
+   "oneri": "Bu nüsha “bugünkü metinle aynı” örneği olarak tek başına sunulmamalı; mevcut sayfadaki sahabe mushafları anlatımıyla birlikte verilmeli.",
+   "kayitlar": [
+    "sana1-marx-alt-metin",
+    "sana1-ia-karbon",
+    "sana1-cc"
+   ]
+  },
+  {
+   "konu": "Islamic Awareness'in kendi içindeki tutarsızlıklar",
+   "ipucu": "—",
+   "kaynakta": "TİEM ŞE 321: dizin sayfasında “33+ varak”, nüsha sayfasında 78 varak. Or. 2165: nüsha sayfasında %57, liste sayfasında ~%53. Qāf 47: IA 36 varak, Corpus Coranicum 38 varak. Chester Beatty Is. 1615 I için verilen karbon sonucu (591-643) Corpus Coranicum'un kendi kaydında yok.",
+   "oneri": "Bu sitenin rakamları tek başına kesin diye verilmemeli.",
+   "kayitlar": [
+    "tiem-se321-ia",
+    "londra-ia-kapsam",
+    "kaf47-cc",
+    "is1615-ia"
+   ]
+  },
+  {
+   "konu": "Video dökümü",
+   "ipucu": "Videodaki ayrıntılar",
+   "kaynakta": "Otomatik altyazı; bazı ifadeler kaynaklarla uyuşmuyor ya da doğrulanamadı: Birmingham için “dört yaprak / 60 sayfa” (kaynak: 2 varak); Tübingen karbon tarihini “Déroche'un ifadesi” gibi sunması (kaynak: Corpus Coranicum/Coranica projesi ölçümü); Leiden Or. 8264 için “653-715” (kaynak: 653–766); Leiden Or. 6814 ve Tunus R 20'nin ilk yüzyıl listesinde anılması (kaynaklara göre daha geç olabilir).",
+   "oneri": "Video yalnız ipucu olarak kullanıldı; hiçbir kayıt videoya dayanmıyor.",
+   "kayitlar": [
+    "birmingham-cc",
+    "leiden-or8264-marx",
+    "leiden-or6814-cc"
+   ]
+  }
+ ]
+}

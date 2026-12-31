@@ -163,7 +163,7 @@ const hanefiAgaci = {
 
 const gorselVeri = {
   baslik: 'Hadis ağacı: iki gelenek, iki soru',
-  uyari: 'Bir tür adı, o türdeki tek bir hadis hakkında hüküm vermek için yetmez. Etiketler genel kuralı gösterir; ayrıntı ve görüş ayrılıkları kartın içindedir.',
+  uyari: 'Etiketler her türün genel kuralını gösterir; tek tek hadislerin hükmü ayrıca incelenir. Gerekçeler, örnekler ve görüş ayrılıkları kartların içindedir.',
   hukumler: { delil: 'Delil olur', sartli: 'Şarta bağlı', degil: 'Bu hâliyle delil olmaz', notr: 'Sağlamlık bildirmez' },
   agaclar: [hadisciAgaci, hanefiAgaci],
 };
@@ -176,7 +176,7 @@ const konu = {
   durum: 'incelemede',
   sira: 20,
   kisaCevap:
-    'Hadis bize insanların aktarmasıyla ulaştı; insan unutabilir, karıştırabilir, yalan da söyleyebilir. Âlimler bu yüzden her haberin yolunu inceledi. Hadis âlimleri en çok zincire bakar: Kopuk mu, râviler güvenilir mi? Hanefî usulcüler buna bir soru daha ekler: Haber, Kur\'an\'la ve yaygın sünnetle uyuşuyor mu? Bu yüzden aynı hadis iki ağaçta farklı dala düşebilir. Zayıf, uydurma demek değildir; meşhur da her zaman sahih demek değildir.',
+    'Kur\'an, güvenilmez kişinin haberini araştırmayı ister. Hadis âlimleri de, Hz. Peygamber\'e söylemediği bir söz yüklenmesin diye haberleri tek tek sınadı. Beş soru sordular: Râviler dürüst mü? Bellekleri sağlam mı? Zincir kopuksuz mu? Daha güçlü rivayete aykırılık var mı? Gizli kusur var mı? Hepsinden geçen hadis sahihtir. Belleği bir derece hafif râvininki hasendir; ikisi de delildir. Bu şartları taşımayan zayıftır. Hanefî usulcüler bir soru daha ekler: Haber Kur\'an\'la ve yaygın sünnetle uyuşuyor mu?',
   gorsel: { tur: 'ozel', bilesen: 'HadisAgaci', ad: 'Açılan hadis ağacı', veri: gorselVeri },
   dayanaklar: ['ayet', 'hadis', 'akil'],
   etiketler: ['hadis', 'usul', 'sahih', 'zayıf', 'sened', 'hanefî'],
@@ -193,7 +193,7 @@ const konu = {
   hukumAdimlari: [
     { dayanak: 'ayet', metin: 'Kur\'an, güvenilir olmayan kişinin haberini araştırmayı ister. Müslim bundan, rivayette de kimin aktardığına bakmak gerektiğini çıkarır.', atiflar: a('m-hucurat') },
     { dayanak: 'hadis', metin: 'Hz. Peygamber, kendi adına bile bile yalan söyleyeni ağır biçimde uyarır. Müslim\'in “meşhur” dediği bir başka rivayete göre yalan olduğunu düşündüğü sözü aktaran da yalancılardan biridir.', hadisler: ['kasten-yalan-buhari-1291'], atiflar: a('m-yalan') },
-    { dayanak: 'hadis', metin: 'Bununla birlikte güvenilir tek kişinin haberi bir kenara atılmaz. Serahsî, Hz. Ömer\'in Hamel b. Mâlik\'in haberine uyup kendi görüşünü bıraktığını aktarır. Farklı bölgelerin fıkıhçılarına göre böyle bir haberle amel edilir, ama kesin bilgi doğmaz.', atiflar: a('u-hamel', 'u-vahid') },
+    { dayanak: 'hadis', metin: 'Güvenilir tek kişinin haberi de delildir. Serahsî, Hz. Ömer\'in Hamel b. Mâlik\'in haberine uyup kendi görüşünü bıraktığını aktarır; farklı bölgelerin fıkıhçılarına göre de dürüst tek kişinin haberiyle amel edilir. İbn Hacer, kabul şartlarını taşıyan haberle amel etmenin âlimlerin çoğuna göre vacip olduğunu söyler.', atiflar: a('u-hamel', 'u-vahid', 'n-ahad') },
     { dayanak: 'akil', metin: 'Öyleyse haberler arasında derece vardır. Aktaranın doğruluğu ortaya çıkınca haberin doğru olma ihtimali ağır basar ve haber alınır. Zincirde kopukluk varsa ya da râvide kusur bulunursa reddedilir. Hadis çeşitleri, bu derecelerin adlarıdır.', atiflar: a('n-ahad', 'n-zan', 'n-merdud') },
   ],
   bolumler: [
@@ -204,7 +204,7 @@ const konu = {
     },
     {
       baslik: 'Hadis âlimi hangi soruları sorar?',
-      metin: 'Hadis âliminin listesinde beş soru vardır: Râviler dürüst mü? Bellekleri sağlam mı? Zincir kopuksuz mu? Haber, daha güçlü bir rivayete aykırı mı? Gizli bir kusuru var mı? Hepsinden geçen haber sahihtir. Yalnız bellek bir derece hafifse hasen olur; o da delildir, sahihin altındadır. Bu ikisinin şartlarını taşımayan haber zayıftır.\n\nAğaçtaki öteki adların çoğu, hangi sorunun cevabının eksik olduğunu söyler. Mürsel, munkatı\' ve mu\'dal kopukluğun yerini; şâz, müdrec ve maklûb aktarma hatasının türünü gösterir.',
+      metin: 'Hadis âlimi bir haberi beş sorudan geçirir: Râviler dürüst mü? Bellekleri sağlam mı? Zincir kopuksuz mu? Haber, daha güçlü bir rivayete aykırı mı? Gizli bir kusuru var mı? Hepsinden geçen haber sahihtir. Yalnız bellek bir derece hafifse hasen olur; sahihin altındadır, ama o da delildir. Bu ikisinin şartlarını taşımayan haber zayıftır.\n\nAğaçtaki öteki adların çoğu, hangi sorunun cevabının eksik olduğunu söyler. Mürsel, munkatı\' ve mu\'dal kopukluğun yerini; şâz, müdrec ve maklûb aktarma hatasının türünü gösterir.',
       atiflar: a('n-sahih', 'n-hasen', 'n-hasen-huccet', 's-zayif', 'n-merdud'),
     },
     {
@@ -214,7 +214,7 @@ const konu = {
     },
     {
       baslik: 'Aynı hadis, iki ağaçta iki ayrı dal',
-      metin: 'Kahkaha hadisi: İbn Kudâme onu Ebü\'l-Âliye\'nin mürsellerinden sayar ve zayıf bulur. Hanefîler ilk nesillerin mürselini delil saydığı için onunla amel eder; üstelik bu uğurda kendi kıyaslarını bırakırlar.\n\nCinsel organa dokunma hadisi: Ahmed b. Hanbel ve Tirmizî sahih sayar. Hanefîler ise herkesin bilmesi gereken bir hükmün tek kişide kalmasını yadırgar ve onunla amel etmez.\n\nDemek ki iki gelenekten biri “hadisçi”, diğeri “hadissiz” değildir. Biri zincirdeki boşluğa, diğeri habere eşlik etmesi gereken yaygınlığa daha duyarlıdır. Bu yüzden bir yerde Hanefîler daha çok, bir başka yerde daha az hadis alır.',
+      metin: 'Kahkaha hadisi: İbn Kudâme onu Ebü\'l-Âliye\'nin mürsellerinden sayar ve zayıf bulur. Hanefîler ilk nesillerin mürselini delil saydığı için onunla amel eder; üstelik bu uğurda kendi kıyaslarını bırakırlar.\n\nCinsel organa dokunma hadisi: Ahmed b. Hanbel ve Tirmizî sahih sayar. Hanefîler ise herkesin bilmesi gereken bir hükmün tek kişide kalmasını yadırgar ve onunla amel etmez.\n\nİki gelenek de hadisi delil sayar, ikisi de haberi sınar; yalnız duyarlı oldukları yer farklıdır. Biri zincirdeki boşluğa, diğeri habere eşlik etmesi gereken yaygınlığa daha çok dikkat eder. Bu yüzden bir yerde Hanefîler daha çok, bir başka yerde daha az hadis alır.',
       hadisler: ['mess-i-zeker-ebu-davud-181'],
       atiflar: a('g-ibn-kudame', 'u-mursel', 'hd-kahkaha', 'h-kahkaha', 'r-busre', 'u-belva-busre'),
     },
@@ -257,9 +257,14 @@ const konu = {
     },
     {
       baslik: 'Hanefî ağacının tartışmalı örnekleri', katman: 'derin',
-      metin: 'Şahit ve yemin: Hadis Müslim\'dedir. Serahsî onu Kur\'an\'a ve “delil davacıya, yemin inkâr edene düşer” sünnetine aykırı bulur.\n\nTaze hurma: Ebû Hanîfe\'nin aldığı sonuca iki öğrencisi katılmaz. Onlara göre meşhur hadisteki “kuru hurma” sözü taze hurmayı kapsamaz, çelişki de yoktur. Yani ölçü aynı, uygulaması farklıdır.\n\nSütü biriktirilen hayvan: Îsâ b. Ebân ve onu izleyenler hadisi, râvisi fıkıhla tanınmadığı ve kıyasa aykırı olduğu için bırakır. Abdülazîz el-Buhârî karşı tarafı da aktarır: Ebû Hanîfe ve öğrencilerinden böyle bir şart nakledilmemiştir, bu “sonradan çıkmış” bir sözdür; Ebû Hüreyre de fakihtir. Ebû Yûsuf\'un bu hadisle amel ettiği de nakledilir.',
+      metin: 'Şahit ve yemin: Hadis Müslim\'dedir. Serahsî onu Kur\'an\'a ve “delil davacıya, yemin inkâr edene düşer” sünnetine aykırı bulur.\n\nTaze hurma: Ebû Hanîfe\'nin aldığı sonuca iki öğrencisi katılmaz. Onlara göre meşhur hadisteki “kuru hurma” sözü taze hurmayı kapsamaz, çelişki de yoktur. Yani ölçü aynı, uygulaması farklıdır.\n\nSütü biriktirilen hayvan: Îsâ b. Ebân ve onu izleyenler hadisi, râvisi fıkıhla tanınmadığı ve kıyasa aykırı olduğu için bırakır. Abdülazîz el-Buhârî karşı tarafı da aktarır: Ebû Hanîfe ve öğrencilerinden böyle bir şart nakledilmemiştir, bu “sonradan çıkmış” bir sözdür; Ebû Hüreyre de fakihtir. Ebû Yûsuf\'un bu hadisle amel ettiği de nakledilir.\n\nCinsel organa dokunma: Hadisin ayete aykırı olduğunu ileri süren savunmalardan birine Abdülazîz el-Buhârî “zayıflıktan uzak değildir” notunu düşer. Kendisi de bir Hanefî usul kitabını şerh eden âlimdir; yani eleştiri mezhebin içinden gelir.',
       hadisler: ['sahit-ve-yemin-muslim-1712', 'taze-hurma-ebu-davud-3359', 'yetimin-mali-tirmizi-641', 'sutu-biriktirilen-hayvan-buhari-2150', 'berva-mehri-ebu-davud-2116'],
-      atiflar: a('u-yemin-kitap', 'u-hurma', 'u-hurma-imameyn', 'u-iraz-yetim', 'u-musarrat', 'k-isa', 'k-mustehdes', 'k-ebu-hureyre', 'k-ebu-yusuf', 'u-berva'),
+      atiflar: a('u-yemin-kitap', 'u-hurma', 'u-hurma-imameyn', 'u-iraz-yetim', 'u-musarrat', 'k-isa', 'k-mustehdes', 'k-ebu-hureyre', 'k-ebu-yusuf', 'u-berva', 'k-busre-zaaf', 'k-zaaf'),
+    },
+    {
+      baslik: 'Hadisi Kur\'an\'la karşılaştırmayı isteyen rivayet', katman: 'derin',
+      metin: 'Serahsî, Hz. Peygamber\'den gelen hadislerin Kur\'an\'la karşılaştırılmasını isteyen bir rivayeti delil olarak anar. Rivayetin sıhhati tartışmalıdır. Şâfiî, onu hiçbir konuda hadisi kabul gören birinin aktarmadığını, zincirinin kopuk ve râvisinin bilinmeyen biri olduğunu söyler. Hadisçilerin itirazlarını Abdülazîz el-Buhârî de aktarır; Yahya b. Maîn\'den onu zındıkların uydurduğu sözü bile nakledilir.\n\nAbdülazîz el-Buhârî, hadis imamı Buhârî\'nin bu rivayeti “kitabında” andığını söyleyerek savunur, ama hangi kitap olduğunu belirtmez. Bu iddia burada doğrulanamamıştır: [KAYNAK GEREKLİ].',
+      atiflar: a('u-arz', 'i-arz', 'i-arz-red', 'k-arz', 'k-arz-cevap'),
     },
   ],
   hikmetBasligi: 'Hikmet: bu titizlik neyi korudu?',
@@ -272,23 +277,23 @@ const konu = {
   itirazlar: [
     {
       itiraz: 'Bütün bu sistem insan yargısına dayanıyor. Râviye “güvenilir” diyen de insan. Sahih denilen bir hadis de yanlış olabilir; o hâlde nasıl delil olur?',
-      cevap: 'İtirazın ilk yarısını usulcüler de kabul eder. Serahsî\'ye göre dürüst tek kişinin haberi kesin bilgi vermez; İbn Hacer de sahihliğin güçlü kanaate dayandığını söyler. Sınıflandırmanın amacı yanılmazlık iddiası değil, haberin gücünü dürüstçe ölçmektir.\n\nAma güçlü kanaat “hiç bilgi yok” demek değildir. Hz. Ömer gibi sahâbîler tek kişinin haberine uymuştur. Kesinliğin arandığı yerde ise mütevâtir vardır.\n\nCevabın sınırı şudur: Bazı hadis âlimleri tek kişinin haberinin bile kesin bilgi verdiğini savunmuştur, yani bu konuda da tek görüş yoktur. Tek tek hadislerde yanılma ihtimali de bütünüyle ortadan kalkmaz.',
-      atiflar: a('u-vahid', 'n-derece', 'n-zan', 'u-hamel', 'u-mutevatir-ilim'),
+      cevap: 'Bu sistem, insanın yanılabileceğini baştan hesaba katar. Râvinin iyi niyetiyle yetinmez; belleğini, zincirin kopuksuzluğunu, başka rivayetlerle uyumunu ve gizli kusurları da sorar. Sonunda haberin gücünü derecesiyle söyler.\n\nBu sınavdan geçen haberin doğru olma ihtimali ağır basar ve haber alınır. İbn Hacer\'in aktardığına göre âlimlerin çoğu böyle bir haberle amel etmeyi vacip sayar. Hz. Ömer de tek kişinin haberini kendi görüşünün önüne koymuştur. Kesinliğin arandığı yerde ise mütevâtir vardır; Serahsî\'ye göre gözle görmek gibi kesin bilgi verir.\n\nCevabın sınırı: Serahsî\'ye göre dürüst tek kişinin haberi amel için delildir ama kesin bilgi vermez, İbn Hacer\'e göre de sahihlik güçlü kanaate dayanır; tek tek hadislerde yanılma ihtimali bütünüyle kalkmaz.',
+      atiflar: a('n-sahih', 'n-zan', 'n-ahad', 'u-hamel', 'u-mutevatir-ilim', 'u-vahid', 'n-derece'),
     },
     {
       itiraz: 'Hanefîler sahih hadisi “Kur\'an\'a aykırı” ya da “râvisi fakih değil” diyerek eliyor, işlerine gelince mürseli alıyor. Bu, mezhebe göre hadis seçmek değil mi?',
-      cevap: 'Bu eleştiri yenidir sanılmasın; İbn Kudâme de benzerini söyler: Ebû Hanîfe\'nin zayıf bir kahkaha hadisiyle abdesti gerekli görüp, sahih saydığı deve eti hadisini bırakmasına şaşar. Ama aynı yerde Mâlik ve Şâfiî\'yi de başka bir hadis yüzünden eleştirir.\n\nHanefîlerin cevabı, ölçülerin sonuca göre değil önceden belli olduğudur. Kahkaha örneği bunu destekler: orada kıyas tam tersini söylediği hâlde rivayete uymuşlardır.\n\nYine de eleştirinin haklı yanı vardır ve mezhebin içinden dile getirilmiştir. Kerhî râvinin fakih olmasını şart koşmaz. Abdülazîz el-Buhârî, dokunma hadisinin ayete aykırı olduğu yolundaki savunmalardan birine “zayıflıktan uzak değildir” notunu düşer. Bir ölçünün doğru olması, her uygulamasının doğru olduğu anlamına gelmez.',
-      atiflar: a('g-ibn-kudame', 'hd-kahkaha', 'u-olcu', 'k-kerhi', 'k-busre-zaaf', 'k-zaaf'),
+      cevap: 'Hanefîlerin cevabı, ölçülerin sonuca göre değil önceden belli olduğudur: Kur\'an ve meşhur sünnet temeldir, tek kişinin haberi onlara göre tartılır. Kahkaha örneği bunu gösterir. Orada kendi kıyasları tam tersini söylediği hâlde rivayete uymuşlardır.\n\nEleştiri eskidir ve âlimler onu birbirine açıkça yöneltmiştir. İbn Kudâme, Ebû Hanîfe\'nin zayıf bir kahkaha hadisiyle abdesti gerekli görüp, sahih saydığı deve eti hadisini bırakmasına şaşar. Aynı yerde Mâlik ve Şâfiî\'yi de başka bir hadis yüzünden eleştirir.\n\nCevabın sınırı: Ölçünün her uygulaması mezhep içinde de kabul görmüş değildir; örneğin Kerhî râvinin fakih olmasını şart koşmaz.',
+      atiflar: a('u-olcu', 'hd-kahkaha', 'g-ibn-kudame', 'k-kerhi'),
     },
     {
       itiraz: 'Hadisi Kur\'an\'la karşılaştırmayı isteyen rivayetin kendisi zayıf. Zayıf bir hadisle sahih hadisleri elemek çelişki değil mi?',
-      cevap: 'Rivayet gerçekten tartışmalıdır. Şâfiî, onu hiçbir konuda hadisi kabul gören birinin aktarmadığını, zincirinin kopuk ve râvisinin bilinmeyen biri olduğunu söyler. Hadisçilerin itirazlarını Abdülazîz el-Buhârî de aktarır; Yahya b. Maîn\'den onu zındıkların uydurduğu sözü bile nakledilir.\n\nAbdülazîz el-Buhârî, hadis imamı Buhârî\'nin bu rivayeti “kitabında” andığını söyleyerek savunur, ama hangi kitap olduğunu belirtmez. Bu iddia burada doğrulanamamıştır: [KAYNAK GEREKLİ].\n\nHanefîlerin ölçüsü yalnız bu rivayete dayanmaz. Asıl gerekçe aklîdir: kesin olanla şüphe taşıyan çelişirse kesin olan alınır. İbn Hacer de yoruma hiç yer bırakmayacak biçimde Kur\'an\'a aykırı olmayı uydurmanın işaretlerinden sayar. Asıl ayrılık, neyin gerçekten “aykırı” sayılacağındadır; bu soru bugün de tek cevapla kapanmış değildir.',
-      atiflar: a('i-arz', 'i-arz-red', 'k-arz', 'k-arz-cevap', 'u-arz', 'u-kitap-neden', 'n-mevzu-karine'),
+      cevap: 'Hanefîlerin ölçüsü yalnız bu rivayete dayanmaz. Asıl gerekçe aklîdir: kesin olanla şüphe taşıyan çelişir ve ikisi birlikte alınamazsa kesin olan alınır. Kur\'an\'a aykırılığa bakmak yalnız Hanefîlerin işi de değildir. İbn Hacer, yoruma hiç yer bırakmayacak biçimde Kur\'an\'a aykırı olmayı uydurmanın işaretlerinden sayar.\n\nRivayetin kendisi hakkındaki eleştiri ise ciddidir: Şâfiî onu, zinciri kopuk ve râvisi bilinmeyen biri olduğu için kabul etmez. Ayrıntısı Derin bölümdedir.\n\nCevabın sınırı: Asıl ayrılık neyin gerçekten “aykırı” sayılacağındadır ve bu soru tek cevapla kapanmış değildir.',
+      atiflar: a('u-kitap-neden', 'n-mevzu-karine', 'u-arz', 'i-arz', 'i-arz-red'),
     },
   ],
   gorusAyriligi: {
-    metin: 'İki ağaç kaba bir özettir. “Hadis âlimleri” tek ses değildir, “Hanefîler” de değildir. İbnü\'s-Salâh mürselin delil sayılmamasını hadis âlimlerinin çoğunluk görüşü olarak verir, Mâlik ile Ebû Hanîfe\'nin ve arkadaşlarının ise onu delil saydığını ekler. Durumu bilinmeyen (mestûr) râvide de İbn Hacer hemen ret ya da kabul yerine beklemeyi doğru bulur.',
-    atiflar: a('s-mursel', 's-mursel-2', 'n-mestur'),
+    metin: 'İki ağaç ana çizgiyi gösterir; her birinin içinde farklı sesler vardır. İbnü\'s-Salâh mürselin delil sayılmamasını hadis âlimlerinin çoğunluk görüşü olarak verir, Mâlik ile Ebû Hanîfe\'nin ve arkadaşlarının ise onu delil saydığını ekler. Durumu bilinmeyen (mestûr) râvide de İbn Hacer hemen ret ya da kabul yerine beklemeyi doğru bulur. Tek kişinin haberi konusunda ise Serahsî, bazı hadis âlimlerinin onunla kesin bilgi doğduğunu savunduğunu aktarır; kendisi farklı bölgelerin fıkıhçılarının görüşünü, yani amel edilip kesin bilgi doğmadığını esas alır.',
+    atiflar: a('s-mursel', 's-mursel-2', 'n-mestur', 'u-vahid-yakin', 'u-vahid'),
   },
   gorusler: [
     { sahip: 'Şâfiî', gorus: 'Mürseli ancak destek bulursa kabul eder: başka bir yoldan gelmesi gibi. Serahsî, onun anlamdaki kopukluğu ayrıca aramadığını, zincirdeki görünen kopukluğa göre hüküm verdiğini söyler. Bu, karşı görüşteki bir âlimin değerlendirmesidir.', atiflar: a('n-mursel-gorus', 'u-mursel', 'u-safii') },

@@ -83,12 +83,12 @@ const konu = {
   sira: 4,
   durum: 'incelemede',
   kisaCevap:
-    'Çünkü Kur\'an namazı müminlere vakitleri belli bir farz olarak bildirir, Allah\'ı anmanın yolu sayar ve insanı kötülükten alıkoyduğunu söyler. Hadislerde İslam\'ın beş esasından biri ve dinin direği diye anılır. Beş vakit günü sabahtan geceye böler; araya her seferinde kısa bir duruş koyar. Namazın farz oluşunda Müslümanlar birleşir. Aksatanın hükmünde ise âlimler ayrılmıştır; çoğunluk, farz oluşunu inkâr etmeyeni Müslüman sayar.',
+    'Çünkü namaz, insanın Allah\'ı andığı ve O\'nun huzurunda durduğu ibadettir. Kur\'an onu vakitleri belli bir farz olarak bildirir ve insanı kötülükten alıkoyduğunu söyler. Hz. Peygamber namazı dinin direği diye anar; beş vakti, kapının önünden akan ve günde beş kez yıkanılan bir nehre benzetir. Beş vaktin farz olduğunda Müslümanlar birleşir. Kapı zorlanana da açıktır: Unutan hatırladığında, gücü yetmeyen gücünün yettiği biçimde kılar.',
   gorsel: {
     tur: 'ozel', bilesen: 'GunDairesi', ad: '24 saatlik gün dairesi',
     veri: {
       baslik: 'Beş vakit günü nasıl böler?',
-      uyari: 'Şematik örnektir, namaz vakti hesabı değildir. Güneşin 06.00\'da doğup 18.00\'de battığı hayalî bir gün çizildi; diğer saatler de örnek olsun diye seçildi. Gerçek vakitler bulunduğun yere ve mevsime göre her gün değişir.',
+      uyari: 'Örnek bir gün: Güneş 06.00\'da doğuyor, 18.00\'de batıyor; diğer saatler de örnektir. Gerçek vakitler bulunduğun yere ve mevsime göre her gün değişir, bu çizim vakit hesabı için kullanılmaz.',
       baslangic: 780,
       vakitler: [
         { id: 'sabah', ad: 'Sabah', basla: 270, bitir: 360, baslar: 'Tan yeri ağarınca (fecr-i sâdık)', biter: 'Güneş doğunca' },
@@ -121,36 +121,36 @@ const konu = {
       aciklamaAtiflari: atiflar('kurtubi-20-14-manalar', 'kurtubi-20-14'),
     },
     {
+      ref: '29:45', asama: 'Hayata etkisi', ozet: 'Namaz çirkin işlerden ve kötülükten alıkoyar.',
+      aciklama: 'Taberî\'ye göre namaz, içinde olanı alıkoyar; onunla meşgul olan kötülükle meşgul olamaz. Namaza “uymak” da onu hakkıyla kılmaktır ve bunda kötülükten caydıran bir güç vardır. İbn Kesîr namaza devam etmenin zamanla kötülüğü bırakmaya götürdüğünü söyler.',
+      aciklamaAtiflari: atiflar('taberi-29-45', 'taberi-29-45-itaat', 'ibn-kesir-29-45'),
+    },
+    {
       ref: '4:103', asama: 'Vakitli bir farz', ozet: 'Namaz, vakti belirlenmiş bir farzdır.',
       aciklama: 'Ayet savaş sırasında kılınan “korku namazı”nın ardından gelir. Taberî\'ye göre anlamı şudur: Namaz müminlere farzdır, Allah onu yerine getirecekleri vakti belirlemiş ve bildirmiştir. İlk nesillerden Zeyd b. Eslem bunu “bir vakit geçtikçe başka bir vakit gelir” diye anlatır.',
       aciklamaAtiflari: atiflar('taberi-4-103', 'taberi-4-103-zeyd'),
     },
     {
       ref: '17:78', asama: 'Günün içinde nereye?', ozet: 'Gün ortasından gece karanlığına ve sabaha uzanan vakitler.',
-      aciklama: 'Kurtubî, müfessirlerin bu ayetin farz namazlara işaret ettiğinde birleştiğini söyler. İbn Kesîr\'e göre beş vakit de ayetin içindedir: Güneşin kaymasından gece karanlığına kadar öğle, ikindi, akşam ve yatsı; “fecir Kur\'an\'ı” ise sabah namazı. Ancak “dulûk” kelimesini bazı sahâbîler “güneşin batması” diye anlamıştır. Râzî bu durumda ayete yalnız üç namazın gireceğini belirtir.',
-      aciklamaAtiflari: atiflar('kurtubi-17-78-farz', 'ibn-kesir-17-78', 'kurtubi-17-78-duluk', 'razi-17-78'),
+      aciklama: 'Kurtubî, müfessirlerin bu ayetin farz namazlara işaret ettiğinde birleştiğini söyler. İbn Kesîr\'e göre beş vakit de ayetin içindedir: Güneşin kaymasından gece karanlığına kadar öğle, ikindi, akşam ve yatsı; “fecir Kur\'an\'ı” ise sabah namazı. Râzî de “dulûk” kelimesinin güneşin tepeden kayması olarak anlaşılmasını savunur; böylece ayet beş vakti kapsar. Diğer yorum Derin katmanındadır.',
+      aciklamaAtiflari: atiflar('kurtubi-17-78-farz', 'ibn-kesir-17-78', 'razi-17-78'),
     },
     {
       ref: '11:114', asama: 'Gündüzün uçları, gecenin başı', ozet: 'Gündüzün iki ucunda ve geceye yakın saatlerde namaz.',
-      aciklama: 'Kurtubî, burada farz namazların kastedildiğinde müfessirlerin ayrılmadığını yazar. Hangi vakitler olduğunda ise farklı görüşler vardır. Mücâhid\'e göre ilk uç sabah, ikinci uç öğle ve ikindidir; başkalarına göre iki uç sabah ve akşamdır. “Geceye yakın saatler”i Mücâhid, Katâde ve Dahhâk akşam ve yatsı diye açıklar. İbn Kesîr bir ihtimali daha hatırlatır: Ayet, beş vakit farz kılınmadan önce inmiş olabilir.',
-      aciklamaAtiflari: atiflar('kurtubi-11-114-farz', 'kurtubi-11-114-taraf', 'ibn-kesir-11-114-zulef', 'ibn-kesir-11-114-once'),
+      aciklama: 'Kurtubî, burada farz namazların kastedildiğinde müfessirlerin ayrılmadığını yazar. İlk nesillerden Mücâhid\'e göre ilk uç sabah, ikinci uç öğle ve ikindidir; “geceye yakın saatler” ise akşam ve yatsıdır. Böyle okununca beş vaktin beşi de ayetin içindedir. Diğer yorumlar Derin katmanındadır.',
+      aciklamaAtiflari: atiflar('kurtubi-11-114-farz', 'kurtubi-11-114-taraf', 'ibn-kesir-11-114-zulef'),
     },
     {
       ref: '30:17-18', asama: 'Akşam, sabah, gündüzün sonu, öğle', ozet: 'Günün dönüm noktalarında Allah\'ı tesbih.',
-      aciklama: 'Kurtubî\'nin aktardığına göre İbn Abbas “Beş vakit Kur\'an\'dadır” demiş, nerede olduğu sorulunca bu iki ayeti okumuştur. Ondan gelen başka bir rivayette ayetler dört namaza işaret eder. İbn Kesîr burada önce bir tesbih çağrısı görür: Birbirini izleyen bu vakitler Allah\'ın kudretini gösterir.',
-      aciklamaAtiflari: atiflar('kurtubi-30-17', 'kurtubi-30-17-dort', 'ibn-kesir-30-17'),
-    },
-    {
-      ref: '29:45', asama: 'Hayata etkisi', ozet: 'Namaz çirkin işlerden ve kötülükten alıkoyar.',
-      aciklama: 'Taberî\'ye göre namaz, içinde olanı alıkoyar; onunla meşgul olan kötülükle meşgul olamaz. Namaza “uymak” da onu hakkıyla kılmaktır ve bunda kötülükten caydıran bir güç vardır. İbn Kesîr namaza devam etmenin zamanla kötülüğü bırakmaya götürdüğünü söyler.',
-      aciklamaAtiflari: atiflar('taberi-29-45', 'taberi-29-45-itaat', 'ibn-kesir-29-45'),
+      aciklama: 'Kurtubî\'nin aktardığına göre İbn Abbas “Beş vakit Kur\'an\'dadır” demiş, nerede olduğu sorulunca bu iki ayeti okumuştur. İbn Kesîr burada önce bir tesbih çağrısı görür: Birbirini izleyen bu vakitler Allah\'ın kudretini gösterir.',
+      aciklamaAtiflari: atiflar('kurtubi-30-17', 'ibn-kesir-30-17'),
     },
   ],
   adimlarBasligi: 'Delil: beş vakit neden farz?',
   hukumAdimlari: [
     { dayanak: 'ayet', metin: 'Kur\'an namazı emreder ve Nisâ 103\'te onu vakti belirlenmiş bir farz diye niteler.', atiflar: atiflar('taberi-4-103') },
-    { dayanak: 'ayet', metin: 'İsrâ 78, Hûd 114 ve Rûm 17-18 namazı günün belli dönüm noktalarına bağlar. Hangi kelimenin hangi vakti anlattığı konusunda yorumlar farklıdır.', atiflar: atiflar('ibn-kesir-17-78', 'kurtubi-30-17') },
-    { dayanak: 'hadis', metin: '“Beş” sayısını açıkça söyleyen hadistir. Hz. Peygamber, İslam\'ı soran bir adama bir gün ve gecede beş namaz olduğunu bildirmiştir.', hadisler: ['bir-gunde-bes-namaz-buhari-46'] },
+    { dayanak: 'ayet', metin: 'İsrâ 78, Hûd 114 ve Rûm 17-18 namazı günün belli dönüm noktalarına bağlar. İbn Kesîr İsrâ 78\'de beş vaktin beşini de bulur; İbn Abbas da “Beş vakit Kur\'an\'dadır” diyerek Rûm 17-18\'i okumuştur.', atiflar: atiflar('ibn-kesir-17-78', 'kurtubi-30-17') },
+    { dayanak: 'hadis', metin: 'Hz. Peygamber “beş” sayısını açıkça söyler. İslam\'ı soran bir adama bir gün ve gecede beş namaz olduğunu bildirmiştir.', hadisler: ['bir-gunde-bes-namaz-buhari-46'] },
     { dayanak: 'hadis', metin: 'Her vaktin nerede başlayıp nerede bittiğini de hadisler gösterir. İbn Kesîr, vakitlerin ayrıntısının Hz. Peygamber\'in sözleri ve uygulamasıyla tevatüren, yani her kuşakta büyük topluluklarca aktarılarak geldiğini söyler.', hadisler: ['namaz-vakitleri-muslim-612'], atiflar: atiflar('ibn-kesir-sunnet-tevatur') },
     { dayanak: 'icma', metin: 'İbn Kudâme, ümmetin bir gün ve gecede beş vakit namazın farz olduğunda icmâ ettiğini, yani görüş birliğine vardığını kaydeder.', atiflar: atiflar('mugni-kitap-sunnet', 'mugni-icma') },
   ],
@@ -162,8 +162,8 @@ const konu = {
     },
     {
       baslik: 'Aksatıyorsan ya da zorlanıyorsan', katman: 'aciklama',
-      metin: 'Namazın önemli olması, kapının kapalı olduğu anlamına gelmez. Uyuyakalan veya unutan, hatırladığında kılar. Hasta olan veya güç yetiremeyen, gücünün yettiği biçimde kılar; İbn Kudâme bunu “gücü ölçüsünde” diye ifade eder. Su bulamayan için de teyemmüm vardır.\n\nUbâde b. Sâmit\'in aktardığı hadis, beş vakti yerine getirene bir söz verir. Yerine getirmeyen için ise azabı da affı da Allah\'ın dilemesine bırakır. Ciddiyet ve umut aynı cümlede yan yanadır.',
-      hadisler: ['bes-namaz-ahid-ebu-davud-1420'], atiflar: atiflar('kurtubi-20-14-unutan', 'mugni-hasta'),
+      metin: 'Kapı açık. Uyuyakalan veya unutan, hatırladığında kılar. Hasta olan veya güç yetiremeyen, gücünün yettiği biçimde kılar; İbn Kudâme bunu “gücü ölçüsünde” diye ifade eder. Su bulamayan için de teyemmüm vardır.\n\nUbâde b. Sâmit\'in aktardığı hadis, beş vakti yerine getirene bir söz verir. Yerine getirmeyen için ise azabı da affı da Allah\'ın dilemesine bırakır. Ciddiyet ve umut aynı cümlede yan yanadır.\n\nİbn Kudâme\'nin aktardığına göre fakihlerin çoğu, namazı tembellikle bırakan kişiyi de Müslüman sayar. Görüş ayrılığı ve klasik kitaplardaki hükümler Derin katmanındadır.',
+      hadisler: ['bes-namaz-ahid-ebu-davud-1420'], atiflar: atiflar('kurtubi-20-14-unutan', 'mugni-hasta', 'mugni-ikinci-rivayet'),
     },
     {
       baslik: 'Tartışmanın kaynağındaki hadis', katman: 'derin',
@@ -174,6 +174,16 @@ const konu = {
       baslik: 'Beş vakit ne zaman farz kılındı?', katman: 'derin',
       metin: 'Buhârî\'deki Mi‘rac hadisine göre beş vakit Mekke döneminde, Mi‘rac gecesinde farz kılındı. Hadis önce elli vakit bildirildiğini, sonra beşe indirildiğini, karşılığının ise elli sayıldığını anlatır.\n\nBu gecenin tarihi kesin değildir. İbn Âbidîn\'in şerh ettiği Hanefî metni hicretten bir buçuk yıl önceyi verir. İbn Âbidîn ise bir yıl ve beş yıl önce diyenleri de sıralar. Aynı metin ve İbn Kesîr, daha önce iki namaz bulunduğunu kaydeder: güneş doğmadan önce ve batmadan önce.',
       hadisler: ['bes-vakit-elli-sevap-buhari-349'], atiflar: atiflar('ibn-abidin-iki-namaz', 'ibn-abidin-isra', 'ibn-kesir-11-114-once'),
+    },
+    {
+      baslik: 'Hangi ayet hangi vakti gösterir?', katman: 'derin',
+      metin: 'Müfessirler İsrâ 78 ve Hûd 114\'ün farz namazlarla ilgili olduğunda birleşir. Hangi kelimenin hangi vakti gösterdiğinde ise yorumları farklıdır.\n\nİsrâ 78: Kurtubî, Hz. Ömer, oğlu, Ebû Hüreyre ve İbn Abbas\'ın “dulûk” kelimesini “güneşin tepeden kayması” diye açıkladığını aktarır. Bazı sahâbîler ise “güneşin batması” diye anlamıştır. Râzî bu durumda ayete yalnız üç namazın gireceğini belirtir.\n\nHûd 114: Mücâhid\'e göre gündüzün iki ucu sabah ile öğle-ikindidir; başkalarına göre sabah ve akşamdır. “Geceye yakın saatler”i Mücâhid, Katâde ve Dahhâk akşam ve yatsı diye açıklar. İbn Kesîr bir ihtimali daha hatırlatır: Ayet, beş vakit farz kılınmadan önce inmiş olabilir.\n\nRûm 17-18: İbn Abbas\'tan gelen bir rivayette ayetler beş, bir başkasında dört namaza işaret eder.',
+      atiflar: atiflar('kurtubi-17-78-farz', 'kurtubi-17-78-duluk', 'razi-17-78', 'kurtubi-11-114-farz', 'kurtubi-11-114-taraf', 'ibn-kesir-11-114-zulef', 'ibn-kesir-11-114-once', 'kurtubi-30-17', 'kurtubi-30-17-dort'),
+    },
+    {
+      baslik: 'Namaz ve kötülük üzerine iki rivayet', katman: 'derin',
+      metin: 'İbn Kesîr, Ahmed b. Hanbel\'in Müsned\'inden şunu aktarır: Gece namaz kılıp sabah hırsızlık yapan biri için “söylediği şey onu alıkoyacaktır” denmiştir. Baktığımız sayfada bu rivayetin sıhhat derecesi verilmiyor.\n\n“Namazı kendisini alıkoymayan Allah\'tan ancak uzaklaşır” sözü yaygındır. İbn Kesîr\'e göre bu sözün Hz. Peygamber\'e değil, ilk nesillere ait olması daha doğrudur. Kurtubî\'nin aktardığı bir açıklamaya göre de günahkârın namazı, bir günah gibi onu Allah\'tan uzaklaştırmaz.',
+      atiflar: atiflar('ibn-kesir-29-45-hirsiz', 'ibn-kesir-29-45-mevkuf', 'kurtubi-29-45-uzaklik'),
     },
     {
       baslik: 'Vakitlerin sınırında farklı görüşler', katman: 'derin',
@@ -188,35 +198,35 @@ const konu = {
   ],
   hikmetler: [
     { baslik: 'Unutkan insana düzenli bir hatırlatma', metin: 'Tâhâ 14 namazı “anmak” ile açıklar. Kurtubî, namazda Allah\'ın huzurunda olduğunu düşünen kişinin hâlinin düzeldiğini söyler. Bu etki sönmeye yüz tutmadan yeni bir namaz gelir ve onu yine en iyi hâline döndürür. Günün bölünmesi bu yüzden değerlidir: Ara çok uzamaz.', atiflar: atiflar('kurtubi-29-45-golge') },
-    { baslik: 'Günün her dönümünde bir durak', metin: 'Râzî beş vakti insan ömrüne benzetir. Sabah, uykudan uyanıp ışığa kavuşmanın şükrüdür. Öğleyle birlikte güneş alçalmaya başlar, ikindi yaşlılığı andırır. Batış ölüm gibidir; yatsıda güneşin izi de silinir. Râzî sözünü “Allah fiillerinin sırlarını en iyi bilendir” diye bitirir. Yani bu bir benzetmedir, vakitlerin kesin sebebi değildir.', atiflar: atiflar('razi-4-103-hikmet', 'razi-4-103-hikmet-son', 'razi-4-103-sir') },
+    { baslik: 'Günün her dönümünde bir durak', metin: 'Râzî beş vakti insan ömrüne benzetir. Sabah, uykudan uyanıp ışığa kavuşmanın şükrüdür. Öğleyle birlikte güneş alçalmaya başlar, ikindi yaşlılığı andırır. Batış ölüm gibidir; yatsıda güneşin izi de silinir. Râzî sözünü “Allah fiillerinin sırlarını en iyi bilendir” diye bitirir.', atiflar: atiflar('razi-4-103-hikmet', 'razi-4-103-hikmet-son', 'razi-4-103-sir') },
     { baslik: 'Günde beş kez arınma', metin: 'Hz. Peygamber beş vakti, kapının önünden akan ve günde beş kez yıkanılan bir nehre benzetir. Benzetme, hata yapan insana günde beş kez yeniden temizlenme imkânı verildiğini anlatır.', hadisler: ['nehir-benzetmesi-buhari-528'] },
   ],
   itirazlar: [
     {
       itiraz: 'Namaz kılıp yalan söyleyen, kul hakkı yiyen, zulmeden bunca insan var. Kılmayıp dürüst yaşayanlar da var. O hâlde “namaz kötülükten alıkoyar” sözü gerçeğe uymuyor.',
-      cevap: 'Gözlem doğru ve hafife alınamaz. Müfessirler de bu soruyu sormuştur. Taberî\'nin cevabı şudur: Namaz, onu hakkıyla kılanı ve ona uyanı alıkoyar. İbn Kesîr devamlılığın zamanla sonuç verdiğini söyler. Gece namaz kılıp sabah hırsızlık yapan biri için “söylediği şey onu alıkoyacaktır” dendiğini de Ahmed b. Hanbel\'in Müsned\'inden aktarır (baktığımız sayfada bu rivayetin sıhhat derecesi verilmiyor).\n\nKur\'an da kılınan her namazı övmez. Mâûn sûresinde namazından gafil olanlar kınanır; İbn Kesîr bunu vaktini geçirmekten, özensiz ve huşûsuz kılmaya kadar geniş anlar. “Namazı kendisini alıkoymayan Allah\'tan ancak uzaklaşır” sözü ise yaygındır; İbn Kesîr\'e göre Hz. Peygamber\'e değil, ilk nesillere ait olması daha doğrudur. Kurtubî\'nin aktardığı bir açıklamaya göre de günahkârın namazı bir günah gibi onu uzaklaştırmaz.\n\nBu cevabın sınırı var: Ayet bize bir istatistik vermez. Namaz kılmayan her insanın kötü olduğunu da söylemez. Namaz ahlakın yerine geçmez; kötülükten uzaklaştırmıyorsa kişinin kendi namazına bakması gerekir.',
-      atiflar: atiflar('taberi-29-45-itaat', 'ibn-kesir-29-45', 'ibn-kesir-29-45-hirsiz', 'ibn-kesir-107', 'ibn-kesir-29-45-mevkuf', 'kurtubi-29-45-uzaklik'),
+      cevap: 'Kur\'an kılınan her namazı övmez. Mâûn sûresinde namazından gafil olanlar kınanır; İbn Kesîr bunu vaktini geçirmekten, özensiz ve huşûsuz kılmaya kadar geniş anlar. Yani anlattığın çelişkiyi önce Kur\'an dile getirir.\n\nMüfessirler alıkoymanın nasıl olduğunu da açıklar. Taberî\'ye göre namaz, onu hakkıyla kılanı ve ona uyanı alıkoyar. İbn Kesîr\'e göre bu, devam ettikçe gerçekleşir: Namaza bağlılık insanı kötülüğü bırakmaya götürür. Namaz ahlakın yerine geçmez; insanı ahlaka taşımak için vardır. Kötülükten uzaklaştırmıyorsa kişinin kendi namazına bakması gerekir.\n\nGözlemin doğru yanı da var: Ayet bir istatistik vermez, namaz kılmayan herkesin kötü olduğunu da söylemez.',
+      atiflar: atiflar('ibn-kesir-107', 'taberi-29-45-itaat', 'ibn-kesir-29-45'),
     },
     {
       itiraz: 'Hiçbir şeye ihtiyacı olmayan bir Allah neden günde beş kez kendisine secde edilmesini istesin? Bu, övülme ihtiyacı değil mi?',
-      cevap: 'Kur\'an ibadeti Allah\'ın ihtiyacına bağlamaz. İbn Kesîr, Zâriyât 56-58\'i açıklarken Allah\'ın insanları “onlara ihtiyacı olduğu için değil”, kendilerine ibadeti emretmek üzere yarattığını söyler. Muhtaç olan O değil, insandır.\n\nÖyleyse namaz kimin işine yarar? Tâhâ 14 hatırlamaktan, Ankebût 45 kötülükten korunmaktan söz eder; ikisi de insanda gerçekleşir. Bu cevap Allah\'ın varlığını kabul eden biri için tutarlıdır. Allah\'a inanmayan birine namazı tek başına kanıtlamaz; onunla önce daha temel soruları konuşmak gerekir.',
+      cevap: 'Hayır; muhtaç olan Allah değil, insandır. İbn Kesîr, Zâriyât 56-58\'i açıklarken Allah\'ın insanları “onlara ihtiyacı olduğu için değil”, kendilerine ibadeti emretmek üzere yarattığını söyler. İnsanlar ise her hâllerinde O\'na muhtaçtır.\n\nÖyleyse namaz kimin işine yarar? Tâhâ 14 hatırlamaktan, Ankebût 45 kötülükten korunmaktan söz eder; ikisi de insanda gerçekleşir. Yani namaz, Allah\'a bir şey katmak için değil, insana bir şey kazandırmak içindir. Allah\'ın var olup olmadığı ise ayrı ve daha temel bir sorudur.',
       atiflar: atiflar('ibn-kesir-51-56', 'ibn-kesir-51-56-fakir', 'kurtubi-20-14'),
     },
     {
       itiraz: 'Kur\'an\'da “beş vakit” ifadesi geçmiyor. Demek ki bu sayı sonradan konmuş.',
-      cevap: 'İlk cümle doğrudur: Bu ayetlerde “beş” sayısı söylenmez, vakitlere işaret edilir. İşaretlerin yorumu da tek değildir; İbn Abbas\'tan bile hem “beş”, hem “dört” rivayeti gelir.\n\nSonuç ise buradan çıkmaz. Sayıyı Hz. Peygamber\'in sözü ve her gün topluluk önünde yapılan uygulaması bildirir. İbn Kesîr bu aktarımın kuşaktan kuşağa kesintisiz geldiğini, İbn Kudâme ümmetin bunda birleştiğini söyler. Kısacası delil yalnız ayet değil, ayet ile sünnetin birlikte okunmasıdır. Sünneti delil saymayan biriyle tartışma, namazdan önce sünnetin yeri üzerine olmalıdır.',
-      hadisler: [], atiflar: atiflar('kurtubi-30-17', 'kurtubi-30-17-dort', 'ibn-kesir-sunnet-tevatur', 'mugni-icma'),
+      cevap: 'Sayıyı bizzat Hz. Peygamber söyler: “Bir gün ve gecede beş namaz.” Beş vakit, onun her gün yaşanan uygulamasıyla da bilinir. İbn Kesîr bu aktarımın kuşaktan kuşağa kesintisiz geldiğini, İbn Kudâme ümmetin bunda birleştiğini söyler. Sonradan konmuş bir sayı değildir.\n\nBu ayetlerde “beş” sayısının geçmediği doğrudur; Kur\'an vakitlere işaret eder. İbn Abbas\'a beş vaktin Kur\'an\'da nerede olduğu sorulunca Rûm 17-18\'i okumuştur; ondan gelen başka bir rivayet bu ayetlerde dört vakit sayar. Delil, ayet ile sünnetin birlikte okunmasıdır. Sünneti delil saymayan biriyle ise önce sünnetin yeri konuşulmalıdır.',
+      hadisler: ['bir-gunde-bes-namaz-buhari-46'], atiflar: atiflar('ibn-kesir-sunnet-tevatur', 'mugni-icma', 'kurtubi-30-17', 'kurtubi-30-17-dort'),
     },
   ],
   tefsirler: [
     { mufessir: 'Taberî (ö. h. 310) · Câmiu\'l-beyân', ozet: 'Nisâ 103\'te “farz” ve “vakitli” açıklamalarını birbirine yakın bulur; en doğrusunun “vakti belirlenmiş farz” olduğunu söyler. Ankebût 45\'te namazın kişiyi iki yoldan alıkoyduğunu anlatır: Namazdayken kötülükle meşgul olamaz; namazı hakkıyla kılması da onu kötülükten caydırır.', atiflar: atiflar('taberi-4-103', 'taberi-29-45', 'taberi-29-45-itaat') },
     { mufessir: 'Kurtubî (ö. h. 671) · el-Câmi\' li-ahkâmi\'l-Kur\'ân', ozet: 'Vakit ayetlerinin farz namazlarla ilgili olduğunda birlik bulunduğunu, hangi kelimenin hangi vakti gösterdiğinde ise ayrılık olduğunu ayrıntısıyla aktarır. Ankebût 45\'te namazın etkisini, huzurda olduğunu bilmenin insanda bıraktığı izle açıklar.', atiflar: atiflar('kurtubi-17-78-farz', 'kurtubi-11-114-taraf', 'kurtubi-29-45-golge') },
-    { mufessir: 'Fahreddin er-Râzî (ö. h. 606) · Mefâtîhu\'l-gayb', ozet: 'İsrâ 78\'de “dulûk”un güneşin tepeden kayması olarak anlaşılmasını savunur; böylece ayet beş vakti kapsar. Nisâ 103\'te vakitlerin güneşin doğuş, yükseliş, alçalış ve batışıyla uyumunu insan ömrüne benzeterek anlatır.', atiflar: atiflar('razi-17-78', 'razi-4-103-hikmet') },
+    { mufessir: 'Fahreddin er-Râzî (ö. h. 606) · Mefâtîhu\'l-gayb', ozet: 'İsrâ 78\'de “dulûk”un güneşin tepeden kayması olarak anlaşılmasını savunur; böylece ayet beş vakti kapsar. Nisâ 103\'te vakitlerin güneşin doğuş, yükseliş, alçalış ve batışıyla uyumunu insan ömrüne benzeterek anlatır. Bu bir benzetmedir, vakitlerin kesin sebebi değildir; Râzî de sözünü “Allah fiillerinin sırlarını en iyi bilendir” diye bitirir.', atiflar: atiflar('razi-17-78', 'razi-4-103-hikmet', 'razi-4-103-sir') },
     { mufessir: 'İbn Kesîr (ö. h. 774) · Tefsîru\'l-Kur\'âni\'l-azîm', ozet: 'İsrâ 78\'de beş vaktin de bulunduğunu, ayrıntının ise sünnetle geldiğini söyler. Hûd 114\'ün beş vakitten önce inmiş olabileceğini not eder. Mâûn sûresindeki “gaflet”i namazı terk etmekten huşûsuz kılmaya kadar geniş tutar.', atiflar: atiflar('ibn-kesir-17-78', 'ibn-kesir-11-114-once', 'ibn-kesir-107') },
   ],
   gorusAyriligi: {
-    metin: 'Soru şudur: Farz olduğunu kabul eden ama tembellikle namazı bırakan kişinin hükmü nedir? Hadiste geçen “küfür” kelimesini bazıları gerçek anlamıyla almış, çoğunluk ağır bir uyarı saymıştır. İbn Kudâme ikinci görüşü “hakiki anlamda değil, sakındırma için” diyerek destekler. İbn Rüşd de küfrün gerçekte yalanlamak olduğunu, namazı bırakanın yalanlamadığını hatırlatır. Namazın farz oluşunu bilerek inkâr etmek ise ayrı bir konudur; İbn Kudâme bunun dinden çıkardığında ihtilaf bilmediğini yazar. Aşağıda klasik kitaplardaki ceza hükümleri olduğu gibi aktarılmıştır; bunlar bir çağrı değildir ve kimseye başkasını yargılama yetkisi vermez.',
-    atiflar: atiflar('mugni-dogru-gorus', 'ibn-rusd-kufur', 'mugni-inkar'),
+    metin: 'Farz olduğunu kabul eden ama tembellikle namazı bırakan kişi Müslüman mıdır? Fakihlerin çoğuna göre evet; İbn Kudâme bu görüşü Ebû Hanîfe, Mâlik ve Şâfiî\'den aktarır ve kendisi de destekler. Hadiste geçen “küfür” kelimesini “hakiki anlamda değil, sakındırma için” diye açıklar. İbn Rüşd de küfrün gerçekte yalanlamak olduğunu, namazı bırakanın yalanlamadığını hatırlatır. Bazı âlimler ise kelimeyi gerçek anlamıyla almıştır. Klasik kitaplar bu kişi için ceza hükümleri de yazar ve bunlarda ayrılırlar. Ebû Hanîfe\'ye göre öldürülmez. Mâlik, Şâfiî ve Ahmed b. Hanbel\'den ölüm cezası aktarılır; Mâlikî âlim İbn Rüşd bu görüşü zayıf bulur. Bu hükümler burada olduğu gibi aktarılmıştır; bir çağrı değildir ve kimseye başkasını yargılama yetkisi vermez. Namazın farz oluşunu bilerek inkâr etmek ayrı bir konudur; İbn Kudâme bunun dinden çıkardığında ihtilaf bilmediğini yazar.',
+    atiflar: atiflar('mugni-ikinci-rivayet', 'mugni-dogru-gorus', 'ibn-rusd-kufur', 'mugni-imamlar', 'mugni-katl', 'ibn-rusd-had', 'mugni-inkar'),
   },
   mezhepler: [
     { mezhep: 'hanefi', gorus: 'Tembellikle namazı bırakan günahkârdır, ama Müslümandır. Öldürülmez; namaz kılıncaya kadar hapsedilir. İbn Âbidîn, dövülmesi görüşünü de aktarır.', atiflar: atiflar('ibn-abidin-hanefi', 'mugni-imamlar') },

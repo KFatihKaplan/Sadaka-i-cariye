@@ -12,7 +12,17 @@ Bu sitede kullanılan her dış malzemenin kaynağı ve lisansı burada tutulur.
 | Sitede | `src/data/kuran/quran-uthmani.txt` (telif bildirimiyle, değiştirilmeden). İndirme tarihi ve sağlama toplamı `src/data/kuran/KAYNAK.json` içinde |
 | Doğrulama | 31.12.2026 |
 
-Ayet sonlarındaki numara işaretleri yalnız gösterim içindir; kaynak metne dahil değildir.
+Ayet sonlarındaki numara işaretleri yalnız gösterim içindir; kaynak metne dahil değildir. Kitaplık okuyucusunda sure başındaki besmele (Tanzil dosyasında 1. ayetin başında yazılıdır) ayrı satırda gösterilir; metnin kendisi değişmez.
+
+### Sure, sayfa ve cüz bilgisi
+
+| | |
+|---|---|
+| Kaynak | [Tanzil Project, Quran Metadata](https://tanzil.net/res/text/metadata/quran-data.js) (sürüm 1.0) |
+| Lisans | Creative Commons Attribution 3.0 (dosyanın başındaki bildirim: “Copyright (C) 2008-2009 Tanzil.info · License: Creative Commons Attribution 3.0”) |
+| Sitede | `src/data/kuran/sayfalar.json` (`scripts/sayfa-verisi-al.mjs` üretir; bildirim dosyada saklanır): 604 sayfanın ve 30 cüzün başladığı ayetler, surelerin ayet sayısı, iniş sırası, Arapça adı ve Mekkî/Medenî bilgisi |
+| Kullanım | Kitaplık'taki Kur'an okuyucusunun sayfa düzeni. Sayfa görüntüsü ya da Medine mushafının yazı tipi (KFGQPC) kullanılmaz; satırlar Amiri Quran ile akar, bu yüzden satır sonları basılı mushafla aynı değildir |
+| Doğrulama | 31.12.2026 (dosya indirilip lisans satırı okundu) |
 
 ## Yazı tipleri
 
@@ -38,18 +48,24 @@ Yalnız telif süresi dolmuş mealler kullanılır (Türk hukukunda eser sahibin
 | Türkiye'de | Koruma süresi 2016 sonunda doldu | Koruma süresi 2012 sonunda doldu |
 | ABD'de (GitHub sunucuları) | 1927 baskısı kamu malı (95 yıl 2022 sonunda doldu). Latin harfli sonraki baskılarda (1931-1932) yeni ifade varsa o kısımlar en geç 2027 sonuna kadar korunuyor olabilir | **Kesin değil.** Eser 1 Ocak 1996'da Türkiye'de korunmuyorduysa ABD'de de kamu malıdır (daha güçlü görünen okuma; araştırmanın çıkarımı). Korunuyorduysa koruma cilt cilt biter: 1. cilt 2030, 2-6. ciltler 2031, 7-9. ciltler 2033 sonu |
 | Hak sahibi | Yazar ve mirasçıları | Yazar ve mirasçıları. Diyanet'in 1925 sözleşmesindeki hakkı ilk baskıyla sınırlı görünüyor |
-| Risk değerlendirmesi | 1927 metni: güvenli. Sitedeki dijital metin: düşük risk (hangi baskıya dayandığı doğrulanana kadar) | Düşük risk; yalnız konularda geçen ayetlerin mealini atıfla kullanmak riski daha da azaltır |
+| Risk değerlendirmesi | 1927 metni: güvenli. Sitedeki dijital metin: düşük risk (hangi baskıya dayandığı doğrulanana kadar) | Düşük risk. Tam metin kullanılıyor (site sahibinin 31.12.2026 kararı) |
 | Dijital metnin alındığı yer | [kuranmeali.com](https://www.kuranmeali.com/) | [kuranmeali.com](https://www.kuranmeali.com/) |
-| Karşılaştırma | Beş ayette Eren Yayınları baskısının taramasıyla kelime kelime aynı. 1927 ve 1932 baskılarına ulaşılamadı; Eren baskısının dili sadeleştirip sadeleştirmediği bilinmiyor | İlk baskıyı esas alan 2021 tenkitli neşirle (Türkiye Yazma Eserler Kurumu) dört ayette karşılaştırıldı: kelimeler aynı, farklar imlâ düzeyinde. Nahl 67 karşılaştırılmadı. Tenkitli neşir telifli olduğundan metin ondan alınmadı |
+| Karşılaştırma | Beş ayette Eren Yayınları baskısının taramasıyla kelime kelime aynı. 1927 ve 1932 baskılarına ulaşılamadı; Eren baskısının dili sadeleştirip sadeleştirmediği bilinmiyor | 2021 tenkitli neşirle (Türkiye Yazma Eserler Kurumu; ilk baskı ile üç yazma nüshayı karşılaştırır) 70 ayette karşılaştırıldı: 56'sında fark yok ya da yalnız imlâ düzeyinde, 13'ünde kelime farkı var. Metin özgün mealdir; ilk baskının kendine özgü okuyuşlarını taşır. **Dijital metinde en az 26 ayette satır düşmüştür** (aşağıya bakın). Tenkitli neşir telifli olduğundan metin ondan alınmadı |
 | Dikkat | Mâide 91'de “ve namazdan” ifadesinin karşılığı yok (Eren baskısında da yok) | Dili ağır; yanında açıklama gerekir |
 
-Depoda mealin tamamı değil, yalnız konularda geçen ayetlerin meali tutulur (31.12.2026 itibarıyla 85 ayet).
+**Site sahibinin kararı (31.12.2026):** iki mealin de **tamamı** kullanılır; okur her ayette ve Kitaplık okuyucusunda düğmeyle ikisi arasında geçer, her mealin altında künyesi ve kaynağa bağlantı durur. Elmalılı için yalnız **özgün** metin, dipnotsuz ve yayınevi eklemeleri olmadan alınır (sadeleştirilmiş sürümler işleme eserdir ve teliflidir; kullanılmaz). ABD'deki belirsizlik bilinerek kabul edildi.
 
-Metne yapılan işlemler (`scripts/meal-al.mjs`): HTML etiketleri ve kaynağın dipnot işaretleri çıkarıldı; bir dizgi bozukluğu gerekçesiyle düzeltildi (`meal-ayarlari.json` içindeki `duzeltmeler`); İzmirli metninde kaynağın kesme işareti yerine kullandığı eğik çizgi kesmeye çevrildi (“Allah/a” → “Allah'a”; `kesmeYerine` ayarı); kaynağın birlikte çevirdiği ayetlerin başındaki “88, 89.” gibi numaralar metinden ayrılıp not olarak gösterildi. Kaynaktaki ham metin `meal.json` içinde `ham` alanında aynen saklanır. Alınma tarihi: 31.12.2026.
+Depoda iki mealin tam metni tutulur: `src/data/kuran/meal-tam/izmirli.json` ve `elmalili.json` (6.236'şar ayet; 31.12.2026'da kuranmeali.com'un sayfa görünümünden `scripts/meal-tam-al.mjs` ile alındı). Konu sayfalarında daha önce ayet ayet alınmış 86 ayetin metni, tam metindeki karşılıklarıyla birebir aynı çıktı.
+
+kuranmeali.com'un “Sık Sorulan Sorular” sayfasındaki izin cümlesi (31.12.2026'da okundu, https://www.kuranmeali.com/sss.php): “Sitenizdeki mealleri kendi hazırladığımız sitede kullanabilir miyiz? Tabi ki. Sitemizde yayınladığımız mealler müelliflerinin izniyle yayınlandığı için sizlerin de kullanmanızda bir sakınca yok. En güzeli ise Kullandığınız mealin müellifine bilgi vermenizdir.” Aynı sitenin ana sayfası, telifinden haberdar olmadıkları “bir-iki meal” için hak sahibi isterse kaldıracaklarını da yazar; bu yüzden bu cümle tek başına dayanak değildir, asıl dayanak koruma süresinin dolmuş olmasıdır.
+
+Metne yapılan işlemler (`scripts/meal-tam-al.mjs`; konu ayetleri için eski betik `scripts/meal-al.mjs` aynı kuralları uygular): kaynak bazı ayetleri tek cümlede birlikte çevirmiştir (İzmirli'de 502, Elmalılı'da 36 ayet böyledir); bunlar “3–4” gibi aralıkla gösterilir ve metin bir kez basılır. Kaynağın tutarsız olduğu iki yer kuralla çözüldü ve betik çıktısında NOT olarak yazılır: İzmirli Yûsuf 44-46 (bir satırın numarası kaynakta “44, 45.” diye yazılmış; 44. ayetin kendi satırı korundu, 45-46 birlikte), Elmalılı Hicr 14-15 (15. ayetin sayfa görünümünde satırı yok; karşılaştırma sayfasında 14. ayetle aynı metin). Ayrıca: HTML etiketleri ve kaynağın dipnot işaretleri çıkarıldı; bir dizgi bozukluğu gerekçesiyle düzeltildi (`meal-ayarlari.json` içindeki `duzeltmeler`); İzmirli metninde kaynağın kesme işareti yerine kullandığı eğik çizgi kesmeye çevrildi (“Allah/a” → “Allah'a”; `kesmeYerine` ayarı); kaynağın birlikte çevirdiği ayetlerin başındaki “88, 89.” gibi numaralar metinden ayrılıp not olarak gösterildi. Kaynaktaki ham metin `meal.json` içinde `ham` alanında aynen saklanır. Alınma tarihi: 31.12.2026.
 
 Telif araştırmasının ayrıntısı ve kaynakları: `arastirma/lisans/meal-telif.json` (hukuki görüş değildir).
 
-Açık kalanlar: (1) hangi mealin kullanılacağı, (2) seçilen mealin basılı eski bir nüshayla karşılaştırılması (kuranmeali.com metninin hangi baskıya dayandığı bilinmiyor), (3) Elmalılı seçilirse ABD'deki belirsizliğin kabul edilip edilmeyeceği, (4) kuranmeali.com'un kullanım şartları ayrıca incelenmedi.
+**Elmalılı dijital metnindeki eksikler (31.12.2026 karşılaştırması):** dijital metinde şu ayetlerde kelime ya da cümle parçası düşmüş görünüyor: 2:286, 4:109, 4:141, 5:5, 5:48, 5:49, 5:64, 6:4, 8:60, 9:64, 9:79, 10:4, 10:95, 14:36, 16:38, 17:12, 20:130, 22:17, 22:50, 23:14, 23:34, 24:3, 28:6, 37:54, 41:38, 89:20 (ör. 5:5'te Ehl-i kitabın yemeğiyle ilgili bölüm, 28:6'da Hâmân'ın adı yok). Eksik kaynak sitenin kendisindedir; indirme betiğinden gelmez. Tenkitli neşre göre 2:224, 22:5, 26:94 ve 26:151'deki eksikler ilk baskıda da vardır. Bu 30 ayet sitede ayetin altında notla işaretlidir (`meal-ayarlari.json` → `notlar`). Eksikler telifli neşirden **tamamlanmadı**; ilk baskının (1935-1938) taramasından tamamlanmalıdır. Liste tam olmayabilir: yaklaşık 110 ayet otomatik taramada eşleştirilemedi. Ayrıntı ve cilt/sayfa yerleri: `arastirma/lisans/elmalili-karsilastirma.json`.
+
+Açık kalanlar: (0) Elmalılı'daki eksik ayetlerin ilk baskıdan tamamlanması, (1) mealin `durum` onayı (site sahibi verir; onaysız meal canlıda görünmez), (2) iki mealin basılı eski bir nüshayla daha geniş karşılaştırılması (kuranmeali.com metninin hangi baskıya dayandığı bilinmiyor; şimdiye kadar İzmirli 5, Elmalılı 70 ayette karşılaştırıldı), (3) İzmirli'nin dijital metninde yer yer dizgi kusurları var (ör. “Yusuf u”); tek tek düzeltilmedi.
 <!-- /MEAL-DURUMU -->
 
 ## Hadis, tefsir ve fıkıh metinleri
@@ -69,6 +85,7 @@ Konu sayfalarında çağdaş (telifli olabilecek) kaynaklar kendi cümlelerimizl
 - Akademik makale ve kitaplar: her biri `src/content/kaynaklar/` içinde künyesiyle durur. Açık lisanslı olduğu görülenler: Smith–Wolfinger 2024 (CC BY), EMHJ 2023 deve idrarı makalesi (CC BY-NC-SA 3.0 IGO). Diğerleri telifli kabul edildi.
 - Çağdaş hadis âlimlerinin (el-Elbânî, Şuayb el-Arnaût) tahkik notları kopyalanmaz; yalnız verdikleri hüküm aktarılır.
 - Pew sayfasında alıntı sayısı fazladır (yaklaşık 25 kısa parça); istenirse azaltılabilir.
+- **Site sahibinin kararı (31.12.2026):** bu kısa alıntılar şimdilik kalır; telif açısından sorun olup olmadığı bir bilene sorulacak. Sorulacak kişiye verilecek tam döküm (hangi kaynaktan kaç alıntı, kaç harf): `KULLANILAN-KAYNAKLAR.md` (`node scripts/kaynak-ozeti.mjs` üretir).
 - Şerhu'l-Makāsıd alıntıları OpenITI'nin GitHub deposundaki dijital metinden, Tehâfütü't-Tehâfüt alıntıları OpenITI/DARE metninden, Hume alıntıları Project Gutenberg'den alındı. OpenITI deposunun lisansı doğrulanmadı; siteye yalnız kısa alıntılar girdi.
 
 ## Türetilmiş veri ve görseller

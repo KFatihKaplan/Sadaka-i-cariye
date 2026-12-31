@@ -48,7 +48,7 @@ console.log('ayrılma', buyuk.map((b) => b.ayri), '15° 1° en çok', enCokKucuk
 
 const veri = {
   baslik: 'Aynı kural, başka son: iki çift sarkaç',
-  aciklama: 'Ucuna ikinci bir sarkaç bağlanmış iki sarkaç aynı yerden bırakılıyor; ikisi de hiç şaşmadan aynı hareket kuralına uyuyor. Tek fark, birinin gözle görülmeyecek kadar farklı bir açıyla başlaması. Başlat ve ne zaman ayrıldıklarına bak. Sonra farkı “Yok” yap ya da açıyı küçült.',
+  aciklama: 'Bilimdeki kaos kuralsızlık değildir; burada kendin görebilirsin. Ucuna ikinci bir sarkaç bağlanmış iki sarkaç aynı yerden bırakılıyor; ikisi de hiç şaşmadan aynı hareket kuralına uyuyor. Tek fark, birinin gözle görülmeyecek kadar farklı bir açıyla başlaması. Başlat ve ne zaman ayrıldıklarına bak. Sonra farkı “Yok” yap ya da açıyı küçült.',
   adlar: ['Birinci sarkaç', 'İkinci sarkaç (açısı biraz fazla)'],
   sure: 20,
   esik: 50,
@@ -69,7 +69,7 @@ const veri = {
   },
   notlar: [
     `Bu, sürtünmesiz ve kolları 1 metre olan ideal bir sarkacın bilgisayar benzetimidir. 120° ile bırakıldığında uçların yarım metre ayrılması 0,01° farkla ${sn(buyuk[1].ayri)} saniye, 0,1° farkla ${sn(buyuk[2].ayri)} saniye, 1° farkla ${sn(buyuk[3].ayri)} saniye sürer. 15° ile bırakıldığında 1° fark bile 20 saniyede en çok ${sn(enCokKucuk)} cm açar.`,
-    'Dürüst bir not: Büyük açıda yaklaşık 12-15 saniyeden sonra bilgisayarın yuvarlama ve adım hataları da büyür. Yani son saniyelerde gördüğün yol, gerçek bir sarkacın izleyeceği yol değildir. Kaosun anlattığı da tam budur.',
+    'Benzetimin sınırı: Büyük açıda yaklaşık 12-15 saniyeden sonra bilgisayarın yuvarlama ve adım hataları da büyür. Yani son saniyelerde gördüğün yol, gerçek bir sarkacın izleyeceği yol değildir. Kaosun anlattığı da tam budur.',
   ],
   kaynaklar: [
     { ad: 'Shinbrot ve diğerleri, Chaos in a double pendulum (1992)', url: 'https://doi.org/10.1119/1.16860' },
@@ -84,7 +84,7 @@ const konu = {
   bolum: 'kelam',
   durum: 'incelemede',
   sira: 16,
-  kisaCevap: 'İkisi bir arada. Ölçebildiğimiz kadarıyla doğa, çok uzak gökadalarda da aynı yasalarla işler. Bilimdeki “kaos” yasasızlık değildir: yasaya uyduğu hâlde başlangıçtaki küçücük farkı hızla büyüten, bu yüzden uzun süre öngörülemeyen davranıştır. Kelam âlimleri bu düzenden, onu kuran bilgi ve kudret sahibi bir Yaratıcı\'ya ulaşır; buna nizam delili denir. Delilin ciddi itirazları vardır ve tek başına her şeyi ispatlamaz, ama düşünen için güçlü bir işarettir.',
+  kisaCevap: 'Evrende düzen var ve bilimdeki “kaos” bunu bozmaz. Çünkü bilimde kaos kuralsızlık değildir: Yasaya uyan bir sistemin, başlangıçtaki küçücük farkı hızla büyütmesidir. “Evren kaos, öyleyse yaratıcı yok” itirazı kelimeyi bambaşka bir anlamda kullanır. Ölçebildiğimiz kadarıyla doğa, çok uzak gökadalarda da aynı yasalarla işler. Gazzâlî ve Râzî gibi kelam âlimleri bu düzenden, bilen ve kudretli bir Yaratıcı\'ya ulaşır (nizam delili): Düzgün bir yazı nasıl yazanın bilgisini gösterirse, düzenli evren de Yapan\'ını gösterir.',
   gorsel: { tur: 'ozel', bilesen: 'CiftSarkac', ad: 'Çift sarkaç deneyi', veri },
   dayanaklar: ['ayet', 'akil', 'veri'],
   ayetler: [
@@ -92,37 +92,37 @@ const konu = {
       ref: '67:3-4',
       asama: 'Yaratılışta uyumsuzluk ara',
       ozet: 'İnsanı göğe tekrar tekrar bakıp bir kusur aramaya çağırır.',
-      aciklama: 'Ayetteki “tefâvüt” kelimesini Râzî parçaların birbirine uymaması diye açıklar. Kurtubî\'ye göre anlam şudur: Şekilleri ve nitelikleri farklı olsa da yaratılışta eğrilik, çelişki ve uyumsuzluk göremezsin. Yani ayet her şeyin tıpatıp aynı olduğunu değil, farklı şeylerin birbirine uyduğunu söyler. Kurtubî\'nin aktardığı başka bir görüşe göre söz yalnız gökler hakkındadır. Ayeti modern bir fizik yasasının haberi gibi okumak bu tefsirlerin söylediğinden fazlasını söylemek olur.',
+      aciklama: 'Ayetteki “tefâvüt” kelimesini Râzî parçaların birbirine uymaması diye açıklar. Kurtubî\'ye göre anlam şudur: Şekilleri ve nitelikleri farklı olsa da yaratılışta eğrilik, çelişki ve uyumsuzluk göremezsin. Yani ayet her şeyin tıpatıp aynı olduğunu değil, farklı şeylerin birbirine uyduğunu söyler.',
       aciklamaAtiflari: a('razi-tefavut', 'kurtubi-tefavut'),
     },
     {
       ref: '36:40',
       asama: 'Her birinin kendi yolu var',
       ozet: 'Güneş, ay, gece ve gündüz birbirinin alanına girmez.',
-      aciklama: 'Kurtubî\'nin aktardığı bir açıklamaya göre güneşin de ayın da kendi alanı vardır; Allah kurduğu bu düzeni kaldırıncaya kadar biri diğerinin alanına girmez. Burada iki fikir yan yanadır: Düzen vardır, ama kendi başına ayakta duran sonsuz bir düzen değildir.',
+      aciklama: 'Kurtubî\'nin aktardığı bir açıklamaya göre güneşin de ayın da kendi alanı vardır; Allah kurduğu bu düzeni kaldırıncaya kadar biri diğerinin alanına girmez. Düzen vardır; onu kuran da, dilediğinde kaldıracak olan da Allah\'tır.',
       aciklamaAtiflari: a('kurtubi-yasin'),
     },
   ],
   bolumler: [
     {
-      baslik: 'Her yerde aynı yasalar mı?',
+      baslik: 'Bilimde kaos ne demek?',
       katman: 'aciklama',
       metin: [
-        'Bunu sınamanın bir yolu, doğanın temel sayılarını uzakta ve geçmişte ölçmektir. Örneğin “ince yapı sabiti” elektromanyetik kuvvetin şiddetini belirler. Uzak bir gök cisminden gelen ışık, yolda geçtiği gaz bulutlarının izini taşır; bu izden sayının orada ve o zamanda kaç olduğu hesaplanır.',
-        'Subaru teleskobuyla yapılan ölçümlerde, milyonda birkaçlık hata payı içinde hiçbir değişim görülmedi. Oklo\'da 1,8 milyar yıl önce çalışmış doğal nükleer reaktörün izlerinden de değişimin milyarda yaklaşık 10\'dan küçük olduğu sonucu çıkarıldı.',
-        'Yine de kesin konuşmayalım. 2011\'de bir ekip, bu sayının gökyüzünün bir yönünden ötekine çok az değiştiğine dair işaret bulduğunu yazdı; ölçüm hatası olabileceğini de ekledi. Daha sonraki bir çalışma, eski verilerin büyük olasılıkla ayar bozulmalarından etkilendiğini söyledi. 2020\'deki bir çalışma ise zamanla değişim bulmadı, ama yöne bağlı değişim ihtimalini açık bıraktı. En doğru cümle şu: Bugüne kadar baktığımız yerlerde yasalar aynı görünüyor.',
+        'Kaotik bir sistemin denklemi bellidir; aynı başlangıçtan hep aynı sonuç çıkar. Buna belirlenimcilik (determinizm) denir. Stanford Felsefe Ansiklopedisi bunu kesin bir dille söyler: Kaotik davranış her zaman belirlenimcidir. Karışıklık, “belirlenmiş olmak” ile “öngörülebilir olmak” aynı sanıldığı için doğar.',
+        'Peki neden öngöremiyoruz? Çünkü başlangıçtaki ufacık bir fark hızla büyür ve biz hiçbir şeyi sonsuz hassaslıkla ölçemeyiz. Eksik olan evrenin kuralı değil, bizim bilgimizdir. Edward Lorenz 1963\'te bir hava modelinin başlangıçtaki küçük değişikliklere aşırı duyarlı olabileceğini gösterdi.',
+        'Kaosun kendisi bile ölçülebilir. Gerçek bir çift sarkaçla yapılan deneyde belirsizliğin katlanarak büyüdüğü ölçüldü; bulunan hıza göre fark yaklaşık her onda bir saniyede ikiye katlanıyordu. Aynı denklemle çalışan bilgisayar benzetimi de yaklaşık aynı değeri verdi. Yani sarkacın “başına buyrukluğu” bile hesaplanabiliyor.',
+        'Güneş sistemi de bu anlamda kaotiktir: Gezegenlerin yeri birkaç on milyon yıldan ötesi için kesin hesaplanamaz. Ama gezegenler o zaman da yasasız kalmaz; değişen, bizim ne kadar uzağı görebildiğimizdir.',
       ].join('\n\n'),
-      atiflar: a('alfa-subaru-sonuc', 'alfa-oklo', 'alfa-webb', 'alfa-subaru', 'alfa-2020'),
+      atiflar: a('kaos-determinizm', 'kaos-lorenz', 'sarkac', 'laskar-ongoru'),
     },
     {
-      baslik: 'Kaos yasasızlık mıdır?',
+      baslik: 'Uzak gökadalarda da aynı yasalar',
       katman: 'aciklama',
       metin: [
-        'Gündelik dilde kaos “karmakarışık, kuralsız” demektir. Bilimdeki kaos başka bir şeydir. Kaotik bir sistemin denklemi bellidir; aynı başlangıçtan hep aynı sonuç çıkar. Buna belirlenimcilik (determinizm) denir. Ama başlangıçtaki ufacık bir fark hızla büyür. Biz de hiçbir şeyi sonsuz hassaslıkla ölçemediğimiz için uzun vadeyi göremeyiz. Stanford Felsefe Ansiklopedisi karışıklığın kaynağını açıkça söyler: “Belirlenmiş olmak” ile “öngörülebilir olmak” aynı şey değildir.',
-        'Edward Lorenz 1963\'te bir hava modelinin başlangıçtaki küçük değişikliklere aşırı duyarlı olabileceğini gösterdi. Gerçek bir çift sarkaçla yapılan deneyde de belirsizliğin katlanarak büyüdüğü ölçüldü; bulunan hıza göre fark yaklaşık her onda bir saniyede ikiye katlanıyordu. Aynı denklemle çalışan bilgisayar benzetimi de yaklaşık aynı değeri verdi. Yani sarkacın “başına buyrukluğu” bile hesaplanabiliyor.',
-        'Güneş sistemi de bu anlamda kaotiktir. Gezegenlerin yeri birkaç on milyon yıldan ötesi için kesin hesaplanamaz. Beş milyar yıllık 2.501 benzetimin yüzde birinde Merkür\'ün yörüngesi, Venüs\'le veya Güneş\'le çarpışabilecek kadar basıklaştı. Demek ki göklerdeki düzen, “hiçbir şey asla değişmez” demek değildir.',
+        'Yasaların her yerde aynı olup olmadığını sınamanın bir yolu, doğanın temel sayılarını uzakta ve geçmişte ölçmektir. Örneğin “ince yapı sabiti” elektromanyetik kuvvetin şiddetini belirler. Uzak bir gök cisminden gelen ışık, yolda geçtiği gaz bulutlarının izini taşır; bu izden sayının orada ve o zamanda kaç olduğu hesaplanır.',
+        'Subaru teleskobuyla yapılan ölçümlerde, milyonda birkaçlık hata payı içinde hiçbir değişim görülmedi. Oklo\'da 1,8 milyar yıl önce çalışmış doğal nükleer reaktörün izlerinden de değişimin milyarda yaklaşık 10\'dan küçük olduğu sonucu çıkarıldı. Yöne bağlı çok küçük bir değişim arayan çalışmalar ve tartışması Derin bölümündedir.',
       ].join('\n\n'),
-      atiflar: a('kaos-determinizm', 'kaos-lorenz', 'sarkac', 'laskar-ongoru', 'laskar-yuzde'),
+      atiflar: a('alfa-subaru-sonuc', 'alfa-oklo'),
     },
     {
       baslik: 'Hikmet: düzen ne işe yarar?',
@@ -143,33 +143,58 @@ const konu = {
       ].join('\n\n'),
       atiflar: a('gazali-sebep', 'gazali-takdir', 'gazali-fail', 'ibnrusd-sebep'),
     },
+    {
+      baslik: 'Doğanın sabitleri gerçekten hiç değişmiyor mu?',
+      katman: 'derin',
+      metin: [
+        '2011\'de bir ekip, ince yapı sabitinin gökyüzünün bir yönünden ötekine çok az değiştiğine dair işaret bulduğunu yazdı; ölçüm hatası olabileceğini de ekledi. Daha sonraki bir çalışma, eski verilerin büyük olasılıkla ayar bozulmalarından etkilendiğini söyledi. 2020\'deki bir çalışma ise zamanla değişim bulmadı, ama yöne bağlı değişim ihtimalini açık bıraktı.',
+        'En doğru cümle şu: Bugüne kadar baktığımız yerlerde yasalar aynı görünüyor.',
+      ].join('\n\n'),
+      atiflar: a('alfa-webb', 'alfa-subaru', 'alfa-2020'),
+    },
+    {
+      baslik: 'Güneş sistemi ne kadar kararlı?',
+      katman: 'derin',
+      metin: 'Beş milyar yıllık 2.501 benzetimin yüzde birinde Merkür\'ün yörüngesi, Venüs\'le veya Güneş\'le çarpışabilecek kadar basıklaştı. Demek ki göklerdeki düzen, “hiçbir şey asla değişmez” demek değildir; değişimin de yasayla olmasıdır.',
+      atiflar: a('laskar-yuzde'),
+    },
+    {
+      baslik: 'Delilin kapsamı ve süren tartışmalar',
+      katman: 'derin',
+      metin: [
+        'Nizam delili kudret ve bilgi sahibi bir Yapan\'a götürür; Gazzâlî ve Râzî de ondan bu sonucu çıkarır. Kaos teorisi ise bir fizik ve matematik konusudur: Allah\'ın ne varlığını ne yokluğunu ispatlar. “Kaos delili bozmaz” cümlesi bizim çıkarımımızdır.',
+        'Delile yöneltilen en güçlü itiraz Hume\'unkidir ve tartışma bugün de sürüyor. Çağdaş felsefede düzenliliğin açıklama istediğini savunanlar olduğu gibi, onun açıklama gerektirmeyen bir temel olgu olabileceğini söyleyenler de vardır. Açıklama isteyenlerden Hildebrand ile Metcalf\'ın “ilahî irade” dediği varlık da klasik anlamdaki Tanrı olmak zorunda değildir.',
+        'İki aşırılıktan da kaçınmak gerekir. “Bu evrenin tesadüfen oluşma ihtimali şu kadar sıfırlı bir sayıdır” demek doğru olmaz; evrenler için böyle bir olasılığın anlamlı biçimde tanımlanıp tanımlanamayacağı tartışmalıdır. Mülk 3-4\'ü modern bir fizik yasasının haberi gibi okumak da burada verilen tefsirlerin söylediğinden fazlasını söylemek olur.',
+      ].join('\n\n'),
+      atiflar: a('gazali-kudret', 'razi-ilim', 'sep-yasa', 'sep-irade', 'sep-ince-ayar'),
+    },
   ],
   adimlarBasligi: 'Delil: düzenden Yaratıcı\'ya nasıl varılır?',
   hukumAdimlari: [
     { metin: 'Evrende uyum ve düzen vardır. Gazzâlî “muhkem” derken tertip, nizam ve uyumu kastettiğini söyler; bunun gözlemle bilindiğini, insanın kendi organlarına bakmasının yeteceğini belirtir.', dayanak: 'veri', atiflar: a('gazali-kudret') },
     { metin: 'Düzenli iş, bilgi ve kudret ister. Gazzâlî\'nin örneği yazıdır: Düzgün satırlar gören birinin, onları yazanın yazı bilip bilmediğinden kuşku duyması akla uymaz.', dayanak: 'akil', atiflar: a('gazali-yazi') },
     { metin: 'Kur\'an da göğe bakmaya çağırır. Râzî, Mülk 3\'ten aynı sonucu çıkarır: Gökler sağlam ve düzenli yaratılmıştır; işi böyle olan her fail bilendir; öyleyse Allah her şeyi bilir.', dayanak: 'ayet', atiflar: a('razi-ilim') },
-    { metin: 'Kaos bu delili bozmaz, çünkü kaotik hareket de yasaya uyar. Delilin dayandığı düzen “her şey öngörülebilir” iddiası değil, işleyişin kurallı olmasıdır. Bu adım bizim çıkarımımızdır; kaos teorisi ne Allah\'ın varlığını ne yokluğunu ispatlar.', dayanak: 'akil', atiflar: a('kaos-determinizm') },
+    { metin: 'Kaos bu delili bozmaz, çünkü kaotik hareket de yasaya uyar. Delil “her şey öngörülebilir” demez; “işleyiş kurallıdır” der. Kaos teorisi de tam olarak kurallı sistemleri inceler.', dayanak: 'akil', atiflar: a('kaos-determinizm') },
   ],
   itirazlar: [
     {
       itiraz: 'Evren bir ev ya da saat değil. Evlerin yapıldığını gördük, ama hiç evren yapıldığını görmedik. Belki madde, düzenin kaynağını kendi içinde taşıyor. Tasarlandıysa bile neden tek ve kusursuz bir Tanrı? Belki acemice denenmiş nice dünyadan biri bu, belki de birkaç ilahın ortak işi. (David Hume\'un itirazı)',
-      cevap: 'Bu, delile yöneltilen en güçlü itirazdır ve bir kısmı haklıdır: Düzen tek başına Yaratıcı\'nın birliğini, kusursuzluğunu veya vahyi ispatlamaz. Kelam kitapları da bunlar için ayrı deliller kurar. Nizam delilinden, Gazzâlî ve Râzî\'nin yaptığı gibi kudret ve bilgi sonucunu çıkarmak daha ölçülüdür.\n\nBenzetme kısmına gelince, delil “evren saate benziyor” cümlesine mecbur değildir. Soru şudur: Neden kuralsızlık değil de kurallı bir işleyiş var? “Yasalar öyle, işte o kadar” demek mümkündür; ama bu, düzeni açıklamak değil, açıklamayı orada bırakmaktır. Çağdaş felsefede bu düşünceyi savunanlar olduğu gibi, düzenliliğin açıklama gerektirmeyen bir temel olgu olabileceğini söyleyenler de vardır. Tartışma bitmiş değildir.',
-      atiflar: a('hume-benzerlik', 'hume-birlik', 'hume-duzen', 'sep-yasa'),
+      cevap: 'Delil “evren saate benziyor” cümlesine mecbur değildir. Soru şudur: Neden kuralsızlık değil de kurallı bir işleyiş var? “Yasalar öyle, işte o kadar” demek düzeni açıklamak değil, açıklamayı orada bırakmaktır. Çağdaş felsefeciler Hildebrand ile Metcalf\'a göre yasalar böyle temel sayılırsa, onlarda düzenliliği kayıran bir şey kalmaz. İkisi, düzenliliği ilahî iradeyle açıklamanın başlıca rakiplerinden daha güçlü göründüğü sonucuna varır.\n\nMaddenin düzeni kendi içinde taşıdığını söylemek de soruyu bitirmez: Bu kurallı madde neden var?\n\nCevabın sınırı şudur: Düzen tek başına Yaratıcı\'nın birliğini, kusursuzluğunu veya vahyi ispatlamaz; kelam kitapları bunlar için ayrı deliller kurar.',
+      atiflar: a('hume-benzerlik', 'hume-birlik', 'hume-duzen', 'sep-yasa', 'sep-irade'),
     },
     {
       itiraz: 'Canlılardaki düzeni evrim açıklıyor. Doğal seçilim, tasarlanmış gibi duran organları tasarımcıya ihtiyaç duymadan ortaya çıkarabiliyor.',
-      cevap: 'Delili “Bilim şunu açıklayamıyor, demek ki Allah yaptı” diye kurarsan bu itiraz gerçekten yıkıcıdır; bilim boşluğu doldurdukça delil küçülür. O yüzden delili bilinmeyene değil, bilinene dayandırmak daha sağlamdır: Doğal seçilimin işlemesi için de kararlı yasalar gerekir ve soru bu yasalara taşınır.\n\nBunun da bir sınırı var: Organlardaki uyum, artık yüzyıllar önceki kadar doğrudan bir delil sayılmıyor. Evrimin dinle ilişkisi ise bu sayfanın dışında kalan ayrı bir konudur.',
+      cevap: 'Doğal seçilimin işlemesi için de kararlı yasalar gerekir. Nizam delili tam da bu yasaları sorar: Canlıları ortaya çıkarabilen bu kurallı işleyiş nereden geliyor? Delil bilinmeyene değil, bilinene dayanır; bilim yeni bir yasa buldukça düzen kaybolmaz, daha iyi görünür.\n\n“Bilim şunu açıklayamıyor, demek ki Allah yaptı” demek ise başka bir şeydir; bilim boşluğu doldurdukça o söz küçülür. Cevabın sınırı şudur: Organlardaki uyum, artık yüzyıllar önceki kadar doğrudan bir delil sayılmıyor. Evrimin dinle ilişkisi ayrı bir konudur.',
       atiflar: a('sep-evrim'),
     },
     {
       itiraz: 'Belki sayısız evren var ve biz doğal olarak yaşama uygun olanındayız. Uygun olmasaydı bu soruyu soracak kimse de olmazdı.',
-      cevap: 'Çoklu evren ciddiye alınan bir fikirdir, ama tartışmalıdır. Çarpıcı bir sonuca bakıp “Demek ki çok deneme yapılmış” demenin bir akıl yürütme hatası olduğunu savunanlar vardır (ters kumarbaz yanılgısı). Ayrıca evrenleri üreten bir işleyiş varsa, onun yasası için de aynı soru sorulabilir.\n\nÖte yandan “Bu evrenin tesadüfen oluşma ihtimali şu kadar sıfırlı bir sayıdır” demekten de kaçınmak gerekir; evrenler için böyle bir olasılığın anlamlı biçimde tanımlanıp tanımlanamayacağı tartışmalıdır.',
-      atiflar: a('sep-kumar', 'sep-ince-ayar'),
+      cevap: 'Evrenleri üreten bir işleyiş varsa onun da bir yasası vardır ve aynı soru onun için sorulur: Bu kurallı işleyiş neden var? Yani çoklu evren, soruyu cevaplamaz; bir basamak geriye taşır.\n\nAyrıca çarpıcı bir sonuca bakıp “Demek ki çok deneme yapılmış” demenin bir akıl yürütme hatası olduğunu savunanlar vardır; Ian Hacking buna ters kumarbaz yanılgısı der. Çoklu evren ciddiye alınan, ama tartışmalı bir fikirdir.',
+      atiflar: a('sep-kumar'),
     },
     {
       itiraz: 'Depremler, hastalıklar, çarpışan gök cisimleri var. Bu nasıl kusursuz düzen? Hume\'un kitabında söylendiği gibi, makinenin işçiliği pek de iyi görünmüyor.',
-      cevap: 'Nizam delili “Her şey insanın rahatına göre ayarlıdır” demez; işleyişin kurallı olduğunu söyler. Deprem de, çarpışma da aynı yasalarla olur. Kaffâl, Mülk 3\'teki uyumun Yapan\'ın hikmetini göstermede de olabileceğini, yani yaratılışın boşuna olmadığını belirtir.\n\nFakat bu, acının neden var olduğunu açıklamaz. Kötülük meselesi başlı başına bir sorudur. Acı çeken birine “Ama evren düzenli” demek de cevap olmaz.',
+      cevap: 'Nizam delili “Her şey insanın rahatına göre ayarlıdır” demez; işleyişin kurallı olduğunu söyler. Deprem de, çarpışma da aynı yasalarla olur. Kaffâl, Mülk 3\'teki uyumun Yapan\'ın hikmetini göstermede de olabileceğini, yani yaratılışın boşuna olmadığını belirtir.\n\nBu, acının neden var olduğunu açıklamaz; kötülük meselesi başlı başına bir sorudur ve acı çeken birine “Ama evren düzenli” demek cevap olmaz.',
       atiflar: a('hume-kusur', 'razi-kaffal'),
     },
   ],
@@ -188,11 +213,17 @@ const konu = {
   etiketler: ['kelam', 'nizam delili', 'kaos', 'evren', 'bilim'],
 };
 
+// Açıklama katmanının en başında, ayetlerden önce görünen giriş (atıfları "Bilimde kaos ne demek?" bölümünde).
+const giris = [
+  'Gündelik dilde kaos “karmakarışık, kuralsız” demektir. Bilimde ise kaos, **kurallı bir sistemin başlangıç koşullarına aşırı duyarlı olmasıdır**. Yukarıda büyük açıyla bırakılan sarkaçlar böyledir: Kuralları hiç değişmez, yalnız küçücük bir fark hızla büyür.',
+  '“Evren kaos, öyleyse düzen de yaratıcı da yok” diyen itiraz bu iki anlamı karıştırır. Bilimin “kaotik” dediği sistem düzensiz değil, yasaya uyan bir sistemdir. Stanford Felsefe Ansiklopedisi\'nin [kaos maddesi](https://plato.stanford.edu/entries/chaos/) de kaotik davranışın her zaman belirlenimci olduğunu, yani aynı başlangıçtan hep aynı sonucun çıktığını söyler.',
+].join('\n\n');
+
 const kelime = konu.kisaCevap.split(/\s+/).length;
 if (kelime > 80) throw new Error(`Özet ${kelime} kelime`);
 const NOT = '# Bu içerik İNCELEMEDEDİR. Kaynaklarıyla karşılaştırılıp onaylanmadan "durum: onayli" yapılmamalıdır.\n';
 // Başka bir konu aynı kaynağı yazmış olabilir: var olanın üzerine yazılmaz.
 dosyalariYaz(KOK, {
   ...Object.fromEntries(Object.entries(kaynaklar).filter(([id]) => !existsSync(join(KOK, `src/content/kaynaklar/${id}.yaml`))).map(([id, k]) => [`src/content/kaynaklar/${id}.yaml`, yaz(k, 0) + '\n'])),
-  'src/content/konular/duzen-ve-kaos.md': `---\n${NOT}${yaz(konu, 0)}\n---\n`,
+  'src/content/konular/duzen-ve-kaos.md': `---\n${NOT}${yaz(konu, 0)}\n---\n\n${giris}\n`,
 });

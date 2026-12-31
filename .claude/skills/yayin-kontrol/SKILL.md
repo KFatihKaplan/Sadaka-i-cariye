@@ -27,3 +27,11 @@ Sırayla çalıştır; biri kırmızıysa devam etme.
 - Görüntülerdeki alt ortadaki koyu çubuk Astro'nun geliştirme araç çubuğudur; sitede yoktur.
 - Git Bash `/depo-adi` gibi değerleri Windows yoluna çevirir; alt yol denemesinde `MSYS_NO_PATHCONV=1`.
 - `npm audit`: svgo zincirindeki uyarılar Astro'nun derleme zamanı bağımlılığından gelir; `npm audit fix --force` Astro'yu eski sürüme düşürür, **çalıştırma**.
+
+## Kitaplık (okuyucu ve kelime testi) için ek kontroller
+
+- Canlı derlemede (`npm run build`) `dist/kitaplik/kuran/<sayfa>/index.html` içinde `data-meal-metni` bulunmamalı (meal `onayli` değilse), `dist/kitaplik/kelime-verisi.json` boş olmalı (konu onaylı değilse), HTML'de “TASLAK” geçmemeli.
+- Kelime işaretlemesi sayımla tutmalı: `/kitaplik/kelime-verisi.json` içindeki her ayet için, okuyucuda gösterilen metinde (sure başı besmelesi ayrılmış hâliyle) eşleşen kelime sayısı `kez` değerine eşit olmalı. 31.12.2026'da 3.621 ayet×kural denetiminde fark 0 çıktı. Sayım betiği ya da `besmelesiz()` değişirse yeniden denetle.
+- 360 px'te taşma ölçümü: `/kitaplik/kuran/48/` (en uzun ayet), `/kitaplik/kuran/604/`, `/kitaplik/kuran/`, `/kitaplik/kelime-testi/`.
+- Ekran görüntüsü betiğinde art arda okuyucu sayfaları tek iş dosyasında “Inspected target navigated or closed” hatası verebiliyor; her sayfayı ayrı iş dosyasıyla çek.
+- `node scripts/meal-tam-al.mjs` çıktısında `SORUN` satırı 0 olmalı; `NOT` satırları kaynağın tutarsız olduğu ve kuralla çözülen yerlerdir (LISANSLAR.md'de yazılı).

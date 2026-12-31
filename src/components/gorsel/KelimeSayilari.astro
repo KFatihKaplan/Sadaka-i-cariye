@@ -2,6 +2,7 @@
 // KelimeSayilari: seçilen kelimenin, seçilen sayma kuralına göre kaç kez geçtiğini ve hangi ayetlerde geçtiğini gösterir.
 // Sayılar veri içindeki ayet listelerinden hesaplanır; ayetin tam metni gösterilmez (yalnız referans ve kelime biçimi).
 import { ayetAdi } from '../../lib/kuran';
+import { yol } from '../../lib/yollar';
 
 interface Bicim { b: string; a: string }
 interface Kaynak { ad: string; url: string }
@@ -116,9 +117,14 @@ const paket = JSON.stringify({ turler: veri.turler, kurallar: veri.kurallar, kel
     ))}.
   </p>
   <script type="application/json" data-paket is:inline set:html={paket} />
+  <a class="kendin-say" href={yol('/kitaplik/kelime-testi/')}>Kendin say: her geçişi mushaf sayfasında işaretli gör →</a>
 </figure>
 
 <style>
+  .kendin-say {
+    display: inline-flex; align-items: center; min-height: 48px; margin-top: var(--b4); padding: 0 var(--b5); text-decoration: none;
+    font: 700 .92rem var(--yazi-arayuz); color: var(--vurgu-metin); background: var(--vurgu); border-radius: var(--yaricap-dugme);
+  }
   .gorsel {
     display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--b4); margin: 0; padding: var(--b4); min-width: 0;
     background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk);

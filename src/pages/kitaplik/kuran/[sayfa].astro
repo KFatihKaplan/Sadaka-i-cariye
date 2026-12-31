@@ -1,0 +1,328 @@
+---
+// KUR'AN OKUYUCU: mushafın 604 sayfası, her biri ayrı adreste (/kitaplik/kuran/50/).
+// Sağda Arapça sayfa (Tanzil, değiştirilmeden), solda aynı sayfanın meali; telefonda alt alta.
+// Metinler elle yazılmaz: Arapça ve sayfa bölünmesi Tanzil'den, meal meal-tam/ dosyalarından gelir.
+// Canlı derlemede yalnız "onayli" meal görünür; onaylı meal yoksa sayfa yalnız Arapça metinle yayımlanır.
+import Temel from '../../../layouts/Temel.astro';
+import { ayetNotlari } from '../../../lib/ayet-notlari';
+import { taslaklarGorunur } from '../../../lib/icerik';
+import { ayetinSayfasi, mealKaynakAdresi, mealMetni, MEALLER, mushafSayfasi, SAYFA_SAYISI, SURE_SAYISI, sureAdi, sureAyetSayisi, sureBilgisi } from '../../../lib/kuran';
+import { yol } from '../../../lib/yollar';
+
+export function getStaticPaths() {
+  return Array.from({ length: SAYFA_SAYISI }, (_, i) => ({ params: { sayfa: String(i + 1) } }));
+}
+
+const no = Number(Astro.params.sayfa);
+const sayfa = mushafSayfasi(no);
+const mealler = MEALLER.filter((m) => taslaklarGorunur || m.durum === 'onayli');
+const notlar = await ayetNotlari();
+const notlu = sayfa.ayetler.filter((a) => notlar.has(a.anahtar));
+
+const arapRakam = (sayi: number) => String(sayi).replace(/\d/g, (r) => '٠١٢٣٤٥٦٧٨٩'[Number(r)]!);
+const sureAdlari = sayfa.sureler.map(sureAdi).join(', ');
+const adres = (n: number) => yol(`/kitaplik/kuran/${n}/`);
+const kimlik = (a: { sure: number; ayet: number }) => `a-${a.sure}-${a.ayet}`;
+const DONEM = { mekki: 'Mekke döneminde indi', medeni: 'Medine döneminde indi' } as const;
+
+/** Mealde, kaynağın birlikte çevirdiği ayetler tek paragrafta gösterilir. */
+function mealSatirlari(mealKimligi: string) {
+  return sayfa.ayetler.flatMap((a, sira) => {
+    const meal = mealMetni(mealKimligi, a.anahtar);
+    const onceki = sira > 0 && sayfa.ayetler[sira - 1]!.sure === a.sure ? mealMetni(mealKimligi, sayfa.ayetler[sira - 1]!.anahtar) : undefined;
+    if (meal?.birlikte && onceki?.birlikte === meal.birlikte && onceki.metin === meal.metin) return [];
+    return [{ a, meal }];
+  });
+}
+const sureler = Array.from({ length: SURE_SAYISI }, (_, i) => ({ no: i + 1, ad: sureAdi(i + 1), sayfa: ayetinSayfasi(i + 1, 1) }));
+const durum = mealler.some((m) => m.durum !== 'onayli') ? 'taslak' : 'onayli';
+---
+
+<Temel baslik={`Kur'an, ${no}. sayfa (${sureAdlari})`} aciklama={`Kur'an-ı Kerîm ${no}. sayfa: ${sureAdlari}. Arapça metin ve Türkçe meal yan yana.`} durum={durum}>
+  <nav class="ekmek" aria-label="Konum"><a href={yol('/kitaplik/')}>Kitaplık</a> › <a href={yol('/kitaplik/kuran/')}>Kur'an</a> › {no}. sayfa</nav>
+
+  <div class="okuyucu" data-okuyucu data-sayfa={no} data-son={SAYFA_SAYISI} data-taban={yol('/kitaplik/kuran/')} data-kelime-verisi={yol('/kitaplik/kelime-verisi.json')} data-kelime-testi={yol('/kitaplik/kelime-testi/')}>
+    <header class="ust">
+      <h1>{sureAdlari} <span>· {no}. sayfa · {sayfa.cuz}. cüz</span></h1>
+      <div class="araclar">
+        <span class="hizli">
+          {no < SAYFA_SAYISI && <a rel="next" href={adres(no + 1)} data-sonraki aria-label={`Sonraki sayfa: ${no + 1}`}><span aria-hidden="true">‹</span> {no + 1}</a>}
+          {no > 1 && <a rel="prev" href={adres(no - 1)} data-onceki aria-label={`Önceki sayfa: ${no - 1}`}>{no - 1} <span aria-hidden="true">›</span></a>}
+        </span>
+        <form class="git" data-sayfaya-git>
+          <label>Sayfa <input type="number" name="sayfa" min="1" max={SAYFA_SAYISI} value={no} inputmode="numeric" /></label>
+          <button type="submit">Git</button>
+        </form>
+        <label class="sure-sec">Sure
+          <select data-sureye-git>
+            {sureler.map((s) => <option value={`${s.sayfa}#a-${s.no}-1`} selected={s.no === sayfa.sureler[0]}>{s.no}. {s.ad}</option>)}
+          </select>
+        </label>
+        {
+          mealler.length > 0 && (
+            <div class="secici" role="group" aria-label="Görünüm">
+              <button type="button" data-gorunum-sec="ikisi" aria-pressed="true">İkisi</button>
+              <button type="button" data-gorunum-sec="arapca" aria-pressed="false">Arapça</button>
+              <button type="button" data-gorunum-sec="meal" aria-pressed="false">Meal</button>
+            </div>
+          )
+        }
+        {
+          mealler.length > 1 && (
+            <div class="secici" role="group" aria-label="Meal seçimi">
+              {mealler.map((m, sira) => <button type="button" data-meal-sec={m.kimlik} aria-pressed={sira === 0 ? 'true' : 'false'}>{m.kisaAd}</button>)}
+            </div>
+          )
+        }
+      </div>
+    </header>
+
+    <div class="kelime-cubugu" hidden data-kelime-cubugu role="status" aria-live="polite"></div>
+
+    <div class="kitap" data-kitap data-gorunum="ikisi">
+      {
+        mealler.length > 0 && (
+          <section class="yaprak meal-yapragi" aria-label="Meal">
+            {mealler.map((m) => (
+              <div class="meal" data-meal-metni={m.kimlik}>
+                {mealSatirlari(m.kimlik).map(({ a, meal }) => (
+                  <>
+                    {a.sureBasi && (
+                      <h2 class="sure-basi">
+                        {sureAdi(a.sure)} Sûresi
+                        <small>{a.sure}. sure · {sureAyetSayisi(a.sure)} ayet · {DONEM[sureBilgisi(a.sure).donem]}</small>
+                      </h2>
+                    )}
+                    <p data-a={a.anahtar} tabindex="-1">
+                      <a class="no" href={`#${kimlik(a)}`} title={`${sureAdi(a.sure)} ${meal?.birlikte ?? a.ayet}`}>{meal?.birlikte ?? a.ayet}</a>
+                      {meal ? meal.metin : <mark class="eksik">[KAYNAK GEREKLİ]</mark>}
+                      {notlar.has(a.anahtar) && (
+                        <button type="button" class="not-dugmesi" popovertarget={`not-${kimlik(a)}`} data-not-dugmesi aria-label={`${sureAdi(a.sure)} ${a.ayet}: bu ayet hangi konuda geçiyor?`}>konu</button>
+                      )}
+                      {meal?.uyari && <small class="meal-uyarisi">{meal.uyari}</small>}
+                    </p>
+                  </>
+                ))}
+                <footer>
+                  <span>{m.kunye}{m.durum !== 'onayli' && <em> · Doğrulanmadı: {m.dogrulama}</em>}</span>
+                  <a href={mealKaynakAdresi(sayfa.ayetler[0]!.sure, sayfa.ayetler[0]!.ayet)} rel="noopener external">Kaynakta gör</a>
+                </footer>
+              </div>
+            ))}
+            <span class="sayfa-no" aria-hidden="true">{no}</span>
+          </section>
+        )
+      }
+
+      <section class="yaprak arapca-yapragi" aria-label="Arapça metin" lang="ar" dir="rtl">
+        <div class="arapca">
+          {sayfa.ayetler.map((a) => (
+            <>
+              {a.sureBasi && <span class="sure-basi" role="heading" aria-level="2"><span class="sure-adi">{sureBilgisi(a.sure).arapcaAd}</span><small lang="tr" dir="ltr">{sureAdi(a.sure)} Sûresi</small></span>}
+              {a.besmele && <span class="besmele">{a.besmele}</span>}
+              <span class="ayet" id={kimlik(a)} data-a={a.anahtar}><span class="m" data-m>{a.arapca}</span>{' '}{
+                notlar.has(a.anahtar)
+                  ? <button type="button" class="isaret notlu" popovertarget={`not-${kimlik(a)}`} data-not-dugmesi aria-label={`${sureAdi(a.sure)} ${a.ayet}: bu ayet hangi konuda geçiyor?`} lang="tr">{`\u06DD${arapRakam(a.ayet)}`}</button>
+                  : <span class="isaret" aria-hidden="true">{`\u06DD${arapRakam(a.ayet)}`}</span>
+              }</span>{' '}
+            </>
+          ))}
+        </div>
+        <footer lang="tr" dir="ltr">Kur'an metni: <a href="https://tanzil.net" rel="noopener external">Tanzil Project (tanzil.net)</a></footer>
+        <span class="sayfa-no" aria-hidden="true" lang="tr">{no}</span>
+      </section>
+    </div>
+
+    <nav class="cevir" aria-label="Sayfa çevir">
+      {no < SAYFA_SAYISI ? <a class="sonraki" rel="next" href={adres(no + 1)} data-sonraki><span aria-hidden="true">‹</span> Sonraki sayfa <b>{no + 1}</b></a> : <span />}
+      <a class="fihrist" href={yol('/kitaplik/kuran/')}>Sureler</a>
+      {no > 1 ? <a class="onceki" rel="prev" href={adres(no - 1)} data-onceki>Önceki sayfa <b>{no - 1}</b> <span aria-hidden="true">›</span></a> : <span />}
+    </nav>
+    <p class="ipucu">Mushaf sağdan sola açılır: sonraki sayfa solda. Klavyede ← ve → tuşlarıyla, telefonda sayfayı yana kaydırarak çevirebilirsin.</p>
+
+    {
+      notlu.length > 0 && (
+        <section class="notlar" aria-labelledby="notlar-baslik">
+          <h2 id="notlar-baslik">Bu sayfadaki ayetler hangi sorularda geçiyor?</h2>
+          <ul>
+            {notlu.map((a) => (
+              <li>
+                <a class="ayet-adi" href={`#${kimlik(a)}`}>{sureAdi(a.sure)} {a.ayet}</a>
+                {notlar.get(a.anahtar)!.map((n) => <a href={yol(n.adres)}>{n.soru}</a>)}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    {
+      notlu.map((a) => (
+        <div class="not-kutusu" popover id={`not-${kimlik(a)}`} data-not-kutusu>
+          <strong>{sureAdi(a.sure)} {a.ayet}</strong>
+          {notlar.get(a.anahtar)!.map((n) => (
+            <div class="not">
+              <span class="etiket">Bu ayet şu soruda geçiyor</span>
+              <a class="soru" href={yol(n.adres)}>{n.soru}</a>
+              {n.bolum && <p class="kucuk">Bölüm: {n.bolum}</p>}
+              {n.ozet && <p>{n.ozet}</p>}
+              {n.inis && (
+                <>
+                  <span class="etiket">Nasıl indi?{n.zayif && ' (rivayet zayıf ya da tartışmalı)'}</span>
+                  <p>{n.inis}</p>
+                </>
+              )}
+              <p class="kucuk">Kaynaklar ve alıntılar konu sayfasındadır.</p>
+            </div>
+          ))}
+        </div>
+      ))
+    }
+  </div>
+</Temel>
+
+<script>
+  import '../../../scripts/okuyucu';
+</script>
+
+<style>
+  /* Sayfa çevirirken hafif geçiş (destekleyen tarayıcılarda); hareket azaltma açıksa temel.css kapatır. */
+  @view-transition { navigation: auto; }
+
+  .ekmek { font-size: .85rem; color: var(--metin-soluk); margin-bottom: var(--b3); }
+  .ekmek a { text-underline-offset: 3px; }
+  .okuyucu { display: grid; gap: var(--b4); }
+
+  .ust { display: grid; gap: var(--b3); }
+  h1 { font-size: clamp(1.4rem, 3.6vw, 2rem); }
+  h1 span { font: 500 .95rem var(--yazi-arayuz); letter-spacing: 0; color: var(--metin-soluk); white-space: nowrap; }
+  .araclar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b3); font: 600 .85rem var(--yazi-arayuz); color: var(--metin-soluk); }
+  .git, .sure-sec { display: inline-flex; align-items: center; gap: var(--b2); }
+  .git label { display: inline-flex; align-items: center; gap: var(--b2); }
+  input, select, .git button {
+    min-height: var(--dokunma); padding: 0 var(--b3); font: 600 .9rem var(--yazi-arayuz);
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap);
+  }
+  input { width: 5.2em; }
+  select { max-width: 11.5em; }
+  .git button { cursor: pointer; color: var(--vurgu); }
+  .hizli { display: inline-flex; gap: var(--b1); }
+  .hizli a {
+    display: inline-flex; align-items: center; justify-content: center; gap: var(--b1); min-width: 56px; min-height: var(--dokunma); padding: 0 var(--b3);
+    font: 700 .9rem var(--yazi-arayuz); font-variant-numeric: tabular-nums; text-decoration: none;
+    color: var(--vurgu); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap);
+  }
+  .hizli a:hover { border-color: var(--vurgu); }
+  .hizli a[rel="next"] { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  .secici { display: inline-flex; padding: 3px; gap: 2px; background: var(--yuzey-2); border-radius: var(--yaricap-dugme); }
+  .secici button {
+    min-height: 38px; padding: 0 var(--b4); cursor: pointer; font: 600 .85rem var(--yazi-arayuz);
+    color: var(--metin-soluk); background: transparent; border: 0; border-radius: var(--yaricap-dugme);
+  }
+  .secici button[aria-pressed="true"] { color: var(--vurgu-metin); background: var(--vurgu); }
+
+  /* ---- Kitap: masaüstünde açık kitap gibi iki yaprak; telefonda alt alta (önce Arapça) */
+  .kitap { display: grid; gap: var(--b4); }
+  .yaprak {
+    position: relative; display: grid; align-content: start; gap: var(--b4);
+    padding: var(--b5) var(--b4) var(--b6); background: var(--yuzey);
+    border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+  }
+  :global([data-tasarim="a"]) .yaprak { outline: 1px solid var(--cizgi); outline-offset: -7px; }
+  .arapca-yapragi { order: -1; }
+  .kitap[data-gorunum="arapca"] .meal-yapragi, .kitap[data-gorunum="meal"] .arapca-yapragi { display: none; }
+  @media (min-width: 1100px) {
+    .kitap[data-gorunum="ikisi"] { grid-template-columns: 1fr 1fr; gap: 0; }
+    .kitap[data-gorunum="ikisi"] .yaprak { padding: var(--b6) var(--b5) var(--b7); }
+    .kitap[data-gorunum="ikisi"] .meal-yapragi { border-radius: var(--yaricap-buyuk) 0 0 var(--yaricap-buyuk); border-right-style: dashed; }
+    .kitap[data-gorunum="ikisi"] .arapca-yapragi { order: 0; border-left: 0; border-radius: 0 var(--yaricap-buyuk) var(--yaricap-buyuk) 0; }
+    .kitap:not([data-gorunum="ikisi"]) .yaprak { padding: var(--b6) var(--b7) var(--b7); max-width: 760px; margin-inline: auto; width: 100%; }
+  }
+  .sayfa-no {
+    position: absolute; bottom: var(--b3); left: 50%; translate: -50% 0;
+    font: 600 .8rem var(--yazi-arayuz); color: var(--metin-soluk); font-variant-numeric: tabular-nums;
+  }
+
+  .arapca {
+    font-family: var(--yazi-arapca); font-size: clamp(1.4rem, 4.3vw, 1.6rem); line-height: 2.35;
+    text-align: justify; text-align-last: center; direction: rtl;
+  }
+  .arapca .sure-basi {
+    display: grid; justify-items: center; gap: 0; margin: var(--b3) 0 var(--b2); padding: var(--b1) var(--b4);
+    line-height: 1.9; text-align: center; background: var(--yuzey-2); border: 1px solid var(--cizgi); border-radius: var(--yaricap);
+  }
+  .arapca .sure-basi small { font: 600 .75rem var(--yazi-arayuz); color: var(--metin-soluk); line-height: 1.6; }
+  .sure-adi { color: var(--vurgu); }
+  .besmele { display: block; text-align: center; text-align-last: center; }
+  .ayet { border-radius: 4px; scroll-margin-top: var(--b8); }
+  .isaret { color: var(--ikincil); font: inherit; }
+  button.isaret { padding: 0 2px; cursor: pointer; background: var(--vurgu-yumusak); border: 0; border-bottom: 2px solid var(--vurgu); border-radius: 4px; }
+  .ayet:target, .ayet.vurgulu, .meal p.vurgulu { background: var(--vurgu-yumusak); box-shadow: 0 0 0 4px var(--vurgu-yumusak); }
+  .arapca :global(mark) { color: inherit; background: color-mix(in srgb, var(--sus) 38%, transparent); border-radius: 4px; box-shadow: 0 0 0 2px color-mix(in srgb, var(--sus) 38%, transparent); }
+  .arapca :global(mark.sirada) { background: var(--sus); box-shadow: 0 0 0 2px var(--sus); color: var(--yuzey); }
+
+  .meal { display: grid; gap: var(--b3); font: 1.02rem/1.7 var(--yazi-okuma); }
+  .meal p { border-radius: 4px; }
+  .meal .sure-basi { display: grid; gap: 2px; margin-top: var(--b3); padding-bottom: var(--b2); font-size: 1.15rem; border-bottom: 1px solid var(--cizgi); }
+  .meal .sure-basi small { font: 500 .78rem var(--yazi-arayuz); letter-spacing: 0; color: var(--metin-soluk); }
+  .no { margin-right: var(--b2); font: 700 .8rem var(--yazi-arayuz); color: var(--ikincil); text-decoration: none; font-variant-numeric: tabular-nums; }
+  .no:hover { text-decoration: underline; }
+  .meal-uyarisi { display: block; margin-top: var(--b1); padding-inline-start: var(--b3); border-inline-start: 2px solid var(--d-kiyas); font: .78rem/1.5 var(--yazi-arayuz); color: var(--d-kiyas); }
+  .not-dugmesi {
+    margin-left: var(--b2); padding: 1px var(--b2); cursor: pointer; vertical-align: middle;
+    font: 600 .72rem var(--yazi-arayuz); color: var(--vurgu); background: var(--vurgu-yumusak); border: 1px solid var(--vurgu); border-radius: 999px;
+  }
+  .yaprak footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--b2) var(--b4); padding-top: var(--b3); border-top: 1px solid var(--cizgi); font: .76rem/1.5 var(--yazi-arayuz); color: var(--metin-soluk); }
+  .yaprak footer em { font-style: normal; color: var(--d-kiyas); }
+  .yaprak footer a { color: var(--vurgu); text-underline-offset: 3px; white-space: nowrap; }
+  mark.eksik { background: none; }
+
+  .cevir { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: var(--b3); }
+  .cevir a {
+    display: inline-flex; align-items: center; gap: var(--b2); min-height: 48px; padding: 0 var(--b4);
+    font: 600 .9rem var(--yazi-arayuz); text-decoration: none; color: var(--vurgu);
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+  }
+  .cevir a:hover { border-color: var(--vurgu); }
+  .cevir .sonraki { justify-self: start; color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  .cevir .onceki { justify-self: end; }
+  .cevir .fihrist { justify-self: center; }
+  .cevir b { font-variant-numeric: tabular-nums; }
+  @media (max-width: 520px) { .cevir a { padding: 0 var(--b3); font-size: .82rem; } }
+  .ipucu { font-size: .8rem; color: var(--metin-soluk); text-align: center; }
+
+  .kelime-cubugu {
+    position: sticky; top: var(--b8); z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: var(--b2) var(--b4);
+    padding: var(--b3) var(--b4); font: .88rem/1.4 var(--yazi-arayuz);
+    color: var(--metin); background: var(--yuzey); border: 2px solid var(--sus); border-radius: var(--yaricap); box-shadow: var(--golge);
+  }
+  .kelime-cubugu[hidden] { display: none; }
+  @media (min-width: 900px) { .kelime-cubugu { top: var(--b3); } }
+  .kelime-cubugu :global(strong) { font-weight: 700; }
+  .kelime-cubugu :global(.sayi) { font: 800 1.25rem var(--yazi-arayuz); color: var(--vurgu); font-variant-numeric: tabular-nums; }
+  .kelime-cubugu :global(a), .kelime-cubugu :global(button) {
+    display: inline-flex; align-items: center; min-height: 38px; padding: 0 var(--b3); cursor: pointer; text-decoration: none;
+    font: 600 .82rem var(--yazi-arayuz); color: var(--vurgu); background: var(--vurgu-yumusak); border: 1px solid transparent; border-radius: var(--yaricap-dugme);
+  }
+  .kelime-cubugu :global(.gez) { display: flex; flex-wrap: wrap; gap: var(--b2); margin-left: auto; }
+
+  .notlar { display: grid; gap: var(--b3); padding: var(--b4) var(--b5); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); }
+  .notlar h2 { font-size: 1.05rem; }
+  .notlar ul { display: grid; gap: var(--b2); list-style: none; margin: 0; padding: 0; font-size: .92rem; }
+  .notlar li { display: flex; flex-wrap: wrap; gap: var(--b1) var(--b3); }
+  .notlar a { color: var(--vurgu); text-underline-offset: 3px; }
+  .notlar .ayet-adi { font-weight: 700; color: var(--ikincil); text-decoration: none; min-width: 7.5em; }
+
+  .not-kutusu {
+    width: min(92vw, 440px); max-height: min(80vh, 560px); overflow: auto; padding: var(--b4) var(--b5); margin: auto;
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+  }
+  .not-kutusu:popover-open { display: grid; gap: var(--b3); }
+  .not-kutusu::backdrop { background: color-mix(in srgb, var(--metin) 25%, transparent); }
+  .not-kutusu strong { font: 700 1.1rem var(--yazi-baslik); }
+  .not { display: grid; gap: var(--b2); padding-top: var(--b3); border-top: 1px solid var(--cizgi); }
+  .not p { font: .98rem/1.6 var(--yazi-okuma); }
+  .not .kucuk { font: .78rem/1.5 var(--yazi-arayuz); color: var(--metin-soluk); }
+  .etiket { font: 700 .7rem var(--yazi-arayuz); letter-spacing: .08em; text-transform: uppercase; color: var(--ikincil); }
+  .soru { font: 600 1rem/1.4 var(--yazi-arayuz); color: var(--vurgu); text-underline-offset: 3px; }
+</style>

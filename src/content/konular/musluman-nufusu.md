@@ -6,10 +6,10 @@ bolum: "sorular"
 sira: 14
 durum: "incelemede"
 kisaCevap: >-
-  Pew Araştırma Merkezi'nin Kasım 2026 projeksiyonuna göre evet: 2035'te 2,57 milyar Müslüman, 2,52
-  milyar Hristiyan bekleniyor. Bu bir kehanet değil, bugünkü eğilimler sürerse çıkacak sonuç. Ana
-  sebep din değiştirme değil, doğumlar: Müslümanlar daha genç ve ortalama daha çok çocuk sahibi. Fakat
-  kalabalık olmak bir dinin doğru olduğunu göstermez. Kur'an da çoğunluğu hakikatin ölçüsü saymaz.
+  Evet. Pew Araştırma Merkezi'nin Kasım 2026 projeksiyonuna göre Müslümanlar 2035'e kadar dünyanın en
+  kalabalık dinî topluluğu olacak: 2,57 milyar Müslüman, 2,52 milyar Hristiyan. Büyümenin kaynağı
+  doğumlar ve genç nüfus. Rapora göre Müslüman yetiştirilenlerin %99'u da yetişkinken kendini Müslüman
+  saymaya devam ediyor. Kur'an ise insanı kalabalığa değil, hakikate uymaya çağırır.
 gorsel:
   tur: "ozel"
   bilesen: "NufusGrafigi"
@@ -39,13 +39,13 @@ gorsel:
           degerler:
             - 3.64
             - 2.96
-          cumle: "2070'te fark yaklaşık 680 milyona çıkabilir. Tahmin uzadıkça belirsizlik artar."
+          cumle: "Eğilimler sürerse 2070'te fark yaklaşık 680 milyona çıkacak."
       not: >-
         2020 değerleri nüfus sayımı ve araştırmalara dayalı tahmin, sonrakiler projeksiyondur. Üç nokta düz
         çizgiyle birleştirildi; çizgilerin kesiştiği yer kesin yıl olarak okunmamalı.
     neden:
       sekme: "Neden?"
-      giris: "Fark daha çok doğumlardan ve genç nüfustan geliyor."
+      giris: "Müslüman nüfusu iki şey büyütüyor: daha çok çocuk ve daha genç bir topluluk."
       olcumler:
         - ad: "Kadın başına çocuk (2020-2025)"
           satirlar:
@@ -82,7 +82,9 @@ gorsel:
       not: "Son iki kutuda çubuklar aynı ölçektedir. Eksi değerler taralı çizildi."
     senaryo:
       sekme: "Ya şöyle olsaydı?"
-      giris: "Varsayım değişince Müslümanların öne geçme zamanı da değişiyor."
+      giris: >-
+        Rapor başka varsayımları da denedi. Doğurganlık eşitlense de, kimse din değiştirmese de Müslümanlar
+        yine öne geçiyor.
       ilkYil: 2030
       sonYil: 2075
       satirlar:
@@ -112,11 +114,32 @@ gorsel:
         url: >-
           https://assets.pewresearch.org/wp-content/uploads/sites/11/2015/03/PF_15.04.02_ProjectionsFullReport.pdf
 dayanaklar: ["veri", "ayet", "hadis"]
-adimlarBasligi: "Delil: bu sonuca nasıl varılıyor?"
+adimlarBasligi: "Delil: rakamlar ne diyor?"
 hukumAdimlari:
   - metin: >-
-      Başlangıç noktası 2020. Nüfus sayımları ve araştırmalardan her dinin büyüklüğü ve yaş dağılımı
-      tahmin edildi: yaklaşık 2,02 milyar Müslüman, 2,27 milyar Hristiyan.
+      Sonuç: Müslümanların 2035'e kadar hem sayıca hem dünya nüfusundaki pay olarak Hristiyanları geçmesi
+      bekleniyor. İki topluluk da büyüyor; Müslümanlar daha hızlı büyüyor.
+    dayanak: "veri"
+    atiflar:
+      - kaynak: "pew-dinlerin-gelecegi-2026"
+        yer: "s. 81"
+        url: >-
+          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
+        alinti: >-
+          Christians will no longer be the world's largest religious group; by 2035, Muslims will exceed
+          Christians both in absolute number and as a percentage of the global population.
+        alintiDili: "en"
+      - kaynak: "pew-dinlerin-gelecegi-2026"
+        yer: "s. 6"
+        url: >-
+          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
+        alinti: >-
+          Muslims are expected to outnumber Christians by 2035, according to new projections from Pew Research
+          Center. Both religious groups are growing in size, but Muslims are growing faster.
+        alintiDili: "en"
+  - metin: >-
+      Başlangıç noktası 2020: yaklaşık 2,02 milyar Müslüman, 2,27 milyar Hristiyan. Her dinin büyüklüğü ve
+      yaş dağılımı nüfus sayımları ve araştırmalardan tahmin edildi.
     dayanak: "veri"
     atiflar:
       - kaynak: "pew-dinlerin-gelecegi-2026"
@@ -126,9 +149,9 @@ hukumAdimlari:
         alinti: "In 2035, there are projected to be 2.57 billion Muslims and 2.52 billion Christians."
         alintiDili: "en"
   - metin: >-
-      Doğurganlık farkı eklendi. 2020-2025 döneminde kadın başına ortalama çocuk sayısı Müslümanlarda 3,1,
-      Hristiyanlarda 2,5, dünya genelinde 2,3. Model bu farkın sonsuza dek sürmesini beklemiyor; ülke
-      içinde yavaş yavaş kapanacağını varsayıyor.
+      Birinci etken doğurganlık. 2020-2025 döneminde kadın başına ortalama çocuk sayısı Müslümanlarda 3,1,
+      Hristiyanlarda 2,5, dünya genelinde 2,3. Model bu farkın ülke içinde yavaş yavaş kapanacağını
+      varsayıyor; Müslümanlar buna rağmen öne geçiyor.
     dayanak: "veri"
     atiflar:
       - kaynak: "pew-dinlerin-gelecegi-2026"
@@ -150,7 +173,7 @@ hukumAdimlari:
           will slowly decrease, moving toward convergence by 2100
         alintiDili: "en"
   - metin: >-
-      Yaş farkı eklendi. Ortanca yaş, nüfusu tam ortadan ikiye bölen yaştır. 2020'de Müslümanlarda 24,
+      İkinci etken gençlik. Ortanca yaş, nüfusu tam ortadan ikiye bölen yaştır. 2020'de Müslümanlarda 24,
       Hristiyanlarda 31'di. Genç bir toplulukta anne baba olma çağına girecek daha çok insan vardır.
     dayanak: "veri"
     atiflar:
@@ -161,47 +184,22 @@ hukumAdimlari:
         alinti: >-
           Muslims had the youngest median age in 2020, at 24, followed by Hindus (29) and Christians (31).
         alintiDili: "en"
-  - metin: >-
-      Sonuç: Müslümanların 2035'e kadar hem sayıca hem dünya nüfusundaki pay olarak Hristiyanları geçmesi
-      bekleniyor. İki topluluk da büyüyor; biri diğerini eritmiyor.
-    dayanak: "veri"
-    atiflar:
-      - kaynak: "pew-dinlerin-gelecegi-2026"
-        yer: "s. 81"
-        url: >-
-          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
-        alinti: >-
-          Christians will no longer be the world's largest religious group; by 2035, Muslims will exceed
-          Christians both in absolute number and as a percentage of the global population.
-        alintiDili: "en"
-      - kaynak: "pew-dinlerin-gelecegi-2026"
-        yer: "s. 6"
-        url: >-
-          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
-        alinti: >-
-          Muslims are expected to outnumber Christians by 2035, according to new projections from Pew Research
-          Center. Both religious groups are growing in size, but Muslims are growing faster.
-        alintiDili: "en"
 bolumler:
-  - baslik: "Asıl etken doğurganlık mı?"
+  - baslik: "Varsayımlar değişse de sonuç aynı"
     metin: >-
-      Büyük ölçüde evet. Rapora göre büyük dinlere yeni katılanların en büyük kaynağı, din değiştiren
-      yetişkinler değil, o topluluğun içine doğan bebekler.
+      Araştırmacılar sonucu iki ayrı soruyla sınadı.
 
-      Ama işin bir inceliği var. Araştırmacılar “aynı ülkede yaşayan bütün dinlerin doğurganlığı eşit
-      olsaydı ne olurdu?” diye de hesapladı. Müslümanlar yine öne geçiyor, yalnız beş yıl geç: 2040'ta.
-      Çünkü bu hesap yalnız ülke içindeki farkı siliyor; doğurganlık asıl ülkeden ülkeye çok değişiyor.
-      Müslüman nüfus da daha genç. Yani en doğru cümle şu: büyümenin kaynağı doğumlar; doğumları artıran
-      da hem çocuk sayısı hem gençlik.
+      “Aynı ülkede yaşayan bütün dinlerin doğurganlığı eşit olsaydı?” Müslümanlar yine öne geçiyor, yalnız
+      beş yıl geç: 2040'a kadar. Çünkü bu hesap yalnız ülke içindeki farkı siliyor; ülkeden ülkeye değişen
+      doğurganlık ve genç nüfus yerinde duruyor.
+
+      “Hiç kimse din değiştirmeseydi?” Müslümanlar yine öne geçiyor. Yaş yapısı ve doğurganlığın etkisi,
+      din değiştirmenin etkisinden çok daha büyük.
+
+      Kısacası büyümenin kaynağı doğumlar. Rapor bunu yalnız İslam için değil, büyük dinlerin geneli için
+      söylüyor: Yeni üyelerin en büyük kaynağı, din değiştiren yetişkinler değil, o topluluğun içine doğan
+      bebekler.
     atiflar:
-      - kaynak: "pew-dinlerin-gelecegi-2026"
-        yer: "s. 21"
-        url: >-
-          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
-        alinti: >-
-          The largest source of new members of major religions is not adults who convert to the faith, but
-          babies who are born into the group.
-        alintiDili: "en"
       - kaynak: "pew-dinlerin-gelecegi-2026"
         yer: "s. 43"
         url: >-
@@ -214,6 +212,15 @@ bolumler:
           worldwide had the same fertility as the global average.
         alintiDili: "en"
       - kaynak: "pew-dinlerin-gelecegi-2026"
+        yer: "s. 51"
+        url: >-
+          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
+        alinti: >-
+          Even under a hypothetical "no switching" scenario, Muslims still would surpass Christians as the
+          world's largest religion because differences in the age structure and fertility rates of the two
+          groups have a much larger effect on their population sizes than switching does.
+        alintiDili: "en"
+      - kaynak: "pew-dinlerin-gelecegi-2026"
         yer: "s. 63"
         url: >-
           https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
@@ -221,41 +228,40 @@ bolumler:
           Muslims' population growth will be fueled by their dual demographic advantages of relative youth and
           high fertility.
         alintiDili: "en"
-  - baslik: "Kalabalık olmak haklı olmak mıdır?"
+      - kaynak: "pew-dinlerin-gelecegi-2026"
+        yer: "s. 21"
+        url: >-
+          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
+        alinti: >-
+          The largest source of new members of major religions is not adults who convert to the faith, but
+          babies who are born into the group.
+        alintiDili: "en"
+  - baslik: "Kur'an'ın ölçüsü: kalabalık değil, hakikat"
     metin: >-
-      Hayır. Yüzyıllardır dünyanın en kalabalık dini Hristiyanlıktı. Sayı doğruluğun ölçüsü olsaydı,
-      hakikat nüfus sayımıyla el değiştirirdi.
-
-      Kur'an da Hz. Peygamber'i, yeryüzündekilerin çoğuna uymanın insanı yoldan saptırabileceği konusunda
+      Kur'an, Hz. Peygamber'i yeryüzündekilerin çoğuna uymanın insanı yoldan saptırabileceği konusunda
       uyarır. Taberî'ye göre ayetin sebebi, o gün çoğunluğun yanlış inançta olması ve bilgiye değil zanna
-      dayanmasıydı. Buradan “çoğunluk hep yanılır” sonucu da çıkmaz. Çıkan şu: Bir görüşün değeri taraftar
-      sayısıyla değil, deliliyle ölçülür.
+      dayanmasıydı.
 
-      Bir hadiste de yanında hiç kimse olmayan peygamberden söz edilir. Sayı ölçü olsaydı o peygamberin
-      haksız olması gerekirdi.
+      Bir hadiste yanında hiç kimse olmayan peygamberden söz edilir. Tek başına kalmak, onu peygamber
+      olmaktan çıkarmamıştır. Bir sözün değeri taraftar sayısıyla değil, deliliyle ölçülür.
     ayetler: ["6:116"]
     hadisler: ["peygamber-tek-basina-muslim-220"]
     atiflar:
-      - kaynak: "pew-dinlerin-gelecegi-2026"
-        yer: "s. 6"
-        url: >-
-          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
-        alinti: "For centuries, Christianity has been the world's largest religion. That may soon change."
-        alintiDili: "en"
       - kaynak: "taberi"
         yer: "c. 9, s. 509"
         url: "https://shamela.ws/book/7798/6542"
         alinti: >-
           فإنك إن تُطِعْ أكثر مِن في الأَرضِ يُضِلُّوكَ عن دينِ اللهِ وَمَحَجَّةِ الحقِّ والصوابِ، فيَصُدُّوك عن ذلك […] لأنهم كانوا حينَئذٍ كفارًا ضُلَّالًا […] فأَخْبَر جلَّ ثناؤُه أنهم مِن أمرِهم على ظنٍّ عندَ أنفسِهم، وحِسْبانِ على صحةِ عزمٍ عليه، وإن كان خطأً في الحقيقةِ
-  - baslik: "Hikmet: bu sayıya nasıl bakmalı?"
+  - baslik: "Hikmet: çok olacağız, peki nasıl insanlar olacağız?"
     metin: >-
       Kur'an, Müslümanların kendi çokluklarını beğendiği bir günü hatırlatır. Huneyn'de rivayete göre on
       iki bin kişiydiler; kalabalık hoşlarına gitmişti, ama işe yaramadı ve önce bozguna uğradılar. İbn
       Kesîr bu ayetten şunu çıkarır: Yardım Allah'tandır, topluluk az da olsa çok da olsa.
 
-      Başka bir hadis daha da çarpıcıdır: Sayıca çok, ama selin sürüklediği çerçöp kadar etkisiz bir
-      topluluktan söz eder. Bu yüzden 2035 haberi övünme sebebi değil, belki bir sorudur: Çok olacağız,
-      peki nasıl insanlar olacağız?
+      Bir hadis de sayıca çok, ama selin sürüklediği çerçöp kadar etkisiz kalan bir topluluktan söz eder;
+      sebebini dünya sevgisine ve ölümden hoşlanmamaya bağlar. Demek ki asıl mesele kaç kişi olduğumuz
+      değil, nasıl insanlar olduğumuzdur. 2035 haberini bu gözle okumak, onu bir övünmeden bir sorumluluğa
+      çevirir.
     ayetler: ["9:25"]
     hadisler: ["sel-kopugu-ebu-davud-4297"]
     atiflar:
@@ -274,15 +280,15 @@ bolumler:
         alinti: >-
           أن النصرَ بيدِه ومِن عندِه، وأنه ليس بكثرةِ العددِ وشِدَّةِ البَطْشِ، وأنه يَنْصُرُ القليلَ على الكثيرِ إذا شاءَ
   - katman: "derin"
-    baslik: "Projeksiyon ne kadar güvenilir?"
+    baslik: "Projeksiyon nasıl okunmalı?"
     metin: >-
       Pew sonucu “şöyle olacak” diye değil, “eğilimler sürerse şöyle olur” diye sunuyor. Savaş, salgın,
       afet ya da büyük bir toplumsal değişim hesapta yok. Eğitim ve kalkınma arttıkça insanların dinle
-      bağının nasıl değişeceği de modellenmiyor.
+      bağının nasıl değişeceği de modellenmiyor. Tahmin uzadıkça belirsizlik de artar.
 
-      Daha açık bir uyarı: Aynı kurum 2015'te iki dinin ancak 2070 civarında eşitleneceğini hesaplamıştı.
-      Yeni raporda bu tarih 2035'e indi. Pew, kullanılan veri ve yöntem değiştiği için iki raporun
-      doğrudan karşılaştırılamayacağını söylüyor. Yine de bu fark, kesin konuşmamak için iyi bir sebep.
+      Aynı kurum 2015'te iki dinin ancak 2070 civarında eşitleneceğini hesaplamıştı. Yeni raporda bu tarih
+      2035'e indi. Pew, kullanılan veri ve yöntem değiştiği için iki raporun doğrudan
+      karşılaştırılamayacağını söylüyor.
     atiflar:
       - kaynak: "pew-dinlerin-gelecegi-2026"
         yer: "s. 3"
@@ -400,25 +406,18 @@ itirazlar:
       Bu büyüme İslam'ın ikna gücünü değil, doğum oranını gösterir. Hatta rapora göre Müslümanlıktan
       ayrılanlar, katılanlardan biraz fazla. O hâlde övünülecek bir şey yok.
     cevap: >-
-      İlk kısmı doğru. Rapor 2020-2070 arasında doğum ve ölümlerin Müslüman nüfusa net 1,62 milyar kişi
-      ekleyeceğini, din değiştirmenin ise net 7,7 milyon eksilteceğini hesaplıyor. “İnsanlar akın akın
-      Müslüman olduğu için birinci oluyor” demek bu veriye uymaz.
+      Rapor, Müslümanların neredeyse tamamının ömür boyu bu dinde kaldığını söylüyor: Müslüman
+      yetiştirilenlerin %99'u yetişkinken de kendini Müslüman sayıyor. Din değiştirmenin elli yıldaki net
+      etkisi 7,7 milyon eksi; doğumların ölümlerden fazlası ise 1,62 milyar artı. Yani net kayıp, toplam
+      artışın binde beşi bile değil.
 
-      Ama tersi de çıkmaz. Net kayıp, toplam artışın binde beşi bile değil. Müslüman yetiştirilenlerin
-      %99'u yetişkinken de kendini Müslüman sayıyor. Burada da bir sınır var: Güvenilir veri bulunmayan
-      yerlerde İslam'dan çıkış olmadığı varsayılmış, yani gerçek kayıp daha yüksek olabilir.
+      Büyümenin doğumdan geldiği doğru; “insanlar akın akın Müslüman olduğu için birinci oluyor” demek bu
+      veriye uymaz. Fakat bu İslam'a özgü değil, rapor aynı şeyi büyük dinlerin geneli için söylüyor. Bir
+      dinin doğruluğu da nüfus tablosuyla değil, delilleriyle konuşulur.
 
-      Doğumla büyümek İslam'a özgü de değil; rapor bunu büyük dinlerin geneli için söylüyor. Nüfus verisi
-      bir dinin ne doğruluğunu ne yanlışlığını gösterir. O soru delillerle konuşulur.
+      Cevabın sınırı: Güvenilir veri bulunmayan yerlerde İslam'dan çıkış olmadığı varsayılmış, yani gerçek
+      kayıp daha yüksek olabilir.
     atiflar:
-      - kaynak: "pew-dinlerin-gelecegi-2026"
-        yer: "s. 71, tablo"
-        url: >-
-          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
-        alinti: >-
-          World: Natural population change +1,624,300,000 · Religious switching -7,680,000 · NET Change
-          +1,616,620,000
-        alintiDili: "en"
       - kaynak: "pew-dinlerin-gelecegi-2026"
         yer: "s. 72"
         url: >-
@@ -431,6 +430,14 @@ itirazlar:
           religious group.
         alintiDili: "en"
       - kaynak: "pew-dinlerin-gelecegi-2026"
+        yer: "s. 71, tablo"
+        url: >-
+          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
+        alinti: >-
+          World: Natural population change +1,624,300,000 · Religious switching -7,680,000 · NET Change
+          +1,616,620,000
+        alintiDili: "en"
+      - kaynak: "pew-dinlerin-gelecegi-2026"
         yer: "s. 21"
         url: >-
           https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
@@ -439,17 +446,100 @@ itirazlar:
           babies who are born into the group.
         alintiDili: "en"
   - itiraz: >-
+      Bu yalnız bir tahmin. Savaş, salgın, büyük bir toplumsal değişim hesapta yok. Aynı kurum 2015'te
+      eşitlik için 2070 civarını gösteriyordu; şimdi 2035 diyor. Neden güvenelim?
+    cevap: >-
+      Çünkü sonuç tek bir varsayıma bağlı değil. Aynı ülkedeki dinlerin doğurganlığı eşit sayıldığında
+      Müslümanlar yine öne geçiyor, 2040'a kadar. Din değiştirme hesaptan çıkarıldığında da öne
+      geçiyorlar. Yaş farkı ise 2020 verisinde zaten görülüyor: Müslümanların ortanca yaşı 24,
+      Hristiyanların 31.
+
+      2015 raporu da iki dinin eşitleneceğini hesaplamıştı; değişen, tarih oldu. Pew, veri ve yöntem
+      değiştiği için iki raporun doğrudan karşılaştırılamayacağını belirtiyor.
+
+      Cevabın sınırı: Bu bir kehanet değil, bugünkü eğilimler sürerse çıkacak sonuçtur; tarih yeni veriyle
+      yine değişebilir.
+    atiflar:
+      - kaynak: "pew-dinlerin-gelecegi-2026"
+        yer: "s. 43"
+        url: >-
+          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
+        alinti: >-
+          Muslims would still surpass Christians as the largest religious group by 2040 – just five years
+          later than is projected in the main scenario.
+        alintiDili: "en"
+      - kaynak: "pew-dinlerin-gelecegi-2026"
+        yer: "s. 51"
+        url: >-
+          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
+        alinti: >-
+          Even under a hypothetical "no switching" scenario, Muslims still would surpass Christians as the
+          world's largest religion because differences in the age structure and fertility rates of the two
+          groups have a much larger effect on their population sizes than switching does.
+        alintiDili: "en"
+      - kaynak: "pew-dinlerin-gelecegi-2026"
+        yer: "s. 23"
+        url: >-
+          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
+        alinti: >-
+          Muslims had the youngest median age in 2020, at 24, followed by Hindus (29) and Christians (31).
+        alintiDili: "en"
+      - kaynak: "pew-dinlerin-gelecegi-2015"
+        yer: "s. 14"
+        url: >-
+          https://assets.pewresearch.org/wp-content/uploads/sites/11/2015/03/PF_15.04.02_ProjectionsFullReport.pdf
+        alinti: >-
+          If the main projection model is extended beyond 2050, the Muslim share of the world’s population
+          would equal the Christian share, at roughly 32% each, around 2070.
+        alintiDili: "en"
+      - kaynak: "pew-dinlerin-gelecegi-2026"
+        yer: "s. 264"
+        url: >-
+          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
+        alinti: >-
+          Because of the changes in the methods and data used in the religion projections published in 2015
+          and those published in 2026, the results of the two studies are not directly comparable.
+        alintiDili: "en"
+      - kaynak: "pew-dinlerin-gelecegi-2026"
+        yer: "s. 3"
+        url: >-
+          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
+        alinti: >-
+          The results are not intended to predict all the ways the world could change. There are many events
+          that could affect religious group populations (including wars, natural disasters, epidemics, and
+          changes in economic or social circumstances) that are not analyzed here.
+        alintiDili: "en"
+      - kaynak: "pew-dinlerin-gelecegi-2026"
+        yer: "s. 262"
+        url: >-
+          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
+        alinti: >-
+          many events – scientific discoveries, armed conflicts, social movements, political upheavals,
+          natural disasters and changing economic conditions, to name just a few – can shift demographic
+          trends in unforeseen ways.
+        alintiDili: "en"
+  - itiraz: >-
       Peygamberimiz ümmetinin çokluğuyla övüneceğini söylemişti. Demek ki sayı önemlidir; birinci olmak da
       İslam'ın hak din olduğunu gösterir.
     cevap: >-
-      Hadis var ve senedi güçlü bulunmuş. Fakat evlilik ve çocuk sahibi olmaya teşvik bağlamında
-      söylenmiş; “çok olan haklıdır” demiyor. Çokluğa sevinmek başka, çokluğu delil saymak başka.
+      Hadis var ve senedi güçlü bulunmuş. Evlilik ve çocuk sahibi olmaya teşvik bağlamında söylenmiş;
+      çokluğa sevinmeyi öğretiyor, “çok olan haklıdır” demiyor.
 
-      Yukarıdaki iki hadis de bu ayrımı gösterir: Biri hiç takipçisi olmayan peygamberden, diğeri çok
-      olduğu hâlde ağırlığı olmayan bir topluluktan söz eder. Râzî de 6:116'yı açıklarken, delil ortaya
-      çıktıktan sonra akıllı kişinin bilgisizce sözlere aldırmaması gerektiğini söyler.
+      Sayı doğruluğun ölçüsü olsaydı, hakikat nüfus sayımıyla el değiştirirdi: Yüzyıllardır dünyanın en
+      kalabalık dini Hristiyanlıktı. Yukarıdaki iki hadis de bu ayrımı gösterir: Biri hiç takipçisi
+      olmayan peygamberden, diğeri çok olduğu hâlde ağırlığı olmayan bir topluluktan söz eder. Râzî de
+      6:116'yı açıklarken, delil ortaya çıktıktan sonra akıllı kişinin bilgisizce sözlere aldırmaması
+      gerektiğini söyler.
+
+      Buradan “çoğunluk hep yanılır” sonucu da çıkmaz; ölçü iki durumda da delildir.
     hadisler: ["cok-dogurgan-ebu-davud-2050"]
     atiflar:
+      - kaynak: "pew-dinlerin-gelecegi-2026"
+        yer: "s. 6"
+        url: >-
+          https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf
+        alinti: "For centuries, Christianity has been the world's largest religion. That may soon change."
+        alintiDili: "en"
       - kaynak: "razi"
         yer: "c. 13, s. 126"
         url: "https://shamela.ws/book/23635/2329"

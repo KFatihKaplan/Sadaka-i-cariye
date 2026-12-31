@@ -51,7 +51,7 @@ const konu = {
   sira: 14,
   durum: 'incelemede',
   kisaCevap:
-    'Pew Araştırma Merkezi\'nin Kasım 2026 projeksiyonuna göre evet: 2035\'te 2,57 milyar Müslüman, 2,52 milyar Hristiyan bekleniyor. Bu bir kehanet değil, bugünkü eğilimler sürerse çıkacak sonuç. Ana sebep din değiştirme değil, doğumlar: Müslümanlar daha genç ve ortalama daha çok çocuk sahibi. Fakat kalabalık olmak bir dinin doğru olduğunu göstermez. Kur\'an da çoğunluğu hakikatin ölçüsü saymaz.',
+    'Evet. Pew Araştırma Merkezi\'nin Kasım 2026 projeksiyonuna göre Müslümanlar 2035\'e kadar dünyanın en kalabalık dinî topluluğu olacak: 2,57 milyar Müslüman, 2,52 milyar Hristiyan. Büyümenin kaynağı doğumlar ve genç nüfus. Rapora göre Müslüman yetiştirilenlerin %99\'u da yetişkinken kendini Müslüman saymaya devam ediyor. Kur\'an ise insanı kalabalığa değil, hakikate uymaya çağırır.',
   gorsel: {
     tur: 'ozel', bilesen: 'NufusGrafigi', ad: 'Nüfus grafiği ve “ya şöyle olsaydı?”',
     veri: {
@@ -64,13 +64,13 @@ const konu = {
         noktalar: [
           { yil: 2020, tur: 'tahmin', degerler: [2.02, 2.27], cumle: '2020\'de Hristiyanlar yaklaşık 250 milyon kişi daha kalabalıktı.' },
           { yil: 2035, tur: 'projeksiyon', degerler: [2.57, 2.52], cumle: '2035\'te Müslümanların yaklaşık 50 milyon farkla öne geçmiş olması bekleniyor.' },
-          { yil: 2070, tur: 'projeksiyon', degerler: [3.64, 2.96], cumle: '2070\'te fark yaklaşık 680 milyona çıkabilir. Tahmin uzadıkça belirsizlik artar.' },
+          { yil: 2070, tur: 'projeksiyon', degerler: [3.64, 2.96], cumle: 'Eğilimler sürerse 2070\'te fark yaklaşık 680 milyona çıkacak.' },
         ],
         not: '2020 değerleri nüfus sayımı ve araştırmalara dayalı tahmin, sonrakiler projeksiyondur. Üç nokta düz çizgiyle birleştirildi; çizgilerin kesiştiği yer kesin yıl olarak okunmamalı.',
       },
       neden: {
         sekme: 'Neden?',
-        giris: 'Fark daha çok doğumlardan ve genç nüfustan geliyor.',
+        giris: 'Müslüman nüfusu iki şey büyütüyor: daha çok çocuk ve daha genç bir topluluk.',
         olcumler: [
           { ad: 'Kadın başına çocuk (2020-2025)', satirlar: [{ ad: 'Müslümanlar', deger: 3.1, yazi: '3,1' }, { ad: 'Hristiyanlar', deger: 2.5, yazi: '2,5' }] },
           { ad: 'Ortanca yaş (2020)', satirlar: [{ ad: 'Müslümanlar', deger: 24, yazi: '24' }, { ad: 'Hristiyanlar', deger: 31, yazi: '31' }] },
@@ -81,7 +81,7 @@ const konu = {
       },
       senaryo: {
         sekme: 'Ya şöyle olsaydı?',
-        giris: 'Varsayım değişince Müslümanların öne geçme zamanı da değişiyor.',
+        giris: 'Rapor başka varsayımları da denedi. Doğurganlık eşitlense de, kimse din değiştirmese de Müslümanlar yine öne geçiyor.',
         ilkYil: 2030, sonYil: 2075,
         satirlar: [
           { ad: 'Bugünkü eğilimler sürerse', yil: 2035, yazi: '2035\'e kadar', aciklama: 'Raporun ana senaryosu.' },
@@ -95,25 +95,25 @@ const konu = {
     },
   },
   dayanaklar: ['veri', 'ayet', 'hadis'],
-  adimlarBasligi: 'Delil: bu sonuca nasıl varılıyor?',
+  adimlarBasligi: 'Delil: rakamlar ne diyor?',
   hukumAdimlari: [
-    { metin: 'Başlangıç noktası 2020. Nüfus sayımları ve araştırmalardan her dinin büyüklüğü ve yaş dağılımı tahmin edildi: yaklaşık 2,02 milyar Müslüman, 2,27 milyar Hristiyan.', dayanak: 'veri', atiflar: atiflar('pew-grafik') },
-    { metin: 'Doğurganlık farkı eklendi. 2020-2025 döneminde kadın başına ortalama çocuk sayısı Müslümanlarda 3,1, Hristiyanlarda 2,5, dünya genelinde 2,3. Model bu farkın sonsuza dek sürmesini beklemiyor; ülke içinde yavaş yavaş kapanacağını varsayıyor.', dayanak: 'veri', atiflar: atiflar('pew-oranlar', 'pew-varsayim') },
-    { metin: 'Yaş farkı eklendi. Ortanca yaş, nüfusu tam ortadan ikiye bölen yaştır. 2020\'de Müslümanlarda 24, Hristiyanlarda 31\'di. Genç bir toplulukta anne baba olma çağına girecek daha çok insan vardır.', dayanak: 'veri', atiflar: atiflar('pew-yas-gruplar') },
-    { metin: 'Sonuç: Müslümanların 2035\'e kadar hem sayıca hem dünya nüfusundaki pay olarak Hristiyanları geçmesi bekleniyor. İki topluluk da büyüyor; biri diğerini eritmiyor.', dayanak: 'veri', atiflar: atiflar('pew-hristiyan', 'pew-2035') },
+    { metin: 'Sonuç: Müslümanların 2035\'e kadar hem sayıca hem dünya nüfusundaki pay olarak Hristiyanları geçmesi bekleniyor. İki topluluk da büyüyor; Müslümanlar daha hızlı büyüyor.', dayanak: 'veri', atiflar: atiflar('pew-hristiyan', 'pew-2035') },
+    { metin: 'Başlangıç noktası 2020: yaklaşık 2,02 milyar Müslüman, 2,27 milyar Hristiyan. Her dinin büyüklüğü ve yaş dağılımı nüfus sayımları ve araştırmalardan tahmin edildi.', dayanak: 'veri', atiflar: atiflar('pew-grafik') },
+    { metin: 'Birinci etken doğurganlık. 2020-2025 döneminde kadın başına ortalama çocuk sayısı Müslümanlarda 3,1, Hristiyanlarda 2,5, dünya genelinde 2,3. Model bu farkın ülke içinde yavaş yavaş kapanacağını varsayıyor; Müslümanlar buna rağmen öne geçiyor.', dayanak: 'veri', atiflar: atiflar('pew-oranlar', 'pew-varsayim') },
+    { metin: 'İkinci etken gençlik. Ortanca yaş, nüfusu tam ortadan ikiye bölen yaştır. 2020\'de Müslümanlarda 24, Hristiyanlarda 31\'di. Genç bir toplulukta anne baba olma çağına girecek daha çok insan vardır.', dayanak: 'veri', atiflar: atiflar('pew-yas-gruplar') },
   ],
   bolumler: [
-    { baslik: 'Asıl etken doğurganlık mı?', metin:
-      'Büyük ölçüde evet. Rapora göre büyük dinlere yeni katılanların en büyük kaynağı, din değiştiren yetişkinler değil, o topluluğun içine doğan bebekler.\n\nAma işin bir inceliği var. Araştırmacılar “aynı ülkede yaşayan bütün dinlerin doğurganlığı eşit olsaydı ne olurdu?” diye de hesapladı. Müslümanlar yine öne geçiyor, yalnız beş yıl geç: 2040\'ta. Çünkü bu hesap yalnız ülke içindeki farkı siliyor; doğurganlık asıl ülkeden ülkeye çok değişiyor. Müslüman nüfus da daha genç. Yani en doğru cümle şu: büyümenin kaynağı doğumlar; doğumları artıran da hem çocuk sayısı hem gençlik.',
-      atiflar: atiflar('pew-bebek', 'pew-farksiz', 'pew-farksiz-not', 'pew-iki-ustunluk') },
-    { baslik: 'Kalabalık olmak haklı olmak mıdır?', metin:
-      'Hayır. Yüzyıllardır dünyanın en kalabalık dini Hristiyanlıktı. Sayı doğruluğun ölçüsü olsaydı, hakikat nüfus sayımıyla el değiştirirdi.\n\nKur\'an da Hz. Peygamber\'i, yeryüzündekilerin çoğuna uymanın insanı yoldan saptırabileceği konusunda uyarır. Taberî\'ye göre ayetin sebebi, o gün çoğunluğun yanlış inançta olması ve bilgiye değil zanna dayanmasıydı. Buradan “çoğunluk hep yanılır” sonucu da çıkmaz. Çıkan şu: Bir görüşün değeri taraftar sayısıyla değil, deliliyle ölçülür.\n\nBir hadiste de yanında hiç kimse olmayan peygamberden söz edilir. Sayı ölçü olsaydı o peygamberin haksız olması gerekirdi.',
-      ayetler: ['6:116'], hadisler: ['peygamber-tek-basina-muslim-220'], atiflar: atiflar('pew-yuzyillar', 'taberi-6-116', 'taberi-6-116-kim', 'taberi-6-116-zan') },
-    { baslik: 'Hikmet: bu sayıya nasıl bakmalı?', metin:
-      'Kur\'an, Müslümanların kendi çokluklarını beğendiği bir günü hatırlatır. Huneyn\'de rivayete göre on iki bin kişiydiler; kalabalık hoşlarına gitmişti, ama işe yaramadı ve önce bozguna uğradılar. İbn Kesîr bu ayetten şunu çıkarır: Yardım Allah\'tandır, topluluk az da olsa çok da olsa.\n\nBaşka bir hadis daha da çarpıcıdır: Sayıca çok, ama selin sürüklediği çerçöp kadar etkisiz bir topluluktan söz eder. Bu yüzden 2035 haberi övünme sebebi değil, belki bir sorudur: Çok olacağız, peki nasıl insanlar olacağız?',
+    { baslik: 'Varsayımlar değişse de sonuç aynı', metin:
+      'Araştırmacılar sonucu iki ayrı soruyla sınadı.\n\n“Aynı ülkede yaşayan bütün dinlerin doğurganlığı eşit olsaydı?” Müslümanlar yine öne geçiyor, yalnız beş yıl geç: 2040\'a kadar. Çünkü bu hesap yalnız ülke içindeki farkı siliyor; ülkeden ülkeye değişen doğurganlık ve genç nüfus yerinde duruyor.\n\n“Hiç kimse din değiştirmeseydi?” Müslümanlar yine öne geçiyor. Yaş yapısı ve doğurganlığın etkisi, din değiştirmenin etkisinden çok daha büyük.\n\nKısacası büyümenin kaynağı doğumlar. Rapor bunu yalnız İslam için değil, büyük dinlerin geneli için söylüyor: Yeni üyelerin en büyük kaynağı, din değiştiren yetişkinler değil, o topluluğun içine doğan bebekler.',
+      atiflar: atiflar('pew-farksiz', 'pew-farksiz-not', 'pew-degisimsiz', 'pew-iki-ustunluk', 'pew-bebek') },
+    { baslik: 'Kur\'an\'ın ölçüsü: kalabalık değil, hakikat', metin:
+      'Kur\'an, Hz. Peygamber\'i yeryüzündekilerin çoğuna uymanın insanı yoldan saptırabileceği konusunda uyarır. Taberî\'ye göre ayetin sebebi, o gün çoğunluğun yanlış inançta olması ve bilgiye değil zanna dayanmasıydı.\n\nBir hadiste yanında hiç kimse olmayan peygamberden söz edilir. Tek başına kalmak, onu peygamber olmaktan çıkarmamıştır. Bir sözün değeri taraftar sayısıyla değil, deliliyle ölçülür.',
+      ayetler: ['6:116'], hadisler: ['peygamber-tek-basina-muslim-220'], atiflar: atiflar('taberi-6-116', 'taberi-6-116-kim', 'taberi-6-116-zan') },
+    { baslik: 'Hikmet: çok olacağız, peki nasıl insanlar olacağız?', metin:
+      'Kur\'an, Müslümanların kendi çokluklarını beğendiği bir günü hatırlatır. Huneyn\'de rivayete göre on iki bin kişiydiler; kalabalık hoşlarına gitmişti, ama işe yaramadı ve önce bozguna uğradılar. İbn Kesîr bu ayetten şunu çıkarır: Yardım Allah\'tandır, topluluk az da olsa çok da olsa.\n\nBir hadis de sayıca çok, ama selin sürüklediği çerçöp kadar etkisiz kalan bir topluluktan söz eder; sebebini dünya sevgisine ve ölümden hoşlanmamaya bağlar. Demek ki asıl mesele kaç kişi olduğumuz değil, nasıl insanlar olduğumuzdur. 2035 haberini bu gözle okumak, onu bir övünmeden bir sorumluluğa çevirir.',
       ayetler: ['9:25'], hadisler: ['sel-kopugu-ebu-davud-4297'], atiflar: atiflar('ibn-kesir-9-25', 'taberi-9-25-sayi', 'taberi-9-25') },
-    { katman: 'derin', baslik: 'Projeksiyon ne kadar güvenilir?', metin:
-      'Pew sonucu “şöyle olacak” diye değil, “eğilimler sürerse şöyle olur” diye sunuyor. Savaş, salgın, afet ya da büyük bir toplumsal değişim hesapta yok. Eğitim ve kalkınma arttıkça insanların dinle bağının nasıl değişeceği de modellenmiyor.\n\nDaha açık bir uyarı: Aynı kurum 2015\'te iki dinin ancak 2070 civarında eşitleneceğini hesaplamıştı. Yeni raporda bu tarih 2035\'e indi. Pew, kullanılan veri ve yöntem değiştiği için iki raporun doğrudan karşılaştırılamayacağını söylüyor. Yine de bu fark, kesin konuşmamak için iyi bir sebep.',
+    { katman: 'derin', baslik: 'Projeksiyon nasıl okunmalı?', metin:
+      'Pew sonucu “şöyle olacak” diye değil, “eğilimler sürerse şöyle olur” diye sunuyor. Savaş, salgın, afet ya da büyük bir toplumsal değişim hesapta yok. Eğitim ve kalkınma arttıkça insanların dinle bağının nasıl değişeceği de modellenmiyor. Tahmin uzadıkça belirsizlik de artar.\n\nAynı kurum 2015\'te iki dinin ancak 2070 civarında eşitleneceğini hesaplamıştı. Yeni raporda bu tarih 2035\'e indi. Pew, kullanılan veri ve yöntem değiştiği için iki raporun doğrudan karşılaştırılamayacağını söylüyor.',
       atiflar: atiflar('pew-kehanet', 'pew-uyari', 'pew-ekonomi', 'pew-2015', 'pew-karsilastirma') },
     { katman: 'derin', baslik: 'Müslümanlar nerede yaşıyor, nerede yaşayacak?', metin:
       '2020\'de Müslümanların yarıya yakını beş ülkedeydi: Endonezya (239 milyon), Pakistan (227), Hindistan (213), Bangladeş (151) ve Nijerya (120). 2070\'te Pakistan\'ın 461 milyonla ilk sıraya çıkması, onu Hindistan ve Nijerya\'nın izlemesi bekleniyor.\n\nAğırlık Afrika\'ya kayıyor. Sahra altı Afrika\'nın dünya Müslümanları içindeki payının 9 puan artıp %27\'ye çıkması, Asya-Pasifik\'in payının ise %59\'dan %50\'ye inmesi öngörülüyor. Aynı bölge Hristiyan nüfusu da büyütüyor.',
@@ -124,11 +124,14 @@ const konu = {
   ],
   itirazlar: [
     { itiraz: 'Bu büyüme İslam\'ın ikna gücünü değil, doğum oranını gösterir. Hatta rapora göre Müslümanlıktan ayrılanlar, katılanlardan biraz fazla. O hâlde övünülecek bir şey yok.', cevap:
-      'İlk kısmı doğru. Rapor 2020-2070 arasında doğum ve ölümlerin Müslüman nüfusa net 1,62 milyar kişi ekleyeceğini, din değiştirmenin ise net 7,7 milyon eksilteceğini hesaplıyor. “İnsanlar akın akın Müslüman olduğu için birinci oluyor” demek bu veriye uymaz.\n\nAma tersi de çıkmaz. Net kayıp, toplam artışın binde beşi bile değil. Müslüman yetiştirilenlerin %99\'u yetişkinken de kendini Müslüman sayıyor. Burada da bir sınır var: Güvenilir veri bulunmayan yerlerde İslam\'dan çıkış olmadığı varsayılmış, yani gerçek kayıp daha yüksek olabilir.\n\nDoğumla büyümek İslam\'a özgü de değil; rapor bunu büyük dinlerin geneli için söylüyor. Nüfus verisi bir dinin ne doğruluğunu ne yanlışlığını gösterir. O soru delillerle konuşulur.',
-      atiflar: atiflar('pew-tablo-musluman', 'pew-kalma', 'pew-kalma-veri', 'pew-bebek') },
+      'Rapor, Müslümanların neredeyse tamamının ömür boyu bu dinde kaldığını söylüyor: Müslüman yetiştirilenlerin %99\'u yetişkinken de kendini Müslüman sayıyor. Din değiştirmenin elli yıldaki net etkisi 7,7 milyon eksi; doğumların ölümlerden fazlası ise 1,62 milyar artı. Yani net kayıp, toplam artışın binde beşi bile değil.\n\nBüyümenin doğumdan geldiği doğru; “insanlar akın akın Müslüman olduğu için birinci oluyor” demek bu veriye uymaz. Fakat bu İslam\'a özgü değil, rapor aynı şeyi büyük dinlerin geneli için söylüyor. Bir dinin doğruluğu da nüfus tablosuyla değil, delilleriyle konuşulur.\n\nCevabın sınırı: Güvenilir veri bulunmayan yerlerde İslam\'dan çıkış olmadığı varsayılmış, yani gerçek kayıp daha yüksek olabilir.',
+      atiflar: atiflar('pew-kalma', 'pew-tablo-musluman', 'pew-bebek', 'pew-kalma-veri') },
+    { itiraz: 'Bu yalnız bir tahmin. Savaş, salgın, büyük bir toplumsal değişim hesapta yok. Aynı kurum 2015\'te eşitlik için 2070 civarını gösteriyordu; şimdi 2035 diyor. Neden güvenelim?', cevap:
+      'Çünkü sonuç tek bir varsayıma bağlı değil. Aynı ülkedeki dinlerin doğurganlığı eşit sayıldığında Müslümanlar yine öne geçiyor, 2040\'a kadar. Din değiştirme hesaptan çıkarıldığında da öne geçiyorlar. Yaş farkı ise 2020 verisinde zaten görülüyor: Müslümanların ortanca yaşı 24, Hristiyanların 31.\n\n2015 raporu da iki dinin eşitleneceğini hesaplamıştı; değişen, tarih oldu. Pew, veri ve yöntem değiştiği için iki raporun doğrudan karşılaştırılamayacağını belirtiyor.\n\nCevabın sınırı: Bu bir kehanet değil, bugünkü eğilimler sürerse çıkacak sonuçtur; tarih yeni veriyle yine değişebilir.',
+      atiflar: atiflar('pew-farksiz', 'pew-degisimsiz', 'pew-yas-gruplar', 'pew-2015', 'pew-karsilastirma', 'pew-kehanet', 'pew-uyari') },
     { itiraz: 'Peygamberimiz ümmetinin çokluğuyla övüneceğini söylemişti. Demek ki sayı önemlidir; birinci olmak da İslam\'ın hak din olduğunu gösterir.', cevap:
-      'Hadis var ve senedi güçlü bulunmuş. Fakat evlilik ve çocuk sahibi olmaya teşvik bağlamında söylenmiş; “çok olan haklıdır” demiyor. Çokluğa sevinmek başka, çokluğu delil saymak başka.\n\nYukarıdaki iki hadis de bu ayrımı gösterir: Biri hiç takipçisi olmayan peygamberden, diğeri çok olduğu hâlde ağırlığı olmayan bir topluluktan söz eder. Râzî de 6:116\'yı açıklarken, delil ortaya çıktıktan sonra akıllı kişinin bilgisizce sözlere aldırmaması gerektiğini söyler.',
-      hadisler: ['cok-dogurgan-ebu-davud-2050'], atiflar: atiflar('razi-6-116') },
+      'Hadis var ve senedi güçlü bulunmuş. Evlilik ve çocuk sahibi olmaya teşvik bağlamında söylenmiş; çokluğa sevinmeyi öğretiyor, “çok olan haklıdır” demiyor.\n\nSayı doğruluğun ölçüsü olsaydı, hakikat nüfus sayımıyla el değiştirirdi: Yüzyıllardır dünyanın en kalabalık dini Hristiyanlıktı. Yukarıdaki iki hadis de bu ayrımı gösterir: Biri hiç takipçisi olmayan peygamberden, diğeri çok olduğu hâlde ağırlığı olmayan bir topluluktan söz eder. Râzî de 6:116\'yı açıklarken, delil ortaya çıktıktan sonra akıllı kişinin bilgisizce sözlere aldırmaması gerektiğini söyler.\n\nBuradan “çoğunluk hep yanılır” sonucu da çıkmaz; ölçü iki durumda da delildir.',
+      hadisler: ['cok-dogurgan-ebu-davud-2050'], atiflar: atiflar('pew-yuzyillar', 'razi-6-116') },
   ],
   terimler: ['projeksiyon', 'dogurganlik-hizi', 'ortanca-yas'],
   ilgili: ['peygamberligin-delilleri', 'kelime-sayilari', 'mezhepler'],

@@ -6,11 +6,12 @@ bolum: "kelam"
 durum: "incelemede"
 sira: 16
 kisaCevap: >-
-  İkisi bir arada. Ölçebildiğimiz kadarıyla doğa, çok uzak gökadalarda da aynı yasalarla işler.
-  Bilimdeki “kaos” yasasızlık değildir: yasaya uyduğu hâlde başlangıçtaki küçücük farkı hızla büyüten,
-  bu yüzden uzun süre öngörülemeyen davranıştır. Kelam âlimleri bu düzenden, onu kuran bilgi ve kudret
-  sahibi bir Yaratıcı'ya ulaşır; buna nizam delili denir. Delilin ciddi itirazları vardır ve tek
-  başına her şeyi ispatlamaz, ama düşünen için güçlü bir işarettir.
+  Evrende düzen var ve bilimdeki “kaos” bunu bozmaz. Çünkü bilimde kaos kuralsızlık değildir: Yasaya
+  uyan bir sistemin, başlangıçtaki küçücük farkı hızla büyütmesidir. “Evren kaos, öyleyse yaratıcı
+  yok” itirazı kelimeyi bambaşka bir anlamda kullanır. Ölçebildiğimiz kadarıyla doğa, çok uzak
+  gökadalarda da aynı yasalarla işler. Gazzâlî ve Râzî gibi kelam âlimleri bu düzenden, bilen ve
+  kudretli bir Yaratıcı'ya ulaşır (nizam delili): Düzgün bir yazı nasıl yazanın bilgisini gösterirse,
+  düzenli evren de Yapan'ını gösterir.
 gorsel:
   tur: "ozel"
   bilesen: "CiftSarkac"
@@ -18,9 +19,10 @@ gorsel:
   veri:
     baslik: "Aynı kural, başka son: iki çift sarkaç"
     aciklama: >-
-      Ucuna ikinci bir sarkaç bağlanmış iki sarkaç aynı yerden bırakılıyor; ikisi de hiç şaşmadan aynı
-      hareket kuralına uyuyor. Tek fark, birinin gözle görülmeyecek kadar farklı bir açıyla başlaması.
-      Başlat ve ne zaman ayrıldıklarına bak. Sonra farkı “Yok” yap ya da açıyı küçült.
+      Bilimdeki kaos kuralsızlık değildir; burada kendin görebilirsin. Ucuna ikinci bir sarkaç bağlanmış
+      iki sarkaç aynı yerden bırakılıyor; ikisi de hiç şaşmadan aynı hareket kuralına uyuyor. Tek fark,
+      birinin gözle görülmeyecek kadar farklı bir açıyla başlaması. Başlat ve ne zaman ayrıldıklarına bak.
+      Sonra farkı “Yok” yap ya da açıyı küçült.
     adlar: ["Birinci sarkaç", "İkinci sarkaç (açısı biraz fazla)"]
     sure: 20
     esik: 50
@@ -93,9 +95,9 @@ gorsel:
         bırakıldığında uçların yarım metre ayrılması 0,01° farkla 7,7 saniye, 0,1° farkla 6,9 saniye, 1°
         farkla 6,2 saniye sürer. 15° ile bırakıldığında 1° fark bile 20 saniyede en çok 3,9 cm açar.
       - >-
-        Dürüst bir not: Büyük açıda yaklaşık 12-15 saniyeden sonra bilgisayarın yuvarlama ve adım hataları
-        da büyür. Yani son saniyelerde gördüğün yol, gerçek bir sarkacın izleyeceği yol değildir. Kaosun
-        anlattığı da tam budur.
+        Benzetimin sınırı: Büyük açıda yaklaşık 12-15 saniyeden sonra bilgisayarın yuvarlama ve adım
+        hataları da büyür. Yani son saniyelerde gördüğün yol, gerçek bir sarkacın izleyeceği yol değildir.
+        Kaosun anlattığı da tam budur.
     kaynaklar:
       - ad: "Shinbrot ve diğerleri, Chaos in a double pendulum (1992)"
         url: "https://doi.org/10.1119/1.16860"
@@ -110,8 +112,7 @@ ayetler:
       Ayetteki “tefâvüt” kelimesini Râzî parçaların birbirine uymaması diye açıklar. Kurtubî'ye göre anlam
       şudur: Şekilleri ve nitelikleri farklı olsa da yaratılışta eğrilik, çelişki ve uyumsuzluk
       göremezsin. Yani ayet her şeyin tıpatıp aynı olduğunu değil, farklı şeylerin birbirine uyduğunu
-      söyler. Kurtubî'nin aktardığı başka bir görüşe göre söz yalnız gökler hakkındadır. Ayeti modern bir
-      fizik yasasının haberi gibi okumak bu tefsirlerin söylediğinden fazlasını söylemek olur.
+      söyler.
     aciklamaAtiflari:
       - kaynak: "razi"
         yer: "c. 30, s. 581"
@@ -128,8 +129,8 @@ ayetler:
     ozet: "Güneş, ay, gece ve gündüz birbirinin alanına girmez."
     aciklama: >-
       Kurtubî'nin aktardığı bir açıklamaya göre güneşin de ayın da kendi alanı vardır; Allah kurduğu bu
-      düzeni kaldırıncaya kadar biri diğerinin alanına girmez. Burada iki fikir yan yanadır: Düzen vardır,
-      ama kendi başına ayakta duran sonsuz bir düzen değildir.
+      düzeni kaldırıncaya kadar biri diğerinin alanına girmez. Düzen vardır; onu kuran da, dilediğinde
+      kaldıracak olan da Allah'tır.
     aciklamaAtiflari:
       - kaynak: "kurtubi"
         yer: "c. 15, s. 32"
@@ -137,82 +138,26 @@ ayetler:
         alinti: >-
           أَيْ لِكُلٍ وَاحِدٍ مِنْهُمَا سُلْطَانٌ عَلَى حِيَالِهِ، فَلَا يَدْخُلُ أَحَدُهُمَا عَلَى الْآخَرِ فَيُذْهِبُ سُلْطَانَهُ، إِلَى أَنْ يُبْطِلَ اللَّهُ مَا دَبَّرَ مِنْ ذَلِكَ
 bolumler:
-  - baslik: "Her yerde aynı yasalar mı?"
+  - baslik: "Bilimde kaos ne demek?"
     katman: "aciklama"
     metin: >-
-      Bunu sınamanın bir yolu, doğanın temel sayılarını uzakta ve geçmişte ölçmektir. Örneğin “ince yapı
-      sabiti” elektromanyetik kuvvetin şiddetini belirler. Uzak bir gök cisminden gelen ışık, yolda
-      geçtiği gaz bulutlarının izini taşır; bu izden sayının orada ve o zamanda kaç olduğu hesaplanır.
+      Kaotik bir sistemin denklemi bellidir; aynı başlangıçtan hep aynı sonuç çıkar. Buna belirlenimcilik
+      (determinizm) denir. Stanford Felsefe Ansiklopedisi bunu kesin bir dille söyler: Kaotik davranış her
+      zaman belirlenimcidir. Karışıklık, “belirlenmiş olmak” ile “öngörülebilir olmak” aynı sanıldığı için
+      doğar.
 
-      Subaru teleskobuyla yapılan ölçümlerde, milyonda birkaçlık hata payı içinde hiçbir değişim
-      görülmedi. Oklo'da 1,8 milyar yıl önce çalışmış doğal nükleer reaktörün izlerinden de değişimin
-      milyarda yaklaşık 10'dan küçük olduğu sonucu çıkarıldı.
+      Peki neden öngöremiyoruz? Çünkü başlangıçtaki ufacık bir fark hızla büyür ve biz hiçbir şeyi sonsuz
+      hassaslıkla ölçemeyiz. Eksik olan evrenin kuralı değil, bizim bilgimizdir. Edward Lorenz 1963'te bir
+      hava modelinin başlangıçtaki küçük değişikliklere aşırı duyarlı olabileceğini gösterdi.
 
-      Yine de kesin konuşmayalım. 2011'de bir ekip, bu sayının gökyüzünün bir yönünden ötekine çok az
-      değiştiğine dair işaret bulduğunu yazdı; ölçüm hatası olabileceğini de ekledi. Daha sonraki bir
-      çalışma, eski verilerin büyük olasılıkla ayar bozulmalarından etkilendiğini söyledi. 2020'deki bir
-      çalışma ise zamanla değişim bulmadı, ama yöne bağlı değişim ihtimalini açık bıraktı. En doğru cümle
-      şu: Bugüne kadar baktığımız yerlerde yasalar aynı görünüyor.
-    atiflar:
-      - kaynak: "murphy-cooksey-2017"
-        yer: "özet"
-        url: "https://arxiv.org/abs/1708.00014"
-        alinti: >-
-          A blinded analysis of the metallic ions in 6 intervening absorption systems in two Subaru quasar
-          spectra provides no evidence for α variation, with a weighted mean of Δα/α=3.0±2.8 (stat)±2.0 (sys)
-          parts per million
-        alintiDili: "en"
-      - kaynak: "davis-hamdan-2015"
-        yer: "özet"
-        url: "https://arxiv.org/abs/1510.00856"
-        alinti: >-
-          we conclude that the relative change in α since the Oklo reactors were last active (redshift z≈
-          0.14) is less than ~10 parts per billion.
-        alintiDili: "en"
-      - kaynak: "webb-2011"
-        yer: "özet"
-        url: "https://arxiv.org/abs/1008.3907"
-        alinti: >-
-          Although the pattern could be due to as yet undetected systematic effects, with the systematics as
-          presently understood the combined dataset fits a spatial dipole, significant at the 4.2-sigma level
-        alintiDili: "en"
-      - kaynak: "murphy-cooksey-2017"
-        yer: "özet"
-        url: "https://arxiv.org/abs/1708.00014"
-        alinti: >-
-          Previous, large samples of quasar absorption spectra have indicated some evidence for relative
-          variations in the fine-structure constant (Δα/α) across the sky. However, they were likely affected
-          by long-range distortions of the wavelength calibration, so it is important to establish a
-          statistical sample of more reliable results, from multiple telescopes.
-        alintiDili: "en"
-      - kaynak: "wilczynska-2020"
-        yer: "özet"
-        url: "https://arxiv.org/abs/2003.07627"
-        alinti: >-
-          we find no evidence for a temporal change from the 4 new very high redshift measurements. When the 4
-          new measurements are combined with a large existing sample of lower redshift measurements, a new
-          limit on possible spatial variation of da/a is marginally preferred over a no-variation model at the
-          3.7 sigma level.
-        alintiDili: "en"
-  - baslik: "Kaos yasasızlık mıdır?"
-    katman: "aciklama"
-    metin: >-
-      Gündelik dilde kaos “karmakarışık, kuralsız” demektir. Bilimdeki kaos başka bir şeydir. Kaotik bir
-      sistemin denklemi bellidir; aynı başlangıçtan hep aynı sonuç çıkar. Buna belirlenimcilik
-      (determinizm) denir. Ama başlangıçtaki ufacık bir fark hızla büyür. Biz de hiçbir şeyi sonsuz
-      hassaslıkla ölçemediğimiz için uzun vadeyi göremeyiz. Stanford Felsefe Ansiklopedisi karışıklığın
-      kaynağını açıkça söyler: “Belirlenmiş olmak” ile “öngörülebilir olmak” aynı şey değildir.
-
-      Edward Lorenz 1963'te bir hava modelinin başlangıçtaki küçük değişikliklere aşırı duyarlı
-      olabileceğini gösterdi. Gerçek bir çift sarkaçla yapılan deneyde de belirsizliğin katlanarak
+      Kaosun kendisi bile ölçülebilir. Gerçek bir çift sarkaçla yapılan deneyde belirsizliğin katlanarak
       büyüdüğü ölçüldü; bulunan hıza göre fark yaklaşık her onda bir saniyede ikiye katlanıyordu. Aynı
       denklemle çalışan bilgisayar benzetimi de yaklaşık aynı değeri verdi. Yani sarkacın “başına
       buyrukluğu” bile hesaplanabiliyor.
 
-      Güneş sistemi de bu anlamda kaotiktir. Gezegenlerin yeri birkaç on milyon yıldan ötesi için kesin
-      hesaplanamaz. Beş milyar yıllık 2.501 benzetimin yüzde birinde Merkür'ün yörüngesi, Venüs'le veya
-      Güneş'le çarpışabilecek kadar basıklaştı. Demek ki göklerdeki düzen, “hiçbir şey asla değişmez”
-      demek değildir.
+      Güneş sistemi de bu anlamda kaotiktir: Gezegenlerin yeri birkaç on milyon yıldan ötesi için kesin
+      hesaplanamaz. Ama gezegenler o zaman da yasasız kalmaz; değişen, bizim ne kadar uzağı
+      görebildiğimizdir.
     atiflar:
       - kaynak: "bishop-chaos"
         yer: "§1.1.1"
@@ -245,14 +190,33 @@ bolumler:
           we know now that the motion of the planets in the Solar System is chaotic, which prohibits any
           accurate prediction of their trajectories beyond a few tens of millions of years.
         alintiDili: "en"
-      - kaynak: "laskar-gastineau-2009"
-        yer: "s. 817-819, özet"
-        url: "https://www.nature.com/articles/nature08096"
+  - baslik: "Uzak gökadalarda da aynı yasalar"
+    katman: "aciklama"
+    metin: >-
+      Yasaların her yerde aynı olup olmadığını sınamanın bir yolu, doğanın temel sayılarını uzakta ve
+      geçmişte ölçmektir. Örneğin “ince yapı sabiti” elektromanyetik kuvvetin şiddetini belirler. Uzak bir
+      gök cisminden gelen ışık, yolda geçtiği gaz bulutlarının izini taşır; bu izden sayının orada ve o
+      zamanda kaç olduğu hesaplanır.
+
+      Subaru teleskobuyla yapılan ölçümlerde, milyonda birkaçlık hata payı içinde hiçbir değişim
+      görülmedi. Oklo'da 1,8 milyar yıl önce çalışmış doğal nükleer reaktörün izlerinden de değişimin
+      milyarda yaklaşık 10'dan küçük olduğu sonucu çıkarıldı. Yöne bağlı çok küçük bir değişim arayan
+      çalışmalar ve tartışması Derin bölümündedir.
+    atiflar:
+      - kaynak: "murphy-cooksey-2017"
+        yer: "özet"
+        url: "https://arxiv.org/abs/1708.00014"
         alinti: >-
-          In a set of 2,501 orbits with initial conditions that are in agreement with our present knowledge of
-          the parameters of the Solar System, we found, as in previous studies, that one per cent of the
-          solutions lead to a large increase in Mercury’s eccentricity—an increase large enough to allow
-          collisions with Venus or the Sun.
+          A blinded analysis of the metallic ions in 6 intervening absorption systems in two Subaru quasar
+          spectra provides no evidence for α variation, with a weighted mean of Δα/α=3.0±2.8 (stat)±2.0 (sys)
+          parts per million
+        alintiDili: "en"
+      - kaynak: "davis-hamdan-2015"
+        yer: "özet"
+        url: "https://arxiv.org/abs/1510.00856"
+        alinti: >-
+          we conclude that the relative change in α since the Oklo reactors were last active (redshift z≈
+          0.14) is less than ~10 parts per billion.
         alintiDili: "en"
   - baslik: "Hikmet: düzen ne işe yarar?"
     katman: "aciklama"
@@ -311,6 +275,106 @@ bolumler:
           https://github.com/OpenITI/0600AH/blob/master/data/0595IbnRushdHafid/0595IbnRushdHafid.TahafudTahafud/0595IbnRushdHafid.TahafudTahafud.DARE00025-ara1
         alinti: >-
           مثل ما يقولون ان الاتقان فى الموجود يدل على كون الفاعل عاقلا وكون الموجود مقصودا به غاية ما يدل على ان الفاعل له عالم به والعقل ليس هو شىء أكثر من ادراكه الموجودات باسبابها وبه يفترق من سائر القوى المدركة فمن رفع الاسباب فقد رفع العقل
+  - baslik: "Doğanın sabitleri gerçekten hiç değişmiyor mu?"
+    katman: "derin"
+    metin: >-
+      2011'de bir ekip, ince yapı sabitinin gökyüzünün bir yönünden ötekine çok az değiştiğine dair işaret
+      bulduğunu yazdı; ölçüm hatası olabileceğini de ekledi. Daha sonraki bir çalışma, eski verilerin
+      büyük olasılıkla ayar bozulmalarından etkilendiğini söyledi. 2020'deki bir çalışma ise zamanla
+      değişim bulmadı, ama yöne bağlı değişim ihtimalini açık bıraktı.
+
+      En doğru cümle şu: Bugüne kadar baktığımız yerlerde yasalar aynı görünüyor.
+    atiflar:
+      - kaynak: "webb-2011"
+        yer: "özet"
+        url: "https://arxiv.org/abs/1008.3907"
+        alinti: >-
+          Although the pattern could be due to as yet undetected systematic effects, with the systematics as
+          presently understood the combined dataset fits a spatial dipole, significant at the 4.2-sigma level
+        alintiDili: "en"
+      - kaynak: "murphy-cooksey-2017"
+        yer: "özet"
+        url: "https://arxiv.org/abs/1708.00014"
+        alinti: >-
+          Previous, large samples of quasar absorption spectra have indicated some evidence for relative
+          variations in the fine-structure constant (Δα/α) across the sky. However, they were likely affected
+          by long-range distortions of the wavelength calibration, so it is important to establish a
+          statistical sample of more reliable results, from multiple telescopes.
+        alintiDili: "en"
+      - kaynak: "wilczynska-2020"
+        yer: "özet"
+        url: "https://arxiv.org/abs/2003.07627"
+        alinti: >-
+          we find no evidence for a temporal change from the 4 new very high redshift measurements. When the 4
+          new measurements are combined with a large existing sample of lower redshift measurements, a new
+          limit on possible spatial variation of da/a is marginally preferred over a no-variation model at the
+          3.7 sigma level.
+        alintiDili: "en"
+  - baslik: "Güneş sistemi ne kadar kararlı?"
+    katman: "derin"
+    metin: >-
+      Beş milyar yıllık 2.501 benzetimin yüzde birinde Merkür'ün yörüngesi, Venüs'le veya Güneş'le
+      çarpışabilecek kadar basıklaştı. Demek ki göklerdeki düzen, “hiçbir şey asla değişmez” demek
+      değildir; değişimin de yasayla olmasıdır.
+    atiflar:
+      - kaynak: "laskar-gastineau-2009"
+        yer: "s. 817-819, özet"
+        url: "https://www.nature.com/articles/nature08096"
+        alinti: >-
+          In a set of 2,501 orbits with initial conditions that are in agreement with our present knowledge of
+          the parameters of the Solar System, we found, as in previous studies, that one per cent of the
+          solutions lead to a large increase in Mercury’s eccentricity—an increase large enough to allow
+          collisions with Venus or the Sun.
+        alintiDili: "en"
+  - baslik: "Delilin kapsamı ve süren tartışmalar"
+    katman: "derin"
+    metin: >-
+      Nizam delili kudret ve bilgi sahibi bir Yapan'a götürür; Gazzâlî ve Râzî de ondan bu sonucu çıkarır.
+      Kaos teorisi ise bir fizik ve matematik konusudur: Allah'ın ne varlığını ne yokluğunu ispatlar.
+      “Kaos delili bozmaz” cümlesi bizim çıkarımımızdır.
+
+      Delile yöneltilen en güçlü itiraz Hume'unkidir ve tartışma bugün de sürüyor. Çağdaş felsefede
+      düzenliliğin açıklama istediğini savunanlar olduğu gibi, onun açıklama gerektirmeyen bir temel olgu
+      olabileceğini söyleyenler de vardır. Açıklama isteyenlerden Hildebrand ile Metcalf'ın “ilahî irade”
+      dediği varlık da klasik anlamdaki Tanrı olmak zorunda değildir.
+
+      İki aşırılıktan da kaçınmak gerekir. “Bu evrenin tesadüfen oluşma ihtimali şu kadar sıfırlı bir
+      sayıdır” demek doğru olmaz; evrenler için böyle bir olasılığın anlamlı biçimde tanımlanıp
+      tanımlanamayacağı tartışmalıdır. Mülk 3-4'ü modern bir fizik yasasının haberi gibi okumak da burada
+      verilen tefsirlerin söylediğinden fazlasını söylemek olur.
+    atiflar:
+      - kaynak: "el-iktisad"
+        yer: "s. 51"
+        url: "https://shamela.ws/book/9217/43"
+        alinti: >-
+          ندعي أن محدث العالم قادر، لأن العالم فعل محكم مرتب متقن منظوم مشتمل على أنواع من العجائب والآيات، وذلك يدل على القدرة. ونرتب القياس فنقول: كل فعل محكم فهو صادر من فاعل قادر، والعالم فعل محكم فهو إذاً صادر من فاعل قادر، ففي أي الأصلين النزاع؟ فإن قيل فلم قلتم أن العالم فعل محكم، قلنا: عنينا بكونه محكماً ترتبه ونظامه وتناسبه، فمن نظر في أعضاء نفسه الظاهرة والباطنة ظهر له من عجائب الاتقان ما يطول حصره، فهذا أصل تدرك معرفته بالحس والمشاهدة فلا يسع جحده
+      - kaynak: "razi"
+        yer: "c. 30, s. 582"
+        url: "https://shamela.ws/book/23635/5657"
+        alinti: >-
+          اعْلَمْ أَنَّ وَجْهَ الِاسْتِدْلَالِ بِهَذَا عَلَى كَمَالِ عِلْمِ اللَّهِ تَعَالَى هُوَ أَنَّ الحس دل أن هذه السموات السَّبْعَ، أَجْسَامٌ مَخْلُوقَةٌ عَلَى وَجْهِ الْإِحْكَامِ وَالْإِتْقَانِ، وَكُلُّ فَاعِلٍ كَانَ فِعْلُهُ مُحْكَمًا مُتْقَنًا فَإِنَّهُ لَا بُدَّ وَأَنْ يَكُونَ عَالِمًا، فَدَلَّ هَذِهِ الدَّلَالَةُ عَلَى كَوْنِهِ تَعَالَى عَالِمًا بِالْمَعْلُومَاتِ فَقَوْلُهُ: مَا تَرى فِي خَلْقِ الرَّحْمنِ مِنْ تَفاوُتٍ إِشَارَةٌ إِلَى كَوْنِهَا مُحْكَمَةً مُتْقَنَةً
+      - kaynak: "sep-teleolojik"
+        yer: "§4.2"
+        url: "https://plato.stanford.edu/entries/teleological-arguments/"
+        alinti: >-
+          If laws are primitive, nothing about them favors regularity. A primitive law is a priori much more
+          likely to make the world less regular than more.
+        alintiDili: "en"
+      - kaynak: "sep-teleolojik"
+        yer: "§4.2"
+        url: "https://plato.stanford.edu/entries/teleological-arguments/"
+        alinti: >-
+          Since regularities are far more likely under divine voluntarism than under its rivals, they conclude
+          that there is a strong prima facie case that it explains regularities better than its leading
+          competitors.
+        alintiDili: "en"
+      - kaynak: "sep-ince-ayar"
+        yer: "§2"
+        url: "https://plato.stanford.edu/entries/fine-tuning/"
+        alinti: >-
+          It is controversial, however, whether this idea can coherently be fleshed out in terms of any
+          philosophical account of probability.
+        alintiDili: "en"
 adimlarBasligi: "Delil: düzenden Yaratıcı'ya nasıl varılır?"
 hukumAdimlari:
   - metin: >-
@@ -344,9 +408,8 @@ hukumAdimlari:
         alinti: >-
           اعْلَمْ أَنَّ وَجْهَ الِاسْتِدْلَالِ بِهَذَا عَلَى كَمَالِ عِلْمِ اللَّهِ تَعَالَى هُوَ أَنَّ الحس دل أن هذه السموات السَّبْعَ، أَجْسَامٌ مَخْلُوقَةٌ عَلَى وَجْهِ الْإِحْكَامِ وَالْإِتْقَانِ، وَكُلُّ فَاعِلٍ كَانَ فِعْلُهُ مُحْكَمًا مُتْقَنًا فَإِنَّهُ لَا بُدَّ وَأَنْ يَكُونَ عَالِمًا، فَدَلَّ هَذِهِ الدَّلَالَةُ عَلَى كَوْنِهِ تَعَالَى عَالِمًا بِالْمَعْلُومَاتِ فَقَوْلُهُ: مَا تَرى فِي خَلْقِ الرَّحْمنِ مِنْ تَفاوُتٍ إِشَارَةٌ إِلَى كَوْنِهَا مُحْكَمَةً مُتْقَنَةً
   - metin: >-
-      Kaos bu delili bozmaz, çünkü kaotik hareket de yasaya uyar. Delilin dayandığı düzen “her şey
-      öngörülebilir” iddiası değil, işleyişin kurallı olmasıdır. Bu adım bizim çıkarımımızdır; kaos
-      teorisi ne Allah'ın varlığını ne yokluğunu ispatlar.
+      Kaos bu delili bozmaz, çünkü kaotik hareket de yasaya uyar. Delil “her şey öngörülebilir” demez;
+      “işleyiş kurallıdır” der. Kaos teorisi de tam olarak kurallı sistemleri inceler.
     dayanak: "akil"
     atiflar:
       - kaynak: "bishop-chaos"
@@ -364,15 +427,16 @@ itirazlar:
       Belki acemice denenmiş nice dünyadan biri bu, belki de birkaç ilahın ortak işi. (David Hume'un
       itirazı)
     cevap: >-
-      Bu, delile yöneltilen en güçlü itirazdır ve bir kısmı haklıdır: Düzen tek başına Yaratıcı'nın
-      birliğini, kusursuzluğunu veya vahyi ispatlamaz. Kelam kitapları da bunlar için ayrı deliller kurar.
-      Nizam delilinden, Gazzâlî ve Râzî'nin yaptığı gibi kudret ve bilgi sonucunu çıkarmak daha ölçülüdür.
+      Delil “evren saate benziyor” cümlesine mecbur değildir. Soru şudur: Neden kuralsızlık değil de
+      kurallı bir işleyiş var? “Yasalar öyle, işte o kadar” demek düzeni açıklamak değil, açıklamayı orada
+      bırakmaktır. Çağdaş felsefeciler Hildebrand ile Metcalf'a göre yasalar böyle temel sayılırsa,
+      onlarda düzenliliği kayıran bir şey kalmaz. İkisi, düzenliliği ilahî iradeyle açıklamanın başlıca
+      rakiplerinden daha güçlü göründüğü sonucuna varır.
 
-      Benzetme kısmına gelince, delil “evren saate benziyor” cümlesine mecbur değildir. Soru şudur: Neden
-      kuralsızlık değil de kurallı bir işleyiş var? “Yasalar öyle, işte o kadar” demek mümkündür; ama bu,
-      düzeni açıklamak değil, açıklamayı orada bırakmaktır. Çağdaş felsefede bu düşünceyi savunanlar
-      olduğu gibi, düzenliliğin açıklama gerektirmeyen bir temel olgu olabileceğini söyleyenler de vardır.
-      Tartışma bitmiş değildir.
+      Maddenin düzeni kendi içinde taşıdığını söylemek de soruyu bitirmez: Bu kurallı madde neden var?
+
+      Cevabın sınırı şudur: Düzen tek başına Yaratıcı'nın birliğini, kusursuzluğunu veya vahyi ispatlamaz;
+      kelam kitapları bunlar için ayrı deliller kurar.
     atiflar:
       - kaynak: "hume-diyaloglar"
         yer: "V. bölüm"
@@ -400,17 +464,25 @@ itirazlar:
           If laws are primitive, nothing about them favors regularity. A primitive law is a priori much more
           likely to make the world less regular than more.
         alintiDili: "en"
+      - kaynak: "sep-teleolojik"
+        yer: "§4.2"
+        url: "https://plato.stanford.edu/entries/teleological-arguments/"
+        alinti: >-
+          Since regularities are far more likely under divine voluntarism than under its rivals, they conclude
+          that there is a strong prima facie case that it explains regularities better than its leading
+          competitors.
+        alintiDili: "en"
   - itiraz: >-
       Canlılardaki düzeni evrim açıklıyor. Doğal seçilim, tasarlanmış gibi duran organları tasarımcıya
       ihtiyaç duymadan ortaya çıkarabiliyor.
     cevap: >-
-      Delili “Bilim şunu açıklayamıyor, demek ki Allah yaptı” diye kurarsan bu itiraz gerçekten yıkıcıdır;
-      bilim boşluğu doldurdukça delil küçülür. O yüzden delili bilinmeyene değil, bilinene dayandırmak
-      daha sağlamdır: Doğal seçilimin işlemesi için de kararlı yasalar gerekir ve soru bu yasalara
-      taşınır.
+      Doğal seçilimin işlemesi için de kararlı yasalar gerekir. Nizam delili tam da bu yasaları sorar:
+      Canlıları ortaya çıkarabilen bu kurallı işleyiş nereden geliyor? Delil bilinmeyene değil, bilinene
+      dayanır; bilim yeni bir yasa buldukça düzen kaybolmaz, daha iyi görünür.
 
-      Bunun da bir sınırı var: Organlardaki uyum, artık yüzyıllar önceki kadar doğrudan bir delil
-      sayılmıyor. Evrimin dinle ilişkisi ise bu sayfanın dışında kalan ayrı bir konudur.
+      “Bilim şunu açıklayamıyor, demek ki Allah yaptı” demek ise başka bir şeydir; bilim boşluğu
+      doldurdukça o söz küçülür. Cevabın sınırı şudur: Organlardaki uyum, artık yüzyıllar önceki kadar
+      doğrudan bir delil sayılmıyor. Evrimin dinle ilişkisi ayrı bir konudur.
     atiflar:
       - kaynak: "sep-teleolojik"
         yer: "§3"
@@ -422,13 +494,12 @@ itirazlar:
       Belki sayısız evren var ve biz doğal olarak yaşama uygun olanındayız. Uygun olmasaydı bu soruyu
       soracak kimse de olmazdı.
     cevap: >-
-      Çoklu evren ciddiye alınan bir fikirdir, ama tartışmalıdır. Çarpıcı bir sonuca bakıp “Demek ki çok
-      deneme yapılmış” demenin bir akıl yürütme hatası olduğunu savunanlar vardır (ters kumarbaz
-      yanılgısı). Ayrıca evrenleri üreten bir işleyiş varsa, onun yasası için de aynı soru sorulabilir.
+      Evrenleri üreten bir işleyiş varsa onun da bir yasası vardır ve aynı soru onun için sorulur: Bu
+      kurallı işleyiş neden var? Yani çoklu evren, soruyu cevaplamaz; bir basamak geriye taşır.
 
-      Öte yandan “Bu evrenin tesadüfen oluşma ihtimali şu kadar sıfırlı bir sayıdır” demekten de kaçınmak
-      gerekir; evrenler için böyle bir olasılığın anlamlı biçimde tanımlanıp tanımlanamayacağı
-      tartışmalıdır.
+      Ayrıca çarpıcı bir sonuca bakıp “Demek ki çok deneme yapılmış” demenin bir akıl yürütme hatası
+      olduğunu savunanlar vardır; Ian Hacking buna ters kumarbaz yanılgısı der. Çoklu evren ciddiye
+      alınan, ama tartışmalı bir fikirdir.
     atiflar:
       - kaynak: "sep-ince-ayar"
         yer: "§4.3"
@@ -438,13 +509,6 @@ itirazlar:
           with a remarkable outcome that there have likely been many more events of the same type in the past,
           most with less remarkable outcomes.
         alintiDili: "en"
-      - kaynak: "sep-ince-ayar"
-        yer: "§2"
-        url: "https://plato.stanford.edu/entries/fine-tuning/"
-        alinti: >-
-          It is controversial, however, whether this idea can coherently be fleshed out in terms of any
-          philosophical account of probability.
-        alintiDili: "en"
   - itiraz: >-
       Depremler, hastalıklar, çarpışan gök cisimleri var. Bu nasıl kusursuz düzen? Hume'un kitabında
       söylendiği gibi, makinenin işçiliği pek de iyi görünmüyor.
@@ -453,8 +517,8 @@ itirazlar:
       Deprem de, çarpışma da aynı yasalarla olur. Kaffâl, Mülk 3'teki uyumun Yapan'ın hikmetini göstermede
       de olabileceğini, yani yaratılışın boşuna olmadığını belirtir.
 
-      Fakat bu, acının neden var olduğunu açıklamaz. Kötülük meselesi başlı başına bir sorudur. Acı çeken
-      birine “Ama evren düzenli” demek de cevap olmaz.
+      Bu, acının neden var olduğunu açıklamaz; kötülük meselesi başlı başına bir sorudur ve acı çeken
+      birine “Ama evren düzenli” demek cevap olmaz.
     atiflar:
       - kaynak: "hume-diyaloglar"
         yer: "XI. bölüm"
@@ -554,3 +618,7 @@ terimler: ["nizam-delili", "inayet-delili", "kaos", "determinizm"]
 ilgili: ["teselsul", "mucizeler", "peygamberligin-delilleri"]
 etiketler: ["kelam", "nizam delili", "kaos", "evren", "bilim"]
 ---
+
+Gündelik dilde kaos “karmakarışık, kuralsız” demektir. Bilimde ise kaos, **kurallı bir sistemin başlangıç koşullarına aşırı duyarlı olmasıdır**. Yukarıda büyük açıyla bırakılan sarkaçlar böyledir: Kuralları hiç değişmez, yalnız küçücük bir fark hızla büyür.
+
+“Evren kaos, öyleyse düzen de yaratıcı da yok” diyen itiraz bu iki anlamı karıştırır. Bilimin “kaotik” dediği sistem düzensiz değil, yasaya uyan bir sistemdir. Stanford Felsefe Ansiklopedisi'nin [kaos maddesi](https://plato.stanford.edu/entries/chaos/) de kaotik davranışın her zaman belirlenimci olduğunu, yani aynı başlangıçtan hep aynı sonucun çıktığını söyler.

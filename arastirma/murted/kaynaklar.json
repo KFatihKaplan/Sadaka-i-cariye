@@ -664,6 +664,72 @@
    "notlar": ""
   },
   {
+   "id": "ifta-anayasa",
+   "eser": "darul-ifta-misir",
+   "cilt_sayfa": "4435 no.lu yazı",
+   "url": "https://www.dar-alifta.org/ar/articles/details/4435/x",
+   "dil": "ar",
+   "ozgun_metin": "ويغفلون عن دستور المسلمين في قضية حرية الاعتقاد",
+   "turkce_aktarim": "İnanç özgürlüğü konusunda Müslümanların anayasası (ardından Bakara 256’yı anar).",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ifta-ubey",
+   "eser": "darul-ifta-misir",
+   "cilt_sayfa": "4435 no.lu yazı",
+   "url": "https://www.dar-alifta.org/ar/articles/details/4435/x",
+   "dil": "ar",
+   "ozgun_metin": "فأما في عهد النبي صلى الله عليه وآله وسلم؛ فإنه صلى الله عليه وآله وسلم لم يقتل عبد الله بن أبي",
+   "turkce_aktarim": "Hz. Peygamber döneminde: Abdullah b. Übey’i öldürtmedi.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ifta-sozler",
+   "eser": "darul-ifta-misir",
+   "cilt_sayfa": "4435 no.lu yazı",
+   "url": "https://www.dar-alifta.org/ar/articles/details/4435/x",
+   "dil": "ar",
+   "ozgun_metin": "وغير هؤلاء ممن كان يبلغه عنهم أذًى له وَتَنَقُّص، وهي ألفاظ يرتد بها قائلها قطعًا",
+   "turkce_aktarim": "Kendisine eziyet eden sözleri ulaşan başkalarını da öldürtmedi; bunlar söyleyeni kesin olarak dinden çıkaran sözlerdir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ifta-bedevi",
+   "eser": "darul-ifta-misir",
+   "cilt_sayfa": "4435 no.lu yazı",
+   "url": "https://www.dar-alifta.org/ar/articles/details/4435/x",
+   "dil": "ar",
+   "ozgun_metin": "فهو لم يقتله",
+   "turkce_aktarim": "Biatını geri isteyen bedevîyi öldürmedi.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ifta-omer",
+   "eser": "darul-ifta-misir",
+   "cilt_sayfa": "4435 no.lu yazı",
+   "url": "https://www.dar-alifta.org/ar/articles/details/4435/x",
+   "dil": "ar",
+   "ozgun_metin": "فلم يرَ عمر رضي الله عنه قتلهم بدءًا؛ رغم أنهم ارتدوا وقاتلوا المسلمين؛ لكنه رأى استتابتهم، وإلا سجنهم",
+   "turkce_aktarim": "Hz. Ömer, dönüp Müslümanlarla savaştıkları hâlde baştan öldürülmelerini uygun görmedi; tövbeye çağrılmalarını, olmazsa hapsedilmelerini uygun gördü.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ifta-uygulama",
+   "eser": "darul-ifta-misir",
+   "cilt_sayfa": "4435 no.lu yazı",
+   "url": "https://www.dar-alifta.org/ar/articles/details/4435/x",
+   "dil": "ar",
+   "ozgun_metin": "ومما سبق يتبين لنا: أن \"قضية قتل المرتد\" غير مطبقة في الواقع العملي المعيش، ووجودها في المصادر التشريعية لم يكن عقوبة ضد حرية الفكر والعقيدة",
+   "turkce_aktarim": "Mürtedin öldürülmesi yaşanan uygulamada tatbik edilmemektedir; kaynaklardaki varlığı düşünce ve inanç özgürlüğüne karşı bir ceza değildi.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
    "id": "karadavi-cumhur",
    "eser": "karadavi-ridde",
    "cilt_sayfa": "IslamOnline, 1160 no.lu yazı",

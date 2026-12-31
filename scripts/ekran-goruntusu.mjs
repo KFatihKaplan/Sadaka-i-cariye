@@ -86,8 +86,10 @@ function baglan(adres) {
   });
 }
 
+// Başsız tarayıcıda çizim karesi bazen hiç gelmez; betik asılı kalmasın diye 4 saniyelik üst sınır var.
 const cizimiBekle =
-  'document.fonts.ready.then(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r(true)))))';
+  'Promise.race([document.fonts.ready.then(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r(true))))), new Promise((r) => setTimeout(() => r(false), 4000))])';
+const enCok = (soz, ms) => Promise.race([soz, new Promise((c) => setTimeout(c, ms))]);
 
 async function cek(is) {
   const adres = is.url ?? pathToFileURL(resolve(is.dosya)).href + (is.sorgu ?? '');
@@ -102,7 +104,7 @@ async function cek(is) {
     if (is.onBetik) await sayfa.gonder('Page.addScriptToEvaluateOnNewDocument', { source: is.onBetik });
     const yuklendi = sayfa.olay('Page.loadEventFired');
     await sayfa.gonder('Page.navigate', { url: adres });
-    await yuklendi;
+    await enCok(yuklendi, 20000);
     await sayfa.gonder('Runtime.evaluate', { expression: cizimiBekle, awaitPromise: true });
     // sonBetik: sayfa yüklendikten sonra çalışır (ör. menüyü açmak, bir düğmeye basmak).
     // "olc": true ise sonBetik'in döndürdüğü değer yazdırılır (ör. taşma ölçümü); "cikti" yoksa görüntü alınmaz.

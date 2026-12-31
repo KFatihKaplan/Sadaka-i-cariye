@@ -14,13 +14,31 @@ Konuları yazan araştırma ajanlarının raporlarından betikle üretilir (`nod
 - Arapça alıntılar shamela.ws ve sunnah.com'daki dijital metinlerden araçla kopyalandı; basılı nüshalarla karşılaştırılmadı.
 - Hadislerin sıhhat derecesi ve hükmü veren âlim her kartta yazılıdır; çoğu sunnah.com kaydından ya da tahkik notundan alınmıştır.
 - Sözlükteki kısa tanımların bir kısmı hazır bir sözlük tanımı değil, kaynağın kullanımından çıkarılmıştır; böyle olanlar tanımda belirtilmiştir.
-- Meal henüz seçilip onaylanmadı (şimdilik İzmirli gösteriliyor; ayrıntı `LISANSLAR.md`).
+- İki meal de (İzmirli, Elmalılı) tam metin olarak alındı ve `taslak` durumunda; onayı `src/data/kuran/meal-ayarlari.json` içinden verilir (ayrıntı `LISANSLAR.md`).
+- **Üslup düzeltmesi (31.12.2026):** Özet ve Açıklama en güçlü delille, kendinden emin bir dille başlayacak biçimde yeniden sıralandı; çekinceler ve görüş ayrılıkları silinmedi, “İtirazlar ve cevaplar”a ya da Derin'e taşındı. Her konunun altındaki “Üslup düzeltmesinden sonra” başlığı, istenen vurgunun kaynakla desteklenmediği ve bu yüzden yazılmayan yerleri gösterir. Bu yerlere özellikle bakılmalıdır.
 
 ## 1. İçki neden aşama aşama yasaklandı?
 
 Sayfa: `/sorular/icki-yasagi/` · Dosya: `src/content/konular/icki-yasagi.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
 
 Bu konu ilk örnek olarak ayrı yürütüldü; ajan raporu yoktur. Görüş ayrılıkları ve zayıf rivayetler sayfanın kendisinde işaretlidir.
+
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** İnsanlar içkiye alışkındı; bu yüzden yasak bir anda değil, adım adım geldi. Önce Bakara 219 içkinin günahının faydasından büyük olduğunu bildirdi. Sonra Nisâ 43 sarhoşken namaza yaklaşmayı yasakladı. En sonunda Mâide 90-91 “ondan kaçının” emriyle içkiyi kesin olarak haram kıldı. Ayet gerekçesini de söyler: şeytan içki ve kumarla insanların arasına düşmanlık ve kin sokmak, onları Allah'ı anmaktan ve namazdan alıkoymak ister. Yasak duyurulunca içkiler döküldü, Medine sokaklarında aktı.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Üzüm dışındaki içeceklerin sarhoş etmeyen az miktarı için 'icmâ ile haram' yazılamadı: kaynaklar icmâı üzüm hamrı ve sarhoş eden miktarla sınırlıyor. Açıklama'da Ebû Hanîfe'nin görüşünün farklı olduğu bir cümleyle kaldı; yanına mezhepteki fetvanın İmam Muhammed'in görüşüne göre olduğu yazıldı.
+- 'İçki hiçbir zaman serbest değildi' ya da 'önce serbestti' diye kesin yazılamadı: İbn Kesîr yasaktan önce mubah olduğunu söylüyor, Cessâs ve Râzî Bakara 219'u zaten haramlığın delili sayıyor. Birinci itirazın sonunda tek cümleyle bırakıldı.
+- Kıyas adımında el-Hidâye'nin itirazı kısa bir cümleyle Açıklama'da bırakıldı; yalnız Nevevî yazılsaydı ortak görüş gibi görünürdü.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Özet, üç adımlı sırayı artık 'yaygın sıraya göre' kaydı olmadan veriyor. Dayanağı İbn Kesîr 1/579 ve Kurtubî 6/286. Araştırma notunda Râzî'nin (6/396) Rebî' b. Enes'ten senetsiz aktardığı 'Bakara 219 yasaktan sonra indi' sözü var; bu söz ne eski ne yeni metinde anılıyor. Eklenmesi gerekip gerekmediğine bakılmalı.
+- Özet'in 'İnsanlar içkiye alışkındı; bu yüzden adım adım geldi' cümlesi Kaffâl (Râzî aktarımı) ve Kurtubî'nin açıklamasıdır; Özet'te isim verilmeden kesin dille yazıldı.
+- 'Son söz Mâide'nindir' ifadesi İbn Abbas'ın nesih sözünün editör özetidir, alıntı değildir.
+- Hanefî fetvası cümlesi: İbn Âbidîn, bu içeceklerde had cezasının yalnız sarhoş olmakla gerektiğini de söylüyor. Sayfada had konusu Hanefîler için işlenmediğinden eklenmedi.
 
 ## 2. Faiz neden haram?
 
@@ -47,6 +65,23 @@ Sayfa: `/sorular/faiz/` · Dosya: `src/content/konular/faiz.md` · Sayfadaki `[K
 - Elmalılı alıntılarında dijital metinde bozulan ş/ğ/İ harfleri bağlama göre geri kondu; basılı nüshayla karşılaştırılmalı. 'alınna' yazımı kaynaktaki gibi bırakıldı.
 - el-İcmâ' (s. 99) alıntısının dijital nüshasında dizgi hatası var; basılı nüshadan bakılmalı.
 
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Kur'an ticareti helal, ribayı, yani vade karşılığı borca eklenen fazlalığı haram kılar. Ölçüsü iki yönlüdür: ne zulmet ne zulme uğra. Alacaklı anaparasını alır, darda kalana süre tanınır. Hz. Peygamber yasağı uygulamaya kendi amcasının alacağından başladı. Borçta baştan şart koşulan fazlalığın haram olduğunda icmâ vardır. Âlimlerin anlattığı hikmet: zayıfın sıkıntısı kazanca dönmesin, karşılıksız borç verme iyiliği yaşasın, para emek ve ticaretle çoğalsın.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Enflasyon farkı: kesin bir cevap verilemedi. Kaynağa göre temel görüş farkı kabul etmez, kabul eden görüşler de vardır; metin bunu açıkça söylüyor.
+- İktisat verisi (Mian, Straub, Sufi) faiz yasağının kanıtı gibi sunulmadı; ABD'ye ve borcun geneline dair olduğu 5. itirazda yazıyor.
+- Banka mevduatı: icmâ yalnız borçta şart koşulan fazlalık için söylendi, bütün banka işlemlerine yayılmadı. Aksi yöndeki Mısır fetvaları ve çoğunluğun karşı çıkışı Derin'de duruyor.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- 1. itiraz: kira ile borç arasındaki mülkiyet ve hasar farkı için fıkıh kaynağı (önceden de eksikti)
+- 4. itiraz: vadeli satışta baştan konan fiyat farkının hükmü için fıkıh kaynağı (önceden de eksikti)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Özet ribayı yalnız borç/vade ribası olarak tanımlıyor; takas (fazlalık) ribası Açıklama ve Derin'de. Bu kısaltma uygun mu?
+- Özet artık banka işlemlerindeki farklı görüşlerden söz etmiyor; bu bilgi 3. itirazda ve Derin'de.
+- Enflasyon cevabı artık İbn Kesîr'in Bakara 279 açıklamasıyla (anapara eksiltilmez) başlıyor. İbn Kesîr enflasyondan söz etmez; bu bağlantı bizim kurgumuzdur.
+
 ## 3. Zina neden haram?
 
 Sayfa: `/sorular/zina/` · Dosya: `src/content/konular/zina.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
@@ -71,6 +106,21 @@ Sayfa: `/sorular/zina/` · Dosya: `src/content/konular/zina.md` · Sayfadaki `[K
 - Râzî'nin zarar listesindeki kadınlara dair bazı maddeler çağının anlayışını yansıttığı için alınmadı; bu, sayfada söylendi.
 - Hadis çevirileri editör ifadesidir; özellikle "vicâ" (kalkan) ve Müslim 2657'deki "kütibe" (yazılmıştır) kelimelerine bakılmalı. Müsned 22211'in çevirisinde tekrarlanan sorular kısaltıldı.
 
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Çünkü Kur'an onu açıkça yasaklar, “çirkin iş, kötü yol” diye niteler; âlimler haramlığında birleşir. İsrâ 32 “yapmayın” demekle kalmaz, “yaklaşmayın” der: insanı daha yolun başındayken korur. Âlimlere göre bu yasak çocuğu, nesebi ve aile düzenini korur. Hz. Peygamber, zina için izin isteyen genci yanına oturttu, onunla konuştu ve ona dua etti. Yanlışa düşenin önünde de tövbe kapısı açıktır.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Araştırmalar zinanın zararını kesin kanıtlıyor gibi yazılamadı: kaynaklar yalnız birlikte görülmeyi gösteriyor. Hikmetlerde “daha sıktı” ve “bağ buldu” denildi, sınır Derin'de duruyor.
+- Ceza itirazı bütünüyle çözülmüş gibi yazılamadı: Müslim 1695'te ısrarlı itiraf üzerine ceza uygulanıyor. Bu bilgi cevabın sonunda açıkça kaldı.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Özet'teki “insanı daha yolun başındayken korur” ifadesi, İbn Kesîr ve Kurtubî'nin “yaklaşmayın” açıklamalarının bizim sözümüzle özetidir; uygunluğuna bakılmalı.
+- Ceza itirazında “Hz. Peygamber'in ilk tavrı cezalandırmak değil, tövbeye yönlendirmektir” cümlesi Müslim 1695'in başına dayanır; hadisin devamında ceza uygulandığı da yazılıdır.
+- “Yetki kural olarak devlet yönetimindedir” cümlesinin dayanağı el-Muğnî 9/52'dir. Oradaki bağlam efendinin köleye had uygulaması tartışmasıdır; genel kural olarak alınması kontrol edilmeli.
+
 ## 4. Namaz neden bu kadar önemli?
 
 Sayfa: `/sorular/namaz/` · Dosya: `src/content/konular/namaz.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
@@ -92,9 +142,26 @@ Sayfa: `/sorular/namaz/` · Dosya: `src/content/konular/namaz.md` · Sayfadaki `
 - Buhârî 349 kartı uzun hadisin yalnız namaz bölümüdür; oradaki "şatr" kelimesi "bir kısmı" diye çevrildi.
 - Çadır direği örneği editörün açıklamasıdır, hadisin devamı değildir.
 
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Çünkü namaz, insanın Allah'ı andığı ve O'nun huzurunda durduğu ibadettir. Kur'an onu vakitleri belli bir farz olarak bildirir ve insanı kötülükten alıkoyduğunu söyler. Hz. Peygamber namazı dinin direği diye anar; beş vakti, kapının önünden akan ve günde beş kez yıkanılan bir nehre benzetir. Beş vaktin farz olduğunda Müslümanlar birleşir. Kapı zorlanana da açıktır: Unutan hatırladığında, gücü yetmeyen gücünün yettiği biçimde kılar.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Namazı bırakanın hükmü yalnız yumuşak yönüyle anlatılamaz: kaynaklarda Mâlik, Şâfiî ve Ahmed b. Hanbel'den ölüm cezası aktarılıyor. Derin katmanda açıkça duruyor; yanında Ebû Hanîfe'nin 'öldürülmez' görüşü ve İbn Rüşd'ün bu cezayı zayıf bulduğu da yazılı.
+- 'Beş vakit Kur'an'da açıkça yazılıdır' denemiyor: ayetler vakitlere işaret ediyor, sayıyı hadis söylüyor. Metin 'ayet ile sünnet birlikte' diye yazıldı.
+- 'Namaz kılan kötülük yapmaz' denemiyor: müfessirler bunu hakkıyla ve devamlı kılmaya bağlıyor. İtiraz cevabı buna göre yazıldı.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Özet'te artık namazı aksatanın hükmüne dair cümle yok; çoğunluk görüşü Açıklama'da, ayrıntısı Derin'de. Bu yer değişikliği uygun mu?
+- Çoğunluk görüşünün ('tembellikle bırakan Müslümandır') dayanağı İbn Kudâme'nin 'fakihlerin çoğunun görüşü' ifadesi. Aynı cümle ölüm cezasını da içeriyor; Derin'de ikisi ayrı ayrı yazıldı.
+- Gece namaz kılıp sabah hırsızlık yapan kişiyle ilgili Müsned rivayetinin sıhhat derecesi hâlâ belirtilmedi.
+- 'Dinin direği' hadisinde metin 'işin direği namaz' diyor; Özet'teki 'dinin direği' yaygın anlatım, eski özette de vardı.
+
 ## 5. Sınır dörtken Peygamberimizin neden dokuz eşi vardı?
 
-Sayfa: `/sorular/peygamberin-evlilikleri/` · Dosya: `src/content/konular/peygamberin-evlilikleri.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 3
+Sayfa: `/sorular/peygamberin-evlilikleri/` · Dosya: `src/content/konular/peygamberin-evlilikleri.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 2
 
 ### Kaynaklar, istenen açıdan farklı ne söylüyor?
 - "9 eş" vefat anındaki sayıdır. Kaynaklarda toplam için 11 (birlikte yaşanan), 13 (nikâhlanılan), 14 ve 15 de geçer; Hz. Reyhâne'nin eş mi câriye mi olduğu ihtilaflıdır. Sayfa bunu Derin katmanında açıklar.
@@ -119,6 +186,26 @@ Sayfa: `/sorular/peygamberin-evlilikleri/` · Dosya: `src/content/konular/peygam
 - Hz. Zeyneb bint Cahş kıssası (Ahzâb 37) ve "içinde sakladığı şey" açıklaması İbn Kesîr'e göre yazıldı.
 - Hadislerin Türkçeleri editör mealidir ve uzun hadisler kısaltıldı (Müslim 918, Buhârî 371, 4574); Arapçayla karşılaştırılmalı.
 - Ebû Dâvûd hadislerinin hükmü (el-Elbânî) sunnah.com'daki kayıttan alındı.
+
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Hz. Peygamber 25 yaşından yaklaşık 54 yaşına kadar tek eşle yaşadı; bunun 25 yılı, kendisinden büyük ve dul olan Hz. Hatice iledir. Çok eşli dönem, hayatının yalnız son on yılıdır. Bu tablo bir harem hikâyesi değildir: Hz. Âişe dışındaki bütün hanımları daha önce evlenmişti, çoğu duldu. Âlimler, Ahzâb 50’ye dayanarak dörtten fazla eşin yalnız ona özel olduğunda birleşir. Ahzâb 52 ise ona yeni evliliğin kapısını kapatır.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- "Amaç harem kurmak değildi" cümlesini bu sözlerle söyleyen bir kaynak sayfada yok. Metinde zaman çizgisinden ve hanımların önceki evliliklerinden çıkan bir sonuç olarak yazıldı ("Bu tablo bir harem hikâyesi değildir", "Derdi harem kurmak olan birinin hayatı böyle görünmezdi"); bir âlime nispet edilmedi.
+- Evliliklerin hepsi himaye veya siyasî sebeple açıklanamıyor: Ebû Dâvûd 3931'de Hz. Âişe, Hz. Cüveyriye'nin güzelliğinden de söz eder. Bu yüzden "sevgi ve beğeni de insanî bir parçasıdır" ifadesi kaldı.
+- "50'li yaşlardan sonra" yerine kaynaktan hesaplanan "yaklaşık 54" yazıldı. Hz. Âişe'nin nikâhı hicretten 3 yıl önce kıyıldığı için "tek eş" fiilen birlikte yaşanan hayatı anlatır; nikâh tarihi görselde açıkça duruyor.
+- Hz. Âişe'nin yaşı için 14-18 görüşü öne çıkarılmadı, çünkü TDV maddesi dayandığı rivayetleri sağlam bulmuyor. 6/9 rivayeti açık kaldı.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- Nisâ 3'ün iniş yılını veren klasik kaynak (Derin, "Hangi ayet önce indi?"; önceden de vardı).
+- Hz. Meymûne'nin evlendiğindeki yaşı (görsel; önceden de vardı).
+- Kapanan: "Yedinci yüzyıl Arabistan'ında evlilik yaşla düzenlenmiyordu" cümlesi kaynaksızdı; metinden çıkarıldı, yerine İbn Sa‘d'daki Cübeyr rivayeti kondu.
+
+**Bu turda özellikle bakılması gerekenler:**
+- İbn Sa‘d 8/59'daki Cübeyr b. Mut‘im rivayetinin sıhhat hükmünü aramadım; metinde yalnız "bir rivayete göre" deniyor. Senedi ve "o çevrede bu yaşta evlilik sözü verilmesi yalnız bu olaya özgü değildi" çıkarımı değerlendirilmeli.
+- Özet'teki "harem hikâyesi değildir" ifadesi sitenin çıkarımıdır; tonu uygun mu bakılmalı.
+- Özet, Ahzâb 52'nin yeni evliliği kapattığını söylüyor. Hz. Âişe'nin, yasağın sonradan kalktığını bildiren sözü (Tirmizî 3216) Derin'de; Özet'te bu ayrıntı yok.
+- Özet'teki "Âlimler birleşir" sözü İbn Hacer'in naklettiği ittifaka dayanır; Hamidullah'ın farklı görüşü artık yalnız Derin'de, itirazda oraya yönlendirme var.
 
 ## 6. Erkek dört kadınla evlenebilirken kadın neden evlenemez?
 
@@ -147,6 +234,23 @@ Sayfa: `/sorular/cok-eslilik/` · Dosya: `src/content/konular/cok-eslilik.md` ·
 - 'Üzerime evlenmeyeceksin' şartında Hanefî ve Şâfiî görüşü el-Muğnî'den, Mâlikî görüşü yalnız İbn Rüşd'den alındı; bu mezheplerin kendi kitaplarından ayrıca doğrulanmadı.
 - DNA ile soy reddi hakkındaki Mekke fıkıh meclisi kararı yalnız İngilizce aktarımdan okundu.
 
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Kur’an çok eşliliği başlatmadı, sınırladı. Nisâ 3, câhiliye Araplarında üst sınırı olmayan eş sayısını dörde indirdi, adaleti şart koştu ve haksızlıktan korkana tek eşi gösterdi. Bu bir emir değil, şartlı bir izindir. Evli kadının ikinci bir kocayla evlenememesi ise Nisâ 24’e ve âlimlerin görüş birliğine dayanır. Âlimlerin andığı başlıca hikmet, soyların karışmamasıdır. DNA testi babayı sonradan bulur; hüküm ise teste değil ayete dayanır.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- "Kadının nikâhta şart koşma hakkı var" genel bir hak gibi yazılamadı. Kaynağa göre bu Hanbelî görüşüdür; Mâlik, Ebû Hanîfe ve Şâfiî bağlayıcı saymaz. Karşı görüş aynı paragrafta kaldı.
+- "İslam tek eşliliği emreder" ya da "herkes tek eşi tavsiye eder" denmedi. Müstehap hükmü Şâfiî ve Hanbelî kitaplarına nispet edildi; Hanefî kaynağı tek eşi adaletsizlik korkusu hâlinde gösterir.
+- Eşitsizlik itirazında "fark yoktur" denmedi. Kuralların aynı olmadığı cevabın sonunda açıkça yazıyor.
+- Dörde indirme rivayetleri kesin sahih gibi sunulmadı. Hasen hükmü hadis kartında, İbn Abdülber ve Buhârî'nin senet eleştirileri Derin'de duruyor.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- DNA cevabındaki şu cümle benim özetimdir: "bu kararda test tanınır, ama evlilik içinde kurulan soy bağını bozmak için kullanılmaz". Kaynak, Mekke'deki fıkıh meclisi kararının İngilizce aktarımıdır; Arapça aslıyla karşılaştırılmalı.
+- Soy ile miras payları arasındaki bağlantı klasik metinlerden değil, sitenin ayetlerden kurduğu yorumdur. Bunu belirten not artık Hikmet bölümünde değil, Derin'de.
+- Buhârî 5127 (câhiliye nikâhları) artık Açıklama katmanında. Mahrem ayrıntılar kısaltılmış durumda; genç okur için uygunluğuna bakılmalı.
+
 ## 7. Mezhepler neden çıktı?
 
 Sayfa: `/sorular/mezhepler/` · Dosya: `src/content/konular/mezhepler.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
@@ -171,6 +275,22 @@ Sayfa: `/sorular/mezhepler/` · Dosya: `src/content/konular/mezhepler.md` · Say
 - 'Hak birdir' (Mâlik) ile 'ihtilaf genişliktir' görüşlerinin dengesi ve İbn Hazm ile Dihlevî arasındaki taklit tartışmasının sunumu gözden geçirilmeli.
 - Sayfanın dört Sünnî fıkıh mezhebiyle sınırlı olduğunu, Şiî ve itikadî mezhepleri kapsamadığını söyleyen cümlenin ayrı atfı yok.
 - Mâide 6 ve kur' meselesinde 'cinsel birleşme' ve 'âdet' ifadeleri açıkça geçiyor; dil uygunluğu değerlendirilmeli.
+
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Dört Sünnî fıkıh mezhebi ayrı din değil, aynı Kur'an'ı ve aynı sünneti anlamanın dört yoludur. Farklı anlama daha Hz. Peygamber hayattayken başladı: Sahâbe onun bir sözünü iki türlü anladı, o iki tarafı da azarlamadı. Sonra sahâbe şehirlere dağıldı, her şehirde bir ilim geleneği doğdu. Âlimler çok anlamlı kelimeleri ve kendilerine ulaşan hadisleri farklı kurallarla (usul) değerlendirdi. Bu yüzden abdestte başı meshetmenin farz olduğunda birleşir, ne kadarının yeteceğinde ayrılırlar.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- "Bütün mezhepler aynı anda haklıdır" vurgusu kaynakla desteklenmiyor. Mâlik "Hak ancak birdir" der; İbn Abdülber de görüşlerden dilediğini almayı caiz gören yaklaşımı fakihlerin çoğunun reddettiğini yazar. Metin buna göre yazıldı.
+- "Ümmetimin ihtilafı rahmettir" sözü destekleyici delil olarak kullanılmadı. Hz. Peygamber'e ait olduğu gösterilemediği için Derin katmandaki açıklamasıyla kaldı.
+- Mâlik'in Muvatta' teklifini reddetmesi kesin olay gibi sunulmadı; Vâkıdî yoluyla geldiği anlatımda belirtiliyor.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- 3. itirazda eski metin, ihtilafı rahmet sayan görüşü İbn Abdülber'in "kendisi zayıf bulur" diyordu. Eldeki alıntı ise görüşü bir grup ilim ehlinin zayıf bulduğunu, fakihlerin çoğunun da reddettiğini söylüyor; cümle buna göre düzeltildi. Kontrol edilmesi iyi olur.
+- 2. itirazda eski "İmamların kendileri de..." genellemesi, elde yalnız Şâfiî'nin sözü olduğu için Şâfiî ile sınırlandı. "Mezhebe uymak delili anlama emeğine güvenmektir" cümlesi önceki taslaktan kalan editör açıklamasıdır, doğrudan bir alıntı değildir.
+- Dihlevî'den: Ebû Hanîfe, öğrencileri ve Şâfiî'nin, besmeleyi gizli ya da açık okumayan Medine imamlarının arkasında namaz kıldığı ifadesi (el-İnsâf, s. 109) aslıyla karşılaştırılmalı.
 
 ## 8. Mürted öldürülür mü?
 
@@ -204,6 +324,32 @@ Sayfa: `/sorular/murted/` · Dosya: `src/content/konular/murted.md` · Sayfadaki
 - Ebû Dâvûd 4353'ün derecesi "belirtilmemiş" bırakıldı, yanına Arnaût'un notu yazıldı.
 - Şablondaki sabit "Hikmeti: bu hüküm neyi gözetir?" başlığı bu konuda cezayı savunuyor gibi okunabilir.
 
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Hiç Müslüman olmamış biri, ateist de olsa başka dinden de olsa, mürted değildir; bu hüküm onunla ilgili değildir. Kur’an dinden dönen için dünyada bir ceza bildirmez ve dinde zorlama olmadığını söyler. Hiç kimse kendi başına ceza veremez. Hanefîlere göre inkârın karşılığı ahirettedir; dünyadaki ceza savaş tehlikesiyle ilgilidir. Eski Ezher şeyhi Şeltût ve Mısır Dârü’l-İftâsı cezayı inanç değiştirmeye değil, savaşa ve ihanete bağlar. Klasik dört mezhep ise dönüp çağrıya rağmen direnen erkek için ölüm hükmü vermiştir; delilleri ve şartları aşağıdadır.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- SIRA: 'Önce Kim mürted sayılır, sonra Kur'an' istenmişti; sayfada Kur'an ayetleri önce, 'Kim mürted sayılır' hemen ardından geliyor. Şablon (dokunamadığım Konu.astro) ayetleri hep en üstte çiziyor. Ayetleri bölüm içine taşısaydım Kur'an sayfalarındaki ayet notları (özet ve iniş olayı) kaybolurdu. Tam sıra isteniyorsa şablonda küçük bir değişiklik gerekir.
+- 'İstisnai' kelimesini kullanmadım. Kaynaklar dört mezhebin hükmünü istisna diye nitelemiyor; desteklediği kadarını yazdım: hüküm şartlara bağlıdır.
+- 'Biz seni öldürmek istemiyoruz' tonu sitenin kendi hükmü olarak yazılmadı. Cezayı savaşa ve ihanete bağlayan görüş adlarıyla verildi (Şeltût, Mısır Dârü'l-İftâsı, Irmaklı); Karadâvî ayrı tutuldu, çünkü çoğunluk görüşünü koruyor. Kaynak (İnce) klasik görüşü savunan geniş kesimler olduğunu söylediği için 'bu, bütün âlimlerin görüşü değildir' cümlesi Açıklama'da kaldı.
+- Hanefî ilkesi Özet'te öne çıktı, ama Hanefîler direnen erkek için ölüm hükmünü korur. Bu, Özet'in son cümlesinde ('dört mezhep'), Hanefî bölümünün son cümlesinde ve Derin'de açıkça yazıyor; ilke 'Hanefîlere göre ceza yok' anlamına gelecek biçimde sunulmadı.
+- 'Hz. Peygamber yalnız dinden döndü diye kimseyi öldürtmedi' kesin bir olgu olarak yazılmadı; İnce'nin tespiti ve Dârü'l-İftâ'nın örnekleri olarak, sahiplerine bağlanarak verildi. Muâz rivayeti buna karşı delil olarak 3. itirazda duruyor; elimde ona cevap veren bir kaynak olmadığı için cevap üretmedim.
+- Müslüman ailede doğup inanmadığını söyleyen kişi (hedef okurun muhtemel durumu) için 'bu hüküm seni ilgilendirmez' denmedi. Özet yalnız 'hiç Müslüman olmamış' kişiyi dışarıda tutuyor; Kâsânî'nin bu kişi için ölüm değil hapis öngördüğü tek cümleyle Açıklama'da kaldı.
+- Özet'te 'bugün âlimler ve kurumlar' yerine iki ad yazdım (Şeltût, Mısır Dârü'l-İftâsı); sayfadaki kaynaklar daha geniş bir genellemeyi desteklemiyor.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- Derin, 'Hz. Ömer'den gelen farklı bir rivayet': Abdürrezzâk'taki rivayetin sıhhati hakkında bir âlimin hükmü bulunamadı. Eskiden de vardı; Dârü'l-İftâ aynı rivayeti Beyhakî'ye atıfla aktarıyor ama o da sıhhat hükmü vermiyor.
+
+**Bu turda özellikle bakılması gerekenler:**
+- Özet'teki 'Kur'an dinden dönen için dünyada bir ceza bildirmez' cümlesi kesin dille yazıldı. Dayanağı Reşîd Rızâ (Menâr 5/266) ve Irmaklı. Karşı not Derin'de: Serahsî, Fetih 16'yı hükmün aslı olarak gösteriyor ve ayetin mürtedler hakkında olduğunun söylendiğini aktarıyor. Bu kesinlik uygun mu?
+- Yeni 'Hz. Peygamber döneminde ne oldu?' bölümü: Mısır Dârü'l-İftâsı'na göre Hz. Peygamber Abdullah b. Übey'i ve kendisine ağır sözler söyleyenleri öldürtmedi ve bu sözler söyleyeni kesin olarak dinden çıkarır. Bu, kurumun değerlendirmesi olarak aktarıldı; münafıkların mürted sayılıp sayılmayacağı tartışmaya açık bir çıkarımdır.
+- Aynı bölümde İbn Teymiyye'nin listesi (tövbesi kabul edilenler; dönmesine cinayet, mal alma, hakaret ya da iftira ekleyenler) cezanın yalnız dönmek için olmadığına destek olarak kullanıldı. Bu çıkarım Dârü'l-İftâ'nındır; İbn Teymiyye'nin kendi hükmü yalın dönen için de ölümdür. Metinde tek cümleyle belirtildi, ayrıntısı Derin'de.
+- 3. itiraz yeniden kuruldu. Muâz rivayeti (Buhârî 6923) için yalnız olgular yazıldı: sahih, çoğunluğun delili, Yemen'de uygulandı, Ebû Dâvûd 4356'ya göre yirmi gece kadar davet edildi. Yeterli ve doğru mu?
+- 'Kim mürted sayılır' bölümünde Nahl 106 gösteriliyor; ayet baskı altındakini ayırmakla birlikte gönlünü inkâra açanlar için azaptan söz eder. Bağlam uygun mu?
+- Bakara 256'nın açıklamasında yalnız İbn Kesîr, Dârü'l-İftâ ve Şeltût kaldı; Taberî'nin sınırlaması ve Kurtubî'nin aktardığı nesh görüşü Derin'e ve 1. itiraza indi. Bu ayrım yanıltıcı bulunursa tek cümle geri alınabilir.
+- 'Bugün böyle bir eylemin adı cinayettir' ve 'Soru sormak dönmek değildir' cümleleri sitenin kendi ifadesidir (eskiden de vardı).
+- Görselde kart sırası değişti: Hanefîler ve çağdaş görüş, klasik çoğunluktan önce. 'Klasik çoğunluk' etiketi ve giriş cümlesindeki uyarı duruyor; yine de çoğunluğu geri plana itiyor görünüp görünmediğine bakılmalı.
+- Dârü'l-İftâ'dan 'mürtedin öldürülmesi bugün yaşanan hayatta uygulanmamaktadır' cümlesi kurumun kendi ifadesi olarak aktarıldı; bütün ülkeler için bir olgu iddiası olarak okunmamalı. Ülke yasalarına dair veri sayfada yok (Pew açılamamıştı).
+
 ## 9. Deve idrarı meselesi nedir?
 
 Sayfa: `/sorular/deve-idrari/` · Dosya: `src/content/konular/deve-idrari.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
@@ -224,6 +370,23 @@ Sayfa: `/sorular/deve-idrari/` · Dosya: `src/content/konular/deve-idrari.md` ·
 - Ahmed 2677 ('deve idrarında şifa vardır') tartışmalı: Arnaût bu isnadı zayıf, rivayeti hasen li-gayrihî sayar; Elbânî zayıf sayar. Elbânî'nin hükmü Arnaût'un naklinden alındı, kendi eserinden doğrulanmadı.
 - Olayın sonundaki ağır ceza (kısas mı, neshedilmiş mi) Derin katmanında kısaca anlatıldı; hassas bir bölüm. Susuz bırakılma tartışmasına ayrıca girilmedi, yalnız hadis metninde geçiyor.
 - 'Temiz sayılması sağlığa zararsız olduğunu göstermez', 'hadis bugünün hastasına reçete olmaz' ve 'bu ölçü bizi hekime götürür' cümleleri sitenin çıkarımıdır. Yalnız sonuncusu metinde sitenin yorumu olarak işaretlendi.
+
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Medine'de hastalanan küçük bir göçebe grup Hz. Peygamber'den süt istedi. O da onları develerin yanına gönderdi; süt ve idrar içmelerini söyledi. Sahih hadise göre iyileştiler. Deve idrarı o çağda bilinen bir ilaçtı. Hadis bir hasta grubunun tedavisini anlatır; herkese içme emri vermez. Bugün ise içilmemeli: Dünya Sağlık Örgütü, MERS virüsü nedeniyle deve idrarından kaçınılmasını istiyor; izlenen kanser hastalarında da yarar görülmedi.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Sağlık uyarısı Özet'te bilerek bırakıldı: iyileşme ve ilaç cümleleri uyarısız okunursa bugün de içilebileceği sanılabilir.
+- İyileşme yalnız 'hadise göre' diye yazıldı; idrarın iyileştirdiği iddia edilmedi, çünkü kaynaklar neyin iyileştirdiğini göstermiyor.
+- 'Bu tavsiye vahiy değil, dönemin âdetiydi' kesin hüküm olarak yazılmadı: bu İbn Haldûn'un görüşü, İbn Kayyim tersini savunuyor.
+- 'O kişilere özeldi' görüşü Ebû Hanîfe'ye bağlı bırakıldı; İbnü'l-Münzir bunu reddediyor.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Özet'teki 'herkese içme emri vermez' cümlesi hadisin metninden yapılan betimlemedir; doğrudan bir âlim alıntısına dayanmıyor. Uygunluğuna bakılmalı.
+- 'Peygamberimizin tıp tavsiyeleri vahiy midir?' konusunda İbn Haldûn ve İbn Kayyim görüşlerinin dengesi kontrol edilmeli.
+- Mâlikî ve Hanbelîlerin temiz sayma görüşü ile mezhep ayrılığı artık Özet'te yok, Açıklama ve Derin'de var; bu yerleşim uygun mu?
 
 ## 10. Teyemmüm nereden geliyor?
 
@@ -248,6 +411,21 @@ Sayfa: `/sorular/teyemmum/` · Dosya: `src/content/konular/teyemmum.md` · Sayfa
 - İtiraz cevabındaki 'Mümin burada emre güvendiği için uyar' ve 'Dirseğe kadar mesh eden, elleri farz sayan görüşü de yerine getirmiş olur' cümleleri editör ifadesidir, doğrudan atfı yok.
 - Kurtubî'nin aktardığı Abdurrahman b. Avf iniş görüşü için baktığım sayfada sened yoktu; bu metinde belirtildi.
 
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Teyemmümün kaynağı Kur'an'dır: Nisâ 43 ve Mâide 6, su bulunamadığında temiz toprağa yönelip yüzü ve elleri mesh etmeyi (el gezdirmeyi) bildirir. Mâide 6 amacı da söyler: Allah kullarına darlık değil, temizlik ve nimet diler. Su yoksa namaz bırakılmaz, yolu değişir. Teyemmüm ayeti, Hz. Âişe'nin kaybolan gerdanlığı aranırken susuz kalınan bir yolculukta indi (Buhârî 334). Nasıl yapılacağını Hz. Peygamber uygulayarak öğretti; ümmet caiz olduğunda birleşti.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- “Neden toprak?” sorusuna kaynaklarda kesin bir gerekçe yok. Râzî bunu saf kulluk ya da hikmeti bilinmeyen bir emir sayar, İbn Kayyim yalnız hikmet yorumu yapar. Bu yüzden Özet'te kesin bir gerekçe verilmedi; bu durum 1. itirazın sonunda tek cümleyle yazılı.
+- İtiraz 2'de rivayetin kurgu olmadığı kesin dille söylenmedi, çünkü sayfadaki kaynaklar bunu ispatlamıyor. Metin rivayetin içeriğini gösteriyor, asıl soruyu peygamberliğin delilleri konusuna bırakıyor.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Özet'te “ümmet caiz olduğunda birleşti” deniyor (İbn Kudâme'nin genel icmâ ifadesi). Hz. Ömer ve İbn Mes‘ûd'un teyemmümün gusül yerine geçmesi hakkındaki farklı görüşü Özet'te yok, “Görüşler” kısmında duruyor. Bu yeterli mi?
+- Özet, “teyemmüm ayeti”nin hangisi olduğunun ihtilaflı olduğunu söylemiyor; bu bilgi Nisâ 43'ün iniş notunda ve Derin bölümünde.
+- Özet'teki “Su yoksa namaz bırakılmaz, yolu değişir” cümlesi Hikmet bölümündeki Buhârî 335'e dayanıyor. Özet'te yanında atıf yok.
+
 ## 11. Oruç neden farz?
 
 Sayfa: `/sorular/oruc/` · Dosya: `src/content/konular/oruc.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
@@ -271,6 +449,21 @@ Sayfa: `/sorular/oruc/` · Dosya: `src/content/konular/oruc.md` · Sayfadaki `[K
 - Buhârî 1946 çevirisindeki “(bu hâliyle)” ayracı bizim eklememizdir.
 - Buhârî 4508'deki “kendilerine yenik düşme” ifadesi yumuşatılmış anlam aktarımıdır. Hz. Ömer'in adının geçtiği rivayetler sayfaya alınmadı.
 - Kays b. Sırma'nın adı rivayetlerde farklı geçiyor; not olarak yazıldı.
+
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Çünkü Kur'an orucu açıkça emreder ve amacını da söyler: takva, yani Allah bilinciyle kendini tutabilmek. Hz. Peygamber onu İslam'ın beş esası arasında sayar; farz olduğunda Müslümanlar görüş birliği içindedir. Aynı ayetler Allah'ın kolaylık istediğini de bildirir: Hasta ve yolcu orucu erteler, gücü yetmeyen yaşlı tutmaz. Oruç gündüze aittir; geceleri yemek, içmek ve eşle birliktelik serbesttir.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Fidye itirazında Râzî'nin karşı görüşü zayıf bulmadığı bilgisi cevapta kaldı; artık başta değil, sona doğru geçiyor. Silinseydi itiraz olduğundan zayıf görünürdü.
+- "Oruç sağlıklıdır" vurgusu yapılmadı: eldeki çalışma yalnız kilo ve vücut yapısını inceliyor, diyabet araştırması ise gerçek risk gösteriyor. Bu risk bilgisi ve "doktorunla konuş" uyarısı bilerek korundu.
+- Râzî'nin "hiçbir ümmet oruçsuz kalmadı" sözü kesin yargı olarak değil, "yer verdiği bir açıklamaya göre" diye yazıldı; çünkü eldeki alıntı bunun Râzî'nin kendi tercihi olduğunu göstermiyor.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Râzî c. 5, s. 239'daki "Âdem'den beri hiçbir ümmet oruçsuz bırakılmadı" sözü Râzî'nin kendi görüşü mü, aktardığı bir görüş mü? Sayfanın bağlamından kontrol edilmeli.
+- İbn Kudâme'nin c. 3, s. 151'deki sözü yoksul doyurmaya da gücü yetmeyen hakkındadır. "Oruç kimseyi gücünün üstünde zorlamaz" cümlesi ona ve Kurtubî'nin hasta hükmüne dayanan bir genellemedir; ifadenin uygunluğuna bakılmalı.
 
 ## 12. Mirasta paylar neden farklı?
 
@@ -301,6 +494,24 @@ Sayfa: `/sorular/miras/` · Dosya: `src/content/konular/miras.md` · Sayfadaki `
 - Ahmed 14798, Müslim 1623 ve İbn Mâce 2720 numaraları ikinci elden (Arnaût notu ve Diyanet sayfası).
 - Tunus 2018 tasarısı ve Türk Medenî Kanunu ile dinî payların farkı anlatılıyor; üslup kontrol edilmeli.
 
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Câhiliye düzeninde mirası yetişkin erkekler alırdı; Kur’an kadına da kız çocuğuna da kesin pay verdi. Payı yalnız cinsiyet belirlemez; yakınlık ve kuşak da belirler: anne babayla eşit, kız amcasından fazla alabilir. Oğul ise kızın iki katını alır. Müfessirler bunu en çok geçim yüküyle açıklar: evin geçimi ve mehir erkeğin borcudur, kadının malı kendisinde kalır.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Oğul-kız oranı (ikiye bir) Özet'te açıkça kaldı; ayetin kendi hükmü olduğu için yumuşatılmadı.
+- Geçim yükü ayetin gerekçesi olarak değil, müfessirlerin açıklaması olarak yazıldı; Nisâ 11 nafakayı anmıyor.
+- “Kadının eşit ya da fazla aldığı otuzdan çok durum” sayımı ana delil yapılmadı; durum saymak sıklık ölçmez. Yalnız itiraz bölümünde duruyor.
+- Mısır'daki yüzde 95,5 oranı ikinci elden olduğu için anlatımda da “bir hukuk dergisinin aktardığı araştırmaya göre” kaydıyla bırakıldı.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Birinci itirazın cevabı: “hikmetin bir olayda görünmemesi hükmü kaldırmaz” cümlesi önceki taslaktan geliyor ve doğrudan bir usul eserine atıflı değil; kontrol edilmeli.
+- “Kadın katkı yapıyorsa kendi rızasıyla yapıyordur” cümlesi de önceki taslaktan; atıf yalnız zengin eşin nafakasını gösteriyor.
+- “Bugün pek çok kadının derdi payın yarım olması değil, hiç gelmemesidir” cümlesi önceki taslaktan; dayanağı yalnız Mısır oranı ve Diyanet hutbesi.
+- Özet'teki “kız amcasından fazla alabilir” örneği Tirmizî 2092'ye (hasen-sahih) dayanıyor.
+
 ## 13. Kur'an'ın Tevrat ve İncil'den farkı ne?
 
 Sayfa: `/sorular/kuranin-korunmasi/` · Dosya: `src/content/konular/kuranin-korunmasi.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
@@ -325,6 +536,38 @@ Sayfa: `/sorular/kuranin-korunmasi/` · Dosya: `src/content/konular/kuranin-koru
 - Hz. Ali'nin Hz. Osman'ı onayladığı rivayetin “sahih senet” hükmü Süyûtî'ye aittir.
 - Görselde Hz. İsa ve Hz. Musa için verilen yıllar Britannica'dandır. “MS 30” ansiklopedinin vefat yılıdır; satırda vefattan söz edilmedi, “dönemi” dendi.
 
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Kur'an, Hz. Peygamber hayattayken ezberlendi ve yazıldı; vefatından sonraki yirmi yıl içinde tek metin olarak çoğaltıldı. Bunun izi elimizde: Parşömeni karbon-14 ile 7. yüzyıla tarihlenen Kur'an sayfaları ve hicrî 1.–2. yüzyıla tarihlenen, metnin neredeyse tamamını içeren nüshalar bugün dünyanın kütüphane ve müzelerinde duruyor. Bugünkü İnciller ise Hz. İsa'dan sonra başkalarınca yazıldı. İbranice Kutsal Kitap'ın bugüne ulaşan en eski tam nüshası MS 1010 tarihlidir. Müslümanlar Tevrat ve İncil'in aslının da Allah'tan geldiğine inanır.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- İstenen: "hicrî ilk yüzyıla tarihlenen, bazıları metnin tamamına yakınını içeren nüshalar". Kaynaklar bunu bu hâliyle desteklemiyor: tama yakın nüshaların (Topkapı H.S. 44/32, TİEM 457, Kahire, Topkapı Medine) hiçbiri karbonla tarihlenmemiş. Corpus Coranicum bunları 8. yüzyıla / 700-800'e koyuyor; Altıkulaç'ın aktarılan görüşü hicrî 1. yüzyılın ikinci yarısı ya da 2. yüzyılın ilk yarısı. Yazdığım: karbon-14 ile 7. yüzyıla tarihlenen sayfalar VE hicrî 1.-2. yüzyıla tarihlenen neredeyse tam nüshalar. "Kime göre" bilgisi Açıklama'da ve Derin'de duruyor.
+- İstenen: yüzlerce nüsha. JSON'da doğrulanan sayılar: Marx-Jocham'a göre yalnız Avrupa koleksiyonlarında 2000'den fazla varak; Islamic Awareness'in kendi sayımıyla elli yazma. "Yüzlerce nüsha" ifadesini kullanmadım; bu iki sayıyı kaynağıyla verdim.
+- İstenen: "hangi tarihî metinde böyle bir nüsha örneği var" yönünde üstünlük vurgusu. Böyle bir cümleyi yalnız Islamic Awareness (Müslüman savunma sitesi) kuruyor; bağımsız karşılaştırmalı çalışma bulunamadı. Açıklama'da üstünlük cümlesi kurmadım, tarihleri yan yana koydum; sitenin cümlesini Derin'de adıyla ve niteliğiyle aktardım.
+- Karşılaştırmada veri iki yerde Kur'an lehine değil, gizlemedim. Birincisi: el yazması SAYISINDA Yeni Ahit çok önde (Yunanca beş binlerde, Latince on bin dolayı). İkincisi: Yeni Ahit'in en eski küçük parçası yazılışından çok uzak değil; bu yüzden "öteki metinlerde yüzyıllar" genellemesini Yeni Ahit için yapmadım, tam nüshalar için "iki üç yüzyıl" yazdım. Kur'an'ın farkını süreyle ve metnin tekdüzeliğiyle ifade ettim.
+- Platon, Herodotos ve Tacitus karşılaştırmaya alınmadı: bu nüshaların "en eski" olduğu açılan sayfalardan doğrulanamamıştı. Rigveda yalnız Derin'de, sözlü aktarım örneği olarak geçiyor (1464, o koleksiyondaki en eski tarihli nüsha).
+- Topkapı ve TİEM mushaflarının Hz. Osman'ın kendi nüshası olduğu kaynaklarca kabul edilmiyor (Müneccid, Altıkulaç, Corpus Coranicum). Bunu yazdım; hemen ardından kaynaklı olumlu bilgi geliyor: ondan çoğaltılmış olabilirler ve Altıkulaç'a göre basit kâtip hataları dışında bugünkü mushafla örtüşüyorlar.
+- San'a palimpsesti "bugünkü metinle aynı" örneği olarak sunulmadı: Marx-Jocham alt metinde kayda değer farklar olduğunu söylüyor. Görselde ve Derin'de bu belirtildi, itiraz ve cevabı yerinde kaldı.
+- "%100 kesin" türü bir ifade kaynaklardan çıkmıyor. Sinai'nin dili "varsayılan görüş" ve "yüksek ihtimal"; metinde de öyle. Vefattan sonraki ilk on yıl için çekincesi Derin'de.
+- Açıklama katmanı şablon gereği hâlâ iki ayet kutusuyla (Hicr 9, Mâide 48) açılıyor; en güçlü tarihî delil ancak "Delil" adımlarının başında gelebildi. Sırayı değiştirmek ortak şablonu ya da ayetlerin bölümlere taşınmasını gerektirir; dokunmadım.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Islamic Awareness Müslüman savunma amaçlı bir site. Yüzde hesapları (%22, %26, %41, %86, %87, %90'dan fazla, %96) ve Meşhed, DAM 01-29.1, DAM 01-25.1, Kayrevan, Chester Beatty karbon sonuçları yalnız onun aktarımıyla kayıtlı. Metinde her yerde "Islamic Awareness'in aktardığına göre / hesabına göre" diye geçiyor; birincil yayınlar açılmadı.
+- Altıkulaç'ın görüşleri ikinci elden (Hikem 4/1 kitap incelemesi, IQSA blog yazısı, Islamic Awareness); kitabın kendisi açılamadı. Hikem incelemesi Kahire Mushafı için "hicrî I. asrın ilk yarısı" diyor, öteki aktarımlar "ikinci yarısı"; çelişki Derin'de yazılı.
+- Marx-Jocham'ın "2000'den fazla varak" sayısı için "erken parçalar" nitelemesi alıntının kendisinde değil, araştırma kaydının notunda (dipnot 61: yaklaşık MS 750'ye kadar). PDF'ten doğrulanmalı.
+- Leningrad Kodeksi için açılan kaynak (USC) 1010 diyor; yaygın anlatımda 1008/1009 geçer. Özet'te ve görselde 1010 yazıyor.
+- Karbon aralıkları iki kalibrasyonla dolaşıyor. Açıklama'da üniversitelerin duyurduğu rakamlar (Birmingham 568-645, Tübingen 649-675), Berlin 4313 için Corpus Coranicum'un rakamı (605-651) var; Derin'de Corpus Coranicum'un yeni hesabı (578-646, 648-674) açıklanıyor.
+- Karşılaştırma bölümündeki süre cümleleri ("yüzyıllar, çoğunda bin yılı aşkın", Yeni Ahit için "iki üç yüzyıl", Kur'an için "on yıllar") kaynak cümlesi değil, kaynaklı tarihlerden yapılan hesap. İlyada'nın 1200 yılı ve İbranice Kutsal Kitap'ın "bin yılı hayli aşar" ifadesi ise kaynağın kendi sözü.
+- "Beş ayrı delil, tek sonuç" çerçevesi sayfanın kendi sentezi; her kalemi ayrı ayrı kaynaklı, ama "beş yol aynı yere çıkar" cümlesini bir kaynak bu biçimde söylemiyor.
+- Avesta için "eski İran dini Mazdeizm'in kutsal kitabı" tanımı Encyclopaedia Iranica maddesindeki ifadelerden derlendi; ayrıca bir sözlük kaynağına dayanmıyor.
+- Sinai makalelerinin alıntıları yayıncıdan değil, bir üniversite ders sitesindeki kopyadan okundu ve atıf adresi o kopyayı gösteriyor. Sayfa numaraları o kopyaya göre. Adresin DOI ile değiştirilip değiştirilmeyeceğine site sahibi karar vermeli.
+- Corpus Coranicum atıflarının adresi API kaydı (ham veri sayfası); alıntı orada görünüyor ama okur için uygun değil. Araştırma notlarında okur sayfası adresleri de var, istenirse onlara çevrilebilir.
+- Şema alıntı dili olarak yalnız ar/tr/en tanıyor; Almanca (Corpus Coranicum, WiBiLex) alıntılar "en" diye işaretlendi. Görünümü etkilemiyor, ama ortak şemaya "de" eklenmesi gerekebilir.
+- CSNTM'nin (Yeni Ahit el yazmaları merkezi) "anlamlı farklar son derece nadir" sözü karşı tarafın kabulü olarak kullanıldı. Yazarı Kur'an uzmanı değil; aynı yazı bunu Hz. Osman'ın imhasına bağlıyor ve bu da metinde yazılı.
+- Râzî'nin Hicr 9'daki iki görüşü ayet kutusundan Derin'deki tefsir özetine taşındı; ifadenin yerinde durduğu kontrol edilmeli.
+
 ## 14. İslam 2035'te en kalabalık din mi olacak?
 
 Sayfa: `/sorular/musluman-nufusu/` · Dosya: `src/content/konular/musluman-nufusu.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
@@ -346,6 +589,22 @@ Sayfa: `/sorular/musluman-nufusu/` · Dosya: `src/content/konular/musluman-nufus
 - Ebû Dâvûd 2050: Arnaût yalnız "senedi güçlü" dediği için derece "belirtilmemiş" bırakıldı. Hadiste çocuğu olmayan kadınla evlenmenin uygun görülmemesi geçiyor; çocuğu olmayan okurlar için hassas, bir açıklama gerekebilir.
 - Huneyn: On iki bin sayısı "rivayete göre" diye verildi. "Sayımız azlıktan yenilmez" sözünün kime ait olduğu kaynaklarda ihtilaflı; sayfada bu söze yer verilmedi.
 - "Çok olacağız, peki nasıl insanlar olacağız?" cümlesi sitenin kendi vaaz tonundaki yorumudur.
+
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Evet. Pew Araştırma Merkezi'nin Kasım 2026 projeksiyonuna göre Müslümanlar 2035'e kadar dünyanın en kalabalık dinî topluluğu olacak: 2,57 milyar Müslüman, 2,52 milyar Hristiyan. Büyümenin kaynağı doğumlar ve genç nüfus. Rapora göre Müslüman yetiştirilenlerin %99'u da yetişkinken kendini Müslüman saymaya devam ediyor. Kur'an ise insanı kalabalığa değil, hakikate uymaya çağırır.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Özet'te "projeksiyonuna göre" ifadesi bırakıldı; o olmadan gelecek hakkındaki cümle kesin bilgi gibi okunur ve yanlış olurdu.
+- Kaynak, büyümeyi İslam'a geçişlerle açıklamıyor: din değiştirmenin net etkisi eksi 7,7 milyon. Bu yüzden Özet'te büyümenin kaynağı doğumlar ve genç nüfus olarak yazıldı; net kayıp ilk itirazın cevabında açıkça duruyor.
+- %99 oranı Pew'in anketlere dayalı tahminidir. Güvenilir veri olmayan yerlerde çıkış olmadığının varsayıldığı notu ilk itirazın sonunda duruyor, Özet'te yok.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- "Kur'an insanı kalabalığa değil, hakikate uymaya çağırır" cümlesi Taberî'nin 6:116 tefsirine dayanan bir özetlemedir; ifade uygun mu bakılmalı.
+- "Tek başına kalmak, onu peygamber olmaktan çıkarmamıştır" cümlesi Müslim 220 hadisinden sitenin çıkarımıdır, bir şerhten alınmadı.
+- Ebû Dâvûd 2050 için "çokluğa sevinmeyi öğretiyor" ifadesi sitenin yorumudur; bir şerhle desteklenmesi iyi olur.
 
 ## 15. Kur'an'daki kelime sayıları: hangisi tutuyor?
 
@@ -371,6 +630,21 @@ Sayfa: `/sorular/kelime-sayilari/` · Dosya: `src/content/konular/kelime-sayilar
 - '365 bu takvimin yılı değildir' çıkarımı Kurtubî'nin 'Arap ayları otuzu aşmaz' sözünden bizim hesabımız (en çok 360).
 - Sayılar yalnız Hafs rivayetine dayanan Tanzil yazımı üzerinden; diğer kıraatler incelenmedi, sayfada bu sınır yazılı değil.
 
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Evet, bu sayılar metinde var. “Gün” ek almamış tekil hâliyle tam 365, “ay” tekil olarak 12 kez geçer. Tekil “erkek” ve “kadın” 24'er, “dünya” ve “âhiret” 115'er kezdir. “Melek” ve “şeytan” bütün biçimleriyle 88'er kez geçer. Kural değişince sayı da değişir: “gün”ün bütün tekilleri 445 eder. Her çift de eşit değildir: gündüz 57, gece 92. Aşağıda kuralı seç, ayet ayet kendin say.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Özet'te iki kısa çekince kaldı: sayının kurala göre değiştiği (gün 445) ve gündüz-gece eşitsizliği. Bunlar olmadan 'Evet' cevabı bütün listeler tek kuralla tutuyormuş gibi anlaşılır ve yanlış olurdu.
+- Sayılar 'mucize delili' olarak sunulmadı. Kaynaklar bu konuda ayrılıyor: Nevfel delil sayıyor, Gânim Kaddûrî doğruluk işareti sayıyor; Hâlidî ile İslamQA'daki cevap i'câz saymıyor. Metin 'sayılar metinde var' diyor, 'bu bir mucizedir' demiyor.
+- 365 ile 'kadın 24' aynı kuralla çıkmıyor (365 kuralıyla kadın 11); melek-şeytan 88 üçüncü bir kural istiyor. Bu, 1. itirazda ve Derin'de açıkça yazılı.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Kelime sayısındaki uyumun nasıl adlandırılacağı (latîfe, doğruluk işareti veya i'câz) ihtilaflı. Sayfa kesin mucize demiyor; Derin'deki 'Hoş bir incelik mi, i'câz mı?' bölümüne ve görüşler listesine bakılmalı.
+- Nevfel'in kitabına doğrudan ulaşılamadı; görüşü Gânim Kaddûrî'nin aktarımıyla veriliyor (bu not sayfada duruyor).
+
 ## 16. Evrende düzen mi var, kaos mu?
 
 Sayfa: `/kelam/duzen-ve-kaos/` · Dosya: `src/content/konular/duzen-ve-kaos.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
@@ -393,6 +667,22 @@ Sayfa: `/kelam/duzen-ve-kaos/` · Dosya: `src/content/konular/duzen-ve-kaos.md` 
 - Delilin 4. adımı (kaos delili bozmaz) ve hikmet bölümündeki 'yasayı bilmek yarını bilmek değildir' çıkarımı bize aittir; metinde 'bizim çıkarımımız' diye belirtildi.
 - Evrim itirazına verilen cevap: evrimin dinle ilişkisi hakkında hüküm verilmedi, ayrı konu olduğu söylendi.
 - Kötülük meselesine yalnız değinildi, cevabın sınırlı olduğu yazıldı.
+
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Evrende düzen var ve bilimdeki “kaos” bunu bozmaz. Çünkü bilimde kaos kuralsızlık değildir: Yasaya uyan bir sistemin, başlangıçtaki küçücük farkı hızla büyütmesidir. “Evren kaos, öyleyse yaratıcı yok” itirazı kelimeyi bambaşka bir anlamda kullanır. Ölçebildiğimiz kadarıyla doğa, çok uzak gökadalarda da aynı yasalarla işler. Gazzâlî ve Râzî gibi kelam âlimleri bu düzenden, bilen ve kudretli bir Yaratıcı'ya ulaşır (nizam delili): Düzgün bir yazı nasıl yazanın bilgisini gösterirse, düzenli evren de Yapan'ını gösterir.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- İstenen ana vurgu kaynakla destekleniyor: Stanford Felsefe Ansiklopedisi (Bishop, Chaos §1.1.1) kaotik davranışın her zaman belirlenimci olduğunu söylüyor. Ancak kaynak Yaratıcı tartışmasına girmiyor; 'itiraz kelimeyi başka anlamda kullanıyor' ve 'kaos delili bozmaz' cümleleri sitenin çıkarımı. Derin'de 'Kaos delili bozmaz' için bu açıkça yazıyor.
+- Özet'te 'Ölçebildiğimiz kadarıyla' ifadesi bilerek kaldı. 2011 ve 2020 çalışmaları yöne bağlı çok küçük bir değişim ihtimalini açık bıraktığı için, bu ifade olmadan cümle kaynağın dediğini aşardı.
+- Hildebrand ve Metcalf'ın 'ilahî irade' açıklaması lehteki sonucu onlara atfedilerek yazıldı. Aynı kaynak bu varlığın klasik anlamdaki Tanrı olmak zorunda olmadığını söylüyor; bu Derin'de belirtildi.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Yâsîn 40 açıklamasının son cümlesi değişti: 'Düzen vardır; onu kuran da, dilediğinde kaldıracak olan da Allah'tır.' Kurtubî'nin naklinden bizim çıkarımımızdır, uygunluğuna bakılsın.
+- Çağdaş felsefecilerin 'ilahî irade' (divine voluntarism) açıklamasının nizam delilini desteklemek için kullanılması uygun mu?
+- 'Kelam kitapları birlik, kusursuzluk ve vahiy için ayrı deliller kurar' cümlesi önceki taslaktan geliyor ve o yerde ayrı bir atfı yok.
 
 ## 17. Hz. Muhammed’in peygamberliği akılla nasıl temellendirilir?
 
@@ -420,6 +710,23 @@ Sayfa: `/kelam/peygamberligin-delilleri/` · Dosya: `src/content/konular/peygamb
 - Gece namazının yalnız ona farz olduğu görüşü ihtilaflıdır; 'âlimlerin bir kısmı' diye yazıldı.
 - Hadislerin Türkçesi benim anlam aktarımım. Özellikle Buhârî 3231, 7 ve Tirmizî 3193 Arapçasıyla karşılaştırılmalı.
 
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Hayatı ve getirdiği Kur’an ile. Kureyş ona “Senden doğruluktan başka bir şey görmedik” dedi. Davası için ağır bedel ödedi. Fetihlerden sonra bile sade yaşadı; vefatında zırhı rehindeydi. Geceleri ayakları çatlayıncaya kadar namaz kıldı. Yalancı ya da çıkarcı biri böyle yaşamaz. Yanılmış da değildi: Kur’an’ın benzeri getirilemedi, yenilmiş Rumların yeniden kazanacağı haberi gerçekleşti. Gazzâlî’nin dediği gibi, peygamber hâllerinden tanınır. Bu işaretlerin hepsi aynı sonucu gösterir: O, doğru söylüyordu.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Rûm haberi 'tam şu yılda, dokuz yıl içinde gerçekleşti' diye yazılamadı: 614'ten 627'ye on üç yıl eder ve âlimler zaferin yılında ayrılır. Metin haberin gerçekleştiğini net söylüyor, yıl hesabı Derin'de.
+- Kureyş'in mal ve krallık teklifi kesin olay gibi sunulmadı: İbn Hişâm'daki senetler kopuk. Açıklama'da 'senedi kopuk bir rivayete göre' ifadesi bilerek kaldı.
+- Zorluk, sadelik ve ibadetin peygamberliği tek başına kanıtladığı yazılmadı; bunlar samimiyeti gösterir. Bu kayıt ilk itirazın cevabında duruyor.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Özet'teki 'Yalancı ya da çıkarcı biri böyle yaşamaz', 'Yanılmış da değildi' ve 'O, doğru söylüyordu' cümleleri kaynaktan alıntı değil, delillerden sayfanın çıkardığı sonuçtur; ifadenin gücü uygun mu bakılmalı.
+- İsrâ 73-74 açıklamasındaki 'Kendi kitabını yazan biri kendisiyle böyle konuşmaz' cümlesi sitenin çıkarımıdır (metinde işaretli).
+- Rûm iniş olayına eklenen 'yedinci yılda yendi' bilgisi yalnız Tirmizî 3194'e dayanır (hasen-sahih-garîb); beş yıl diyen rivayet ve Bedir günü rivayeti Derin'de.
+- Özet'teki 'peygamber hâllerinden tanınır' sözü, Gazzâlî'nin el-Münkız s. 185'teki ifadesinin özetidir.
+
 ## 18. Peygamberimizin mucizeleri
 
 Sayfa: `/kelam/mucizeler/` · Dosya: `src/content/konular/mucizeler.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
@@ -446,6 +753,22 @@ Sayfa: `/kelam/mucizeler/` · Dosya: `src/content/konular/mucizeler.md` · Sayfa
 - Konuşan merkep (Ya'fûr) rivayetinin uydurma uyarısıyla da olsa sayfada durması uygun mu?
 - Alıntılar shamela.ws dijital nüshalarından; basılı nüshayla karşılaştırılmadı.
 
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Peygamberimizin en büyük mucizesi Kur'an'dır: Araplara benzerini getirmeleri için meydan okudu, getiremediler. Bu mucize bugün de elimizdedir. Kur'an ayrıca gece yolculuğunu anar, yenilen Rumların galip geleceğini önceden haber verir. Ay'ın yarılması, suyun parmaklarının arasından kaynaması, az yemeğin kalabalığı doyurması ve hurma kütüğünün inlemesi sahih hadislerle gelir. Hadis âlimleri her anlatıyı tek tek tartmış, sağlamını zayıfından ayırmıştır.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Ay'ın yarılması için 'bütün âlimler birleşir' diye kesin yazılmadı. İbn Kesîr ittifak olduğunu söyler, ama Kurtubî farklı yorumu ve Mâverdî'nin bu yorumu çoğunluğa nispet ettiğini aktarır. Özet'te olay ayete değil sahih hadise bağlandı.
+- Hurma kütüğü ve Ay'ın yarılması için 'kesin bilgi verir' hükmü, İbn Hacer'in kaydıyla (rivayet yollarını inceleyen hadis âlimleri için) yazıldı; herkes için kesin denmedi.
+- Ay'ın yarılması için başka ülkelerden kayıt ya da bilimsel doğrulama iddia edilmedi. İbn Hacer böyle bir aktarım olmadığını yazar; bu, itirazda tek cümle, Derin'de ayrıntılı duruyor.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Kamer 1-2 açıklaması artık 'Ay, Peygamberimiz zamanında yarıldı' diye başlıyor; farklı yorum bir cümleyle anılıp Derin'e yönlendiriliyor. Bu denge uygun mu?
+- Üçüncü delil adımındaki 'Haberlerin toplamı da kesin bilgi verir' ifadesi İbn Hacer (Fethu'l-bârî, c. 6, s. 582) ve Kādî İyâz'a (eş-Şifâ, c. 1, s. 254) dayanıyor; ifade gücü kontrol edilmeli.
+- Birinci itirazın cevabı 'Hayır' diye başlıyor ve hissî mucizeyi kabul etmeyen Abduh ile Reşîd Rızâ'yı ad vermeden anıp Derin'deki Görüşler'e yönlendiriyor.
+
 ## 19. Teselsül nedir?
 
 Sayfa: `/kelam/teselsul/` · Dosya: `src/content/konular/teselsul.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
@@ -469,6 +792,21 @@ Sayfa: `/kelam/teselsul/` · Dosya: `src/content/konular/teselsul.md` · Sayfada
 - Buhârî 3191 ile “O'ndan önce hiçbir şey yoktu” lafızlı öteki rivayetin farkı İbn Hacer üzerinden özetlendi.
 - Görseldeki ilk taş için “Allah'ı resmetmez; Râzî'ye göre var eden zincirin dışındadır” notu yeterli mi, bakılmalı.
 - Özetteki “Kelam âlimleri bunu imkânsız görür” genel ifadesi ile “Bekârın eşi kim?” benzetmesi uygun mu? Benzetme editörün kendisine aittir.
+
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Teselsül, sebepler zincirinin geriye doğru hiç bitmeden uzamasıdır. Kelam âlimlerinin cevabı nettir: Böyle bir zincir olamaz. Her halka varlığını bir öncekinden ödünç alıyorsa, varlığı ödünç almadan veren biri gerekir. O, hiçbir şeye muhtaç olmayan Allah'tır; Kur'an O'nu “el-Evvel” diye anar: O'ndan önce hiçbir şey yoktur. “Allah'ı kim yarattı?” sorusu da burada çözülür: Yokken var olanın bir sebebi olur; Allah ise hep vardı.
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Özet'teki kesinlik kaynağın desteklediği kadar: 'Kelam âlimlerinin cevabı nettir' dendi, 'herkes kabul eder' denmedi. Sayfadaki Stanford maddesi delilin her adımını tartışmalı sayıyor; bu bilgi Görüşler'de duruyor.
+- Delil tek başına 'sebepsiz, zorunlu bir varlık' sonucuna ulaştırır; bunun Allah olduğu ek delil ister (Gazzâlî'nin aktardığı filozoflar ve Stanford maddesi). Özet bu varlığı doğrudan Allah olarak anıyor; ayrım yeni 4. itirazda açıkça yazılı.
+- İbn Teymiyye'nin 'akıl sahipleri birleşti' sözü bugünün felsefesi için geçerli olmadığından Açıklama'ya yalnız kendi hükmü alındı; 'birleşti' ifadesi, uyarısıyla birlikte Derin'de kaldı.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- (yok)
+
+**Bu turda özellikle bakılması gerekenler:**
+- Özet'te delilin sonucu doğrudan Allah olarak anılıyor ve 57:3 ile bağlanıyor; bu geçiş uygun mu?
+- 3. itirazın cevabında 'varlığını kendinden alıyor görünmez' ifadesi, kelamcının cevabı olarak 'varlığını kendinden almaz' biçiminde kesinleştirildi; bakılması iyi olur.
 
 ## 20. Hadis çeşitleri
 
@@ -495,4 +833,19 @@ Sayfa: `/hadis-usulu/hadis-cesitleri/` · Dosya: `src/content/konular/hadis-cesi
 - Teşehhüd hadisinin son cümlesi: Arnaût isnadı sahih sayıyor ama cümlenin kime ait olduğunun tartışmalı olduğunu belirtiyor. Kartta sıhhat "sahih", ayrıntı notta.
 - Mess-i zeker kartında "hasen-sahih" hükmü Tirmizî'den, el-Muğnî aracılığıyla alındı; Tirmizî'nin kendi sayfasından alınmadı. Taze hurma kartında da Tirmizî'nin hükmü Arnaût'un dipnotundan geliyor.
 - Hadislerin Türkçesi sitenin kendi anlam aktarımıdır. Buhârî 15'te anlam için parantez içinde "(tam)" eklendi ve notta belirtildi.
+
+### Üslup düzeltmesinden sonra (31.12.2026)
+**Yeni özet:** Kur'an, güvenilmez kişinin haberini araştırmayı ister. Hadis âlimleri de, Hz. Peygamber'e söylemediği bir söz yüklenmesin diye haberleri tek tek sınadı. Beş soru sordular: Râviler dürüst mü? Bellekleri sağlam mı? Zincir kopuksuz mu? Daha güçlü rivayete aykırılık var mı? Gizli kusur var mı? Hepsinden geçen hadis sahihtir. Belleği bir derece hafif râvininki hasendir; ikisi de delildir. Bu şartları taşımayan zayıftır. Hanefî usulcüler bir soru daha ekler: Haber Kur'an'la ve yaygın sünnetle uyuşuyor mu?
+
+**İstenen vurgudan farklı kalan yerler (kaynak öyle dediği için):**
+- Sahih hadis için 'kesin bilgi verir' denemedi: Serahsî'ye göre dürüst tek kişinin haberi amel için delildir ama kesin bilgi vermez; İbn Hacer de sahihliği güçlü kanaate dayandırır. Metinde 'delildir' ve 'âlimlerin çoğuna göre amel vaciptir' yazıldı, sınır 1. itirazın sonunda tek cümleyle duruyor.
+- Hadisi Kur'an'la karşılaştırmayı isteyen rivayet güçlü delil gibi sunulmadı: Şâfiî zincirini kopuk, râvisini bilinmeyen biri sayar. Cevap, Hanefîlerin aklî gerekçesiyle başlatıldı.
+
+**Bu turda eklenen ya da açık kalan kaynak eksikleri:**
+- Abdülazîz el-Buhârî, hadis imamı Buhârî'nin 'Kur'an'la karşılaştırın' rivayetini 'kitabında' andığını söyler; hangi kitap olduğu doğrulanamadı. Not artık Derin bölümde.
+
+**Bu turda özellikle bakılması gerekenler:**
+- Özet'teki sahih, hasen, zayıf tanımları kısaltılmış hâldedir; tanım olarak yeterli mi bakılmalı.
+- Delil adımındaki 'amel etmenin âlimlerin çoğuna göre vacip olması' İbn Hacer'in Nüzhe s. 51'deki 'inde'l-cumhûr' ifadesine dayanır.
+- 2. itirazın cevabındaki 'ölçüler sonuca göre değil önceden bellidir' savunması Serahsî'nin ölçü tarifinden (c. 1, s. 368) çıkarılmıştır; ifade olarak onun sözü değildir. Taslakta önceden de vardı.
 

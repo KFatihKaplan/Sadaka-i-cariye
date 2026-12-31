@@ -6,11 +6,11 @@ bolum: "sorular"
 durum: "incelemede"
 sira: 10
 kisaCevap: >-
-  Teyemmüm, su bulunamadığında ya da kullanılamadığında temiz toprakla yüzü ve elleri mesh etmektir.
-  Dayanağı Nisâ 43 ile Mâide 6'dır. Buhârî'deki rivayete göre teyemmüm ayeti, Hz. Âişe'nin gerdanlığı
-  aranırken susuz kalınan bir yolculukta indi; hangi ayetin kastedildiği tartışılmıştır. Teyemmümün
-  caiz olduğunda icmâ vardır. Kaç kez vurulacağı, kolun nereye kadar mesh edileceği ve hangi yüzeyin
-  yeteceği konusunda mezhepler ayrılır.
+  Teyemmümün kaynağı Kur'an'dır: Nisâ 43 ve Mâide 6, su bulunamadığında temiz toprağa yönelip yüzü ve
+  elleri mesh etmeyi (el gezdirmeyi) bildirir. Mâide 6 amacı da söyler: Allah kullarına darlık değil,
+  temizlik ve nimet diler. Su yoksa namaz bırakılmaz, yolu değişir. Teyemmüm ayeti, Hz. Âişe'nin
+  kaybolan gerdanlığı aranırken susuz kalınan bir yolculukta indi (Buhârî 334). Nasıl yapılacağını Hz.
+  Peygamber uygulayarak öğretti; ümmet caiz olduğunda birleşti.
 gorsel:
   tur: "ozel"
   bilesen: "TeyemmumAdimlari"
@@ -260,7 +260,8 @@ ayetler:
         olmadığı bir yerde namaz vaktine yakalanır, abdestsiz kılar ve bunu Hz. Peygamber'e dert yanarlar.
         Ayet bunun üzerine iner. Buhârî bu anlatımın bir benzerini (4583) Nisâ 43'ün tefsirinde, daha
         ayrıntılı olanı ise Mâide 6'nın tefsirinde verir.
-      not: "Hangi ayetin bu olayda indiği tartışmalıdır; ayrıntısı Derin bölümündedir."
+      not: >-
+        İki ayet de aynı izni verir. Bu olayda hangisinin indiğine dair görüşler Derin bölümündedir.
       hadisler: ["odunc-gerdanlik-buhari-336"]
       atiflar:
         - kaynak: "fethul-bari"
@@ -371,12 +372,9 @@ bolumler:
           ثُمَّ نُقِلَ فِي عُرْفِ الْفُقَهَاءِ إلَى مَسْحِ الْوَجْهِ وَالْيَدَيْنِ بِشَيْءٍ مِنْ الصَّعِيدِ
   - baslik: "Hangi durumlarda teyemmüm edilir?"
     metin: >-
-      Ana durum suyun bulunmamasıdır. Ama fıkıh kitapları “su var, kullanamıyorum” hâlini de sayar: suyun
-      hastalığı artırması ya da iyileşmeyi geciktirmesi, dondurucu soğuk, suyun ancak içmeye yetmesi,
-      hastanın kendisine su verecek kimse bulamaması gibi.
-
-      Sınırlar her yerde aynı değildir. Örneğin yerleşim yerindeki sağlıklı biri su bulamazsa Mâlik ve
-      Şâfiî teyemmümü caiz görür; İbn Rüşd, Ebû Hanîfe'nin ise görmediğini aktarır.
+      İki ana durum var: Su yoktur ya da su vardır ama kullanamıyorsundur. Fıkıh kitapları ikincisine şu
+      örnekleri verir: suyun hastalığı artırması ya da iyileşmeyi geciktirmesi, dondurucu soğuk, suyun
+      ancak içmeye yetmesi, hastanın kendisine su verecek kimse bulamaması.
 
       Aşağıdaki iki rivayet canın korunmasının ne kadar ciddiye alındığını gösterir. Hastaysan suyun sana
       zarar verip vermeyeceğini hekimine, hükmünü de bir din görevlisine sor; tahminle kendini zora sokma.
@@ -401,6 +399,12 @@ bolumler:
         url: "https://shamela.ws/book/7367/50"
         alinti: >-
           ومن لم يكن معه من الماء إلا مقدار ما يحتاج إليه لشربه وهو عاطش يخاف على نفسه ولا يرجو الماء فهو كمن لا ماء له ويتيمم
+  - baslik: "Yerleşim yerinde su bulunamazsa"
+    katman: "derin"
+    metin: >-
+      Yolcu olmayan sağlıklı biri su bulamazsa ne yapar? Mâlik ve Şâfiî onun için de teyemmümü caiz görür.
+      İbn Rüşd, Ebû Hanîfe'nin ise caiz görmediğini aktarır.
+    atiflar:
       - kaynak: "bidayetul-muctehid"
         yer: "c. 1, s. 72"
         url: "https://shamela.ws/book/21739/64"
@@ -529,8 +533,7 @@ hikmetler:
   - baslik: "Aslını hatırlamak"
     metin: >-
       İbn Kayyim’e göre su ile toprak insanın iki mayasıdır; biri yokken öbürüne geçmek bu yüzden
-      yerindedir. Yüzü toprağa değdirmekte Allah karşısında bir tevazu görür. Bu bir âlimin yorumudur,
-      hükmün delili değildir.
+      yerindedir. Yüzü toprağa değdirmekte Allah karşısında bir tevazu görür.
     atiflar:
       - kaynak: "ilamul-muvakkiin"
         yer: "c. 3, s. 191"
@@ -546,18 +549,19 @@ itirazlar:
       Su kiri giderir, toprak ise kirletir. Abdestin amacı temizlikse toprakla yüzünü sıvazlamak bunun tam
       tersi. Bu akla uygun değil; geriye boş bir ritüel kalıyor.
     cevap: >-
-      Bu itiraz yeni değil; klasik âlimler onu açıkça dile getirmiştir. Râzî, teyemmümün temizliğin zıddı
-      olduğunu kabul eder. Vardığı sonuç şudur: Abdest de teyemmüm de yalnızca kir temizliği değildir; ya
+      Şunu düşün: Eli yüzü tertemiz biri de abdesti bozulunca abdest alır. Demek ki giderilen şey görünen
+      kir değil, “hades” denen, namaza engel hükmî hâldir. Teyemmüm bunun yerini tutar. Gerçek kiri
+      yıkamak ayrı bir iştir; teyemmümden hijyen beklenmez.
+
+      Topraktan istenen bulanmak da değildir: Eller silkelenir, yalnız yüz ve eller mesh edilir. İbn
+      Kayyim bir adım öteye gider: Toprak dışı bulaştırsa da içi temizler.
+
+      Klasik âlimler bu soruyu açıkça sormuş ve cevaplamıştır. Râzî, teyemmümün görünen temizliğin zıddı
+      olduğunu kabul eder ve şu sonuca varır: Abdest de teyemmüm de yalnızca kir temizliği değildir; ya
       saf kulluktur ya da hikmetini tam bilmediğimiz bir emirdir.
 
-      Düşün: Eli yüzü tertemiz biri de abdesti bozulunca abdest alır. Demek ki giderilen şey görünen kir
-      değil, “hades” denen, namaza engel hükmî hâldir. Teyemmüm bunun yerini tutar. Zaten topraktan
-      istenen de bulanmak değildir: Eller silkelenir, yalnız yüz ve eller mesh edilir. İbn Kayyim ise bir
-      adım öteye gider; toprağın dışı bulaştırsa da içi temizlediğini söyler.
-
-      Cevabın sınırı: Bu açıklama teyemmümün neden çelişkili olmadığını gösterir, ama neden tam olarak
-      toprak ve neden bu iki uzuv olduğunu akılla ispatlamaz. Mümin burada emre güvendiği için uyar.
-      Toprağın hijyen sağladığını da iddia etmiyoruz; gerçek kiri yıkamak ayrı bir iştir.
+      Cevabın sınırı: İbn Kayyim'in sözü bir âlimin hikmet yorumudur, hükmün delili değildir; neden tam
+      olarak toprak ve bu iki uzuv seçildiği akılla ispatlanmaz, mümin emre güvendiği için uyar.
     atiflar:
       - kaynak: "razi"
         yer: "c. 11, s. 300"
@@ -580,17 +584,19 @@ itirazlar:
       Bir gerdanlık kayboluyor, su bitiyor ve tam o sırada ayet iniyor. Bu, ayetlerin günlük ihtiyaca göre
       üretildiğini düşündürmez mi?
     cevap: >-
-      Şüphe anlaşılır; zamanlama gerçekten dikkat çekici. Ancak rivayetin kendisine bakınca iki şey
-      görülür. Birincisi, topluluk çaresiz kalmış, bir rivayete göre abdestsiz namaz kılmış ve dert
-      yanmıştır; Hz. Peygamber kendiliğinden bir çözüm sunmamıştır. İkincisi, anlatım aileyi yücelten bir
-      süsleme değildir: Halk Âişe'den şikâyet eder, babası onu azarlar.
+      Rivayetin kendisine bakınca iki şey öne çıkar. Birincisi, anlatım aileyi yücelten bir süsleme
+      değildir: Halk Âişe'den şikâyet eder, babası onu azarlar. İkincisi, topluluk çaresiz kalır, bir
+      rivayete göre abdestsiz namaz kılar ve dert yanar; Hz. Peygamber'in kendiliğinden bir çözüm sunduğu
+      anlatılmaz.
 
-      Klasik usulde iniş olayı hükmün sınırı değil, vesilesidir. Râzî bu kuralı “ölçü, sebebin özel oluşu
-      değil sözün genel oluşudur” diye anar; Kurtubî de ayetin bir kişi hakkında inse bile herkesi
-      kapsadığını söyler. Susuzluk ve hastalık her çağda vardır; izin de her çağa yöneliktir.
+      Ayetin bir ihtiyaç anında inmesi, hükmü o ana hapsetmez. Klasik usulde iniş olayı hükmün sınırı
+      değil, vesilesidir. Râzî bu kuralı “ölçü, sebebin özel oluşu değil sözün genel oluşudur” diye anar;
+      Kurtubî de ayetin bir kişi hakkında inse bile herkesi kapsadığını söyler. Susuzluk ve hastalık her
+      çağda vardır; izin de her çağa yöneliktir.
 
-      Cevabın sınırı: Bu, Kur'an'ın ilahî kaynağını tek başına ispatlamaz; yalnızca olayın uydurma olduğu
-      sonucunun buradan çıkmadığını gösterir. Asıl soru peygamberliğin delilleridir ve ayrı bir konudur.
+      Cevabın sınırı: Zamanlama dikkat çekicidir; bu cevap Kur'an'ın ilahî kaynağını tek başına
+      ispatlamaz, yalnızca “ihtiyaca göre üretildi” sonucunun buradan çıkmadığını gösterir; asıl soru
+      peygamberliğin delilleri konusunda ele alınır.
     atiflar:
       - kaynak: "razi"
         yer: "c. 11, s. 300"
@@ -605,14 +611,26 @@ itirazlar:
       Hz. Peygamber'in uygulaması ortadaysa mezhepler niye hâlâ ayrılıyor? Biri dirseğe, biri bileğe kadar
       diyor; ikisi birden doğru olamaz.
     cevap: >-
-      İbn Rüşd ayrılığın kaynağını gösterir: Ayet “eller” der ama nereye kadar olduğunu söylemez, Arapçada
-      bu kelime kolu da kapsayabilir, hadisler de farklıdır. Yani ortada keyfî bir tercih değil, aynı
-      metni okumanın farklı yolları var. İbn Rüşd'ün kendisi farzın yalnız eller olduğu görüşünü tercih
-      eder; çoğunluk ise abdeste kıyasla dirseği seçmiştir.
+      Mezhepler özde ayrılmıyor: Teyemmümün caiz olduğunda ve yalnız yüz ile ellerde yapıldığında icmâ,
+      yani görüş birliği vardır. Ayrılık, “el”in nereye kadar sayılacağı gibi ayrıntılardadır.
 
-      Biz burada hakemlik yapmıyoruz. Her yolun ardında ciddi bir delil okuması var. Dirseğe kadar mesh
+      İbn Rüşd bunun kaynağını gösterir: Ayet “eller” der ama nereye kadar olduğunu söylemez, Arapçada bu
+      kelime kolu da kapsayabilir, hadisler de farklıdır. Yani ortada keyfî bir tercih değil, aynı metni
+      okumanın farklı yolları var. İbn Rüşd'ün kendisi farzın yalnız eller olduğu görüşünü tercih eder;
+      çoğunluk ise abdeste kıyasla dirseği seçmiştir.
+
+      Her yolun ardında ciddi bir delil okuması var; biz burada hakemlik yapmıyoruz. Dirseğe kadar mesh
       eden, yüz ve elleri farz sayan görüşü de yerine getirmiş olur.
     atiflar:
+      - kaynak: "el-mugni"
+        yer: "c. 1, s. 172"
+        url: "https://shamela.ws/book/8463/170"
+        alinti: "فَأَجْمَعَتْ الْأُمَّةُ عَلَى جَوَازِ التَّيَمُّمِ فِي الْجُمْلَةِ"
+      - kaynak: "serhu-sahihi-muslim"
+        yer: "c. 4, s. 56"
+        url: "https://shamela.ws/book/1711/767"
+        alinti: >-
+          وَأَجْمَعَتِ الْأُمَّةُ عَلَى أَنَّ التَّيَمُّمَ لَا يَكُونُ إِلَّا فِي الْوَجْهِ واليدين سواء كان عن حدث أصغر أوأكبر
       - kaynak: "bidayetul-muctehid"
         yer: "c. 1, s. 76"
         url: "https://shamela.ws/book/21739/68"

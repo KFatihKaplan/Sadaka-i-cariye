@@ -1,10 +1,11 @@
 ---
 // AYET BLOĞU: sitede ayet yalnız bu bileşenle gösterilir (tek doğrulama noktası).
 // Arapça metin Tanzil dosyasından, meal veri dosyasından gelir; ikisi de elle yazılmaz.
-// Seçili meal "onayli" değilse canlı derleme durur; yerelde "doğrulanmadı" notuyla görünür.
+// İki meal vardır; okur düğmeyle aralarında geçer (seçim tarayıcıda saklanır, bkz. src/scripts/gorunum.ts).
+// Canlı derlemede yalnız "onayli" meal gösterilir; seçili meal onaylı değilse derleme durur.
 import ArapcaMetin from '../ortak/ArapcaMetin.astro';
 import { taslaklarGorunur } from '../../lib/icerik';
-import { ayetAdi, ayetleriGetir, DIGER_MEALLER, mealMetni, SECILI_MEAL } from '../../lib/kuran';
+import { ayetAdi, ayetleriGetir, mealKaynakAdresi, mealMetni, MEALLER, SECILI_MEAL } from '../../lib/kuran';
 
 interface Props {
   ref: string;
@@ -18,9 +19,8 @@ if (SECILI_MEAL && SECILI_MEAL.durum !== 'onayli' && !taslaklarGorunur) {
     `Ayet ${ref}: seçili meal ("${SECILI_MEAL.ad}") onaylanmamış. Canlı sitede göstermek için src/data/kuran/meal-ayarlari.json içinde durumu "onayli" yapılmalı.`
   );
 }
-const adaylar = taslaklarGorunur ? DIGER_MEALLER.filter((m) => ayetler.some((a) => mealMetni(m.kimlik, a.anahtar))) : [];
+const mealler = MEALLER.filter((m) => taslaklarGorunur || m.durum === 'onayli');
 
-/** Ayet sonu işareti için rakamı Arap-Hint rakamlarına çevirir (yalnız gösterim; metne dahil değildir). */
 /** Kaynak birkaç ayeti tek cümlede çevirmişse aynı meal iki kez basılmaz: yalnız ilk ayette gösterilir. */
 function mealSatirlari(mealKimligi: string) {
   return ayetler.flatMap((a, sira) => {
@@ -31,7 +31,9 @@ function mealSatirlari(mealKimligi: string) {
   });
 }
 
+/** Ayet sonu işareti için rakamı Arap-Hint rakamlarına çevirir (yalnız gösterim; metne dahil değildir). */
 const arapRakam = (sayi: number) => String(sayi).replace(/\d/g, (r) => '٠١٢٣٤٥٦٧٨٩'[Number(r)]!);
+const ilk = ayetler[0]!;
 ---
 
 <article class="ayet" id={kimlik}>
@@ -51,38 +53,33 @@ const arapRakam = (sayi: number) => String(sayi).replace(/\d/g, (r) => '٠١٢٣
   </ArapcaMetin>
   <div class="meal">
     {
-      (SECILI_MEAL ? mealSatirlari(SECILI_MEAL.kimlik) : ayetler.map((a) => ({ no: String(a.ayet), meal: undefined }))).map(({ no, meal }) => {
-        return (
-          <>
-            <p>
-              {ayetler.length > 1 && <span class="no">{no}.</span>}
-              {meal ? meal.metin : <mark class="eksik">[KAYNAK GEREKLİ] Bu ayetin meali henüz eklenmedi.</mark>}
-            </p>
-            {meal?.not && <p class="meal-notu">Not: {meal.not}</p>}
-          </>
-        );
-      })
+      mealler.length > 1 && (
+        <div class="meal-secici" role="group" aria-label="Meal seçimi">
+          <span>Meal:</span>
+          {mealler.map((m, sira) => (
+            <button type="button" data-meal-sec={m.kimlik} aria-pressed={sira === 0 ? 'true' : 'false'}>{m.kisaAd}</button>
+          ))}
+        </div>
+      )
     }
-    <small>
-      Meal: {SECILI_MEAL ? <a href={SECILI_MEAL.adres} rel="noopener external">{SECILI_MEAL.kunye}</a> : '[KAYNAK GEREKLİ]'}
-      {SECILI_MEAL && SECILI_MEAL.durum !== 'onayli' && <span class="dogrulanmadi"> · Doğrulanmadı: {SECILI_MEAL.dogrulama}</span>}
-    </small>
+    {mealler.length === 0 && <p><mark class="eksik">[KAYNAK GEREKLİ] Bu ayetin meali henüz eklenmedi.</mark></p>}
     {
-      adaylar.map((aday) => (
-        <details>
-          <summary>Diğer meal adayı: {aday.ad}</summary>
-          {mealSatirlari(aday.kimlik).map(({ no, meal }) => {
-            return (
-              meal && (
-                <p>
-                  {ayetler.length > 1 && <span class="no">{no}.</span>}
-                  {meal.metin}
-                </p>
-              )
-            );
-          })}
-          <small>{aday.kunye} · {aday.dogrulama}</small>
-        </details>
+      mealler.map((m) => (
+        <div class="meal-metni" data-meal-metni={m.kimlik}>
+          {mealSatirlari(m.kimlik).map(({ no, meal }) => (
+            <>
+              <p>
+                {ayetler.length > 1 && <span class="no">{no}.</span>}
+                {meal ? meal.metin : <mark class="eksik">[KAYNAK GEREKLİ] Bu ayetin meali henüz eklenmedi.</mark>}
+              </p>
+              {meal?.not && <p class="meal-notu">Not: {meal.not}</p>}
+            </>
+          ))}
+          <small>
+            {m.kunye} · <a href={mealKaynakAdresi(ilk.sure, ilk.ayet)} rel="noopener external">Kaynakta gör ve diğer meallerle karşılaştır</a>
+            {m.durum !== 'onayli' && <span class="dogrulanmadi"> · Doğrulanmadı: {m.dogrulama}</span>}
+          </small>
+        </div>
       ))
     }
   </div>
@@ -112,8 +109,12 @@ const arapRakam = (sayi: number) => String(sayi).replace(/\d/g, (r) => '٠١٢٣
   .meal-notu, .dogrulanmadi { color: var(--d-kiyas); }
   footer { padding: var(--b3) var(--b5); border-top: 1px solid var(--cizgi); }
   small a, footer a { text-underline-offset: 3px; }
-  details { display: grid; gap: var(--b2); padding-top: var(--b2); border-top: 1px dashed var(--cizgi); }
-  summary { cursor: pointer; color: var(--vurgu); font: 600 .85rem var(--yazi-arayuz); min-height: 28px; width: fit-content; }
-  details p { font-size: 1rem; margin-top: var(--b2); }
-  details small { display: block; margin-top: var(--b2); }
+  .meal-metni { display: grid; gap: var(--b2); }
+  .meal-secici { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b2); font: 600 .8rem var(--yazi-arayuz); color: var(--metin-soluk); }
+  .meal-secici button {
+    min-height: 36px; padding: 0 var(--b4); cursor: pointer; font: 600 .85rem var(--yazi-arayuz);
+    color: var(--vurgu); background: transparent; border: 1px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+  }
+  .meal-secici button:hover { border-color: var(--vurgu); }
+  .meal-secici button[aria-pressed="true"] { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
 </style>

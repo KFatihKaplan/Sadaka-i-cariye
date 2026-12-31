@@ -57,7 +57,7 @@ const konu = {
   durum: 'incelemede',
   sira: 2,
   kisaCevap:
-    'Çünkü Kur\'an onu açıkça yasaklar: Bakara 275 alışverişi helal, ribayı haram kılar; Bakara 279 alacaklıya yalnız anaparasını bırakır ve ölçüyü koyar: ne zulmedin ne zulme uğrayın. Âlimler hikmet olarak şunları anar: karşılıksız kazanç, borçlunun sıkıntısının büyümesi, iyilik için borç vermenin azalması. Baştan şart koşulan fazlalığın haramlığında icmâ nakledilir; bugünkü banka işlemlerinin bir kısmı üzerinde farklı görüş bildirenler de olmuştur.',
+    'Kur\'an ticareti helal, ribayı, yani vade karşılığı borca eklenen fazlalığı haram kılar. Ölçüsü iki yönlüdür: ne zulmet ne zulme uğra. Alacaklı anaparasını alır, darda kalana süre tanınır. Hz. Peygamber yasağı uygulamaya kendi amcasının alacağından başladı. Borçta baştan şart koşulan fazlalığın haram olduğunda icmâ vardır. Âlimlerin anlattığı hikmet: zayıfın sıkıntısı kazanca dönmesin, karşılıksız borç verme iyiliği yaşasın, para emek ve ticaretle çoğalsın.',
   gorsel: {
     tur: 'ozel',
     bilesen: 'BorcSimulasyonu',
@@ -76,7 +76,7 @@ const konu = {
         { ad: 'Cahiliye örneği: 100, 200, 400', anapara: 100, oran: 100, sure: 2, odeme: 0, not: 'Taberî’nin aktardığı örnek: ödeyemeyenin borcu her yıl ikiye katlanır.' },
       ],
       notlar: [
-        'Bu bir hesap modelidir, dinî delil değildir. Oranlar örnektir; bir bankanın veya ülkenin oranı değildir.',
+        'Bu bir hesap modelidir. Oranlar örnektir; bir bankanın veya ülkenin oranı değildir.',
         'Varsayım: fazlalık yılda bir eklenir, ödenmeyen kısım borca katılır (bileşik hesap). Paranın değer kaybı (enflasyon) hesaba katılmaz; bu itiraz aşağıda ayrıca ele alınır.',
       ],
       kaynaklar: [
@@ -161,7 +161,7 @@ const konu = {
     {
       dayanak: 'kiyas',
       metin:
-        'Bu altı malın dışına nasıl geçileceği kıyasla belirlenir ve mezhepler burada ayrılır; ayrıntısı Derin katmanındadır. Borçta şart koşulan fazlalığın haramlığı ise bu tartışmaya bağlı değildir. Uluslararası İslam Fıkıh Akademisi 1985\'te, vadesi gelen borca eklenen fazlalığı da baştan kararlaştırılan faizi de riba saymıştır.',
+        'Borçta şart koşulan fazlalığın haramlığı kıyasa bağlı değildir. Uluslararası İslam Fıkıh Akademisi 1985\'te, vadesi gelen borca eklenen fazlalığı da baştan kararlaştırılan faizi de riba saymıştır. Kıyas, takas yasağının bu altı malın dışında hangi mallara uzanacağını belirler; mezhepler burada ayrılır, ayrıntısı Derin katmanındadır.',
       atiflar: [c('iifa-10')],
     },
   ],
@@ -169,14 +169,14 @@ const konu = {
     {
       baslik: 'Zayıfın sıkıntısı kazanca dönmesin',
       metin:
-        'Râzî, ribanın haram kılınma sebepleri arasında şunu anar: çoğunlukla borç veren zengin, borç alan fakirdir; ribaya izin vermek, zengine zayıftan fazladan mal alma imkânı tanımaktır. Elmalılı aynı döngüyü toplum ölçeğinde görür: riba sürdükçe servetler belli ellerde toplanmaktan kurtulmaz, fakirlik azalmaz.\n\nBu bir eğilimdir, istisnasız bir yasa değil. Borçla işini büyütüp kazanan da olur. Elmalılı bunu da görür: kazanabilirse faizciye verir, kazanamazsa mahvolur. Risk borçlunun üstündedir.',
+        'Râzî, ribanın haram kılınma sebepleri arasında şunu anar: çoğunlukla borç veren zengin, borç alan fakirdir; ribaya izin vermek, zengine zayıftan fazladan mal alma imkânı tanımaktır. Elmalılı aynı döngüyü toplum ölçeğinde görür: riba sürdükçe servetler belli ellerde toplanmaktan kurtulmaz, fakirlik azalmaz.\n\nRiskin kimde kaldığını da Elmalılı gösterir: borçlu kazanabilirse faizciye verir, kazanamazsa mahvolur. Risk borçlunun üstündedir.',
       atiflar: [t('razi-zengin-fakir'), e('elm-servet-inhisar'), e('elm-kazanamazsa')],
     },
     {
       baslik: 'Bugünün verisi ne diyor?',
       metin:
-        'Mian, Straub ve Sufi, ABD vergi kayıtlarını izleyerek 1980\'lerden beri en zengin %1\'in tasarrufunun hızla arttığını ve bu birikimin 2008 öncesinde orta sınıfın artan borçlanmasının büyük bölümünü finanse ettiğini gösterir. Aynı yazarların modeline göre büyük borç yükleri toplam talebi düşürür ve ekonomiyi bir “borç tuzağına” sokabilir.\n\nBu bulgular “zengin borç verir, geri kalan borçlanır” örüntüsünü destekler. Ama tek ülkeye ve borcun geneline dairdir; faiz yasağını kanıtlamaz, her borçlunun fakirleştiğini de söylemez.',
-      atiflar: [c('nber-saving-glut'), c('qje-indebted-demand')],
+        'Mian, Straub ve Sufi, ABD vergi kayıtlarını izleyerek 1980\'lerden beri en zengin %1\'in tasarrufunun hızla arttığını ve bu birikimin 2008 öncesinde orta sınıfın artan borçlanmasının büyük bölümünü finanse ettiğini gösterir. Aynı yazarların modeline göre büyük borç yükleri toplam talebi düşürür ve ekonomiyi bir “borç tuzağına” sokabilir.\n\nBu bulgular “zengin borç verir, geri kalan borçlanır” örüntüsünü destekler. Râzî de yüzyıllar önce borç verenin çoğunlukla zengin, borç alanın fakir olduğunu yazmıştı.',
+      atiflar: [c('nber-saving-glut'), c('qje-indebted-demand'), t('razi-zengin-fakir')],
     },
     {
       baslik: 'İyilik kapısı açık kalsın',
@@ -196,26 +196,32 @@ const konu = {
       itiraz:
         'Paramı sana bir yıl verirsem o yıl onunla kazanabileceğimden vazgeçerim, geri alamama riskini de taşırım. Evimin kirasını alabiliyorsam paramın kirasını neden alamayayım? Üstelik iki taraf da razı. İktisatçılar da böyle yasakları çoğu kez verimsiz bulur.',
       cevap:
-        'İtiraz ciddidir ve yeni değildir; Râzî onu yaklaşık sekiz yüz yıl önce çok benzer biçimde kurar. Cevabı şudur: borç verenin kaçırdığı kazanç bir ihtimaldir, olabilir de olmayabilir de; borçludan alınan fazlalık ise kesindir. Elmalılı da benzerini söyler: alınan elle tutulur, karşılığı sayılan şey ise “şöyle olabilirdi” denen bir hayaldir.\n\nYani paranın kazanması değil, kazancın yalnız bir tarafa garanti edilmesi yasaklanır. Kazanca ortak olmak isteyen zarar ihtimaline de ortak olur. Rıza da tek başına yetmez; dara düşen, istemediği şarta da razı olur. Kira benzetmesi de tam oturmaz: kiradaki ev sahibinin malı olarak kalır, hasarını da o yüklenir; borç verilen para ise borçlunun malı olur ve kaybı ona yazılır [KAYNAK GEREKLİ].\n\nBu cevabın sınırı: “Beklemenin hiçbir iktisadi değeri yoktur” demek değildir bu; vazgeçilen fırsat gerçek bir maliyettir. İktisat içinde de tek ses yoktur: El-Gamal, Glaeser ve Scheinkman\'ın eski faiz yasaklarını yoksul toplumlarda bir tür sosyal sigorta olarak açıkladığını aktarır. İnanan için son dayanak yine nastır. Râzî\'nin dediği gibi, gerekçesini tam bilmesek de hüküm sabittir.',
+        'Fark garantidedir. Râzî bu itirazı yaklaşık sekiz yüz yıl önce çok benzer biçimde kurar ve cevaplar: borç verenin kaçırdığı kazanç bir ihtimaldir, olabilir de olmayabilir de; borçludan alınan fazlalık ise kesindir. Elmalılı da benzerini söyler: alınan elle tutulur, karşılığı sayılan şey ise “şöyle olabilirdi” denen bir hayaldir.\n\nYani paranın kazanması değil, kazancın yalnız bir tarafa garanti edilmesi yasaklanır. Kazanca ortak olmak isteyen zarar ihtimaline de ortak olur. Rıza da tek başına yetmez; dara düşen, istemediği şarta da razı olur. Kira ise farklıdır: kiradaki ev sahibinin malı olarak kalır, hasarını da o yüklenir; borç verilen para borçlunun malı olur ve kaybı ona yazılır [KAYNAK GEREKLİ].\n\nİktisat içinde de tek ses yoktur: El-Gamal, Glaeser ve Scheinkman\'ın eski faiz yasaklarını yoksul toplumlarda bir tür sosyal sigorta olarak açıkladığını aktarır. İnanan için son dayanak nastır; Râzî\'nin dediği gibi, gerekçesini tam bilmesek de hüküm sabittir. Cevabın sınırı: vazgeçilen fırsat gerçek bir maliyettir; bu cevap beklemenin hiçbir iktisadi değeri olmadığını söylemez.',
       atiflar: [c('gamal-iktisat-itirazi'), t('razi-itiraz-firsat'), e('elm-hayal-hakikat'), c('gamal-fakir-toplum'), t('razi-nass-yeter')],
     },
     {
       itiraz: 'Enflasyon varken verdiğim parayı aynı rakamla geri almak beni zarara sokar. Bu durumda zulme uğrayan alacaklı olmuyor mu? Ayet bunu da yasaklamıyor mu?',
       cevap:
-        'Bu, bugün en çok tartışılan noktadır ve tek bir cevabı yoktur. Uluslararası İslam Fıkıh Akademisi\'ne göre borç, verildiği para cinsinden ve aynı miktarda ödenir; fiyat endeksine bağlanamaz. Ama akademi bir çıkış da gösterir: enflasyon bekleniyorsa borç baştan altın, gümüş veya daha istikrarlı bir para cinsinden verilebilir.\n\nVarelci\'nin taramasına göre mezheplerdeki temel görüş enflasyon farkını kabul etmez; ancak borç kurulduktan sonra ortaya çıkan enflasyon için farkın istenebileceğini söyleyen görüşler de vardır. Kısacası itiraz haklı bir soruna işaret eder; âlimler çözümünde ayrılır.',
-      atiflar: [c('iifa-115-misli'), c('iifa-115-onlem'), c('varelci-enflasyon')],
+        'Ayet alacaklıyı da korur: İbn Kesîr\'in açıklamasıyla, anaparası eksiltilerek zulme uğratılmaz. Enflasyona karşı bir yol da vardır: Uluslararası İslam Fıkıh Akademisi\'ne göre enflasyon bekleniyorsa borç baştan altın, gümüş veya daha istikrarlı bir para cinsinden verilebilir. Böylece alacaklı, faize başvurmadan korunur.\n\nPara borcu verildikten sonra ise akademiye göre aynı para cinsinden ve aynı miktarda ödenir; fiyat endeksine bağlanamaz. Varelci\'nin taramasına göre mezheplerdeki temel görüş de enflasyon farkını kabul etmez; borç kurulduktan sonra ortaya çıkan enflasyon için farkın istenebileceğini söyleyen görüşler de vardır. İtiraz gerçek bir soruna işaret eder; âlimler sonradan çıkan enflasyonun çözümünde ayrılır.',
+      atiflar: [t('ibn-kesir-anapara'), c('iifa-115-onlem'), c('iifa-115-misli'), c('varelci-enflasyon')],
     },
     {
       itiraz: 'Kur\'an “kat kat” ribayı yasaklıyor. Makul oranlı, kanunla sınırlanmış banka faizi tefecilik değil ki.',
       cevap:
-        'Âl-i İmrân 130 tek başına okunsaydı bu yorum daha güçlü olurdu. Fakat Bakara 279 oran sormaz; alacaklıya yalnız anaparasını bırakır. Cessâs “kat kat” kaydının, kat kat olmayanı helal kılmadığını söyler: riba bu nitelikte olsa da olmasa da yasaktır. Elmalılı da oranın azalıp çoğalmasının işin mahiyetini değiştirmediğini belirtir.\n\nBununla birlikte banka işlemlerini farklı değerlendiren resmî fetvalar da çıkmıştır; bunları Derin katmanında bulabilirsin.',
-      atiflar: [t('cessas-kat-kat'), e('elm-bugunku-faiz')],
+        'Bakara 279 oran sormaz; alacaklıya yalnız anaparasını bırakır. Cessâs açıkça söyler: riba kat kat olsa da olmasa da yasaktır; Âl-i İmrân 130\'daki “kat kat” kaydı, kat kat olmayanı helal kılmaz. Kurtubî\'ye göre bu söz, o gün yapılanın çirkinliğini göstermek için anılmıştır. Elmalılı da oranın azalıp çoğalmasının işin mahiyetini değiştirmediğini belirtir.\n\nBanka mevduatını borç değil yatırım vekâleti sayan fetvalar da çıkmıştır; bunları ve gördükleri tepkiyi Derin katmanında bulabilirsin.',
+      atiflar: [t('ibn-kesir-anapara'), t('cessas-kat-kat'), t('kurtubi-kat-kat'), e('elm-bugunku-faiz')],
     },
     {
       itiraz: 'Peşin fiyatı 100, vadelisi 130 olan mal satmak serbestse bunun %30 faizden farkı ne? İsim değişince hüküm mü değişiyor?',
       cevap:
-        'Bu, ayetin aktardığı itirazın ta kendisine yakındır: ribayı alışverişe benzetenler de böyle diyordu. Klasik cevap farkı yapıda bulur. Satışta ortada bir mal vardır, kâr onun karşılığıdır; Elmalılı\'nın ifadesiyle borçta alınan fazla ise açıktan, karşılıksız bir ziyadedir. Vade gelip ödenemediğinde fiyatı yeniden artırmak da ribaya döner.\n\nİtirazın haklı bir yanı var: mal yalnız kâğıt üstündeyse ad değişikliği bir şeyi kurtarmaz. İbn Kesîr\'in aktardığı ilke açıktır: itibar akdin görünüşüne değil, anlamınadır. Belirli bir finansman ürününün hangi tarafa düştüğü ise ayrıntısına bakılarak bir bilene sorulmalıdır. Vadeli satışta baştan konan fiyat farkının hükmü için ayrı bir fıkıh kaynağı henüz eklenmedi [KAYNAK GEREKLİ].',
+        'Değişen isim değil, yapıdır. Satışta ortada bir mal vardır, kâr onun karşılığıdır; Elmalılı\'nın ifadesiyle borçta alınan fazla ise açıktan, karşılıksız bir ziyadedir. Bakara 275 de ribayı alışverişe benzetenlerin bu eşitlemesini reddeder. Vade gelip ödenemediğinde fiyatı yeniden artırmak ise ribaya döner.\n\nİtirazın haklı bir yanı var: mal yalnız kâğıt üstündeyse ad değişikliği bir şeyi kurtarmaz. İbn Kesîr\'in aktardığı ilke açıktır: itibar akdin görünüşüne değil, anlamınadır. Belirli bir finansman ürününün hangi tarafa düştüğü ise ayrıntısına bakılarak bir bilene sorulmalıdır. Vadeli satışta baştan konan fiyat farkının hükmü için ayrı bir fıkıh kaynağı henüz eklenmedi [KAYNAK GEREKLİ].',
       atiflar: [e('elm-ticaret-farki'), t('taberi-vadeyi-uzat'), t('ibn-kesir-mana-suret')],
+    },
+    {
+      itiraz: 'Krediyle iş kurup kazanan çok insan var. Faiz herkesi fakirleştirmiyor; ekonomi araştırmaları da faizin haram olması gerektiğini kanıtlamaz.',
+      cevap:
+        'Yasağın delili istatistik değil, Kur\'an\'ın açık hükmüdür. Hikmet ise genel gidişe bakar: Râzî “çoğunlukla” borç veren zengin, borç alan fakirdir der. Elmalılı kazananı da görür, ama riskin kimde kaldığını gösterir: borçlu kazanabilirse faizciye verir, kazanamazsa mahvolur. Kazananların bulunması, riskin borçluda olduğu gerçeğini değiştirmez.\n\nCevabın sınırı: yukarıdaki iktisat araştırması tek ülkeye ve borcun geneline dairdir; hikmeti düşündürür, faiz yasağını kanıtlamaz ve her borçlunun fakirleştiğini söylemez.',
+      atiflar: [t('kurtubi-buyuk-gunah'), t('razi-zengin-fakir'), e('elm-kazanamazsa'), c('nber-saving-glut')],
     },
   ],
   bolumler: [

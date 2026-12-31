@@ -6,11 +6,12 @@ bolum: "hadis-usulu"
 durum: "incelemede"
 sira: 20
 kisaCevap: >-
-  Hadis bize insanların aktarmasıyla ulaştı; insan unutabilir, karıştırabilir, yalan da söyleyebilir.
-  Âlimler bu yüzden her haberin yolunu inceledi. Hadis âlimleri en çok zincire bakar: Kopuk mu,
-  râviler güvenilir mi? Hanefî usulcüler buna bir soru daha ekler: Haber, Kur'an'la ve yaygın sünnetle
-  uyuşuyor mu? Bu yüzden aynı hadis iki ağaçta farklı dala düşebilir. Zayıf, uydurma demek değildir;
-  meşhur da her zaman sahih demek değildir.
+  Kur'an, güvenilmez kişinin haberini araştırmayı ister. Hadis âlimleri de, Hz. Peygamber'e
+  söylemediği bir söz yüklenmesin diye haberleri tek tek sınadı. Beş soru sordular: Râviler dürüst mü?
+  Bellekleri sağlam mı? Zincir kopuksuz mu? Daha güçlü rivayete aykırılık var mı? Gizli kusur var mı?
+  Hepsinden geçen hadis sahihtir. Belleği bir derece hafif râvininki hasendir; ikisi de delildir. Bu
+  şartları taşımayan zayıftır. Hanefî usulcüler bir soru daha ekler: Haber Kur'an'la ve yaygın
+  sünnetle uyuşuyor mu?
 gorsel:
   tur: "ozel"
   bilesen: "HadisAgaci"
@@ -18,8 +19,8 @@ gorsel:
   veri:
     baslik: "Hadis ağacı: iki gelenek, iki soru"
     uyari: >-
-      Bir tür adı, o türdeki tek bir hadis hakkında hüküm vermek için yetmez. Etiketler genel kuralı
-      gösterir; ayrıntı ve görüş ayrılıkları kartın içindedir.
+      Etiketler her türün genel kuralını gösterir; tek tek hadislerin hükmü ayrıca incelenir. Gerekçeler,
+      örnekler ve görüş ayrılıkları kartların içindedir.
     hukumler:
       delil: "Delil olur"
       sartli: "Şarta bağlı"
@@ -688,9 +689,10 @@ hukumAdimlari:
           وَهُوَ الأَثَرُ الْمَشْهُورُ عَنِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَنْ حَدَّثَ عَنِّى بِحَدِيثٍ يُرَى أَنَّهُ كذب فهو أحد الكاذبين
   - dayanak: "hadis"
     metin: >-
-      Bununla birlikte güvenilir tek kişinin haberi bir kenara atılmaz. Serahsî, Hz. Ömer'in Hamel b.
-      Mâlik'in haberine uyup kendi görüşünü bıraktığını aktarır. Farklı bölgelerin fıkıhçılarına göre
-      böyle bir haberle amel edilir, ama kesin bilgi doğmaz.
+      Güvenilir tek kişinin haberi de delildir. Serahsî, Hz. Ömer'in Hamel b. Mâlik'in haberine uyup kendi
+      görüşünü bıraktığını aktarır; farklı bölgelerin fıkıhçılarına göre de dürüst tek kişinin haberiyle
+      amel edilir. İbn Hacer, kabul şartlarını taşıyan haberle amel etmenin âlimlerin çoğuna göre vacip
+      olduğunu söyler.
     atiflar:
       - kaynak: "usulus-serahsi"
         yer: "c. 1, s. 339"
@@ -701,6 +703,11 @@ hukumAdimlari:
         yer: "c. 1, s. 321"
         url: "https://shamela.ws/book/6301/313"
         alinti: "خبر الْوَاحِد الْعدْل حجَّة للْعَمَل بِهِ فِي أَمر الدّين وَلَا يثبت بِهِ علم الْيَقِين"
+      - kaynak: "nuzhetun-nazar"
+        yer: "s. 51"
+        url: "https://shamela.ws/book/1565/47"
+        alinti: >-
+          وفي الاصطلاح: ما لم يَجْمَعْ شروطَ التواتُر. وفيها -أيْ الآحادِ- المقبولُ وهو ما يجب العملُ به عندَ الجمهور، وفيها المردودُ، وهو الذي لم يَرْجَحْ صِدْقُ المُخْبِر به، لتوقُّفِ الاستدلال بها على البحث عن أحوال رُواتِها
   - dayanak: "akil"
     metin: >-
       Öyleyse haberler arasında derece vardır. Aktaranın doğruluğu ortaya çıkınca haberin doğru olma
@@ -747,9 +754,9 @@ bolumler:
         alinti: "ضبطُ صَدرٍ: وهو أن يُثبتَ ما سَمِعَه بحيثُ يتمكَّنُ من استحضارِهِ متى شاء"
   - baslik: "Hadis âlimi hangi soruları sorar?"
     metin: >-
-      Hadis âliminin listesinde beş soru vardır: Râviler dürüst mü? Bellekleri sağlam mı? Zincir kopuksuz
+      Hadis âlimi bir haberi beş sorudan geçirir: Râviler dürüst mü? Bellekleri sağlam mı? Zincir kopuksuz
       mu? Haber, daha güçlü bir rivayete aykırı mı? Gizli bir kusuru var mı? Hepsinden geçen haber
-      sahihtir. Yalnız bellek bir derece hafifse hasen olur; o da delildir, sahihin altındadır. Bu
+      sahihtir. Yalnız bellek bir derece hafifse hasen olur; sahihin altındadır, ama o da delildir. Bu
       ikisinin şartlarını taşımayan haber zayıftır.
 
       Ağaçtaki öteki adların çoğu, hangi sorunun cevabının eksik olduğunu söyler. Mürsel, munkatı' ve
@@ -814,9 +821,9 @@ bolumler:
       Cinsel organa dokunma hadisi: Ahmed b. Hanbel ve Tirmizî sahih sayar. Hanefîler ise herkesin bilmesi
       gereken bir hükmün tek kişide kalmasını yadırgar ve onunla amel etmez.
 
-      Demek ki iki gelenekten biri “hadisçi”, diğeri “hadissiz” değildir. Biri zincirdeki boşluğa, diğeri
-      habere eşlik etmesi gereken yaygınlığa daha duyarlıdır. Bu yüzden bir yerde Hanefîler daha çok, bir
-      başka yerde daha az hadis alır.
+      İki gelenek de hadisi delil sayar, ikisi de haberi sınar; yalnız duyarlı oldukları yer farklıdır.
+      Biri zincirdeki boşluğa, diğeri habere eşlik etmesi gereken yaygınlığa daha çok dikkat eder. Bu
+      yüzden bir yerde Hanefîler daha çok, bir başka yerde daha az hadis alır.
     hadisler: ["mess-i-zeker-ebu-davud-181"]
     atiflar:
       - kaynak: "el-mugni"
@@ -1171,6 +1178,10 @@ bolumler:
       aykırı olduğu için bırakır. Abdülazîz el-Buhârî karşı tarafı da aktarır: Ebû Hanîfe ve
       öğrencilerinden böyle bir şart nakledilmemiştir, bu “sonradan çıkmış” bir sözdür; Ebû Hüreyre de
       fakihtir. Ebû Yûsuf'un bu hadisle amel ettiği de nakledilir.
+
+      Cinsel organa dokunma: Hadisin ayete aykırı olduğunu ileri süren savunmalardan birine Abdülazîz
+      el-Buhârî “zayıflıktan uzak değildir” notunu düşer. Kendisi de bir Hanefî usul kitabını şerh eden
+      âlimdir; yani eleştiri mezhebin içinden gelir.
     hadisler: ["sahit-ve-yemin-muslim-1712", "taze-hurma-ebu-davud-3359", "yetimin-mali-tirmizi-641", "sutu-biriktirilen-hayvan-buhari-2150", "berva-mehri-ebu-davud-2116"]
     atiflar:
       - kaynak: "usulus-serahsi"
@@ -1223,6 +1234,52 @@ bolumler:
         url: "https://shamela.ws/book/6301/335"
         alinti: >-
           فَلَمَّا اخْتلفُوا فِيهِ فِي الصَّدْر الأول أَخذنَا بروايته لِأَن الْفُقَهَاء من الْقرن الثَّانِي كعلقمة ومسروق وَالْحسن وَنَافِع بن جُبَير قبلوا رِوَايَته فَصَارَ معدلا بِقبُول الْفُقَهَاء رِوَايَته
+      - kaynak: "kesful-esrar"
+        yer: "c. 3, s. 11"
+        url: "https://shamela.ws/book/9062/730"
+        alinti: >-
+          وَلَكِنَّهُمْ يَقُولُونَ: نَحْنُ لَا نَجْعَلُهُ تَطَهُّرًا عَنْ الْحَدَثِ لِيَكُونَ الْمَسُّ مُنَافِيًا لَهُ بَلْ هُوَ تَطَهُّرٌ عَنْ النَّجَاسَةِ الْحَقِيقِيَّةِ
+      - kaynak: "kesful-esrar"
+        yer: "c. 3, s. 11"
+        url: "https://shamela.ws/book/9062/730"
+        alinti: "وَلَا يَخْلُو هَذَا الْجَوَابُ عَنْ ضَعْفٍ"
+  - baslik: "Hadisi Kur'an'la karşılaştırmayı isteyen rivayet"
+    katman: "derin"
+    metin: >-
+      Serahsî, Hz. Peygamber'den gelen hadislerin Kur'an'la karşılaştırılmasını isteyen bir rivayeti delil
+      olarak anar. Rivayetin sıhhati tartışmalıdır. Şâfiî, onu hiçbir konuda hadisi kabul gören birinin
+      aktarmadığını, zincirinin kopuk ve râvisinin bilinmeyen biri olduğunu söyler. Hadisçilerin
+      itirazlarını Abdülazîz el-Buhârî de aktarır; Yahya b. Maîn'den onu zındıkların uydurduğu sözü bile
+      nakledilir.
+
+      Abdülazîz el-Buhârî, hadis imamı Buhârî'nin bu rivayeti “kitabında” andığını söyleyerek savunur, ama
+      hangi kitap olduğunu belirtmez. Bu iddia burada doğrulanamamıştır: [KAYNAK GEREKLİ].
+    atiflar:
+      - kaynak: "usulus-serahsi"
+        yer: "c. 1, s. 365"
+        url: "https://shamela.ws/book/6301/357"
+        alinti: >-
+          تكْثر الْأَحَادِيث لكم بعدِي فَإِذا رُوِيَ لكم عني حَدِيث فاعرضوه على كتاب الله تَعَالَى فَمَا وَافقه فاقبلوه وَاعْلَمُوا أَنه مني وَمَا خَالفه فَردُّوهُ وَاعْلَمُوا أَنِّي مِنْهُ بَرِيء
+      - kaynak: "er-risale"
+        yer: "s. 224"
+        url: "https://shamela.ws/book/8180/314"
+        alinti: >-
+          مَا جَاءَكُمْ عَنِّي فَاعْرِضُوُه عَلَى كِتَابِ اللهِ فَمَا وَافَقَهُ فَأَنَا قُلْتُهُ وَمَا خَالَفَهُ فلم أقله
+      - kaynak: "er-risale"
+        yer: "s. 225"
+        url: "https://shamela.ws/book/8180/315"
+        alinti: >-
+          فقلت له ما ورى هذا يثبت حديثه في شئ صَغُرَ وَلَا كَبُرَ فيُقالَ لنا قدْ ثَبَّتُّمْ حديث من روى هذا في شئ ٦١٩ - وهذا أيضاً رِوايةٌ مُنْقَطِعة عَن رَجُلٍ مَجْهولٍ ونحن لا نقبل مثل هذه الرواية في شئ
+      - kaynak: "kesful-esrar"
+        yer: "c. 3, s. 10"
+        url: "https://shamela.ws/book/9062/729"
+        alinti: >-
+          الْحَدِيثُ أَهْلُ الْحَدِيثِ طَعَنُوا فِيهِ وَقَالُوا رَوَى هَذَا الْحَدِيثَ يَزِيدُ بْنُ رَبِيعَةَ عَنْ أَبِي الْأَشْعَثِ عَنْ ثَوْبَانَ وَيَزِيدُ بْنُ رَبِيعَةَ مَجْهُولٌ وَلَا يُعْرَفُ لَهُ سَمَاعٌ عَنْ أَبِي الْأَشْعَثِ عَنْ أَبِي أَسْمَاءَ الرَّحَبِيِّ عَنْ ثَوْبَانَ فَكَانَ مُنْقَطِعًا أَيْضًا فَلَا يَصِحُّ الِاحْتِجَاجُ بِهِ وَحُكِيَ عَنْ يَحْيَى بْنِ مَعِينٍ أَنَّهُ قَالَ هَذَا حَدِيثٌ وَضَعَتْهُ الزَّنَادِقَةُ
+      - kaynak: "kesful-esrar"
+        yer: "c. 3, s. 10"
+        url: "https://shamela.ws/book/9062/729"
+        alinti: >-
+          وَالْجَوَابُ أَنَّ الْإِمَامَ أَبَا عَبْدِ اللَّهِ مُحَمَّدَ بْنَ إسْمَاعِيلَ الْبُخَارِيَّ أَوْرَدَ هَذَا الْحَدِيثَ فِي كِتَابِهِ، وَهُوَ الطَّوْدُ الْمُتَّبَعُ فِي هَذَا الْفَنِّ وَإِمَامُ أَهْلِ هَذِهِ الصَّنْعَةِ فَكَفَى بِإِيرَادِهِ دَلِيلًا عَلَى صِحَّتِهِ
 hikmetBasligi: "Hikmet: bu titizlik neyi korudu?"
 hikmetNotu: >-
   Yukarıda ayıklamanın delili vardı; burada âlimlerin bu titizlikte gördüğü faydalar yer alıyor.
@@ -1268,30 +1325,33 @@ itirazlar:
       Bütün bu sistem insan yargısına dayanıyor. Râviye “güvenilir” diyen de insan. Sahih denilen bir
       hadis de yanlış olabilir; o hâlde nasıl delil olur?
     cevap: >-
-      İtirazın ilk yarısını usulcüler de kabul eder. Serahsî'ye göre dürüst tek kişinin haberi kesin bilgi
-      vermez; İbn Hacer de sahihliğin güçlü kanaate dayandığını söyler. Sınıflandırmanın amacı yanılmazlık
-      iddiası değil, haberin gücünü dürüstçe ölçmektir.
+      Bu sistem, insanın yanılabileceğini baştan hesaba katar. Râvinin iyi niyetiyle yetinmez; belleğini,
+      zincirin kopuksuzluğunu, başka rivayetlerle uyumunu ve gizli kusurları da sorar. Sonunda haberin
+      gücünü derecesiyle söyler.
 
-      Ama güçlü kanaat “hiç bilgi yok” demek değildir. Hz. Ömer gibi sahâbîler tek kişinin haberine
-      uymuştur. Kesinliğin arandığı yerde ise mütevâtir vardır.
+      Bu sınavdan geçen haberin doğru olma ihtimali ağır basar ve haber alınır. İbn Hacer'in aktardığına
+      göre âlimlerin çoğu böyle bir haberle amel etmeyi vacip sayar. Hz. Ömer de tek kişinin haberini
+      kendi görüşünün önüne koymuştur. Kesinliğin arandığı yerde ise mütevâtir vardır; Serahsî'ye göre
+      gözle görmek gibi kesin bilgi verir.
 
-      Cevabın sınırı şudur: Bazı hadis âlimleri tek kişinin haberinin bile kesin bilgi verdiğini
-      savunmuştur, yani bu konuda da tek görüş yoktur. Tek tek hadislerde yanılma ihtimali de bütünüyle
-      ortadan kalkmaz.
+      Cevabın sınırı: Serahsî'ye göre dürüst tek kişinin haberi amel için delildir ama kesin bilgi vermez,
+      İbn Hacer'e göre de sahihlik güçlü kanaate dayanır; tek tek hadislerde yanılma ihtimali bütünüyle
+      kalkmaz.
     atiflar:
-      - kaynak: "usulus-serahsi"
-        yer: "c. 1, s. 321"
-        url: "https://shamela.ws/book/6301/313"
-        alinti: "خبر الْوَاحِد الْعدْل حجَّة للْعَمَل بِهِ فِي أَمر الدّين وَلَا يثبت بِهِ علم الْيَقِين"
       - kaynak: "nuzhetun-nazar"
-        yer: "s. 59"
-        url: "https://shamela.ws/book/1565/55"
+        yer: "s. 58"
+        url: "https://shamela.ws/book/1565/54"
         alinti: >-
-          وتتفاوتُ رُتَبُه أيْ الصحيحِ بسبب تفاوُتِ هذه الأوصافِ المقتضيةِ للتصحيحِ في القوةِ، فإنَّها لمّا كانتْ مفيدةً لِغَلَبَةِ الظَّنِّ الذي عليه مَدَارُ الصِّحَّةِ اقتضَتْ أنْ يكونَ لها درجاتٌ، بعضُها فوقَ بعضٍ
+          وخبرُ الآحادِ بنقلِ عدلٍ تامِّ الضبطِ، متصلَ السند، غيرَ مُعَلَّل ولا شاذٍّ هو الصحيحُ لِذَاتِه
       - kaynak: "nuzhetun-nazar"
         yer: "s. 51"
         url: "https://shamela.ws/book/1565/47"
         alinti: "يَغْلِبُ على الظَّنِّ صِدْقُ الخَبَرِ لِثُبُوتِ صِدْقِ ناقِلِه فيؤخَذُ به"
+      - kaynak: "nuzhetun-nazar"
+        yer: "s. 51"
+        url: "https://shamela.ws/book/1565/47"
+        alinti: >-
+          وفي الاصطلاح: ما لم يَجْمَعْ شروطَ التواتُر. وفيها -أيْ الآحادِ- المقبولُ وهو ما يجب العملُ به عندَ الجمهور، وفيها المردودُ، وهو الذي لم يَرْجَحْ صِدْقُ المُخْبِر به، لتوقُّفِ الاستدلال بها على البحث عن أحوال رُواتِها
       - kaynak: "usulus-serahsi"
         yer: "c. 1, s. 339"
         url: "https://shamela.ws/book/6301/331"
@@ -1302,67 +1362,79 @@ itirazlar:
         url: "https://shamela.ws/book/6301/283"
         alinti: >-
           ثمَّ الْمَذْهَب عِنْد عُلَمَائِنَا أَن الثَّابِت بالمتواتر من الْأَخْبَار علم ضَرُورِيّ كَالثَّابِتِ بالمعاينة
+      - kaynak: "usulus-serahsi"
+        yer: "c. 1, s. 321"
+        url: "https://shamela.ws/book/6301/313"
+        alinti: "خبر الْوَاحِد الْعدْل حجَّة للْعَمَل بِهِ فِي أَمر الدّين وَلَا يثبت بِهِ علم الْيَقِين"
+      - kaynak: "nuzhetun-nazar"
+        yer: "s. 59"
+        url: "https://shamela.ws/book/1565/55"
+        alinti: >-
+          وتتفاوتُ رُتَبُه أيْ الصحيحِ بسبب تفاوُتِ هذه الأوصافِ المقتضيةِ للتصحيحِ في القوةِ، فإنَّها لمّا كانتْ مفيدةً لِغَلَبَةِ الظَّنِّ الذي عليه مَدَارُ الصِّحَّةِ اقتضَتْ أنْ يكونَ لها درجاتٌ، بعضُها فوقَ بعضٍ
   - itiraz: >-
       Hanefîler sahih hadisi “Kur'an'a aykırı” ya da “râvisi fakih değil” diyerek eliyor, işlerine gelince
       mürseli alıyor. Bu, mezhebe göre hadis seçmek değil mi?
     cevap: >-
-      Bu eleştiri yenidir sanılmasın; İbn Kudâme de benzerini söyler: Ebû Hanîfe'nin zayıf bir kahkaha
-      hadisiyle abdesti gerekli görüp, sahih saydığı deve eti hadisini bırakmasına şaşar. Ama aynı yerde
-      Mâlik ve Şâfiî'yi de başka bir hadis yüzünden eleştirir.
+      Hanefîlerin cevabı, ölçülerin sonuca göre değil önceden belli olduğudur: Kur'an ve meşhur sünnet
+      temeldir, tek kişinin haberi onlara göre tartılır. Kahkaha örneği bunu gösterir. Orada kendi
+      kıyasları tam tersini söylediği hâlde rivayete uymuşlardır.
 
-      Hanefîlerin cevabı, ölçülerin sonuca göre değil önceden belli olduğudur. Kahkaha örneği bunu
-      destekler: orada kıyas tam tersini söylediği hâlde rivayete uymuşlardır.
+      Eleştiri eskidir ve âlimler onu birbirine açıkça yöneltmiştir. İbn Kudâme, Ebû Hanîfe'nin zayıf bir
+      kahkaha hadisiyle abdesti gerekli görüp, sahih saydığı deve eti hadisini bırakmasına şaşar. Aynı
+      yerde Mâlik ve Şâfiî'yi de başka bir hadis yüzünden eleştirir.
 
-      Yine de eleştirinin haklı yanı vardır ve mezhebin içinden dile getirilmiştir. Kerhî râvinin fakih
-      olmasını şart koşmaz. Abdülazîz el-Buhârî, dokunma hadisinin ayete aykırı olduğu yolundaki
-      savunmalardan birine “zayıflıktan uzak değildir” notunu düşer. Bir ölçünün doğru olması, her
-      uygulamasının doğru olduğu anlamına gelmez.
+      Cevabın sınırı: Ölçünün her uygulaması mezhep içinde de kabul görmüş değildir; örneğin Kerhî râvinin
+      fakih olmasını şart koşmaz.
     atiflar:
-      - kaynak: "el-mugni"
-        yer: "c. 1, s. 140"
-        url: "https://shamela.ws/book/8463/138"
-        alinti: >-
-          وَمِنْ الْعَجَبِ أَنَّ مُخَالِفِينَا فِي هَذِهِ الْمَسْأَلَةِ، أَوْجَبُوا الْوُضُوءَ بِأَحَادِيثَ ضَعِيفَةٍ تُخَالِفُ الْأُصُولَ؛ فَأَبُو حَنِيفَةَ أَوْجَبَهُ بِالْقَهْقَهَةِ فِي الصَّلَاةِ دُونَ خَارِجِهَا، بِحَدِيثٍ مِنْ مَرَاسِيلِ أَبِي الْعَالِيَةِ وَمَالِكٌ وَالشَّافِعِيُّ أَوْجَبَاهُ بِمَسِّ الذَّكَرِ، بِحَدِيثٍ مُخْتَلَفٍ فِيهِ، مُعَارَضٍ بِمِثْلِهِ دُونَ مَسِّ بَقِيَّةِ الْأَعْضَاءِ، وَتَرَكُوا هَذَا الْحَدِيثَ الصَّحِيحَ الَّذِي لَا مُعَارِضَ لَهُ، مَعَ بُعْدِهِ عَنْ التَّأْوِيلِ، وَقُوَّةِ الدَّلَالَةِ فِيهِ، لِمُخَالَفَتِهِ لِقِيَاسٍ طَرْدِيٍّ
-      - kaynak: "el-hidaye"
-        yer: "c. 1, s. 18"
-        url: "https://shamela.ws/book/11820/15"
-        alinti: >-
-          والقياس أنها لا تنقض وهو قول الشافعي رحمه الله تعالى لأنه ليس بخارج نجس ولهذا لم يكن حدثا في صلاة الجنازة وسجدة التلاوة وخارج الصلاة ولنا قوله ﵊: "ألا من ضحك منكم قهقهة فليعد الوضوء والصلاة جميعا" وبمثله يترك القياس
       - kaynak: "usulus-serahsi"
         yer: "c. 1, s. 368"
         url: "https://shamela.ws/book/6301/360"
         alinti: >-
           من إِنْزَال كل حجَّة منزلتها فَإِنَّهُم جعلُوا الْكتاب وَالسّنة الْمَشْهُورَة أصلا ثمَّ خَرجُوا عَلَيْهِمَا مَا فِيهِ بعض الشُّبْهَة وَهُوَ الْمَرْوِيّ بطرِيق الْآحَاد مِمَّا لم يشْتَهر فَمَا كَانَ مِنْهُ مُوَافقا للمشهور قبلوه وَمَا لم يَجدوا فِي الْكتاب وَلَا فِي السّنة الْمَشْهُورَة لَهُ ذكرا قبلوه أَيْضا وأوجبوا الْعَمَل بِهِ
+      - kaynak: "el-hidaye"
+        yer: "c. 1, s. 18"
+        url: "https://shamela.ws/book/11820/15"
+        alinti: >-
+          والقياس أنها لا تنقض وهو قول الشافعي رحمه الله تعالى لأنه ليس بخارج نجس ولهذا لم يكن حدثا في صلاة الجنازة وسجدة التلاوة وخارج الصلاة ولنا قوله ﵊: "ألا من ضحك منكم قهقهة فليعد الوضوء والصلاة جميعا" وبمثله يترك القياس
+      - kaynak: "el-mugni"
+        yer: "c. 1, s. 140"
+        url: "https://shamela.ws/book/8463/138"
+        alinti: >-
+          وَمِنْ الْعَجَبِ أَنَّ مُخَالِفِينَا فِي هَذِهِ الْمَسْأَلَةِ، أَوْجَبُوا الْوُضُوءَ بِأَحَادِيثَ ضَعِيفَةٍ تُخَالِفُ الْأُصُولَ؛ فَأَبُو حَنِيفَةَ أَوْجَبَهُ بِالْقَهْقَهَةِ فِي الصَّلَاةِ دُونَ خَارِجِهَا، بِحَدِيثٍ مِنْ مَرَاسِيلِ أَبِي الْعَالِيَةِ وَمَالِكٌ وَالشَّافِعِيُّ أَوْجَبَاهُ بِمَسِّ الذَّكَرِ، بِحَدِيثٍ مُخْتَلَفٍ فِيهِ، مُعَارَضٍ بِمِثْلِهِ دُونَ مَسِّ بَقِيَّةِ الْأَعْضَاءِ، وَتَرَكُوا هَذَا الْحَدِيثَ الصَّحِيحَ الَّذِي لَا مُعَارِضَ لَهُ، مَعَ بُعْدِهِ عَنْ التَّأْوِيلِ، وَقُوَّةِ الدَّلَالَةِ فِيهِ، لِمُخَالَفَتِهِ لِقِيَاسٍ طَرْدِيٍّ
       - kaynak: "kesful-esrar"
         yer: "c. 2, s. 383"
         url: "https://shamela.ws/book/9062/699"
         alinti: >-
           فَأَمَّا عِنْدَ الشَّيْخِ أَبِي الْحَسَنِ الْكَرْخِيِّ وَمَنْ تَابَعَهُ مِنْ أَصْحَابِنَا فَلَيْسَ فِقْهُ الرَّاوِي بِشَرْطٍ لِتَقْدِيمِ خَبَرِهِ عَلَى الْقِيَاسِ بَلْ يُقْبَلُ خَبَرُ كُلِّ عَدْلٍ ضَابِطٍ إذَا لَمْ يَكُنْ مُخَالِفًا لِلْكِتَابِ وَالسُّنَّةِ الْمَشْهُورَةِ وَيُقَدَّمُ عَلَى الْقِيَاسِ قَالَ أَبُو الْيُسْرِ وَإِلَيْهِ مَالَ أَكْثَرُ الْعُلَمَاءِ
-      - kaynak: "kesful-esrar"
-        yer: "c. 3, s. 11"
-        url: "https://shamela.ws/book/9062/730"
-        alinti: >-
-          وَلَكِنَّهُمْ يَقُولُونَ: نَحْنُ لَا نَجْعَلُهُ تَطَهُّرًا عَنْ الْحَدَثِ لِيَكُونَ الْمَسُّ مُنَافِيًا لَهُ بَلْ هُوَ تَطَهُّرٌ عَنْ النَّجَاسَةِ الْحَقِيقِيَّةِ
-      - kaynak: "kesful-esrar"
-        yer: "c. 3, s. 11"
-        url: "https://shamela.ws/book/9062/730"
-        alinti: "وَلَا يَخْلُو هَذَا الْجَوَابُ عَنْ ضَعْفٍ"
   - itiraz: >-
       Hadisi Kur'an'la karşılaştırmayı isteyen rivayetin kendisi zayıf. Zayıf bir hadisle sahih hadisleri
       elemek çelişki değil mi?
     cevap: >-
-      Rivayet gerçekten tartışmalıdır. Şâfiî, onu hiçbir konuda hadisi kabul gören birinin aktarmadığını,
-      zincirinin kopuk ve râvisinin bilinmeyen biri olduğunu söyler. Hadisçilerin itirazlarını Abdülazîz
-      el-Buhârî de aktarır; Yahya b. Maîn'den onu zındıkların uydurduğu sözü bile nakledilir.
-
-      Abdülazîz el-Buhârî, hadis imamı Buhârî'nin bu rivayeti “kitabında” andığını söyleyerek savunur, ama
-      hangi kitap olduğunu belirtmez. Bu iddia burada doğrulanamamıştır: [KAYNAK GEREKLİ].
-
       Hanefîlerin ölçüsü yalnız bu rivayete dayanmaz. Asıl gerekçe aklîdir: kesin olanla şüphe taşıyan
-      çelişirse kesin olan alınır. İbn Hacer de yoruma hiç yer bırakmayacak biçimde Kur'an'a aykırı olmayı
-      uydurmanın işaretlerinden sayar. Asıl ayrılık, neyin gerçekten “aykırı” sayılacağındadır; bu soru
-      bugün de tek cevapla kapanmış değildir.
+      çelişir ve ikisi birlikte alınamazsa kesin olan alınır. Kur'an'a aykırılığa bakmak yalnız
+      Hanefîlerin işi de değildir. İbn Hacer, yoruma hiç yer bırakmayacak biçimde Kur'an'a aykırı olmayı
+      uydurmanın işaretlerinden sayar.
+
+      Rivayetin kendisi hakkındaki eleştiri ise ciddidir: Şâfiî onu, zinciri kopuk ve râvisi bilinmeyen
+      biri olduğu için kabul etmez. Ayrıntısı Derin bölümdedir.
+
+      Cevabın sınırı: Asıl ayrılık neyin gerçekten “aykırı” sayılacağındadır ve bu soru tek cevapla
+      kapanmış değildir.
     atiflar:
+      - kaynak: "usulus-serahsi"
+        yer: "c. 1, s. 365"
+        url: "https://shamela.ws/book/6301/357"
+        alinti: "فَعِنْدَ تعذر الْأَخْذ بهما لَا بُد من أَن يُؤْخَذ بالمتيقن وَيتْرك مَا فِيهِ شُبْهَة"
+      - kaynak: "nuzhetun-nazar"
+        yer: "s. 90"
+        url: "https://shamela.ws/book/1565/86"
+        alinti: >-
+          ومنها ما يُؤخَذُ من حال المَرويِّ كأَنْ يكونَ مُناقِضًا لنص القرآن أو السُّنَّة المُتواتِرة، أو الإجماعِ القَطْعِيّ، أو صريح العَقْلِ، حيثُ لا يَقْبلُ شيءٌ من ذلك التأويل
+      - kaynak: "usulus-serahsi"
+        yer: "c. 1, s. 365"
+        url: "https://shamela.ws/book/6301/357"
+        alinti: >-
+          تكْثر الْأَحَادِيث لكم بعدِي فَإِذا رُوِيَ لكم عني حَدِيث فاعرضوه على كتاب الله تَعَالَى فَمَا وَافقه فاقبلوه وَاعْلَمُوا أَنه مني وَمَا خَالفه فَردُّوهُ وَاعْلَمُوا أَنِّي مِنْهُ بَرِيء
       - kaynak: "er-risale"
         yer: "s. 224"
         url: "https://shamela.ws/book/8180/314"
@@ -1373,36 +1445,14 @@ itirazlar:
         url: "https://shamela.ws/book/8180/315"
         alinti: >-
           فقلت له ما ورى هذا يثبت حديثه في شئ صَغُرَ وَلَا كَبُرَ فيُقالَ لنا قدْ ثَبَّتُّمْ حديث من روى هذا في شئ ٦١٩ - وهذا أيضاً رِوايةٌ مُنْقَطِعة عَن رَجُلٍ مَجْهولٍ ونحن لا نقبل مثل هذه الرواية في شئ
-      - kaynak: "kesful-esrar"
-        yer: "c. 3, s. 10"
-        url: "https://shamela.ws/book/9062/729"
-        alinti: >-
-          الْحَدِيثُ أَهْلُ الْحَدِيثِ طَعَنُوا فِيهِ وَقَالُوا رَوَى هَذَا الْحَدِيثَ يَزِيدُ بْنُ رَبِيعَةَ عَنْ أَبِي الْأَشْعَثِ عَنْ ثَوْبَانَ وَيَزِيدُ بْنُ رَبِيعَةَ مَجْهُولٌ وَلَا يُعْرَفُ لَهُ سَمَاعٌ عَنْ أَبِي الْأَشْعَثِ عَنْ أَبِي أَسْمَاءَ الرَّحَبِيِّ عَنْ ثَوْبَانَ فَكَانَ مُنْقَطِعًا أَيْضًا فَلَا يَصِحُّ الِاحْتِجَاجُ بِهِ وَحُكِيَ عَنْ يَحْيَى بْنِ مَعِينٍ أَنَّهُ قَالَ هَذَا حَدِيثٌ وَضَعَتْهُ الزَّنَادِقَةُ
-      - kaynak: "kesful-esrar"
-        yer: "c. 3, s. 10"
-        url: "https://shamela.ws/book/9062/729"
-        alinti: >-
-          وَالْجَوَابُ أَنَّ الْإِمَامَ أَبَا عَبْدِ اللَّهِ مُحَمَّدَ بْنَ إسْمَاعِيلَ الْبُخَارِيَّ أَوْرَدَ هَذَا الْحَدِيثَ فِي كِتَابِهِ، وَهُوَ الطَّوْدُ الْمُتَّبَعُ فِي هَذَا الْفَنِّ وَإِمَامُ أَهْلِ هَذِهِ الصَّنْعَةِ فَكَفَى بِإِيرَادِهِ دَلِيلًا عَلَى صِحَّتِهِ
-      - kaynak: "usulus-serahsi"
-        yer: "c. 1, s. 365"
-        url: "https://shamela.ws/book/6301/357"
-        alinti: >-
-          تكْثر الْأَحَادِيث لكم بعدِي فَإِذا رُوِيَ لكم عني حَدِيث فاعرضوه على كتاب الله تَعَالَى فَمَا وَافقه فاقبلوه وَاعْلَمُوا أَنه مني وَمَا خَالفه فَردُّوهُ وَاعْلَمُوا أَنِّي مِنْهُ بَرِيء
-      - kaynak: "usulus-serahsi"
-        yer: "c. 1, s. 365"
-        url: "https://shamela.ws/book/6301/357"
-        alinti: "فَعِنْدَ تعذر الْأَخْذ بهما لَا بُد من أَن يُؤْخَذ بالمتيقن وَيتْرك مَا فِيهِ شُبْهَة"
-      - kaynak: "nuzhetun-nazar"
-        yer: "s. 90"
-        url: "https://shamela.ws/book/1565/86"
-        alinti: >-
-          ومنها ما يُؤخَذُ من حال المَرويِّ كأَنْ يكونَ مُناقِضًا لنص القرآن أو السُّنَّة المُتواتِرة، أو الإجماعِ القَطْعِيّ، أو صريح العَقْلِ، حيثُ لا يَقْبلُ شيءٌ من ذلك التأويل
 gorusAyriligi:
   metin: >-
-    İki ağaç kaba bir özettir. “Hadis âlimleri” tek ses değildir, “Hanefîler” de değildir. İbnü's-Salâh
-    mürselin delil sayılmamasını hadis âlimlerinin çoğunluk görüşü olarak verir, Mâlik ile Ebû
-    Hanîfe'nin ve arkadaşlarının ise onu delil saydığını ekler. Durumu bilinmeyen (mestûr) râvide de İbn
-    Hacer hemen ret ya da kabul yerine beklemeyi doğru bulur.
+    İki ağaç ana çizgiyi gösterir; her birinin içinde farklı sesler vardır. İbnü's-Salâh mürselin delil
+    sayılmamasını hadis âlimlerinin çoğunluk görüşü olarak verir, Mâlik ile Ebû Hanîfe'nin ve
+    arkadaşlarının ise onu delil saydığını ekler. Durumu bilinmeyen (mestûr) râvide de İbn Hacer hemen
+    ret ya da kabul yerine beklemeyi doğru bulur. Tek kişinin haberi konusunda ise Serahsî, bazı hadis
+    âlimlerinin onunla kesin bilgi doğduğunu savunduğunu aktarır; kendisi farklı bölgelerin
+    fıkıhçılarının görüşünü, yani amel edilip kesin bilgi doğmadığını esas alır.
   atiflar:
     - kaynak: "ibnus-salah"
       yer: "s. 54"
@@ -1418,6 +1468,14 @@ gorusAyriligi:
       url: "https://shamela.ws/book/1565/98"
       alinti: >-
         أو إِنْ روى عنه اثنانِ فصاعدًا ولم يُوَثَّقْ فهو مجهولُ الحال، وهو المَستُور. وقَدْ قَبِلَ روايتَه جماعةٌ بغَيْرِ قَيْدٍ، ورَدَّها الجمهورُ. والتحقيقُ أَنَّ رِوايةَ المستور ونحوه مِمَّا فيه الاحتمالُ؛ لا يُطلَقُ القولُ بِرَدِّها ولا بِقَبولها، بَلْ يُقالُ: هي موقوفةٌ إلى اسْتِبانَةِ حَالهِ
+    - kaynak: "usulus-serahsi"
+      yer: "c. 1, s. 321"
+      url: "https://shamela.ws/book/6301/313"
+      alinti: "وَقَالَ بعض أهل الحَدِيث يثبت بِخَبَر الْوَاحِد علم الْيَقِين"
+    - kaynak: "usulus-serahsi"
+      yer: "c. 1, s. 321"
+      url: "https://shamela.ws/book/6301/313"
+      alinti: "خبر الْوَاحِد الْعدْل حجَّة للْعَمَل بِهِ فِي أَمر الدّين وَلَا يثبت بِهِ علم الْيَقِين"
 gorusler:
   - sahip: "Şâfiî"
     gorus: >-

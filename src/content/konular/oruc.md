@@ -6,30 +6,30 @@ bolum: "sorular"
 sira: 11
 durum: "incelemede"
 kisaCevap: >-
-  Çünkü Kur'an orucu açıkça emreder. Bakara 183 onu müminlere yazılmış bir görev sayar, amacını da
-  takva diye bildirir: Allah bilinciyle kendini tutabilmek. Rivayetlere göre hüküm bir anda bugünkü
-  biçimini almadı. Önce isteyen oruç yerine bir yoksul doyurabiliyordu; sonra bu seçenek, tutabilenler
-  için kalktı, geceler ise kolaylaştırıldı. Hasta ve yolcu erteler, gücü yetmeyen yaşlı tutmaz.
-  Ramazan orucunun farz olduğunda Müslümanlar görüş birliği içindedir.
+  Çünkü Kur'an orucu açıkça emreder ve amacını da söyler: takva, yani Allah bilinciyle kendini
+  tutabilmek. Hz. Peygamber onu İslam'ın beş esası arasında sayar; farz olduğunda Müslümanlar görüş
+  birliği içindedir. Aynı ayetler Allah'ın kolaylık istediğini de bildirir: Hasta ve yolcu orucu
+  erteler, gücü yetmeyen yaşlı tutmaz. Oruç gündüze aittir; geceleri yemek, içmek ve eşle birliktelik
+  serbesttir.
 gorsel:
   tur: "ozel"
   bilesen: "OrucGelisimi"
   ad: "Hükmün dört aşamada gelişimi"
   veri:
     baslik: "Hüküm nasıl şekillendi?"
-    giris: "Aynı dört durumu her aşamada izle. Değişen kural işaretlenir."
+    giris: >-
+      Oruç adım adım yerleşti, geceler kolaylaştı. Aynı dört durumu her aşamada izle; değişen kural
+      işaretlenir.
     satirlar: ["Sağlıklı ve evinde olan", "Hasta ya da yolcu", "Oruca gücü yetmeyen yaşlı", "Ramazan geceleri"]
     asamalar:
       - kisa: "Önce"
         ad: "Ramazandan önce"
         ozet: "Oruç bilinmeyen bir şey değildi. Âşûrâ günü oruç tutulurdu."
         kurallar:
-          - metin: >-
-              Âşûrâ günü oruç tutulurdu. Her ay üç gün oruçtan söz eden rivayetler de var; bunun farz olup
-              olmadığı tartışmalı.
-          - metin: "Baktığımız kaynaklarda bu dönem için ayrı bir bilgi bulamadık."
+          - metin: "Âşûrâ günü oruç tutulurdu."
+          - metin: "Ramazan orucu henüz farz değildi."
             bos: true
-          - metin: "Baktığımız kaynaklarda bu dönem için ayrı bir bilgi bulamadık."
+          - metin: "Ramazan orucu henüz farz değildi."
             bos: true
           - metin: "Ramazan orucu henüz farz değildi."
             bos: true
@@ -84,9 +84,8 @@ gorsel:
           ad: "Buhârî, no. 1915"
           url: "https://shamela.ws/book/1681/3058"
     not: >-
-      Sıralama Muâz b. Cebel rivayetine ve müfessirlerin çoğuna göredir. İbn Abbas'tan sahih olarak gelen
-      görüşe göre fidye cümlesi yürürlükten kalkmamıştır; baştan beri yaşlılar hakkındadır. Yaşlıya
-      fidyenin gerekli olup olmadığı da mezheplere göre değişir.
+      Sıralama Muâz b. Cebel rivayetine ve müfessirlerin çoğuna göredir. İbn Abbas'a göre fidye cümlesi
+      baştan beri yaşlılar hakkındadır. Bu görüş ve mezheplerin fidye hükümleri Derin katmanındadır.
     kaynaklar:
       - ad: "İbn Kesîr, c. 1, s. 500"
         url: "https://shamela.ws/book/8473/549"
@@ -100,8 +99,7 @@ ayetler:
     aciklama: >-
       Taberî buradaki “yazıldı” sözünü “farz kılındı” diye açıklar. Ayet iki şeyi daha söyler: Oruç önceki
       topluluklara da yazılmıştı ve amacı takvadır. Râzî'ye göre “öncekilere de” sözünde bir teselli
-      vardır; zor bir iş herkese ortak olunca taşıması kolaylaşır. Önceki ümmetlerle benzerliğin yalnız
-      orucun farz oluşunda mı, yoksa zamanında ve biçiminde de mi olduğu ise tartışılmıştır.
+      vardır; zor bir iş herkese ortak olunca taşıması kolaylaşır.
     aciklamaAtiflari:
       - kaynak: "taberi"
         yer: "c. 3, s. 152"
@@ -117,9 +115,9 @@ ayetler:
     ozet: "Hasta ve yolcuya erteleme; fidye seçeneği."
     aciklama: >-
       Ayet orucu “sayılı günler”le sınırlar, hastaya ve yolcuya başka günlerde tutma imkânı verir.
-      Ardından gelen fidye, yani bir yoksulu doyurma cümlesi en çok tartışılan yerdir. İbn Kesîr'in
-      aktardığı yaygın açıklamaya göre başlangıçta sağlıklı kişi de oruç ile yoksul doyurma arasında
-      serbestti. Ayet bu durumda bile oruç tutmanın daha hayırlı olduğunu söyler.
+      Ardından fidyeyi, yani bir yoksulu doyurmayı anar. İbn Kesîr'in aktardığı açıklamaya göre
+      başlangıçta sağlıklı kişi de oruç ile yoksul doyurma arasında serbestti. Ayet bu durumda bile oruç
+      tutmanın daha hayırlı olduğunu söyler.
     aciklamaAtiflari:
       - kaynak: "ibn-kesir"
         yer: "c. 1, s. 498"
@@ -241,10 +239,11 @@ bolumler:
   - baslik: "Kimler tutmaz ya da erteler?"
     katman: "aciklama"
     metin: >-
-      Hastaysan ve oruç sana zarar verecekse zorlaman beklenmez. Kurtubî'ye göre hiç gücü yetmeyen
-      hastanın tutmaması gerekir; zarar görerek tutabilenin de tutmaması daha iyidir. Yolcu da
-      erteleyebilir. İyileşmesi beklenmeyen hasta, oruca gücü yetmeyen yaşlı gibidir: tutmaz, İbn
-      Kudâme'ye göre her gün için bir yoksul doyurur. Buna da imkânı yoksa ona bir şey gerekmez.
+      Oruç kimseyi gücünün üstünde zorlamaz. Hastaysan ve oruç sana zarar verecekse zorlaman beklenmez.
+      Kurtubî'ye göre hiç gücü yetmeyen hastanın tutmaması gerekir; zarar görerek tutabilenin de tutmaması
+      daha iyidir. Yolcu da erteleyebilir. İyileşmesi beklenmeyen hasta, oruca gücü yetmeyen yaşlı
+      gibidir: tutmaz, İbn Kudâme'ye göre her gün için bir yoksul doyurur. Buna da imkânı yoksa ona bir
+      şey gerekmez.
 
       Âdet gören kadın o günlerde oruç tutmaz, sonra kaza eder; yani tutmadığı gün sayısınca başka
       günlerde tutar. Gebe ve emziren kadın, kendisi ya da çocuğu için korkuyorsa tutmayabilir; sonrasında
@@ -268,7 +267,7 @@ bolumler:
         url: "https://shamela.ws/book/8463/1108"
         alinti: >-
           أَنَّ الْحَامِلَ وَالْمُرْضِعَ، إذَا خَافَتَا عَلَى أَنْفُسِهِمَا، فَلَهُمَا الْفِطْرُ، وَعَلَيْهِمَا الْقَضَاءُ فَحَسْبُ. لَا نَعْلَمُ فِيهِ بَيْنَ أَهْلِ الْعِلْمِ اخْتِلَافًا؛ لِأَنَّهُمَا بِمَنْزِلَةِ الْمَرِيضِ الْخَائِفِ عَلَى نَفْسِهِ
-  - baslik: "Farzdan önce oruç var mıydı?"
+  - baslik: "Ramazandan önce oruç var mıydı?"
     katman: "derin"
     metin: >-
       Âşûrâ orucu vardı. Buhârî'deki rivayete göre Kureyş onu Câhiliye döneminde de tutuyordu; Hz.
@@ -277,7 +276,13 @@ bolumler:
       “Her ay üç gün” konusunda ise anlaşma yoktur. Atâ ve başkaları bunun önce farz olduğunu, sonra
       ramazanla kaldırıldığını söyler. Taberî bunu kabul etmez: Müslümanlara ramazandan önce başka bir
       orucun farz kılındığına dair kesin delil sayılacak bir haber bulunmadığını yazar. Ona göre “sayılı
-      günler” baştan beri ramazandır. Bir rivayet de o üç günün gönüllü olduğunu açıkça belirtir.
+      günler” baştan beri ramazandır. Bir rivayet de o üç günün gönüllü olduğunu açıkça belirtir. Bu
+      dönemde hastanın, yolcunun ve yaşlının durumu için baktığımız kaynaklarda ayrı bir bilgi bulamadık.
+
+      Bakara 183 orucun öncekilere de yazıldığını bildirir. Benzerliğin yalnız farz oluşta mı, yoksa
+      zamanda ve miktarda da mı olduğu tartışılmıştır. Tefsirlerde “Hristiyanlara da ramazan farz
+      kılınmıştı, sonra değiştirdiler” gibi anlatılar yer alır. Râzî, benzerliği zamana ve miktara taşıyan
+      yorumu zayıf bulur; bir benzetmenin her yönden aynılık gerektirmediğini söyler.
     hadisler: ["asure-ramazan-oncesi-buhari-2002"]
     atiflar:
       - kaynak: "taberi"
@@ -290,6 +295,11 @@ bolumler:
         url: "https://shamela.ws/book/7798/1810"
         alinti: >-
           أمَرهم بصيامِ ثلاثةِ أيامٍ من كلِّ شهرٍ تطوُّعًا لا فريضةً […] لم يأتِ خبرٌ تقومُ به حجةٌ بأن صومًا فُرِض على أهلِ الإسلامِ غيرَ صومِ شهرِ رمضانَ، ثم نُسِخ بصومِ شهرِ رمضانَ
+      - kaynak: "razi"
+        yer: "c. 5, s. 240"
+        url: "https://shamela.ws/book/23635/861"
+        alinti: >-
+          التَّشْبِيهَ يَعُودُ إِلَى وَقْتِ الصَّوْمِ وَإِلَى قَدْرِهِ، وَهَذَا ضَعِيفٌ لِأَنَّ تَشْبِيهَ الشَّيْءِ بِالشَّيْءِ يَقْتَضِي اسْتِوَاءَهُمَا فِي أَمْرٍ مِنَ الْأُمُورِ فَأَمَّا أَنْ يُقَالَ: إِنَّهُ يَقْتَضِي الِاسْتِوَاءَ فِي كُلِّ الْأُمُورِ فَلَا
   - baslik: "Aşamaları anlatan rivayet"
     katman: "derin"
     metin: >-
@@ -300,13 +310,16 @@ bolumler:
       Tarih için Hanefî metni ed-Dürrü'l-muhtâr, kıblenin Kâbe'ye çevrilmesinden sonrasını ve hicretten
       bir buçuk yıl sonraki şâban ayını verir. Aşamalar arasında ne kadar süre geçtiğini baktığımız
       kaynaklarda bulamadık.
+
+      Orucun namaz ve zekâttan sonra gelmesini nefse ağır gelmesiyle açıklamak bir âlim yorumudur; ayette
+      böyle bir gerekçe geçmez.
     hadisler: ["orucun-halleri-ebu-davud-507"]
     atiflar:
       - kaynak: "reddul-muhtar"
         yer: "c. 2, s. 370"
         url: "https://shamela.ws/book/21613/1026"
         alinti: >-
-          وَفُرِضَ بَعْدَ صَرْفِ الْقِبْلَةِ إلَى الْكَعْبَةِ لِعَشْرٍ فِي شَعْبَانَ بَعْدَ الْهِجْرَةِ بِسَنَةٍ وَنِصْفٍ
+          وَفُرِضَ بَعْدَ صَرْفِ الْقِبْلَةِ إلَى الْكَعْبَةِ لِعَشْرٍ فِي شَعْبَانَ بَعْدَ الْهِجْرَةِ بِسَنَةٍ وَنِصْفٍ […] أَشَقُّ التَّكَالِيفِ عَلَى النُّفُوسِ فَاقْتَضَتْ الْحِكْمَةُ الْإِلَهِيَّةُ أَنْ يَبْدَأَ فِي التَّكَالِيفِ بِالْأَخَفِّ، وَهُوَ الصَّلَاةُ تَمْرِينًا لِلْمُكَلَّفِ وَرِيَاضَةً لَهُ ثُمَّ يُثَنِّي بِالْوَسَطِ وَهُوَ الزَّكَاةُ وَيُثَلِّثُ بِالْأَشَقِّ وَهُوَ الصَّوْمُ
   - baslik: "Fidye cümlesi yürürlükten kalktı mı?"
     katman: "derin"
     metin: >-
@@ -320,6 +333,10 @@ bolumler:
       anlamında kullanırdı. Yani seçenek sağlıklı kişi için kalkmış, gücü yetmeyen için kalmıştır. İbn
       Kesîr'in vardığı sonuç da budur. İki yol da aynı yere çıkar: Sağlıklı ve evinde olan kişi oruç
       tutar.
+
+      Râzî, üçüncü bir görüşü de aktarır ve zayıf bulmaz: Seçenek herkese değil, zorlanarak da olsa oruç
+      tutabilen hasta ve yolcuya tanınmıştır. Bu görüş, ayetin sonundaki kolaylık sözünün bir seçeneği
+      kaldırmaya uymadığını söyler.
     hadisler: ["fidye-yasli-buhari-4505"]
     atiflar:
       - kaynak: "taberi"
@@ -330,7 +347,8 @@ bolumler:
       - kaynak: "razi"
         yer: "c. 5, s. 249"
         url: "https://shamela.ws/book/23635/870"
-        alinti: "وَأَكْثَرُ الْمُفَسِّرِينَ وَالْفُقَهَاءِ عَلَى الْقَوْلِ الثَّانِي"
+        alinti: >-
+          وَأَكْثَرُ الْمُفَسِّرِينَ وَالْفُقَهَاءِ عَلَى الْقَوْلِ الثَّانِي […] وَلَوْ كَانَتِ الْآيَةُ نَاسِخَةً لِهَذَا لَمَا كَانَ قَوْلُهُ: يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلا يُرِيدُ بِكُمُ الْعُسْرَ لَائِقًا بِهَذَا الْمَوْضِعِ، لِأَنَّ هَذَا التَّقْدِيرَ أَوْجَبَ الصَّوْمَ عَلَى سَبِيلِ التَّضْيِيقِ، وَرَفَعَ وَجُوبَهُ عَلَى سَبِيلِ التَّخْيِيرِ، فَكَانَ ذَلِكَ رَفْعًا لِلْيُسْرِ وَإِثْبَاتًا لِلْعُسْرِ […] وَالْمُرَادُ مِنْ قَوْلِهِ: وَعَلَى الَّذِينَ يُطِيقُونَهُ الْمُسَافِرُ وَالْمَرِيضُ اللَّذَانِ يُمْكِنُهُمَا الصَّوْمَ، فَكَانَتِ الْمُغَايَرَةُ حَاصِلَةً فَثَبَتَ بِمَا بَيَّنَّا أَنَّ الْقَوْلَ الَّذِي اخْتَارَهُ الْأَصَمُّ لَيْسَ بِضَعِيفٍ
       - kaynak: "kurtubi"
         yer: "c. 2, s. 288"
         url: "https://shamela.ws/book/20855/760"
@@ -401,8 +419,7 @@ hikmetler:
   - baslik: "Hafiften ağıra"
     metin: >-
       İbn Âbidîn'in aktardığı bir açıklamaya göre oruç nefse en ağır gelen görevdir. Bu yüzden ilahî
-      hikmet önce namazla başlamış, zekâtla sürdürmüş, orucu sona bırakmıştır. Bu bir âlim yorumudur;
-      ayette böyle bir gerekçe geçmez.
+      hikmet önce namazla başlamış, zekâtla sürdürmüş, orucu sona bırakmıştır.
     atiflar:
       - kaynak: "reddul-muhtar"
         yer: "c. 2, s. 370"
@@ -415,20 +432,20 @@ itirazlar:
       isteyen bir yoksul doyurur. Zorunluluk sonradan âlimlerin eklemesidir. Üstelik seçeneği kaldırmak
       zorlaştırmaktır; oysa hemen ardından “Allah kolaylık ister” deniyor.
     cevap: >-
-      Bu, en güçlü itirazdır; çünkü metnin içinden gelir. Râzî de ona yer verir. Ayetin sonundaki kolaylık
-      sözünün seçeneği kaldırmaya uymadığı itirazını aktarır ve bu yolu savunan görüşü zayıf bulmaz. O
-      görüş ise seçeneği herkese değil, zorlanarak da olsa oruç tutabilen hasta ve yolcuya tanır.
+      Zorunluluk âlimlerin eklemesi değil, bir sonraki ayetin emridir. Bakara 185, aya yetişenin oruç
+      tutmasını emreder ve istisna olarak yalnız hastayı ve yolcuyu sayar.
 
-      Cevap üç adımdır. Birincisi, bir sonraki ayet açıkça “aya yetişen onu tutsun” der ve istisna olarak
-      yalnız hastayı ve yolcuyu sayar. İkincisi, seçeneğin bir süre uygulanıp sonra kalktığını o dönemi
-      yaşayan Seleme b. Ekva‘ anlatır. Yani bu, sonraki âlimlerin buluşu değildir. Üçüncüsü, seçeneğin
-      kalktığını kabul etmeyen İbn Abbas da ayeti gücü yetmeyen yaşlılara ayırır. Taberî, oruç tutabilen,
-      sağlıklı ve evinde olan kişinin (metinde erkekler anılır) fidye veremeyeceğinde bütün Müslümanların
-      birleştiğini kaydeder.
+      Seçeneğin bir süre uygulanıp sonra kalktığını da sonraki âlimler değil, o dönemi yaşayan Seleme b.
+      Ekva‘ anlatır. Seçeneğin kalktığını kabul etmeyen İbn Abbas bile ayeti gücü yetmeyen yaşlılara
+      ayırır. Taberî, oruç tutabilen, sağlıklı ve evinde olan kişinin (metinde erkekler anılır) fidye
+      veremeyeceğinde bütün Müslümanların birleştiğini kaydeder.
 
-      “Kolaylık” sözünü İbn Kesîr hasta ve yolcuya verilen izne bağlar. Cevabın sınırı şudur: Ayetler
-      okunuşta yan yanadır ve aradaki zaman farkı metinden değil rivayetten öğrenilir. Râzî'nin dediği
-      gibi, okunuşta yan yana olmak aynı anda inmiş olmayı göstermez.
+      “Kolaylık” sözünü İbn Kesîr hasta ve yolcuya verilen izne bağlar. İtiraz yine de ciddidir: Râzî,
+      kolaylık sözünün seçeneği kaldırmaya uymadığını söyleyen görüşü aktarır ve zayıf bulmaz. Ama o görüş
+      de seçeneği herkese değil, oruç tutabilen hasta ve yolcuya tanır.
+
+      Cevabın sınırı şudur: İki ayet arasındaki zaman farkı metinden değil rivayetten öğrenilir; Râzî'nin
+      dediği gibi, okunuşta yan yana olmak aynı anda inmiş olmayı göstermez.
     hadisler: []
     atiflar:
       - kaynak: "razi"
@@ -453,16 +470,15 @@ itirazlar:
   - itiraz: >-
       Merhametli bir Allah neden kullarının aç ve susuz kalmasını istesin? Bunun ona ne faydası var?
     cevap: >-
-      Allah'a bir faydası yoktur ve Kur'an böyle bir şey söylemez. Yukarıdaki hadis de Allah'ın kimsenin
-      aç kalmasına ihtiyacı olmadığını hatırlatır. Ayetin bildirdiği amaç insandadır: takva.
+      Oruç Allah'ın ihtiyacı için değil, insan içindir. Ayetin bildirdiği amaç takvadır. Hz. Peygamber de
+      yalanı bırakmayanın aç kalmasına Allah'ın ihtiyacı olmadığını söyler.
 
-      Acı çekmek de amaç değildir. Gece yemeyi yasaklayan ilk uygulama kaldırılmış, hastaya ve yolcuya
+      Amaç acı çekmek de değildir. Gece yemeyi yasaklayan ilk uygulama kaldırılmış, hastaya ve yolcuya
       izin verilmiştir. Râzî orucun yılın az bir bölümüne konmasını ve zorlananlara ertelenmesini bu
       kolaylığın parçası sayar. Yolculukta bitkin düşen oruçluyu gören Hz. Peygamber de bunu iyilik
       saymamıştır.
 
-      Bu cevap orucun kendi içinde tutarlı olduğunu gösterir. Allah'a inanmayan birine orucun
-      gerekliliğini tek başına kanıtlamaz.
+      Bu cevap orucun anlamını gösterir; Allah'a inanmayan birine gerekliliğini tek başına kanıtlamaz.
     atiflar:
       - kaynak: "razi"
         yer: "c. 5, s. 243"
@@ -476,17 +492,38 @@ itirazlar:
           أَوْجَبَ الصَّوْمَ عَلَى سَبِيلِ السُّهُولَةِ وَالْيُسْرِ فَإِنَّهُ مَا أَوْجَبَهُ إِلَّا فِي مُدَّةٍ قَلِيلَةٍ مِنَ السَّنَةِ ثُمَّ ذَلِكَ الْقَلِيلُ مَا أَوْجَبَهُ عَلَى الْمَرِيضِ وَلَا عَلَى الْمُسَافِرِ وَكُلُّ ذَلِكَ رِعَايَةً لِمَعْنَى الْيُسْرِ وَالسُّهُولَةِ
   - itiraz: "Uzun saatler aç ve susuz kalmak sağlığa zararlı. Zararlı bir şey nasıl farz olur?"
     cevap: >-
-      Bazı insanlar için gerçekten riskli olabilir. On üç ülkede yapılan bir araştırmada, diyabetli
-      kişilerde ağır kan şekeri düşmesi ramazanda diğer aylara göre daha sık görülmüştür. Uluslararası
-      diyabet rehberi de bazı hastaların oruçtan muaf tutulabileceğini, tutanların ise uygun bakım alması
-      gerektiğini söyler. Fıkıh da bu duruma yer açar: Hanefî kaynağı el-Hidâye, hastalığının artmasından
-      korkan kişinin tutmayıp sonra kaza edeceğini yazar.
+      Zarar görecek kişiye oruç dayatılmaz. Bakara 184 hastaya erteleme imkânı verir. Hanefî kaynağı
+      el-Hidâye, hastalığının artmasından korkan kişinin tutmayıp sonra kaza edeceğini yazar. Kurtubî'ye
+      göre hiç gücü yetmeyen hastanın tutmaması gerekir.
 
-      Sağlıklı yetişkinlerde ise yetmiş yayını birleştiren bir çalışma, kilo ve yağda geçici bir azalma
-      bulmuş; ölçümler birkaç hafta içinde eski hâline dönmüş ya da yaklaşmıştır. Bu çalışma yalnız kilo
-      ve vücut yapısını inceler; “oruç herkese zararsızdır” demeye yetmez. “Oruç şifadır, o yüzden
-      farzdır” demek de doğru olmaz. Orucun farz oluşu sağlık faydasına değil, ayete dayanır.
+      Sağlıklı yetişkinlerde yetmiş yayını birleştiren bir çalışma, kilo ve yağda geçici bir azalma
+      bulmuştur; ölçümler birkaç hafta içinde eski hâline dönmüş ya da yaklaşmıştır.
+
+      Bazı hastalar için risk ise gerçektir. On üç ülkede yapılan bir araştırmada, diyabetli kişilerde
+      ağır kan şekeri düşmesi ramazanda diğer aylara göre daha sık görülmüştür. Uluslararası diyabet
+      rehberi de bazı hastaların oruçtan muaf tutulabileceğini, tutanların ise uygun bakım alması
+      gerektiğini söyler. Hastalığın varsa kararı doktorunla ver.
+
+      Cevabın sınırı şudur: Kilo çalışması “oruç herkese zararsızdır” demeye yetmez; orucun farz oluşu da
+      sağlık faydasına değil, ayete dayanır.
     atiflar:
+      - kaynak: "el-hidaye"
+        yer: "c. 1, s. 123"
+        url: "https://shamela.ws/book/11820/177"
+        alinti: "ومن كان مريضا في رمضان فخاف إن صام ازداد مرضه أفطر وقضى"
+      - kaynak: "kurtubi"
+        yer: "c. 2, s. 276"
+        url: "https://shamela.ws/book/20855/748"
+        alinti: >-
+          لِلْمَرِيضِ حَالَتَانِ: إِحْدَاهُمَا أَلَّا يُطِيقَ الصَّوْمَ بِحَالٍ، فَعَلَيْهِ الْفِطْرُ وَاجِبًا. الثَّانِيَةُ- أَنْ يَقْدِرَ عَلَى الصَّوْمِ بِضَرَرٍ وَمَشَقَّةٍ، فَهَذَا يُسْتَحَبُّ لَهُ الْفِطْرُ وَلَا يَصُومُ إِلَّا جَاهِلٌ
+      - kaynak: "fernando-oruc-kilo-2019"
+        yer: "özet (Nutrients 11/2, 478)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/30813495/"
+        alinti: >-
+          At 2-5 weeks after the end of Ramadan, there was a return towards, or to, pre-Ramadan measurements
+          in weight and body composition. […] there are consistent-albeit transient-reductions in weight and
+          fat mass with the Ramadan fast
+        alintiDili: "en"
       - kaynak: "epidiar-2004"
         yer: "özet (s. 2306-2311)"
         url: "https://pubmed.ncbi.nlm.nih.gov/15451892/"
@@ -503,40 +540,28 @@ itirazlar:
           diabetes, can be exempted from fasting, many will fast anyway. It is of paramount importance that
           people with diabetes that fast are given the appropriate guidance and receive proper care.
         alintiDili: "en"
-      - kaynak: "el-hidaye"
-        yer: "c. 1, s. 123"
-        url: "https://shamela.ws/book/11820/177"
-        alinti: "ومن كان مريضا في رمضان فخاف إن صام ازداد مرضه أفطر وقضى"
-      - kaynak: "fernando-oruc-kilo-2019"
-        yer: "özet (Nutrients 11/2, 478)"
-        url: "https://pubmed.ncbi.nlm.nih.gov/30813495/"
-        alinti: >-
-          At 2-5 weeks after the end of Ramadan, there was a return towards, or to, pre-Ramadan measurements
-          in weight and body composition. […] there are consistent-albeit transient-reductions in weight and
-          fat mass with the Ramadan fast
-        alintiDili: "en"
   - itiraz: "Oruç İslam'a özgü değil. Araplar ve Yahudiler zaten tutuyordu; İslam bunu onlardan aldı."
     cevap: >-
-      İlk cümle doğrudur ve gizli bir bilgi değildir: Bakara 183 orucun öncekilere de yazıldığını kendisi
-      söyler. Hz. Âişe Kureyş'in Âşûrâ orucunu anlatır.
+      Orucun eski olduğunu Kur'an kendisi söyler: Bakara 183 onun öncekilere de yazıldığını bildirir. Hz.
+      Âişe de Kureyş'in Âşûrâ orucunu anlatır. Ortada saklanan bir şey yoktur.
 
-      Ayetin iddiası orucun yeni bir icat olduğu değil, aynı kaynaktan gelen eski bir ibadet olduğudur.
-      İbn Kesîr öncekilerde bu ümmet için bir örnek bulunduğunu söyler. Benzerlik, ortak bir kaynağa
-      inanan için beklenen şeydir. İnanmayan biri aynı benzerliği etkilenme diye yorumlayabilir; benzerlik
-      tek başına iki yorumdan birini kanıtlamaz.
+      Ayet orucu yeni bir icat diye değil, aynı kaynaktan gelen eski bir ibadet diye sunar. İbn Kesîr
+      öncekilerde bu ümmet için bir örnek bulunduğunu söyler. Râzî'nin yer verdiği bir açıklamaya göre de
+      oruç Hz. Âdem'den beri hiçbir ümmetten eksik olmamıştır. Aynı Allah'ın önceki topluluklara da
+      seslendiğini söyleyen bir kitapta bu benzerlik beklenen şeydir.
 
-      Bir uyarı: Tefsirlerde “Hristiyanlara da ramazan farz kılınmıştı, sonra değiştirdiler” gibi
-      anlatılar yer alır. Râzî bu yorumu zayıf bulur; ayetten böyle bir ayrıntının çıkmayacağını söyler.
+      Cevabın sınırı şudur: İnanmayan biri aynı benzerliği etkilenme diye yorumlayabilir; benzerlik tek
+      başına iki yorumdan birini kanıtlamaz.
     atiflar:
       - kaynak: "ibn-kesir"
         yer: "c. 1, s. 497"
         url: "https://shamela.ws/book/8473/546"
         alinti: "وذكر أنه كما أوجبه عليهم فقد أوجبه على من كان قبلهم، فلهم فيه أسوة"
       - kaynak: "razi"
-        yer: "c. 5, s. 240"
-        url: "https://shamela.ws/book/23635/861"
+        yer: "c. 5, s. 239"
+        url: "https://shamela.ws/book/23635/860"
         alinti: >-
-          التَّشْبِيهَ يَعُودُ إِلَى وَقْتِ الصَّوْمِ وَإِلَى قَدْرِهِ، وَهَذَا ضَعِيفٌ لِأَنَّ تَشْبِيهَ الشَّيْءِ بِالشَّيْءِ يَقْتَضِي اسْتِوَاءَهُمَا فِي أَمْرٍ مِنَ الْأُمُورِ فَأَمَّا أَنْ يُقَالَ: إِنَّهُ يَقْتَضِي الِاسْتِوَاءَ فِي كُلِّ الْأُمُورِ فَلَا
+          هَذِهِ الْعِبَادَةَ كَانَتْ مَكْتُوبَةً وَاجِبَةً عَلَى الْأَنْبِيَاءِ وَالْأُمَمِ مِنْ لَدُنْ آدَمَ إِلَى عَهْدِكُمْ، مَا أَخْلَى اللَّهُ أُمَّةً مِنْ إِيجَابِهَا عَلَيْهِمْ لَا يَفْرِضُهَا عَلَيْكُمْ وَحْدَكُمْ وَفَائِدَةُ هَذَا الْكَلَامِ أَنَّ الصَّوْمَ عِبَادَةٌ شَاقَّةٌ، وَالشَّيْءُ الشَّاقُّ إِذَا عَمَّ سَهُلَ تحمله
 tefsirler:
   - mufessir: "Taberî (ö. h. 310) · Câmiu'l-beyân"
     ozet: >-

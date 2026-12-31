@@ -10,6 +10,7 @@ Kullanıcıyla Türkçe konuş; kıdemli geliştirici değil, önemli teknik kar
 - Her iddiada atıf; her hadiste kitap, numara, sıhhat derecesi ve hükmü veren.
 - Konu sayfası: özet en çok 80 kelime; hükmün **delili** ile **hikmeti** ayrı başlıkta; en güçlü itiraz dürüstçe yazılıp cevaplanır; kaynak istenen açıyı desteklemiyorsa metin kaynağa göre yazılır ve raporlanır.
 - Görüş ayrılıklarını, zayıf/tartışmalı rivayetleri ve kaynaklar arasındaki çelişkileri açıkça belirt; yaygın anlatım kaynaklarda farklıysa bunu yaz.
+- **Üslup (31.12.2026 kararı):** hedef okur İslam'a mesafeli, meraklı genç; çoğu yalnız Özet'e göz gezdirir. Özet ve Açıklama en güçlü kaynaklı delille, kendinden emin ve sıcak bir dille başlar; kendi delilimizi küçülten “bu neyi kanıtlamaz” paragrafları anlatımın ortasında durmaz, “İtirazlar ve cevaplar”a ya da Derin'e iner. Sınır değişmez: kaynakta olmayan yazılmaz, zayıf rivayet sahih gibi sunulmaz, görüş ayrılığı silinmez (yalnız yeri değişir), kesinlik kaynağın desteklediği kadardır.
 - `durum` alanını (içerikte ve `meal-ayarlari.json`'da) asla `onayli` yapma; bunu yalnız kullanıcı yapar (içeriği ilahiyatçı annesi onaylar).
 - Peygamber ve sahabe tasviri yok; görseller soyut ve geometrik.
 - Lisansı doğrulanıp `LISANSLAR.md`'ye yazılmamış metin, ses, font, görsel eklenmez. Telif riski olan hiçbir şey kullanılmaz.
@@ -18,7 +19,10 @@ Kullanıcıyla Türkçe konuş; kıdemli geliştirici değil, önemli teknik kar
 - Arapça metin: Tanzil (Uthmani), değiştirmeden, kaynak notu ve bağlantıyla.
 - Yazı tipleri: Amiri Quran (Arapça), Literata (okuma), Inter (arayüz); hepsi SIL OFL.
 - Tasarım: iki görünüm birlikte yaşar (A "Kâğıt ve Mürekkep", B "Çini"), açık/koyu temayla; kullanıcı Ayarlar sayfasından seçer. Yeni bileşen dördünde de (A/B × açık/koyu) kontrol edilir.
-- Meal: yalnız telifsiz. İki aday taslak olarak duruyor (İzmirli seçili, Elmalılı özgün); **seçim ve onay kullanıcıda**. Ayrıntı ve açık sorular `LISANSLAR.md`'de. Tanzil'deki "Elmalılı" kullanılmaz.
+- Meal: yalnız telifsiz. İkisi de tam metin olarak kullanılır (İzmirli ilk gösterilen, Elmalılı özgün; dipnotsuz); okur düğmeyle aralarında geçer, altında künye ve kaynağa bağlantı durur. **`durum` onayı kullanıcıda.** Ayrıntı `LISANSLAR.md`'de. Tanzil'deki "Elmalılı" ve sadeleştirilmiş sürümler kullanılmaz. Elmalılı'nın dijital metninde satır düşmüş ayetler var (31.12.2026 karşılaştırması); bunlar `meal-ayarlari.json` → `notlar` ile işaretlidir, telifli neşirden tamamlanmaz.
+- Çağdaş kaynaklardan kısa alıntılar şimdilik kalır (kullanıcı bir bilene soracak); dökümü `KULLANILAN-KAYNAKLAR.md`.
+- Konu sayfasında Derin katman kapalı gelir, tıklanınca açılır.
+- Kitaplık: 604 sayfalık Kur'an okuyucu (sayfa düzeni Tanzil metadata; sayfa görüntüsü ve KFGQPC yok), kelime testi, ayet notları (yalnız konu dosyalarındaki kaynaklı metinden derlenir). Ertelenenler: her kelimenin açıklaması, bütün ayetlerin iniş sebebi.
 - Ses: doğrulanmış serbest kayıt yok; oynatıcı gizli kalır.
 - Hadis Türkçesi: sitenin kendi anlam aktarımı (`ceviriTuru: editor-meali`).
 - Kullanılmaz: Quran.com / Quran Foundation verisi, KFGQPC Hafs yazı tipi, telifli tenkitli neşirlerin metni (yalnız karşılaştırma için bakılır).
@@ -36,9 +40,11 @@ Kullanıcıyla Türkçe konuş; kıdemli geliştirici değil, önemli teknik kar
 ## Nerede ne var
 - `src/content/konular/*.md` konu · `hadisler/*.yaml` hadis · `kaynaklar/*.yaml` eser künyesi (dosya adı = kimlik) · `sozluk/*.yaml` terim · şema `src/content.config.ts`
 - `src/components/gorsel/*.astro`: konuya özel etkileşimli görseller. Konu dosyasında `gorsel: { tur: ozel, bilesen: Ad, ad, veri }`; bileşen `{ veri, konu }` alır, dinî/olgusal metin bileşene gömülmez, `veri`den gelir.
-- `src/data/kuran/`: `quran-uthmani.txt` (Tanzil), `meal.json` (betik üretir), `meal-ayarlari.json` (elle: seçili meal, durum, düzeltmeler, notlar)
+- `src/data/kuran/`: `quran-uthmani.txt` (Tanzil), `sayfalar.json` (Tanzil metadata: sayfa, cüz, sure), `meal-tam/<meal>.json` (betik üretir; site bunu okur), `meal-ayarlari.json` (elle: seçili meal, durum, düzeltmeler, notlar), `meal.json` (eski, ayet ayet alınan; site artık okumaz)
+- `src/pages/kitaplik/`: `kuran/[sayfa].astro` okuyucu · `kuran/index.astro` sure fihristi · `kelime-testi.astro` · tarayıcı betiği `src/scripts/okuyucu.ts` · veri `src/lib/kuran.ts` (mushaf), `ayet-notlari.ts`, `kelime-verisi.ts`
+- `KULLANILAN-KAYNAKLAR.md`: telif açısından “kimden ne kadar yararlandık” dökümü (betik üretir)
 - `arastirma/<konu>/`: ajanların kaynaklardan kopyaladığı JSON'lar + içerik dosyalarını üreten `uret.mjs` (`indirilen/` ve `goruntuler/` depoya girmez)
-- `arastirma/AJAN-TARIFI.md`: konu ajanlarının ortak tarifi · `RAPORLAR.json`: ajan raporları · `sozluk-uret.mjs`, `dogrulama-listesi.mjs`: raporlardan sözlüğü ve `DOGRULAMA.md`'yi üretir
+- `arastirma/AJAN-TARIFI.md`: konu ajanlarının ortak tarifi · `RAPORLAR.json`: ajan raporları · `RAPORLAR-USLUP.json`: üslup düzeltmesi raporları (`uslup-raporlari-al.mjs` workflow günlüğünden çıkarır) · `sozluk-uret.mjs`, `dogrulama-listesi.mjs`: raporlardan sözlüğü ve `DOGRULAMA.md`'yi üretir
 - `DOGRULAMA.md`: onaylayacak kişi için konu konu bakılacaklar listesi (betik üretir)
 - `tasarim-onizleme/`: maketler ve ekran görüntüleri (yayına girmez)
 
@@ -52,7 +58,8 @@ Kullanıcıyla Türkçe konuş; kıdemli geliştirici değil, önemli teknik kar
 
 ## Komutlar
 - `npm run dev` taslaklar görünür · `npm run build` yalnız onaylı · `npm run denetle` içerik durumu · `npm run kontrol` tür denetimi
-- `node scripts/meal-al.mjs` konulardaki ayetlerin mealini alır · `node scripts/kuran-metni-al.mjs` Tanzil metnini yeniler
+- `node scripts/meal-tam-al.mjs` iki mealin tamamını alır/yeniden üretir (indirilenler `arastirma/meal/indirilen/` içinde saklanır) · `node scripts/kuran-metni-al.mjs` Tanzil metnini, `node scripts/sayfa-verisi-al.mjs` sayfa verisini yeniler
+- `node scripts/kaynak-ozeti.mjs` `KULLANILAN-KAYNAKLAR.md`'yi yeniler
 - `node arastirma/sozluk-uret.mjs --yaz` sözlüğü raporlardan üretir (**üzerine yazar**) · `node arastirma/dogrulama-listesi.mjs` `DOGRULAMA.md`'yi yeniler
 - `node arastirma/<konu>/uret.mjs --yaz` içerik dosyalarını üretir (**üzerine yazar**; elle düzeltme yapıldıktan sonra çalıştırma)
 - `node scripts/ekran-goruntusu.mjs <isler.json>` Edge ile ekran görüntüsü (ek paket gerekmez)

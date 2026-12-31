@@ -79,13 +79,13 @@ const konu = {
   durum: 'incelemede',
   sira: 3,
   kisaCevap:
-    'Çünkü Kur\'an onu açıkça yasaklar ve “çirkin iş, kötü yol” diye niteler; âlimler haramlığında birleşir. İsrâ 32 “yapmayın” demekle kalmaz, “yaklaşmayın” der: oraya götüren adımlardan da uzak durmayı öğretir. Âlimler bunun nesebi, çocuğu ve aile düzenini koruduğunu söyler. Yanlışa düşenin önünde ise tövbe kapısı açıktır.',
+    'Çünkü Kur\'an onu açıkça yasaklar, “çirkin iş, kötü yol” diye niteler; âlimler haramlığında birleşir. İsrâ 32 “yapmayın” demekle kalmaz, “yaklaşmayın” der: insanı daha yolun başındayken korur. Âlimlere göre bu yasak çocuğu, nesebi ve aile düzenini korur. Hz. Peygamber, zina için izin isteyen genci yanına oturttu, onunla konuştu ve ona dua etti. Yanlışa düşenin önünde de tövbe kapısı açıktır.',
   gorsel: {
     tur: 'ozel',
     bilesen: 'YaklasmaSemasi',
     ad: 'Adım adım yaklaşma şeması',
     veri: {
-      baslik: '“Yaklaşmayın” ne demek? Bir bakıştan sınıra yedi adım',
+      baslik: '“Yaklaşmayın” ne demek? Yedi adım, her adımda bir dönüş yolu',
       sinir: 'Sınır',
       adimlar: [
         { ad: 'Bakış', ne: 'Zincirin ilk halkası: bakış, akla bir düşünce düşürür.', donus: 'İstemeden gözün takıldıysa hemen çevir.', kaynak: { ad: 'Nûr 30 · İbn Kesîr 6/41', url: adres('ibn-kesir-24-30') } },
@@ -100,7 +100,7 @@ const konu = {
         yapma: { etiket: '“Yapmayın” deseydi', aciklama: 'Uyarı yalnız son adımı kapsardı; önceki altı adım için bir şey söylemezdi.' },
         yaklasma: { etiket: '“Yaklaşmayın” deyince', aciklama: 'Uyarı yolun tamamına yayılır: İbn Kesîr\'e göre zinanın sebeplerinden ve ona götüren şeylerden de uzak durmak istenir.' },
       },
-      not: 'Halkaların sırası İbn Kayyim\'in anlatımındandır. Dönüş yollarını adımlarla biz eşleştirdik. Adımların günah derecesi aynı değildir ve herkes bu yolu aynı sırayla yaşamaz.',
+      not: 'Halkaların sırası İbn Kayyim\'in anlatımındandır. Dönüş yollarını adımlarla biz eşleştirdik. Adımların günah derecesi aynı değildir.',
       kaynaklar: [
         { ad: 'İbn Kayyim, ed-Dâ’ ve’d-devâ’, s. 153', url: adres('ibn-kayyim-zincir') },
         { ad: 'İbn Kesîr, Tefsîr, c. 5, s. 72', url: adres('ibn-kesir-17-32') },
@@ -117,7 +117,7 @@ const konu = {
       asama: 'Temel ayet',
       ozet: 'Zinaya yaklaşmayı yasaklar; onu çirkin bir iş ve kötü bir yol olarak niteler.',
       aciklama:
-        'Yasağın en bilinen ayeti budur. Kurtubî, âlimlerin “yaklaşmayın” sözünü “zina etmeyin” demekten daha güçlü bulduğunu aktarır; Râzî de aynı tespiti Kaffâl\'den nakleder. İbn Kesîr yaklaşmayı, zinanın sebeplerine ve ona götüren şeylere bulaşmak diye açıklar. Ayet gerekçesini de söyler: Taberî\'ye göre “kötü yol” oluşu, Allah\'a isyan edenlerin yolu olması ve sahibini cehenneme götürmesidir.',
+        'Yasağın en bilinen ayeti budur. Kurtubî, âlimlerin “yaklaşmayın” sözünü “zina etmeyin” demekten daha güçlü bulduğunu aktarır; Râzî de aynı tespiti Kaffâl\'den nakleder. İbn Kesîr yaklaşmayı, zinanın sebeplerine ve ona götüren şeylere bulaşmak diye açıklar. Ayet gerekçesini de söyler: zinanın çirkin bir iş ve kötü bir yol olması. Taberî “kötü yol” ifadesini, bunun Allah\'a isyan edenlerin yolu olmasıyla açıklar.',
       aciklamaAtiflari: [atif('kurtubi-17-32'), atif('razi-kaffal-17-32'), atif('ibn-kesir-17-32'), atif('taberi-17-32')],
     },
     {
@@ -133,7 +133,7 @@ const konu = {
       asama: 'Ağırlığı ve dönüş kapısı',
       ozet: 'Zinayı şirk ve cinayetle birlikte anar; ardından tövbe edeni istisna eder.',
       aciklama:
-        'Zina burada en ağır günahların yanında sayılır. Fakat söz orada bitmez: tövbe eden, inanan ve iyi işler yapan bu tehdidin dışında tutulur. Bu ayetler, “benden geçti” diyen birine de kapının açık olduğunu söyler.',
+        'Zina burada en ağır günahların yanında sayılır. Söz orada bitmez: tövbe eden, inanan ve iyi işler yapan bu tehdidin dışında tutulur. “Benden geçti” diyen birine de kapı açıktır.',
       aciklamaAtiflari: [atif('ibn-kayyim-25-68')],
       inisOlayi: {
         metin:
@@ -154,19 +154,25 @@ const konu = {
     {
       baslik: 'Zina etmek isteyen gence verilen cevap',
       metin:
-        'Bir genç Hz. Peygamber\'e gelip açıkça izin ister. Çevredekiler kızar; o ise genci yanına çağırır, oturtur ve bir soru sorar: “Bunu annen için ister misin?”\n\nBu konuşmada ne bağırma var ne utandırma. Genç, karşısındaki kişinin de birinin kızı, kardeşi, annesi olduğunu düşünmeye davet edilir. Sonra da onun için dua edilir. Bu konuyu konuşurken örnek alınacak dil belki de tam olarak budur.',
+        'Bir genç Hz. Peygamber\'e gelip açıkça izin ister. Çevredekiler kızar; o ise genci yanına çağırır, oturtur ve bir soru sorar: “Bunu annen için ister misin?”\n\nHz. Peygamber\'in sözlerinde ne bağırma var ne utandırma. Genç, karşısındaki kişinin de birinin kızı, kardeşi, annesi olduğunu düşünmeye davet edilir. Sonra Hz. Peygamber elini onun üzerine koyup dua eder. Bu konuyu konuşurken örnek alınacak dil budur.',
       hadisler: ['genc-izin-ahmed-22211'],
     },
     {
       katman: 'derin', baslik: 'İçinden geçen de günah mı?',
       metin:
-        'Hayır, akla gelen her düşünce günah sayılmaz. Bir hadiste, yapılmadıkça veya söylenmedikçe insanın içinden geçirdiklerinin bağışlandığı bildirilir. Nevevî kalbin düşünmesini mecazî zina arasında sayar; ama bunu gerçek zinadan açıkça ayırır.\n\nİbn Kayyim\'in tavsiyesi de pratik bir tavsiyedir: insan dört kapıda kendi kapıcısı olsun; bakışlar, akla gelenler, sözler ve adımlar. Ona göre gözü sakınmaya sabretmek, sonrasının acısına sabretmekten kolaydır.',
+        'Hayır, akla gelen her düşünce günah sayılmaz. Bir hadiste, yapılmadıkça veya söylenmedikçe insanın içinden geçirdiklerinin bağışlandığı bildirilir. Nevevî kalbin düşünmesini mecazî zina arasında sayar; ama bunu gerçek zinadan açıkça ayırır. Görseldeki adımları da herkes aynı sırayla yaşamaz.\n\nİbn Kayyim\'in tavsiyesi de pratik bir tavsiyedir: insan dört kapıda kendi kapıcısı olsun; bakışlar, akla gelenler, sözler ve adımlar. Ona göre gözü sakınmaya sabretmek, sonrasının acısına sabretmekten kolaydır.',
       hadisler: ['icinden-gecen-buhari-5269'], atiflar: [atif('ibn-kayyim-dort-kapi'), atif('ibn-kayyim-zincir'), atif('ibn-kayyim-hatira')],
     },
     {
       katman: 'derin', baslik: 'Zorlanan kişi suçlu değildir',
       metin: 'Tecavüze uğrayan kişi zina etmiş olmaz. İbn Kudâme, zorlanan kadına ceza verilmeyeceğini söyler, bunda bir muhalif bilmediğini ekler ve zorlandığı şeyden kişinin sorumlu tutulmadığını bildiren hadisi delil getirir. Başına böyle bir şey gelen hiç kimse bu sayfadaki uyarıların muhatabı değildir.',
       atiflar: [atif('mugni-mukrehe')],
+    },
+    {
+      katman: 'derin', baslik: 'Araştırmalar ve hikmetler ne kadarını gösterir?',
+      metin:
+        'Yukarıdaki iki ABD araştırması iki şeyin birlikte görüldüğünü gösterir; tek başına sebep-sonuç ispatlamaz. Evlilik öncesi ilişki ile boşanma arasındaki bağı bulan yazarlar, nedenini bilmediklerini açıkça söyler. Dünya Sağlık Örgütü\'nün günlük enfeksiyon sayısı da yalnız zinayı değil, bütün cinsel ilişkileri kapsar.\n\nHikmet olarak saydığımız zararlar her olayda ortaya çıkmaz. Kur\'an\'ı bağlayıcı görmeyen biri için bu gerekçeler ihtiyatlı olmayı destekler, ama evli olmayan iki kişinin her ilişkisinin yanlış olduğunu tek başına ispatlamaz. Râzî de bu ayeti açıklarken bir şeyin kötülüğünün akılla bilinip bilinemeyeceğinin âlimler arasında tartışıldığını hatırlatır.',
+      atiflar: [veriAtif('whisman'), veriAtif('smith'), veriAtif('who-gunluk'), atif('razi-17-32-husn-kubuh')],
     },
     {
       katman: 'derin', baslik: 'Klasik fıkıhta ceza: ispat şartı ve tartışma',
@@ -178,22 +184,22 @@ const konu = {
   hikmetler: [
     { baslik: 'Çocuğu ve nesebi korur', metin: 'Râzî\'nin saydığı zararların ilki budur: nesep karışır, baba çocuğun kendisinden olduğunu bilemez, onu büyütme sorumluluğunu üstlenmez ve çocuk sahipsiz kalır. Kurtubî de neseplerin ve mirasın karışmasını anar.', atiflar: [atif('razi-17-32-mefsedetler'), atif('kurtubi-17-32-nesep')] },
     { baslik: 'Birlikteliği sorumluluğa bağlar', metin: 'Râzî\'ye göre eşlik yalnız arzunun giderilmesi değildir; bir evi birlikte kurmaktır. Meşru bir bağ olmayınca kimin kime karşı hakkı olduğu belirsizleşir, bu da kavgaya kapı açar.', atiflar: [atif('razi-17-32-mefsedetler')] },
-    { baslik: 'Güveni ve gönlü korur', metin: 'Evlilikte aldatmanın yarası araştırmalarda da görülür. ABD\'de evlilik doyumu düşük 227 kişiyle yapılan bir çalışmada, eşinin ilişkisini öğrenenlerde son bir yılda majör depresyon dönemi daha sıktı. Bir başka ABD araştırması, evlilik öncesi cinsel ilişki ile boşanma arasında güçlü bir bağ buldu; yazarlar nedenini bilmediklerini açıkça söylüyor. Bu bulgular birlikte görülmeyi gösterir, tek başına sebep-sonuç ispatlamaz.', atiflar: [veriAtif('whisman'), veriAtif('smith')] },
-    { baslik: 'Bedeni korur', metin: 'Dünya Sağlık Örgütü\'ne göre dünyada her gün 15-49 yaş arasında bir milyondan fazla tedavi edilebilir cinsel yolla bulaşan enfeksiyon kapılıyor ve çoğu belirti vermiyor. Bu sayı bütün cinsel ilişkileri kapsar, yalnız zinayı değil. Yine de enfeksiyonsuz iki kişinin yalnız birbirine bağlı kalmasının bu yolu büyük ölçüde kapatacağını anlamak zor değil.', atiflar: [veriAtif('who-gunluk')] },
+    { baslik: 'Güveni ve gönlü korur', metin: 'Evlilikte aldatmanın yarası araştırmalarda da görülür. ABD\'de evlilik doyumu düşük 227 kişiyle yapılan bir çalışmada, eşinin ilişkisini öğrenenlerde son bir yılda majör depresyon dönemi daha sıktı. Bir başka ABD araştırması, evlilik öncesi cinsel ilişki ile boşanma arasında güçlü bir bağ buldu.', atiflar: [veriAtif('whisman'), veriAtif('smith')] },
+    { baslik: 'Bedeni korur', metin: 'Dünya Sağlık Örgütü\'ne göre dünyada her gün 15-49 yaş arasında, bütün cinsel ilişkiler hesaba katıldığında, bir milyondan fazla tedavi edilebilir cinsel yolla bulaşan enfeksiyon kapılıyor ve çoğu belirti vermiyor. Enfeksiyonsuz iki kişinin yalnız birbirine bağlı kalmasının bu yolu büyük ölçüde kapatacağını anlamak zor değil.', atiflar: [veriAtif('who-gunluk')] },
     { baslik: 'Kararı kolay yerde verdirir', metin: '“Yaklaşmayın” sözü, iradeyi en zor anda sınamak yerine yolu baştan değiştirmeyi öğretir. İbn Kayyim\'in anlatımında her halka bir sonrakini güçlendirir; ilk halkada durmak son halkada durmaktan kolaydır. Hz. Peygamber de gençlere yalnız yasak değil, yol gösterir: evlilik veya oruç.', hadisler: ['gencler-evlilik-buhari-5066'], atiflar: [atif('ibn-kayyim-zincir')] },
   ],
   itirazlar: [
     {
       itiraz: 'İki yetişkin bunu isteyerek yapıyor. Korunma yöntemleri var, babalık testi var. Kimseye zarar vermiyorlarsa bu neden yasak olsun?',
       cevap:
-        'Bu itirazın haklı bir yanı var: rıza ve korunma, bazı zararları gerçekten azaltır. Hikmet olarak saydığımız zararlar da her olayda ortaya çıkmaz. Zaten hüküm bu zararların listesine değil, ayete ve hadise dayanır; bir zarar önlendi diye hüküm düşmez.\n\nBununla birlikte iki kişinin rızası, etkilenen herkesin rızası değildir. Aldatılan eş ve doğabilecek çocuk o karara katılmamıştır. Korunma da tam değildir: Dünya Sağlık Örgütü prezervatifin çok etkili olduğunu, fakat frengi ve genital uçuk gibi enfeksiyonlara karşı tam koruma sağlamadığını belirtir.\n\nCevabın sınırı da şu: Kur\'an\'ı bağlayıcı görmeyen biri için bu gerekçeler ihtiyatlı olmayı destekler, ama evli olmayan iki kişinin her ilişkisinin yanlış olduğunu tek başına ispatlamaz. Râzî de bu ayeti açıklarken bir şeyin kötülüğünün akılla bilinip bilinemeyeceğinin âlimler arasında tartışıldığını hatırlatır.',
-      atiflar: [veriAtif('who-korunma'), atif('razi-17-32-husn-kubuh')],
+        'İki kişinin rızası, etkilenen herkesin rızası değildir. Aldatılan eş ve doğabilecek çocuk o karara katılmamıştır. Râzî\'nin ilk sıraya koyduğu zarar da tam budur: babası belirsiz kalan ve sahipsiz büyüyen çocuk.\n\nKorunma da tam değildir. Dünya Sağlık Örgütü prezervatifin çok etkili olduğunu, fakat frengi ve genital uçuk gibi enfeksiyonlara karşı tam koruma sağlamadığını belirtir.\n\nİtirazın haklı bir yanı var: rıza, korunma ve babalık testi bazı zararları gerçekten azaltır. Ama hüküm bu zararların listesine değil, ayete ve hadise dayanır; bir zarar önlendi diye hüküm düşmez. Kur\'an\'ı bağlayıcı görmeyen biri için ise bu gerekçeler ispat değil, ihtiyatlı olmak için ciddi sebeplerdir.',
+      atiflar: [atif('razi-17-32-mefsedetler'), veriAtif('who-korunma')],
     },
     {
       itiraz: 'Bu günah için değnek ve taşlama cezasından söz ediliyor. Bu, merhametli bir dinle nasıl bağdaşır?',
       cevap:
-        'Klasik fıkıhta bu cezalar vardır; bunu gizlemek doğru olmaz. Ama aynı fıkıh ispat için fiili gözüyle görmüş dört şahit ister. Mahremde kalan bir ilişki için bu şartın gerçekleşmesi çok zordur.\n\nHz. Peygamber\'in ilk tavrı da dikkat çekicidir: “Beni temizle” diyerek gelen Mâiz\'e, ne yaptığını sormadan “Dön, bağışlanma dile ve tövbe et” der ve bunu tekrarlar. Aynı hadisin devamında ısrarlı itiraf üzerine ceza uygulanır; bunu da söylemek gerekir.\n\nBu açıklama itirazı bütünüyle ortadan kaldırmaz. Cezanın dayanağı ve tartışması Derin bölümündedir. Bu sayfanın konusu ise ceza değil, insanın kendini nasıl koruyacağıdır.',
-      hadisler: ['maiz-don-tevbe-et-muslim-1695'], atiflar: [atif('ibn-rusd-dort-sahit')],
+        'Hz. Peygamber\'in ilk tavrı cezalandırmak değil, tövbeye yönlendirmektir. “Beni temizle” diyerek gelen Mâiz\'e, ne yaptığını sormadan “Dön, bağışlanma dile ve tövbe et” der ve bunu tekrarlar.\n\nBu cezalar klasik fıkıhta vardır; aynı fıkıh ispat için fiili gözüyle görmüş dört âdil şahit ister. Mahremde kalan bir ilişki için bu şartın gerçekleşmesi çok zordur. İbn Rüşd de dinin bu cezanın ispatını diğer had cezalarından daha sıkı tutmak istediğinin görüldüğünü söyler. Uygulama yetkisi de kural olarak kişilere değil, devlet yönetimine aittir.\n\nMâiz hadisinin devamında, ısrarlı itiraf üzerine ceza uygulanır; bu yüzden açıklamamız itirazı bütünüyle kaldırmaz, cezanın dayanağı ve tartışması Derin bölümündedir.',
+      hadisler: ['maiz-don-tevbe-et-muslim-1695'], atiflar: [atif('ibn-rusd-dort-sahit'), atif('mugni-imam')],
     },
   ],
   tefsirler: [

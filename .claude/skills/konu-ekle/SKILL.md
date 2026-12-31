@@ -46,3 +46,12 @@ Ajan yalnız kendi konu dosyalarını yazar; şunlar tek elden yapılır:
 - Ayet kutusunun başlığı: ayette `asama` varsa “Bu ayet ne getirdi?”, yoksa “Bu ayet ne söylüyor?”.
 - `gorusAyriligi` mezhep görüşü olmadan da kullanılabilir; başlık o zaman “Görüş ayrılığı” olur.
 - Uzun metinlerde paragraf arası satır sonuyla verilir (bölüm, hikmet, itiraz cevabı, ayet açıklaması, hadis çevirisi).
+
+## Üslup ve katman kuralı (31.12.2026)
+
+- Hedef okur: İslam'a mesafeli, meraklı genç; çoğu yalnız Özet'i okur. Özet (en çok 80 kelime) sayfadaki en güçlü kaynaklı delille, kendinden emin bir dille başlar; “tek başına kanıtlamaz”, “tartışmalıdır” gibi çekinceler Özet'e girmez (çekince olmadan cümle yanlış oluyorsa girer).
+- Açıklama'da en güçlü delil üstte durur. Kendi delilimizi küçülten “bu ne söylemez” paragrafı anlatımın ortasına konmaz: itiraz + güçlü cevap olarak “İtirazlar ve cevaplar”a ya da Derin'e yazılır; aynı çekince iki yerde tekrar edilmez.
+- Derin katman sayfada kapalı gelir (tıklanınca açılır): görüş ayrılıkları, zayıf rivayetler, ayrıntı sayılar burada durur. Hiçbiri silinmez.
+- Sınır: kaynakta olmayan yazılmaz; zayıf rivayet sahih gibi sunulmaz; çoğunluk/azınlık görüşü olduğundan farklı gösterilmez; kesinlik kaynağın desteklediği kadardır. İstenen vurgu kaynakla desteklenmiyorsa kaynağa göre yazılır ve raporlanır.
+- Var olan bir konunun üslubunu düzeltirken: metin `arastirma/<konu>/uret.mjs` içinde değiştirilir ve `--yaz` ile yeniden üretilir; önce `git diff` ile konu dosyasında elle düzeltme olup olmadığına bakılır.
+- Konuda geçen ayetler Kitaplık okuyucusunda kendiliğinden “konu” notu olarak görünür (`src/lib/ayet-notlari.ts`): `ayetler[].ozet` ve `inisOlayi.metin` oraya aynen taşınır; bu yüzden ikisi de tek başına okunduğunda anlaşılır olmalı.

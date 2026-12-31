@@ -118,7 +118,7 @@ const konu = {
   durum: 'incelemede',
   sira: 7,
   kisaCevap:
-    'Fıkıh mezhepleri ayrı dinler değil, aynı Kur\'an ve sünneti anlama yollarıdır. Bazı ayetlerin kelimeleri birden çok anlama gelir; bazı hadisler her âlime ulaşmamış ya da herkesçe sahih bulunmamıştır. Sahâbe farklı şehirlere dağılınca her bölgede bir ilim geleneği oluştu. Âlimler delilleri hangi kuralla okuyacaklarını (usul) farklı belirleyince ayrıntılarda ayrıldılar. Örneğin abdestte başın meshedilmesinin farz olduğunda birleşir, ne kadarının yeteceğinde ayrılırlar.',
+    'Dört Sünnî fıkıh mezhebi ayrı din değil, aynı Kur\'an\'ı ve aynı sünneti anlamanın dört yoludur. Farklı anlama daha Hz. Peygamber hayattayken başladı: Sahâbe onun bir sözünü iki türlü anladı, o iki tarafı da azarlamadı. Sonra sahâbe şehirlere dağıldı, her şehirde bir ilim geleneği doğdu. Âlimler çok anlamlı kelimeleri ve kendilerine ulaşan hadisleri farklı kurallarla (usul) değerlendirdi. Bu yüzden abdestte başı meshetmenin farz olduğunda birleşir, ne kadarının yeteceğinde ayrılırlar.',
   gorsel: { tur: 'ozel', bilesen: 'MezhepAgaci', ad: 'Dallanan delil ağacı', veri: gorselVeri },
   dayanaklar: ['ayet', 'hadis', 'akil'],
   etiketler: ['mezhep', 'usul', 'ictihad', 'ihtilaf', 'abdest'],
@@ -143,17 +143,17 @@ const konu = {
     },
     {
       ref: '3:105',
-      asama: 'Sınır',
+      asama: 'Ölçü',
       ozet: 'Açık deliller geldikten sonra ayrılığa düşenleri kınar.',
       aciklama:
-        'Şâfiî bu ayeti, yasaklanan ayrılığın ölçüsü olarak okur: kınanan, açık delil geldikten sonraki ayrılıktır. Yoruma açık yerde âlimin ictihad etmesi, yani delile bakarak bütün gücüyle doğruyu araması ise bundan farklıdır.',
+        'Şâfiî bu ayette yasaklanan ayrılığın ölçüsünü bulur: kınanan, açık delil geldikten sonraki ayrılıktır. Yoruma açık yerde âlimin ictihad etmesi, yani delile bakarak bütün gücüyle doğruyu araması bundan farklıdır.',
       aciklamaAtiflari: a('risale-ayet-delili'),
     },
   ],
   adimlarBasligi: 'Delil: farklı anlayışa yer olduğu nereden biliniyor?',
   hukumAdimlari: [
-    { dayanak: 'hadis', metin: 'Daha Hz. Peygamber hayattayken aynı söz iki türlü anlaşıldı. “İkindiyi Benî Kurayza\'da kılın” sözünü bir grup kelimesi kelimesine uyguladı, bir grup “acele edin” diye anlayıp yolda kıldı. Hz. Peygamber iki tarafı da azarlamadı.', hadisler: ['beni-kurayza-ikindi-buhari-946'], atiflar: [] },
-    { dayanak: 'hadis', metin: 'Doğruyu bulmak için gereken çabayı gösteren ehil kişi yanılsa bile ecir alır. Hadis hâkim hakkındadır; Şâfiî onu ictihadın geneli için delil getirir. Dikkat: hadis “herkes haklıdır” demez, isabet edenle yanılanı ayırır.', hadisler: ['ictihad-iki-ecir-buhari-7352'], atiflar: a('risale-amr') },
+    { dayanak: 'hadis', metin: 'Daha Hz. Peygamber hayattayken aynı söz iki türlü anlaşıldı. “İkindiyi Benî Kurayza\'da kılın” sözünü bir grup kelimesi kelimesine uyguladı, bir grup “Bizden istenen bu değildi” deyip vakit girince yolda kıldı. Hz. Peygamber iki tarafı da azarlamadı.', hadisler: ['beni-kurayza-ikindi-buhari-946'], atiflar: [] },
+    { dayanak: 'hadis', metin: 'Doğruyu bulmak için gereken çabayı gösteren ehil kişi yanılsa bile ecir alır. Hadis hâkim hakkındadır; Şâfiî onu ictihadın geneli için delil getirir.', hadisler: ['ictihad-iki-ecir-buhari-7352'], atiflar: a('risale-amr') },
     { dayanak: 'ayet', metin: 'Bazı ayetlerin sözü birden çok anlama elverir. Bakara 228\'deki “kur” ve Mâide 6\'daki “dokunma” kelimeleri böyledir. İbn Rüşd, ihtilafın altı ana sebebinden biri olarak kelimelerin birden çok anlam taşımasını sayar ve “kur”u örnek verir.', atiflar: a('bidaye-istirak') },
     { dayanak: 'akil', metin: 'Şâfiî buradan iki tür ihtilaf çıkarır. Allah\'ın kitabında veya Peygamberinin dilinde açıkça belirtilmiş konuda, bunu bilen için ihtilaf helal değildir. Yoruma açık olan veya kıyasla ulaşılan konuda ise farklı sonuca varmak, birincisi gibi yasak değildir.', atiflar: a('risale-iki-ihtilaf') },
   ],
@@ -169,15 +169,8 @@ const konu = {
       baslik: 'Şehirlerden mezheplere',
       katman: 'aciklama',
       metin:
-        'Şah Veliyyullah ed-Dihlevî süreci şöyle anlatır: Hz. Peygamber\'den sonra sahâbe ülkelere dağıldı ve her biri bulunduğu yerde örnek alınan kişi oldu. Yeni olaylar çıktı, sorular arttı; herkes ezberinde olanla veya ondan çıkardığıyla cevap verdi. Sonraki kuşakta her şehrin bir imamı vardı: Medine\'de Saîd b. Müseyyeb, Mekke\'de Atâ, Kûfe\'de İbrâhim en-Nehaî, Basra\'da Hasan-ı Basrî gibi.\n\nHer âlim önce kendi şehrinin ve hocalarının birikimine güveniyordu. Mâlik Medinelilerin birikimine, Ebû Hanîfe Kûfe\'de İbrâhim en-Nehaî\'nin çizgisine yaslandı. Öğrencileri bu görüşleri yazdı, açıkladı ve başka bölgelere taşıdı; “Ebû Hanîfe\'nin mezhebi” adı da böyle yerleşti.\n\nYani imamlar bir sabah “mezhep kuruyorum” demedi. Dihlevî\'ye göre ilk iki yüzyılda insanlar tek bir mezhebe bağlanmakta birleşmiş değildi; belirli müctehidlere bağlanma ikinci yüzyıldan sonra belirginleşti.',
+        'Şah Veliyyullah ed-Dihlevî süreci şöyle anlatır: Hz. Peygamber\'den sonra sahâbe ülkelere dağıldı ve her biri bulunduğu yerde örnek alınan kişi oldu. Yeni olaylar çıktı, sorular arttı; herkes ezberinde olanla veya ondan çıkardığıyla cevap verdi. Sonraki kuşakta her şehrin bir imamı vardı: Medine\'de Saîd b. Müseyyeb, Mekke\'de Atâ, Kûfe\'de İbrâhim en-Nehaî, Basra\'da Hasan-ı Basrî gibi.\n\nHer âlim önce kendi şehrinin ve hocalarının birikimine güveniyordu. Mâlik Medinelilerin birikimine, Ebû Hanîfe Kûfe\'de İbrâhim en-Nehaî\'nin çizgisine yaslandı. Öğrencileri bu görüşleri yazdı, açıkladı ve başka bölgelere taşıdı; “Ebû Hanîfe\'nin mezhebi” adı da böyle yerleşti.\n\nYani mezhepler bir günde kurulmadı, ilim halkalarından zamanla doğdu. Dihlevî\'ye göre ilk iki yüzyılda insanlar tek bir mezhebe bağlanmakta birleşmiş değildi; belirli müctehidlere bağlanma ikinci yüzyıldan sonra belirginleşti.',
       atiflar: a('insaf-dagildilar', 'insaf-sehir-imamlari', 'insaf-belde-tercihi', 'insaf-malik-medine', 'insaf-ebu-hanife-ibrahim', 'insaf-mezhep-adi', 'insaf-ilk-iki-asir', 'insaf-ikiyuzden-sonra'),
-    },
-    {
-      baslik: 'Bu sayfa hangi mezheplerden söz ediyor?',
-      katman: 'aciklama',
-      metin:
-        '“Mezhep” kelimesi hem ibadet ve hukuk (fıkıh) hem de inanç konularındaki ekoller için kullanılır. Bu sayfa yalnızca dört Sünnî fıkıh mezhebini ele alır. İnanç ekolleri, Şiî fıkhı ve bugün bağlısı kalmamış fıkıh ekolleri ayrı konulardır; burada anlatılmamaları önemsiz olduklarını göstermez.',
-      atiflar: [],
     },
     {
       baslik: 'Yayılmada yalnız ilim mi rol oynadı?',
@@ -209,38 +202,52 @@ const konu = {
       hadisler: ['percem-meshi-muslim-274'],
       atiflar: a('hidaye-mesh', 'mugni-mesh-red', 'mugni-mesh-sarik', 'bidaye-mesh-inkar'),
     },
-  ],
-  hikmetler: [
     {
-      baslik: 'İnsanları tek kalıba zorlamamak',
+      baslik: 'Mâlik\'e teklifi hangi halife yaptı?',
+      katman: 'derin',
       metin:
-        'Halife Mansûr, Mâlik\'e kitabı Muvatta\'ı çoğaltıp her şehre göndermeyi ve herkese yalnız onu uygulatmayı teklif etti. Mâlik kabul etmedi: İnsanlara önceden farklı sözler ve hadisler ulaşmıştı, her topluluk kendine ulaşanla amel ediyordu; onları bundan çevirmek ağır olurdu. “İnsanları kendi hâllerine bırak” dedi.\n\nİbn Abdülber bu haberi, tarihçi Vâkıdî\'nin aktardığı bir rivayetle nakleder ve benzer bir ikinci rivayeti de ekler. Aynı olayın Hârûnürreşîd ile yaşandığı da anlatılır.',
+        'Yukarıda anlatılan Muvatta\' teklifi farklı yollardan aktarılır. İbn Abdülber, Halife Mansûr\'un teklifini tarihçi Vâkıdî\'nin aktardığı bir rivayetle nakleder ve benzer bir ikinci rivayeti de ekler. Dihlevî ise aynı olayın Hârûnürreşîd ile yaşandığının da anlatıldığını yazar.',
       atiflar: a('intika-mansur', 'intika-ikinci', 'insaf-harun'),
     },
     {
+      baslik: 'Bu sayfa hangi mezheplerden söz ediyor?',
+      katman: 'derin',
+      metin:
+        '“Mezhep” kelimesi hem ibadet ve hukuk (fıkıh) hem de inanç konularındaki ekoller için kullanılır. Bu sayfa yalnızca dört Sünnî fıkıh mezhebini ele alır. İnanç ekolleri, Şiî fıkhı ve bugün bağlısı kalmamış fıkıh ekolleri ayrı konulardır; burada anlatılmamaları önemsiz olduklarını göstermez.',
+      atiflar: [],
+    },
+  ],
+  hikmetler: [
+    {
       baslik: 'Farklı düşünüp aynı safta durmak',
       metin:
-        'Dihlevî, namazda besmeleyi okuyanın ve okumayanın birbirinin arkasında namaz kıldığını anlatır. Ahmed b. Hanbel\'e, kan çıkınca abdest almayan imamın arkasında namaz kılıp kılmayacağı sorulur; o ise bunu gerekli görenlerdendir. Cevabı şudur: “Mâlik\'in ve Saîd b. Müseyyeb\'in arkasında nasıl kılmam?”',
+        'Görüşleri ayrıydı, safları birdi. Dihlevî; Ebû Hanîfe\'nin, öğrencilerinin, Şâfiî\'nin ve başkalarının, namazda besmele okumayan Medine imamlarının arkasında namaz kıldığını anlatır.\n\nAhmed b. Hanbel, kan çıkınca abdest almayı gerekli görürdü. Ona, abdest almayan böyle bir imamın arkasında namaz kılıp kılmayacağı soruldu. Cevabı şu oldu: “Mâlik\'in ve Saîd b. Müseyyeb\'in arkasında nasıl kılmam?”',
       atiflar: a('insaf-arkasinda-namaz', 'insaf-ahmed-namaz'),
+    },
+    {
+      baslik: 'İnsanları tek kalıba zorlamamak',
+      metin:
+        'İbn Abdülber\'in Vâkıdî yoluyla aktardığına göre Halife Mansûr, Mâlik\'e kitabı Muvatta\'ı çoğaltıp her şehre göndermeyi ve herkese yalnız onu uygulatmayı teklif etti. Mâlik kabul etmedi: İnsanlara önceden farklı sözler ve hadisler ulaşmıştı, her topluluk kendine ulaşanla amel ediyordu; onları bundan çevirmek ağır olurdu. “İnsanları kendi hâllerine bırak” dedi.',
+      atiflar: a('intika-mansur'),
     },
   ],
   itirazlar: [
     {
       itiraz: 'Kur\'an “ayrılığa düşmeyin” diyor. Aynı dinde dört mezhep olması tam da bu yasaklanan bölünme değil mi?',
       cevap:
-        'İtiraz ciddidir, çünkü ayrılığı kınayan ayetler gerçekten vardır. Âlimler burada neyin kınandığına bakmıştır. Şâfiî\'ye göre kınanan, açık delil geldikten sonra ayrılmaktır; yoruma açık konuda ictihad başka bir şeydir. Kurtubî de Âl-i İmrân 103\'te ayrıntılardaki (fürû) ihtilafın haram olduğuna delil bulunmadığını söyler; ona göre asıl ayrılık, birlikteliği ve uzlaşmayı imkânsız kılandır.\n\nBu cevabın bir sınırı var: mezhep, insanların birbirine düşman olmasına yol açarsa kınanan ayrılığın ta kendisi olur. İzzeddin b. Abdüsselâm, delillerden uzak düşse bile imamını “gönderilmiş bir peygambermiş gibi” izleyen mutaassıpları açıkça eleştirir.',
+        'Hayır; ayetin kınadığı ayrılık başkadır. Şâfiî\'ye göre kınanan, açık delil geldikten sonra ayrılmaktır; yoruma açık konuda ictihad bunun dışındadır. Kurtubî de Âl-i İmrân 103\'te ayrıntılardaki (fürû) ihtilafın haram olduğuna delil bulunmadığını söyler; ona göre asıl ayrılık, birlikteliği ve uzlaşmayı imkânsız kılandır.\n\nMezhep taassubu ise âlimlerin de eleştirdiği bir şeydir: İzzeddin b. Abdüsselâm, delillerden uzak düşse bile imamını “gönderilmiş bir peygambermiş gibi” izleyenleri açıkça kınar.',
       atiflar: a('risale-ayet-delili', 'kurtubi-furu', 'insaf-izz-taassup'),
     },
     {
       itiraz: 'Elimizde Kur\'an ve hadis var. Bir imama uymak, onun sözünü Peygamber\'in sözünün önüne geçirmek değil mi?',
       cevap:
-        'Bu itirazı yalnız bugünküler değil, büyük âlim İbn Hazm da dile getirmiştir: ona göre delilsiz olarak Hz. Peygamber\'den başkasının sözünü almak haramdır. İmamların kendileri de sözlerinin delilin önüne geçmesini istememiştir. Şâfiî\'den “Hadis sahihse benim sözümü duvara çalın” sözü nakledilir.\n\nDihlevî ise İbn Hazm\'ın sözünün, en azından bir meselede ictihad edebilen veya Hz. Peygamber\'in emrini açıkça görüp hükmünün kaldırılmadığını bilen kişi için geçerli olduğunu söyler. Uzman olmayan biri için bir mezhebe uymak, imama değil onun delili anlama emeğine güvenmektir; Dihlevî dört mezhebi taklit etmenin caizliğinde ümmetin, en azından görüşüne itibar edilenlerin birleştiğini savunur. İbn Hazm\'ın itirazı da gösterir ki bu değerlendirmeyi herkes paylaşmaz.',
-      atiflar: a('insaf-ibn-hazm', 'ilam-safii-duvar', 'insaf-ibn-hazm-cevap', 'insaf-taklit-cevazi'),
+        'Hayır. Şâfiî, kendi sözünün Peygamber\'in sözünün önüne geçmesine kapıyı kapatmıştır; ondan “Hadis sahihse benim sözümü duvara çalın” sözü nakledilir. Uzman olmayan biri için bir mezhebe uymak, imamı Peygamber\'in yerine koymak değil, onun delili anlama emeğine güvenmektir. Dihlevî, dört mezhebi taklit etmenin caizliğinde ümmetin, en azından görüşüne itibar edilenlerin birleştiğini söyler.\n\nBu itirazı büyük âlim İbn Hazm da dile getirmiştir: ona göre delilsiz olarak Hz. Peygamber\'den başkasının sözünü almak haramdır. Dihlevî\'nin cevabı şudur: bu söz, en azından bir meselede ictihad edebilen veya Hz. Peygamber\'in emrini açıkça görüp hükmünün kaldırılmadığını bilen kişi için geçerlidir. İbn Hazm\'ın itirazı, bu konuda herkesin aynı düşünmediğini de gösterir.',
+      atiflar: a('ilam-safii-duvar', 'insaf-taklit-cevazi', 'insaf-ibn-hazm', 'insaf-ibn-hazm-cevap'),
     },
     {
       itiraz: 'Bir mezhebe göre abdestim bozuluyor, diğerine göre bozulmuyor. İkisi birden nasıl doğru olabilir?',
       cevap:
-        'Birçok âlime göre ikisi birden doğru değildir. Mâlik “Hak ancak birdir; birbirine zıt iki söz nasıl ikisi de doğru olur?” der. Hadis de isabet edenle yanılanı ayırır, ama samimi ve ehil çabayı ecirsiz bırakmaz. Yani farklılığı hoş görmek “gerçek yok” demek değil, “Gerçeği ararken yanılabiliriz” demektir.\n\nBaşka bir yaklaşım da vardır: İbn Abdülber, sahâbe ihtilafını geniş bir rahmet sayan, bu yüzden hatası belli olmadıkça görüşlerden birini almayı caiz görenleri aktarır. Kendisi bu görüşü zayıf bulur.\n\nBu cevap uzman olmayanın elinde hangi görüşün isabetli olduğunu kesin gösteren bir ölçü bırakmaz; bu belirsizlik gerçektir.',
+        'Mâlik\'in cevabı nettir: “Hak ancak birdir; birbirine zıt iki söz nasıl ikisi de doğru olur?” Hadis de isabet edenle yanılanı ayırır, ama samimi ve ehil çabayı ecirsiz bırakmaz. Yani farklılığı hoş görmek “Gerçek yok” demek değil, “Gerçeği ararken yanılabiliriz” demektir.\n\nBaşka bir yaklaşım da vardır: İbn Abdülber, âlimlerin ihtilafını geniş bir rahmet sayan, bu yüzden hatası belli olmadıkça görüşlerden birini almayı caiz görenleri aktarır; fakihlerin çoğunun bunu kabul etmediğini de ekler.\n\nUzman olmayan biri hangi görüşün isabetli olduğunu kesin olarak bilemeyebilir; bu belirsizlik gerçektir.',
       hadisler: ['ictihad-iki-ecir-buhari-7352'],
       atiflar: a('cami-hak-bir', 'cami-iki-gorus', 'cami-kimden', 'cami-cogunluk'),
     },

@@ -73,9 +73,9 @@ const veri = {
     { baslik: 'İlk taş varsa', metin: 'Hareketi başkasından almayan bir başlangıç vardır. Diğer taşlar sırayla ondan alır ve son taş da devrilir.' },
   ],
   notlar: [
-    'Bu bir benzetmedir, ispat değildir. İtiraz eden şöyle der: “Taşlar ezelden beri devriliyorsa her birinin önünde devrilmiş bir taş vardır; ilk taşa gerek kalmaz.” Bu itiraz aşağıda ele alınıyor.',
     'Domino zaman içinde devrilir. Delilin asıl konusu ise zaman sırası değil, muhtaçlıktır: Varlığını hep başkasından alanlar, kendiliğinden var olan biri olmadan var olabilir mi?',
     'İlk taş Allah\'ı resmetmez; yalnız “başkasına muhtaç olmayan başlangıç” fikrini gösterir. Râzî\'ye göre zinciri var eden, zincirdekilerin türünden bir halka değil, onların dışında ve varlığı zorunlu olandır.',
+    'Domino bir benzetmedir; delilin kendisi aşağıda adım adım anlatılıyor. “Taşlar ezelden beri devriliyorsa ilk taşa ne gerek var?” itirazının cevabı da aşağıda.',
   ],
   kaynaklar: [
     { ad: 'Gazzâlî, el-İktisâd, s. 30', url: 'https://shamela.ws/book/9217/22' },
@@ -91,7 +91,7 @@ const konu = {
   bolum: 'kelam',
   durum: 'incelemede',
   sira: 19,
-  kisaCevap: 'Teselsül, sebeplerin geriye doğru hiç bitmeden uzayıp gitmesidir. Kelam âlimleri bunu imkânsız görür: Zincirdeki herkes varlığını bir öncekinden alıyorsa, ortada varlığı kendinden olan biri yok demektir. Öyleyse zincir, sebebe muhtaç olmayan ezelî bir varlıkta durur. “Allah\'ı kim yarattı?” sorusu da burada düşer. Delil güçlüdür ama tartışmasız değildir; “Her halka açıklandıysa zincir de açıklanmıştır” itirazını Teftâzânî de ciddiye alır.',
+  kisaCevap: 'Teselsül, sebepler zincirinin geriye doğru hiç bitmeden uzamasıdır. Kelam âlimlerinin cevabı nettir: Böyle bir zincir olamaz. Her halka varlığını bir öncekinden ödünç alıyorsa, varlığı ödünç almadan veren biri gerekir. O, hiçbir şeye muhtaç olmayan Allah\'tır; Kur\'an O\'nu “el-Evvel” diye anar: O\'ndan önce hiçbir şey yoktur. “Allah\'ı kim yarattı?” sorusu da burada çözülür: Yokken var olanın bir sebebi olur; Allah ise hep vardı.',
   gorsel: { tur: 'ozel', bilesen: 'Domino', ad: 'İlk taşı bekleyen domino', veri },
   dayanaklar: ['akil', 'ayet', 'hadis'],
   ayetler: [
@@ -101,23 +101,23 @@ const konu = {
       ozet: 'Yaratıcısız mı var oldular, yoksa kendilerini mi yarattılar?',
       aciklama: p(
         'İbn Kesîr iki soruyu şöyle açar: Var eden olmadan mı var oldular, yoksa kendi kendilerini mi var ettiler? Ne o ne bu; onları Allah yarattı. Ayet uzun bir felsefe kurmaz, düşünen insanı iki çıkmazla yüz yüze bırakır.',
-        '“Teselsül” kelimesi ayette geçmez; sonsuz zincir ihtimalini sonradan kelamcılar ekleyip tartışmıştır. Ayetin başındaki ifade için tefsirlerde başka anlamlar da vardır: “ana babasız” ve “boşuna, amaçsız”.',
+        'Kurtubî\'nin aktardığına göre İbn Abbas da ilk soruyu böyle anlar: Onları yaratan ve ölçüp biçen bir Rab olmadan mı?',
       ),
-      aciklamaAtiflari: a('ibnkesir-tur', 'kurtubi-tur', 'kurtubi-tur2', 'kurtubi-tur3'),
+      aciklamaAtiflari: a('ibnkesir-tur', 'kurtubi-tur'),
       inisOlayi: undefined,
     },
     {
       ref: '57:3',
       asama: 'Zincirin durduğu yer',
       ozet: 'Allah “el-Evvel”dir: O\'ndan önce hiçbir şey yoktur.',
-      aciklama: 'Kurtubî, bu isimlerin anlamında farklı görüşler bulunduğunu, ama Hz. Peygamber\'in açıklamasının başka söze ihtiyaç bırakmadığını söyler. Müslim\'de geçen duaya göre “Evvel”, O\'ndan önce hiçbir şey olmaması demektir. Gazzâlî\'nin “kadîm” tanımı da budur: Varlığından önce yokluk bulunmayan.',
+      aciklama: '“Evvel”, O\'ndan önce hiçbir şey olmaması demektir; bunu Müslim\'de geçen duasında Hz. Peygamber açıklar. Kurtubî, bu isimlerin anlamında farklı görüşler bulunsa da bu açıklamanın başka söze ihtiyaç bırakmadığını söyler. Gazzâlî\'nin “kadîm” tanımı da budur: Varlığından önce yokluk bulunmayan.',
       aciklamaAtiflari: a('kurtubi-evvel', 'iktisad-kadim'),
     },
   ],
   adimlarBasligi: 'Delil: zincirden ilk sebebe nasıl varılır?',
   hukumAdimlari: [
-    { metin: 'Yokken var olan şeyin bir sebebi vardır. Gazzâlî buna “hâdis” der. Yok olan bir şey, varlığını yokluğuna üstün getiren bir etken bulunmadıkça yok kalmaya devam eder. Dikkat: Cümle “Her şeyin sebebi vardır” değil, “Sonradan var olan her şeyin sebebi vardır” cümlesidir.', dayanak: 'akil', atiflar: a('iktisad-hadis', 'iktisad-muraccih') },
-    { metin: 'Âlem sonradan var olmuştur; öyleyse onun da bir sebebi vardır. Bu öncül kendiliğinden belli değildir; Gazzâlî onu ayrıca ispatlamaya girişir.', dayanak: 'akil', atiflar: a('iktisad-kiyas') },
+    { metin: 'Yokken var olan şeyin bir sebebi vardır. Gazzâlî buna “hâdis” der. Yok olan bir şey, varlığını yokluğuna üstün getiren bir etken bulunmadıkça yok kalmaya devam eder. Cümle “Her şeyin sebebi vardır” demez; “Sonradan var olan her şeyin sebebi vardır” der.', dayanak: 'akil', atiflar: a('iktisad-hadis', 'iktisad-muraccih') },
+    { metin: 'Âlem sonradan var olmuştur; öyleyse onun da bir sebebi vardır. Gazzâlî âlemin sonradan oluşunu ayrıca delillendirir.', dayanak: 'akil', atiflar: a('iktisad-kiyas') },
     { metin: 'Bu sebep de sonradan olsaydı o da başka bir sebebe muhtaç olurdu. Önümüzde iki yol kalır: Zincir ya sonsuza gider ya da öncesinde yokluk bulunmayan bir varlıkta durur. Gazzâlî birincinin imkânsız olduğunu söyler ve duran yere “âlemin yapıcısı” der.', dayanak: 'akil', atiflar: a('iktisad-teselsul') },
     { metin: 'Zincir neden sonsuza gidemez? Râzî zincirin toplamına bakar: Her halkası muhtaç olan bir toplam da muhtaçtır. Onu var eden ne kendisi ne de içindeki bir halka olabilir; çünkü o halka o zaman kendini de var etmiş olurdu. Geriye, bu muhtaçların dışında, varlığı zorunlu olan (vâcibü\'l-vücûd) kalır.', dayanak: 'akil', atiflar: a('razi-toplam', 'razi-harici') },
   ],
@@ -128,8 +128,9 @@ const konu = {
       metin: p(
         'Terim kitabı tanımı kısadır: Teselsül, birlikte var olan sonsuz şeylerin bir sıra içinde dizilmesidir. Kelime “silsile” (zincir) ile aynı köktendir. Zincir dönüp başa bağlanırsa, yani A B\'yi, B de A\'yı var ediyorsa buna teselsül değil “devir” denir.',
         'Çağdaş felsefede bunu anlatan güzel bir benzetme var. Komşundan şeker istedin; onda yokmuş, o da kendi komşusundan ödünç alıp sana verdi. O komşu da bir başkasından almış. Zincir bir yerde bitiyorsa şekerin kimden geldiği bellidir. Ama hiç bitmiyorsa, herkes yalnız ödünç alıp aktarmıştır; elindeki şeker kimseden çıkmamış gibidir. Kelamcının sorusu şu: Varlık da böyle ödünç alınıyorsa, onu ödünç almadan veren kim?',
+        'İbn Teymiyye de bu noktada kelamcılarla aynı sonuca varır. Ona göre failin de faili, onun da faili diye sonsuza giden bir zincir aklen açıkça bâtıldır.',
       ),
-      atiflar: a('tanim', 'taftazani-tanim', 'ger-borc'),
+      atiflar: a('tanim', 'taftazani-tanim', 'ger-borc', 'teymiyye-hadis'),
     },
     {
       baslik: 'Hadiste bu soru',
@@ -150,15 +151,6 @@ const konu = {
         'Aklına bu soru geldiyse bundan utanman gerekmez. Bu sayfa, sorunun ikinci türden olduğu durumlar için yazıldı.',
       ),
       atiflar: a('mazeri'),
-    },
-    {
-      baslik: 'Bu delil nereye kadar götürür?',
-      katman: 'aciklama',
-      metin: p(
-        'Delil tek başına “sebebi olmayan bir varlık vardır” sonucuna ulaştırır. Bu varlığın bir olduğu, bildiği, dilediği ve peygamber gönderdiği başka delillerin konusudur. Gazzâlî\'nin Tehâfüt\'te aktardığına göre filozoflar da bu ayrımı yapar: Sebebi olmayan bir varlığın bulunduğunda anlaşma vardır; ihtilaf onun nasıl olduğundadır.',
-        'Çağdaş felsefe de aynı yere işaret eder: Delil sağlam olsa bile, ulaştığı varlığın dinin anlattığı Allah olduğunu göstermek ayrı bir iştir.',
-      ),
-      atiflar: a('tehafut-sifat', 'sep-hangi-tanri'),
     },
     {
       baslik: 'İki ayrı teselsül',
@@ -182,6 +174,15 @@ const konu = {
       atiflar: a('taftazani-tatbik', 'taftazani-sonsuz', 'taftazani-hak', 'sep-cantor', 'tatbik-elestiri-dustur'),
     },
     {
+      baslik: 'Tûr 35 “teselsül”den söz eder mi?',
+      katman: 'derin',
+      metin: p(
+        '“Teselsül” kelimesi ayette geçmez. Ayet iki ihtimali sorar; sonsuz zincir ihtimalini sonradan kelamcılar ekleyip tartışmıştır.',
+        'Ayetin başındaki ifade için tefsirlerde “yaratıcısız” dışında anlamlar da aktarılır: “ana babasız” ve “boşuna, amaçsız”.',
+      ),
+      atiflar: a('kurtubi-tur', 'kurtubi-tur2', 'kurtubi-tur3'),
+    },
+    {
       baslik: 'Kuantum olayları sebepsiz mi?',
       katman: 'derin',
       metin: p(
@@ -195,37 +196,47 @@ const konu = {
     {
       itiraz: 'Her şeyin bir sebebi varsa Allah\'ın da sebebi olmalı. Yoksa kuralı işine geldiği yerde bozmuş olursun.',
       cevap: p(
-        'Bu itiraz “Her şeyin sebebi vardır” cümlesine karşı haklıdır; ama delil bu cümleyi kurmaz. Gazzâlî\'nin öncülü şudur: Yokken var olanın sebebi vardır. Öncesinde yokluk bulunmayan için “Onu kim var etti?” sorusu, “Bekârın eşi kim?” sorusu gibi boşa düşer.',
-        'Cevabın sınırı: Bu, Allah\'ın var olduğunu ispatlamaz; yalnız delilin kendisiyle çelişmediğini gösterir. “Sebebe muhtaç olmayan neden evrenin kendisi değil?” sorusu ise üçüncü itirazdır.',
+        'Kural bozulmuyor, çünkü delil “Her şeyin sebebi vardır” demez. Gazzâlî\'nin öncülü şudur: Yokken var olanın sebebi vardır. Öncesinde yokluk bulunmayan için “Onu kim var etti?” sorusu, “Bekârın eşi kim?” sorusu gibi boşa düşer. İtiraz ancak “Her şeyin sebebi vardır” diyen birine karşı haklı olurdu.',
+        'Cevabın sınırı: Bu cevap delilin kendisiyle çelişmediğini gösterir, Allah\'ın varlığını tek başına ispatlamaz; “Sebebe muhtaç olmayan neden evrenin kendisi değil?” sorusu üçüncü itirazdadır.',
       ),
       atiflar: a('iktisad-hadis', 'iktisad-kadim'),
     },
     {
       itiraz: 'En güçlü itiraz: Her halkanın sebebini gösterdiysem geriye açıklanacak ne kaldı? “Bütün zincir”, zihnimin topladığı bir şeydir. Yirmi parçacığın her birinin sebebini söyledikten sonra bir de yirmisinin birden sebebini sormak anlamsızdır. (David Hume\'un itirazı)',
       cevap: p(
-        'Bu itiraz kelam geleneğinde Hume\'dan yüzyıllar önce yazılmıştır. Teftâzânî, on adamın toplamının, adamların kendi sebepleri dışında bir sebebe muhtaç olmadığını hatırlatır ve bu itirazı orada cevapsız bırakır. Gazzâlî de filozoflara, parçalar için doğru olanın bütün için doğru olmak zorunda olmadığını söyler.',
-        'Verilebilecek cevap şudur: “Bu neden var?” ile “Neden hiç yok değil de muhtaç varlıklar var?” iki ayrı sorudur. William Rowe\'un dediği gibi ilkini cevaplamak ikinciyi cevaplamaz. Şeker örneğinde de her komşu torbayı kimden aldığını söyler, ama şekerin nereden çıktığı yine açıklanmamış olur. Parça-bütün geçişi de her zaman hata değildir: Küçük tuğlalardan büyük duvar çıkar, ama tuğladan yapılan duvar yine tuğladır. Muhtaçlık ikinci türe benzer.',
-        'Cevabın sınırı: “İkinci soruyu sormak zorunda değilim” diyen birini bu cevap mantıkla köşeye sıkıştırmaz. Thomas Oberle gibi çağdaş felsefeciler Hume\'un yanındadır. Ricki Bliss ise ortayı bulur: Tek tek şeyleri soruyorsan sonsuz zincir yeterlidir, neden bir şeylerin var olduğunu soruyorsan yetersizdir.',
+        'Geriye asıl soru kalır. “Bu neden var?” ile “Neden hiç yok değil de muhtaç varlıklar var?” iki ayrı sorudur; William Rowe\'un dediği gibi ilkini cevaplamak ikinciyi cevaplamaz. Şeker örneğinde her komşu torbayı kimden aldığını söyler, ama şekerin nereden çıktığı yine açıklanmamış olur. Ricki Bliss de aynı ayrımı yapar: Tek tek şeyleri soruyorsan sonsuz zincir yeterlidir, neden bir şeylerin var olduğunu soruyorsan yetersizdir.',
+        'Parçadan bütüne geçmek de her zaman hata değildir. Küçük tuğlalardan büyük duvar çıkar, ama tuğladan yapılan duvar yine tuğladır. Muhtaçlık ikinci türe benzer: Muhtaçların toplamı da muhtaçtır.',
+        'Kelam geleneği bu itirazı Hume\'dan yüzyıllar önce tanıyordu. Teftâzânî, on adamın toplamının, adamların kendi sebepleri dışında bir sebebe muhtaç olmadığı itirazını kendi kitabına yazar ve orada cevapsız bırakır. Gazzâlî de filozoflarla tartışırken, parçalar için doğru olanın bütün için doğru olmak zorunda olmadığını söyler.',
+        'Cevabın sınırı: “İkinci soruyu sormak zorunda değilim” diyen birini bu cevap mantıkla köşeye sıkıştırmaz; Thomas Oberle gibi çağdaş felsefeciler Hume\'un yanındadır.',
       ),
-      atiflar: a('hume-yirmi', 'taftazani-on', 'tehafut-toplam', 'sep-rowe', 'sep-terkip', 'sep-oberle', 'ger-bliss'),
+      atiflar: a('sep-rowe', 'ger-bliss', 'sep-terkip', 'razi-toplam', 'hume-yirmi', 'taftazani-on', 'tehafut-toplam', 'sep-oberle'),
     },
     {
       itiraz: 'Zincir bir yerde duracaksa neden evrende durmasın? Evren vardır, o kadar. Onun öylece var olmasını kabul etmek, Allah\'ın öylece var olmasını kabul etmekten neden daha zor olsun?',
       cevap: p(
-        'Dikkat edersen bu itiraz sonsuz zinciri savunmaz; bir ilk varlık bulunduğunu kabul edip onun ne olduğunu tartışır. Gazzâlî\'nin aktardığı filozoflar da bunu söyler: Âlem kendi başına varsa, sebepsiz ilk varlık yine bulunmuş olur.',
-        'Kelamcının cevabı, evrenin bu yere uygun olmadığıdır. Değişen, parçalardan oluşan, başka türlü de olabilecek bir şey varlığını kendinden alıyor görünmez. Gazzâlî bunu âlemin sonradan oluşuyla, Râzî “mümkün” oluşuyla temellendirir.',
-        'Cevabın sınırı: Evrenin gerçekten sonradan ya da “başka türlü de olabilir” olduğu ayrıca gösterilmelidir; tartışmanın düğümü buradadır. Hume, maddenin bilmediğimiz bir zorunluluk taşıyabileceğini söyler; Russell evrenin açıklama istemediğini düşünür.',
+        'Kelamcının cevabı açıktır: Evren bu yere uygun değildir. Değişen, parçalardan oluşan, başka türlü de olabilecek bir şey varlığını kendinden almaz. Gazzâlî bunu âlemin sonradan oluşuyla, Râzî “mümkün” oluşuyla temellendirir.',
+        'Bu itiraz sonsuz zinciri de savunmaz; bir ilk varlık bulunduğunu kabul edip onun ne olduğunu tartışır. Gazzâlî\'nin aktardığı filozoflar da bunu söyler: Âlem kendi başına varsa, sebepsiz ilk varlık yine bulunmuş olur.',
+        'Cevabın sınırı: Evrenin gerçekten sonradan ya da “başka türlü de olabilir” olduğu ayrıca gösterilmelidir; Hume maddenin bilmediğimiz bir zorunluluk taşıyabileceğini söyler, Russell evrenin açıklama istemediğini düşünür.',
       ),
-      atiflar: a('tehafut-ilk', 'iktisad-kiyas', 'razi-harici', 'hume-evren', 'sep-russell', 'sep-kaba-olgu'),
+      atiflar: a('iktisad-kiyas', 'razi-harici', 'tehafut-ilk', 'hume-evren', 'sep-russell', 'sep-kaba-olgu'),
+    },
+    {
+      itiraz: 'Diyelim ki sebepsiz bir ilk varlık var. Bunun dinin anlattığı Allah olduğunu nereden biliyorsun?',
+      cevap: p(
+        'Delil sana az şey söylemez: Râzî\'ye göre bütün “mümkün”lerin, yani var olmak için başkasına muhtaç olanların gelip dayandığı, varlığı zorunlu bir varlık bulunur. Gazzâlî\'nin Tehâfüt\'te aktardığına göre filozoflar da sebebi olmayan bir varlığın bulunduğunda anlaşma olduğunu söyler; ihtilaf onun nasıl olduğundadır.',
+        'Bu varlığın bir olduğu, bildiği, dilediği ve peygamber gönderdiği başka delillerin konusudur. Yani bu sayfa yolun ilk adımıdır; peygamberliğin delilleri ayrı bir sayfada ele alınır.',
+        'Cevabın sınırı: Çağdaş felsefe de aynı yere işaret eder; delil sağlam olsa bile, ulaştığı varlığın dinin anlattığı Allah olduğunu göstermek ayrı bir iştir.',
+      ),
+      atiflar: a('razi-harici', 'tehafut-sifat', 'sep-hangi-tanri'),
     },
     {
       itiraz: 'Domino benzetmesi yanıltıyor. Zincir ezelden beri sürüyorsa “ilk taşı beklemek” diye bir şey yoktur; her taşın önünde zaten devrilmiş bir taş vardır. İlk yılı olmayan bir geçmiş neden mümkün olmasın?',
       cevap: p(
-        'Zaman içindeki sıra için bu ciddi bir itirazdır ve Müslüman âlimler de bu noktada ayrılmıştır (Derin bölümünde “İki ayrı teselsül”). Gazzâlî bir adım daha atar: Başlangıçsız olaylar zincirini kabul eden, sonsuz sebepler zincirini de artık reddedemez.',
-        'Delilin bundan daha az etkilenen biçimi zamana değil muhtaçlığa bakar. Zincir ezelî olsa bile, her halkası varlığını ödünç alıyorsa ödünç almayan bir kaynağa ihtiyaç sürer. Yani soru “Ne zaman başladı?” değil, “Neye dayanıyor?” sorusudur.',
-        'Cevabın sınırı: Bu biçim de bir önceki itirazla, yani “Her halka açıklandıysa iş bitmiştir” diyenlerle hesaplaşmak zorundadır.',
+        'Delil zamana değil muhtaçlığa bakar. Zincir ezelî olsa bile, her halkası varlığını ödünç alıyorsa ödünç almayan bir kaynağa ihtiyaç sürer. Yani soru “Ne zaman başladı?” değil, “Neye dayanıyor?” sorusudur. Râzî\'nin yukarıdaki delili bu biçimdedir.',
+        'Zaman içindeki sıra için ise bu ciddi bir itirazdır ve Müslüman âlimler bu noktada ayrılmıştır (Derin bölümünde “İki ayrı teselsül”). Gazzâlî başlangıçsız geçmişi de reddeder ve bir adım daha atar: Başlangıçsız olaylar zincirini kabul eden, sonsuz sebepler zincirini de artık reddedemez.',
+        'Cevabın sınırı: Muhtaçlığa bakan biçim de ikinci itirazla, yani “Her halka açıklandıysa iş bitmiştir” diyenlerle hesaplaşmak zorundadır.',
       ),
-      atiflar: a('sep-gecmis', 'teymiyye-iki', 'tehafut-sonuc', 'razi-toplam'),
+      atiflar: a('razi-toplam', 'sep-gecmis', 'teymiyye-iki', 'iktisad-gecmis', 'tehafut-sonuc'),
     },
   ],
   tefsirler: [
