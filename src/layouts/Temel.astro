@@ -1,0 +1,81 @@
+---
+// TEMEL YERLEŞİM: her sayfanın ortak iskeleti (başlık etiketleri, menü, alt bilgi).
+import '../styles/yazi-tipleri.css';
+import '../styles/belirtecler.css';
+import '../styles/temel.css';
+import AltBilgi from '../components/kabuk/AltBilgi.astro';
+import AtlamaBaglantisi from '../components/kabuk/AtlamaBaglantisi.astro';
+import TaslakBandi from '../components/kabuk/TaslakBandi.astro';
+import UstCubuk from '../components/kabuk/UstCubuk.astro';
+import YanMenu from '../components/kabuk/YanMenu.astro';
+import { taslaklarGorunur } from '../lib/icerik';
+import { yol } from '../lib/yollar';
+import { SITE } from '../site';
+
+interface Props {
+  baslik?: string;
+  aciklama?: string;
+  /** İçeriğin onay durumu; onaylı değilse uyarı bandı çıkar ve sayfa arama motorlarına kapatılır. */
+  durum?: 'taslak' | 'incelemede' | 'onayli';
+  /** 404 gibi sayfalar arama motorlarına kapatılır. */
+  dizinleme?: boolean;
+}
+const { baslik, aciklama = SITE.aciklama, durum = 'onayli', dizinleme = true } = Astro.props;
+
+const tamBaslik = baslik ? `${baslik} · ${SITE.ad}` : `${SITE.ad} · ${SITE.slogan}`;
+const kanonik = new URL(Astro.url.pathname, Astro.site).href;
+const dizinle = dizinleme && durum === 'onayli' && !taslaklarGorunur;
+---
+
+<!doctype html>
+<html lang={SITE.dil} data-tasarim="a" data-tema="acik">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tamBaslik}</title>
+    <meta name="description" content={aciklama} />
+    <link rel="canonical" href={kanonik} />
+    {!dizinle && <meta name="robots" content="noindex" />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.ad} />
+    <meta property="og:title" content={baslik ?? SITE.ad} />
+    <meta property="og:description" content={aciklama} />
+    <meta property="og:url" content={kanonik} />
+    <meta property="og:locale" content="tr_TR" />
+    <link rel="icon" type="image/svg+xml" href={yol('/favicon.svg')} />
+    <link rel="sitemap" href={yol('/sitemap-index.xml')} />
+    <!-- Görünüm ayarı sayfa çizilmeden uygulanır; yoksa tema bir an yanlış görünür. -->
+    <script is:inline>
+      (function () {
+        var kok = document.documentElement;
+        try {
+          if (localStorage.getItem('gorunum-tasarim') === 'b') kok.dataset.tasarim = 'b';
+          var tema = localStorage.getItem('gorunum-tema');
+          if (tema !== 'acik' && tema !== 'koyu') tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'koyu' : 'acik';
+          kok.dataset.tema = tema;
+        } catch (hata) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <AtlamaBaglantisi />
+    <UstCubuk />
+    <YanMenu />
+    <main id="icerik" tabindex="-1">
+      {durum !== 'onayli' && <TaslakBandi durum={durum} />}
+      <slot />
+      <AltBilgi />
+    </main>
+    <script>
+      import '../scripts/gorunum';
+    </script>
+  </body>
+</html>
+
+<style>
+  main { padding: var(--b5) var(--b4) var(--b7); max-width: var(--icerik-genislik); }
+  main:focus { outline: none; }
+  @media (min-width: 900px) {
+    main { margin-left: var(--menu-genislik); padding: var(--b7) clamp(32px, 5vw, 72px) var(--b8); }
+  }
+</style>

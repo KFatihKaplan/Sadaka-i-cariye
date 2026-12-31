@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="tr" data-tasarim="a" data-tema="acik">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Maket · Konu sayfası</title>
+  <link rel="stylesheet" href="maket.css">
+  <script src="ornek-ayet.js"></script>
+  <script src="maket.js"></script>
+</head>
+<body>
+<main id="icerik">
+
+  <p class="taslak-bandi" data-ikon="taslak">TASLAK – bu içerik henüz onaylanmadı. Canlı sitede görünmez.</p>
+
+  <p class="ekmek">Sorular › İçki yasağı</p>
+  <header class="konu-basligi">
+    <h1>İçki bir anda mı yasaklandı?</h1>
+    <ul class="etiketler" aria-label="Hükmün dayanağı">
+      <li class="dayanak ayet" data-ikon="ayet">Ayet</li>
+      <li class="dayanak hadis" data-ikon="hadis">Hadis</li>
+      <li class="dayanak icma" data-ikon="icma">İcma</li>
+    </ul>
+  </header>
+
+  <ul class="katmanlar" aria-label="Sayfa katmanları">
+    <li><a href="#ozet" aria-current="true"><strong>1 · Özet</strong><span>Kısa cevap</span></a></li>
+    <li><a href="#aciklama"><strong>2 · Açıklama</strong><span>Ayet ve olay</span></a></li>
+    <li><a href="#derin"><strong>3 · Derin</strong><span>Tefsir, mezhepler</span></a></li>
+  </ul>
+
+  <section class="katman" id="ozet">
+    <h2><span class="no">1</span>Özet</h2>
+    <p class="kisa-cevap"><span class="yer-tutucu">[YER TUTUCU]</span> Bir iki cümlelik kısa cevap burada durur. Editör onayından sonra yazılacak.</p>
+    <ol class="zaman" aria-label="Ayetlerin sırası">
+      <li><strong>Nahl 67</strong><span class="yer-tutucu">[YER TUTUCU] 1. adımın özeti</span></li>
+      <li><strong>Bakara 219</strong><span class="yer-tutucu">[YER TUTUCU] 2. adımın özeti</span></li>
+      <li><strong>Nisâ 43</strong><span class="yer-tutucu">[YER TUTUCU] 3. adımın özeti</span></li>
+      <li><strong>Mâide 90-91</strong><span class="yer-tutucu">[YER TUTUCU] 4. adımın özeti</span></li>
+    </ol>
+  </section>
+
+  <section class="katman" id="aciklama">
+    <h2><span class="no">2</span>Açıklama</h2>
+
+    <article class="ayet">
+      <div class="ayet-ust">
+        <strong>Bakara sûresi, 219. ayet</strong>
+        <button class="ses" type="button" data-ikon="oynat">Dinle</button>
+      </div>
+      <p class="arapca" lang="ar" dir="rtl" data-ornek-ayet></p>
+      <p class="meal"><span class="yer-tutucu">[KAYNAK GEREKLİ]</span> Meal metni, lisansı doğrulanan kaynaktan buraya gelecek.
+        <small>Meal: [KAYNAK GEREKLİ]</small></p>
+      <span class="ayet-alt">Kur'an metni: Tanzil Project (tanzil.net)</span>
+    </article>
+
+    <div class="olay">
+      <h3>İniş olayı</h3>
+      <p class="duzyazi"><span class="yer-tutucu">[KAYNAK GEREKLİ]</span> Ayetin hangi olay üzerine indiği burada anlatılır. Rivayet zayıfsa açıkça belirtilir.</p>
+      <span><span class="atif">Kaynak: [KAYNAK GEREKLİ]</span></span>
+    </div>
+
+    <h3>Hükme nasıl varıldı?</h3>
+    <ol class="adimlar">
+      <li>
+        <p class="duzyazi"><span class="yer-tutucu">[YER TUTUCU]</span> Hükme varışın ilk adımı. Metindeki
+          <button class="terim" type="button" aria-expanded="true">sebeb-i nüzûl</button> gibi altı noktalı terimlere dokununca kısa açıklama açılır.</p>
+        <ul class="etiketler"><li class="dayanak ayet" data-ikon="ayet">Ayet</li><li class="atif">Kaynak: [KAYNAK GEREKLİ]</li></ul>
+        <div class="terim-kutusu" role="note" style="grid-column: 2">
+          <strong>sebeb-i nüzûl</strong>
+          <span><span class="yer-tutucu">[YER TUTUCU]</span> Ortak sözlükteki kısa açıklama.</span>
+          <a href="#">Sözlükte aç</a>
+        </div>
+      </li>
+      <li>
+        <p class="duzyazi"><span class="yer-tutucu">[YER TUTUCU]</span> Hükme varışın ikinci adımı.</p>
+        <ul class="etiketler"><li class="dayanak hadis" data-ikon="hadis">Hadis</li><li class="atif">Kaynak: [KAYNAK GEREKLİ]</li></ul>
+      </li>
+    </ol>
+  </section>
+
+  <section class="katman" id="derin">
+    <h2><span class="no">3</span>Derin</h2>
+
+    <h3>Tefsir özetleri</h3>
+    <details class="acilir" open>
+      <summary>[KAYNAK GEREKLİ] Müfessir adı</summary>
+      <div>
+        <p class="duzyazi"><span class="yer-tutucu">[KAYNAK GEREKLİ]</span> Tefsirin bu ayet hakkındaki özeti.</p>
+        <span><span class="atif">Eser, cilt, sayfa: [KAYNAK GEREKLİ]</span></span>
+      </div>
+    </details>
+    <details class="acilir"><summary>[KAYNAK GEREKLİ] Müfessir adı</summary></details>
+
+    <h3>Mezhep görüşleri</h3>
+    <p class="uyari">Görüş ayrılığı olan yerler bu kutuda açıkça belirtilir. <span class="yer-tutucu">[YER TUTUCU]</span></p>
+    <div class="mezhepler" style="margin-top: var(--b3)">
+      <div class="mezhep"><strong>Hanefî</strong><span class="yer-tutucu">[KAYNAK GEREKLİ] Görüş</span></div>
+      <div class="mezhep"><strong>Şâfiî</strong><span class="yer-tutucu">[KAYNAK GEREKLİ] Görüş</span></div>
+      <div class="mezhep"><strong>Mâlikî</strong><span class="yer-tutucu">[KAYNAK GEREKLİ] Görüş</span></div>
+      <div class="mezhep"><strong>Hanbelî</strong><span class="yer-tutucu">[KAYNAK GEREKLİ] Görüş</span></div>
+    </div>
+
+    <h3>Kaynaklar</h3>
+    <ol class="kaynaklar">
+      <li>[KAYNAK GEREKLİ] Yazar, eser adı, baskı, cilt ve sayfa.</li>
+      <li>[KAYNAK GEREKLİ] Yazar, eser adı, baskı, cilt ve sayfa.</li>
+    </ol>
+  </section>
+
+  <div class="bolum-basligi">
+    <h2>Buradan nereye?</h2>
+    <p>İlgili üç soru</p>
+  </div>
+  <div class="izgara">
+    <a class="kart sorular" href="#"><span class="ust-etiket">Sorular</span><h3>Faiz yasağı hangi ayetlerle geldi?</h3><span class="gorsel-turu" data-ikon="zaman">Zaman çizgisi</span></a>
+    <a class="kart sorular" href="#"><span class="ust-etiket">Sorular</span><h3>Su bulunmayınca ne yapılır?</h3><span class="gorsel-turu" data-ikon="ayet">Ayet ve olay</span></a>
+    <a class="kart kelam" href="#"><span class="ust-etiket">Kelam</span><h3>Sebepler zinciri sonsuza kadar geri gidebilir mi?</h3><span class="gorsel-turu" data-ikon="domino">Domino animasyonu</span></a>
+  </div>
+
+  <footer class="alt-bilgi">
+    <span>Ücretsiz ve reklamsız. Sadaka-i câriye niyetiyle hazırlanmıştır.</span>
+    <span>Kur'an metni: Tanzil Project (tanzil.net) · Lisanslar · Hakkında</span>
+  </footer>
+</main>
+</body>
+</html>

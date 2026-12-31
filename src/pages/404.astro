@@ -1,0 +1,13 @@
+---
+import Temel from '../layouts/Temel.astro';
+import Dugme from '../components/ortak/Dugme.astro';
+import { yol } from '../lib/yollar';
+---
+
+<Temel baslik="Sayfa bulunamadı" dizinleme={false}>
+  <header class="sayfa-basligi">
+    <h1>Aradığın sayfa burada değil</h1>
+    <p>Adres değişmiş ya da içerik henüz yayımlanmamış olabilir.</p>
+  </header>
+  <Dugme href={yol('/')}>Ana sayfaya dön</Dugme>
+</Temel>

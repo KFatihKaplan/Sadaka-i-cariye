@@ -1,0 +1,84 @@
+/* TASARIM BELİRTEÇLERİ
+   Sitedeki bütün renk, boşluk, köşe ve yazı değerleri buradan gelir.
+   İki görünüm vardır (Ayarlar sayfasından seçilir), her birinin açık ve koyu teması:
+     data-tasarim="a"  → Kâğıt ve Mürekkep
+     data-tasarim="b"  → Çini
+   Bileşenler renk yazmaz, yalnız bu değişkenleri kullanır.
+   Yeni renk çifti eklerken kontrastı ölç: metin için en az 4,5:1 (WCAG AA). */
+
+:root {
+  --yazi-arayuz: "Inter Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --yazi-okuma: "Literata Variable", Georgia, "Times New Roman", serif;
+  --yazi-arapca: "Amiri Quran", "Amiri", "Noto Naskh Arabic", serif;
+
+  --b1: 4px; --b2: 8px; --b3: 12px; --b4: 16px; --b5: 24px; --b6: 32px; --b7: 48px; --b8: 72px;
+  --menu-genislik: 264px;
+  --icerik-genislik: 1080px;
+  --dokunma: 44px; /* en küçük dokunma hedefi */
+  --gecis: 0.15s ease;
+}
+
+/* ---------- A: Kâğıt ve Mürekkep ---------- */
+[data-tasarim="a"] {
+  --zemin: #FAF6EE; --yuzey: #FFFDF8; --yuzey-2: #F3ECDD;
+  --metin: #1F2A24; --metin-soluk: #55605A; --cizgi: #DDD3BE;
+  --vurgu: #1F5C4A; --vurgu-metin: #FFFFFF; --vurgu-yumusak: #E4EEE8;
+  --ikincil: #7A5C14; --sus: #B0892F;
+  --menu-zemin: #F3ECDD; --menu-metin: #1F2A24; --menu-soluk: #55605A; --menu-cizgi: #DDD3BE; --menu-secili: #E6DCC6;
+  --kahraman-zemin: transparent; --kahraman-metin: var(--metin); --kahraman-soluk: var(--metin-soluk); --kahraman-etiket: var(--ikincil);
+  --kahraman-dugme-zemin: var(--vurgu); --kahraman-dugme-metin: var(--vurgu-metin); --kahraman-dugme-cizgi: var(--vurgu);
+  --kahraman-bosluk: var(--b5) 0 var(--b6); --kahraman-yaricap: 0; --kahraman-alt-cizgi: 3px double var(--cizgi);
+  --yaricap: 6px; --yaricap-buyuk: 8px; --yaricap-dugme: 6px; --golge: none;
+  --kart-serit: 2px; --kart-kenar: var(--cizgi);
+  --yazi-baslik: var(--yazi-okuma); --baslik-agirlik: 600; --baslik-aralik: -0.01em;
+  --yazi-govde: var(--yazi-okuma);
+  --d-ayet: #1F6B4F; --d-hadis: #1E4F8F; --d-icma: #6B3FA0; --d-kiyas: #855600;
+  --bolum-sorular: var(--vurgu); --bolum-kitaplik: var(--vurgu); --bolum-kelam: var(--vurgu); --bolum-hadis-usulu: var(--vurgu);
+  --adim-1: var(--vurgu); --adim-2: var(--vurgu); --adim-3: var(--vurgu); --adim-4: var(--vurgu);
+  --rozet-zemin: transparent; --rozet-metin: var(--vurgu);
+  color-scheme: light;
+}
+[data-tasarim="a"][data-tema="koyu"] {
+  --zemin: #161A17; --yuzey: #1D231F; --yuzey-2: #242B26;
+  --metin: #E9E4D8; --metin-soluk: #A9B0A6; --cizgi: #353E37;
+  --vurgu: #6FBF9F; --vurgu-metin: #0F2119; --vurgu-yumusak: #22332B;
+  --ikincil: #D4B25E;
+  --menu-zemin: #1A1F1B; --menu-metin: #E9E4D8; --menu-soluk: #A9B0A6; --menu-cizgi: #353E37; --menu-secili: #262E28;
+  --d-ayet: #7FD1AE; --d-hadis: #8FB8FF; --d-icma: #C4A5F0; --d-kiyas: #E5B85C;
+  color-scheme: dark;
+}
+
+/* ---------- B: Çini ---------- */
+[data-tasarim="b"] {
+  --zemin: #F6F8FB; --yuzey: #FFFFFF; --yuzey-2: #EAF0F8;
+  --metin: #14213D; --metin-soluk: #4C5A75; --cizgi: #D9E1EC;
+  --vurgu: #1E4FA3; --vurgu-metin: #FFFFFF; --vurgu-yumusak: #E3ECFA;
+  --ikincil: #0B7480; --sus: #E4572E;
+  --menu-zemin: #14213D; --menu-metin: #E6ECF5; --menu-soluk: #A9B7D0; --menu-cizgi: #2A3A5C; --menu-secili: #22335A;
+  --kahraman-zemin: #1E4FA3; --kahraman-metin: #FFFFFF; --kahraman-soluk: #D5E2F7; --kahraman-etiket: #FFD3C4;
+  --kahraman-dugme-zemin: #FFFFFF; --kahraman-dugme-metin: #173F84; --kahraman-dugme-cizgi: #FFFFFF;
+  --kahraman-bosluk: var(--b6) var(--b5); --kahraman-yaricap: var(--yaricap-buyuk); --kahraman-alt-cizgi: 0;
+  --yaricap: 14px; --yaricap-buyuk: 22px; --yaricap-dugme: 999px;
+  --golge: 0 1px 2px rgba(20, 33, 61, .06), 0 8px 24px rgba(20, 33, 61, .08);
+  --kart-serit: 6px; --kart-kenar: transparent;
+  --yazi-baslik: var(--yazi-arayuz); --baslik-agirlik: 800; --baslik-aralik: -0.025em;
+  --yazi-govde: var(--yazi-arayuz);
+  --d-ayet: #116B4E; --d-hadis: #1E4FA3; --d-icma: #6B3FA0; --d-kiyas: #855600;
+  --bolum-sorular: #1E4FA3; --bolum-kitaplik: #0B7480; --bolum-kelam: #6B3FA0; --bolum-hadis-usulu: #B8431F;
+  --adim-1: var(--bolum-kitaplik); --adim-2: var(--bolum-sorular); --adim-3: var(--bolum-kelam); --adim-4: var(--bolum-hadis-usulu);
+  --rozet-zemin: var(--adim-renk, var(--vurgu)); --rozet-metin: var(--yuzey);
+  color-scheme: light;
+}
+[data-tasarim="b"][data-tema="koyu"] {
+  --zemin: #0E1626; --yuzey: #16213A; --yuzey-2: #1C2A47;
+  --metin: #E6ECF5; --metin-soluk: #A3B1C9; --cizgi: #2A3A5C;
+  --vurgu: #7FB2FF; --vurgu-metin: #0B1830; --vurgu-yumusak: #1B2C4E;
+  --ikincil: #5FD0DB; --sus: #FF8A65;
+  --menu-zemin: #0A111F; --menu-metin: #E6ECF5; --menu-soluk: #A3B1C9; --menu-cizgi: #22304D; --menu-secili: #16213A;
+  --kahraman-zemin: #1B3A7A; --kahraman-soluk: #CBD9F2;
+  --golge: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
+  --kart-kenar: var(--cizgi);
+  --d-ayet: #7FD1AE; --d-hadis: #8FB8FF; --d-icma: #C4A5F0; --d-kiyas: #E5B85C;
+  --bolum-sorular: #7FB2FF; --bolum-kitaplik: #5FD0DB; --bolum-kelam: #C4A5F0; --bolum-hadis-usulu: #FF8A65;
+  color-scheme: dark;
+}

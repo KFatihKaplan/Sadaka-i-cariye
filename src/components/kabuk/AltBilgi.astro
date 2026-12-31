@@ -1,0 +1,23 @@
+---
+// Her sayfanın altındaki bilgi: niyet, Kur'an metninin kaynağı (lisans şartı) ve yardımcı bağlantılar.
+import { yol } from '../../lib/yollar';
+---
+
+<footer class="alt-bilgi">
+  <p>Ücretsiz ve reklamsız. Sadaka-i câriye niyetiyle hazırlanmıştır.</p>
+  <p>
+    Kur'an metni: <a href="https://tanzil.net" rel="noopener">Tanzil Project (tanzil.net)</a>
+    · <a href={yol('/lisanslar/')}>Lisanslar</a>
+    · <a href={yol('/hakkinda/')}>Hakkında</a>
+    · <a href={yol('/ayarlar/')}>Ayarlar</a>
+  </p>
+</footer>
+
+<style>
+  .alt-bilgi {
+    margin-top: var(--b8); padding-top: var(--b5);
+    display: grid; gap: var(--b2);
+    border-top: 1px solid var(--cizgi); color: var(--metin-soluk); font-size: .85rem;
+  }
+  a { text-underline-offset: 3px; }
+</style>

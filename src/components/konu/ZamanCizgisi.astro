@@ -1,0 +1,52 @@
+---
+// ZAMAN ÇİZGİSİ: ayetlerin sırasını gösterir. Telefonda dikey, geniş ekranda yatay.
+// Animasyon yoktur; düz liste olduğu için ekran okuyucuda da sırayla okunur.
+import Metin from '../ortak/Metin.astro';
+
+interface Props {
+  adimlar: { baslik: string; ustYazi?: string; aciklama?: string; hedef?: string }[];
+}
+const { adimlar } = Astro.props;
+---
+
+<ol class="zaman" style={`--adet: ${adimlar.length}`} aria-label="Ayetlerin sırası">
+  {
+    adimlar.map((adim, sira) => (
+      <li style={`--adim-renk: var(--adim-${(sira % 4) + 1})`}>
+        {adim.ustYazi && <span class="ust">{adim.ustYazi}</span>}
+        <strong>{adim.hedef ? <a href={adim.hedef}>{adim.baslik}</a> : adim.baslik}</strong>
+        {adim.aciklama && <span class="aciklama"><Metin metin={adim.aciklama} /></span>}
+      </li>
+    ))
+  }
+</ol>
+
+<style>
+  .zaman {
+    counter-reset: adim; list-style: none; margin: var(--b5) 0 0; padding: var(--b5);
+    display: grid; background: var(--yuzey);
+    border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+  }
+  li { counter-increment: adim; position: relative; padding: 0 0 var(--b5) 48px; display: grid; gap: 2px; align-content: start; }
+  li:last-child { padding-bottom: 0; }
+  li::before {
+    content: counter(adim); position: absolute; left: 0; top: 0; z-index: 1;
+    width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%;
+    font: 700 .9rem var(--yazi-arayuz);
+    color: var(--rozet-metin); background: var(--rozet-zemin, var(--yuzey));
+    border: 2px solid var(--adim-renk, var(--vurgu));
+  }
+  :global([data-tasarim="a"]) li::before { background: var(--yuzey); }
+  li::after { content: ""; position: absolute; left: 15px; top: 32px; bottom: 0; width: 2px; background: var(--cizgi); }
+  li:last-child::after { display: none; }
+  .ust { font: 700 .72rem var(--yazi-arayuz); letter-spacing: .08em; text-transform: uppercase; color: var(--metin-soluk); }
+  strong { font-family: var(--yazi-baslik); font-size: 1.1rem; }
+  strong a { text-decoration-color: var(--cizgi); text-underline-offset: 4px; }
+  .aciklama { font-size: .92rem; line-height: 1.5; color: var(--metin-soluk); }
+
+  @media (min-width: 760px) {
+    .zaman { grid-template-columns: repeat(var(--adet), 1fr); }
+    li { padding: 48px var(--b4) 0 0; }
+    li::after { left: 32px; right: 0; top: 15px; bottom: auto; width: auto; height: 2px; }
+  }
+</style>

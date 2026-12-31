@@ -1,0 +1,292 @@
+---
+// KONU ŞABLONU: her konu sayfası üç katmandan oluşur.
+//   1. Özet     → kısa cevap ve görsel
+//   2. Açıklama → ayet, meal, iniş olayı, hükme nasıl varıldığı
+//   3. Derin    → tefsir özetleri, mezhep görüşleri, kaynaklar
+// Sayfa ilgili üç soruyla biter. İçerik src/content/konular/*.md dosyasından gelir.
+import { render } from 'astro:content';
+import Temel from './Temel.astro';
+import Atif from '../components/konu/Atif.astro';
+import AyetBlogu from '../components/konu/AyetBlogu.astro';
+import HadisKarti from '../components/konu/HadisKarti.astro';
+import SoruKarti from '../components/konu/SoruKarti.astro';
+import ZamanCizgisi from '../components/konu/ZamanCizgisi.astro';
+import DayanakEtiketi from '../components/ortak/DayanakEtiketi.astro';
+import Ikon from '../components/ortak/Ikon.astro';
+import Metin from '../components/ortak/Metin.astro';
+import { hadisGetir, ilgiliSorular, kaynakGetir, konulariGetir, type Konu } from '../lib/icerik';
+import { ayetAdi } from '../lib/kuran';
+import { yol } from '../lib/yollar';
+import { BOLUMLER, MEZHEP_ADLARI } from '../site';
+
+interface Props {
+  konu: Konu;
+}
+const { konu } = Astro.props;
+const v = konu.data;
+const nerede = `konular/${konu.id}`;
+const { Content } = await render(konu);
+const bolum = BOLUMLER.find((b) => b.id === v.bolum)!;
+const ilgili = ilgiliSorular(konu, await konulariGetir());
+
+const hadisleriCoz = (liste: { collection: 'hadisler'; id: string }[]) => Promise.all(liste.map((ref) => hadisGetir(ref, konu)));
+const ayetler = await Promise.all(
+  v.ayetler.map(async (a) => ({
+    ...a,
+    kimlik: `ayet-${a.ref.replace(/[:]/g, '-')}`,
+    olayHadisleri: a.inisOlayi ? await hadisleriCoz(a.inisOlayi.hadisler) : [],
+  }))
+);
+const adimlar = await Promise.all(v.hukumAdimlari.map(async (adim) => ({ ...adim, hadisKayitlari: await hadisleriCoz(adim.hadisler) })));
+
+// Sayfada atıf verilen bütün kaynakların listesi (tekrarsız)
+const kaynakKimlikleri = new Set<string>();
+const topla = (liste: { kaynak: { id: string } }[] = []) => liste.forEach((a) => kaynakKimlikleri.add(a.kaynak.id));
+for (const a of ayetler) {
+  topla(a.aciklamaAtiflari);
+  topla(a.inisOlayi?.atiflar);
+  a.olayHadisleri.forEach((h) => kaynakKimlikleri.add(h.data.kaynak.id));
+}
+for (const adim of adimlar) {
+  topla(adim.atiflar);
+  adim.hadisKayitlari.forEach((h) => kaynakKimlikleri.add(h.data.kaynak.id));
+}
+v.tefsirler.forEach((t) => topla(t.atiflar));
+v.mezhepler.forEach((m) => topla(m.atiflar));
+topla(v.gorusAyriligi?.atiflar);
+const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGetir({ collection: 'kaynaklar', id }, nerede)))).sort((a, b) =>
+  a.data.yazar.localeCompare(b.data.yazar, 'tr')
+);
+---
+
+<Temel baslik={v.baslik} aciklama={v.kisaCevap} durum={v.durum}>
+  <nav class="ekmek" aria-label="Konum"><a href={yol(`/${bolum.id}/`)}>{bolum.ad}</a> › {v.baslik}</nav>
+
+  <header class="konu-basligi">
+    <h1>{v.soru}</h1>
+    <ul class="etiketler" aria-label="Hükmün dayanağı">
+      {v.dayanaklar.map((tur) => <li><DayanakEtiketi tur={tur} /></li>)}
+    </ul>
+  </header>
+
+  <nav class="katmanlar" aria-label="Sayfa katmanları">
+    <a href="#ozet"><strong>1 · Özet</strong><span>Kısa cevap</span></a>
+    <a href="#aciklama"><strong>2 · Açıklama</strong><span>Ayet ve olay</span></a>
+    <a href="#derin"><strong>3 · Derin</strong><span>Tefsir, mezhepler</span></a>
+  </nav>
+
+  <section class="katman" id="ozet" aria-labelledby="ozet-baslik">
+    <h2 id="ozet-baslik"><span class="no">1</span>Özet</h2>
+    <p class="kisa-cevap"><Metin metin={v.kisaCevap} /></p>
+    {
+      v.gorsel.tur === 'zaman-cizgisi' && (
+        <ZamanCizgisi adimlar={ayetler.map((a) => ({ baslik: ayetAdi(a.ref), ustYazi: a.asama, aciklama: a.ozet, hedef: `#${a.kimlik}` }))} />
+      )
+    }
+  </section>
+
+  <section class="katman" id="aciklama" aria-labelledby="aciklama-baslik">
+    <h2 id="aciklama-baslik"><span class="no">2</span>Açıklama</h2>
+    {konu.body?.trim() && <div class="duzyazi giris"><Content /></div>}
+
+    {
+      ayetler.map((a) => (
+        <div class="ayet-grubu">
+          {a.asama && <p class="asama">{a.asama}</p>}
+          <AyetBlogu ref={a.ref} kimlik={a.kimlik} />
+          {(a.aciklama ?? a.ozet) && (
+            <div class="kutu">
+              <h3>Bu ayet ne getirdi?</h3>
+              <p class="duzyazi"><Metin metin={(a.aciklama ?? a.ozet)!} /></p>
+              {a.aciklamaAtiflari.map((atif) => <Atif atif={atif} nerede={nerede} />)}
+            </div>
+          )}
+          {a.inisOlayi && (
+            <div class="kutu">
+              <h3>İniş olayı</h3>
+              {a.inisOlayi.zayifRivayet && (
+                <p class="uyari"><Ikon ad="uyari" /><span>Bu rivayet zayıf veya tartışmalıdır; ayrıntısı aşağıdadır.</span></p>
+              )}
+              <p class="duzyazi"><Metin metin={a.inisOlayi.metin} /></p>
+              {a.inisOlayi.not && <p class="not"><Metin metin={a.inisOlayi.not} /></p>}
+              {a.olayHadisleri.map((hadis) => <HadisKarti hadis={hadis} />)}
+              {a.inisOlayi.atiflar.map((atif) => <Atif atif={atif} nerede={nerede} />)}
+            </div>
+          )}
+        </div>
+      ))
+    }
+
+    {
+      adimlar.length > 0 && (
+        <>
+          <h3 class="ara-baslik">Hükme nasıl varıldı?</h3>
+          <ol class="adimlar">
+            {adimlar.map((adim) => (
+              <li>
+                <div class="adim-ici">
+                  <p class="duzyazi"><Metin metin={adim.metin} /></p>
+                  <DayanakEtiketi tur={adim.dayanak} />
+                  {adim.hadisKayitlari.map((hadis) => <HadisKarti hadis={hadis} />)}
+                  {adim.atiflar.map((atif) => <Atif atif={atif} nerede={nerede} />)}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </>
+      )
+    }
+  </section>
+
+  <section class="katman" id="derin" aria-labelledby="derin-baslik">
+    <h2 id="derin-baslik"><span class="no">3</span>Derin</h2>
+
+    {
+      v.tefsirler.length > 0 && (
+        <>
+          <h3 class="ara-baslik">Tefsir özetleri</h3>
+          {v.tefsirler.map((tefsir, sira) => (
+            <details class="acilir" open={sira === 0}>
+              <summary>{tefsir.mufessir}</summary>
+              <div>
+                <p class="duzyazi"><Metin metin={tefsir.ozet} /></p>
+                {tefsir.atiflar.map((atif) => <Atif atif={atif} nerede={nerede} />)}
+              </div>
+            </details>
+          ))}
+        </>
+      )
+    }
+
+    {
+      (v.mezhepler.length > 0 || v.gorusAyriligi) && (
+        <>
+          <h3 class="ara-baslik">Mezhep görüşleri</h3>
+          {v.gorusAyriligi && (
+            <div class="ayrilik">
+              <strong>Görüş ayrılığı</strong>
+              <p><Metin metin={v.gorusAyriligi.metin} /></p>
+              {v.gorusAyriligi.atiflar.map((atif) => <Atif atif={atif} nerede={nerede} />)}
+            </div>
+          )}
+          <div class="mezhepler">
+            {v.mezhepler.map((m) => (
+              <div class="mezhep">
+                <strong>{MEZHEP_ADLARI[m.mezhep]}</strong>
+                <p><Metin metin={m.gorus} /></p>
+                {m.atiflar.map((atif) => <Atif atif={atif} nerede={nerede} />)}
+              </div>
+            ))}
+          </div>
+        </>
+      )
+    }
+
+    {
+      kaynaklar.length > 0 && (
+        <>
+          <h3 class="ara-baslik">Kaynaklar</h3>
+          <ol class="kaynaklar">
+            {kaynaklar.map((k) => (
+              <li>
+                {k.data.yazar}
+                {k.data.vefat && ` (ö. ${k.data.vefat})`}, <cite>{k.data.eser}</cite>
+                {k.data.baski && `, ${k.data.baski}`}.
+                {k.data.url && <a href={k.data.url} rel="noopener external">Kaynağı aç</a>}
+              </li>
+            ))}
+          </ol>
+        </>
+      )
+    }
+  </section>
+
+  {
+    ilgili.length > 0 && (
+      <>
+        <div class="bolum-basligi">
+          <h2>Buradan nereye?</h2>
+          <p>İlgili sorular</p>
+        </div>
+        <div class="izgara">{ilgili.map((k) => <SoruKarti konu={k} />)}</div>
+      </>
+    )
+  }
+</Temel>
+
+<style>
+  .ekmek { font-size: .85rem; color: var(--metin-soluk); margin-bottom: var(--b3); }
+  .ekmek a { text-underline-offset: 3px; }
+  .konu-basligi { display: grid; gap: var(--b4); margin-bottom: var(--b5); }
+  .konu-basligi h1 { font-size: clamp(1.9rem, 5.2vw, 3rem); max-width: 22ch; }
+  .etiketler { display: flex; flex-wrap: wrap; gap: var(--b2); list-style: none; margin: 0; padding: 0; }
+
+  .katmanlar { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--b1); margin-bottom: var(--b6); }
+  .katmanlar a { display: grid; gap: 2px; padding: var(--b3); min-height: 56px; text-decoration: none; }
+  .katmanlar strong { font-size: .95rem; color: var(--vurgu); }
+  .katmanlar span { font-size: .78rem; color: var(--metin-soluk); }
+  :global([data-tasarim="a"]) .katmanlar { border-bottom: 1px solid var(--cizgi); }
+  :global([data-tasarim="a"]) .katmanlar a { border-bottom: 3px solid transparent; margin-bottom: -1px; }
+  :global([data-tasarim="a"]) .katmanlar a:hover { border-bottom-color: var(--vurgu); }
+  :global([data-tasarim="b"]) .katmanlar { padding: var(--b1); background: var(--yuzey-2); border-radius: var(--yaricap); }
+  :global([data-tasarim="b"]) .katmanlar a { border-radius: calc(var(--yaricap) - 4px); }
+  :global([data-tasarim="b"]) .katmanlar a:hover { background: var(--yuzey); box-shadow: var(--golge); }
+
+  .katman { margin-bottom: var(--b7); }
+  .katman > h2 { display: flex; align-items: center; gap: var(--b3); font-size: 1.5rem; margin-bottom: var(--b4); }
+  .no {
+    display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%;
+    font: 700 .95rem var(--yazi-arayuz); letter-spacing: 0;
+    color: var(--rozet-metin); background: var(--rozet-zemin); border: 1.5px solid var(--vurgu);
+  }
+  .ara-baslik { font-size: 1.2rem; margin: var(--b6) 0 var(--b3); }
+  .giris { margin-bottom: var(--b5); }
+
+  .kisa-cevap {
+    padding: var(--b5); font: 1.2rem/1.55 var(--yazi-okuma);
+    background: var(--vurgu-yumusak); border-radius: var(--yaricap-buyuk);
+  }
+  :global([data-tasarim="a"]) .kisa-cevap { border-left: 3px solid var(--vurgu); border-radius: 0 var(--yaricap) var(--yaricap) 0; }
+
+  .ayet-grubu { display: grid; gap: var(--b4); margin-bottom: var(--b6); }
+  .asama { font: 700 .78rem var(--yazi-arayuz); letter-spacing: .08em; text-transform: uppercase; color: var(--ikincil); }
+  .kutu {
+    display: grid; gap: var(--b3); padding: var(--b5);
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk);
+  }
+  .kutu h3 { font-size: 1.05rem; }
+  .uyari, .not { display: flex; gap: var(--b2); align-items: flex-start; font-size: .92rem; color: var(--d-kiyas); }
+  .uyari {
+    padding: var(--b3) var(--b4); border-radius: var(--yaricap);
+    background: color-mix(in srgb, var(--d-kiyas) 10%, var(--yuzey)); border: 1px solid color-mix(in srgb, var(--d-kiyas) 35%, var(--yuzey));
+  }
+
+  .adimlar { counter-reset: adim; list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b3); }
+  .adimlar > li {
+    counter-increment: adim; display: grid; grid-template-columns: auto 1fr; gap: var(--b4);
+    padding: var(--b4); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap);
+  }
+  .adimlar > li::before { content: counter(adim) "."; font-family: var(--yazi-baslik); font-weight: 700; font-size: 1.1rem; color: var(--ikincil); }
+  .adim-ici { display: grid; gap: var(--b3); justify-items: start; min-width: 0; }
+  .adim-ici > :global(.hadis), .adim-ici > :global(.atif) { justify-self: stretch; }
+
+  .acilir { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap); margin-bottom: var(--b2); }
+  .acilir summary { padding: var(--b4); min-height: 48px; font-weight: 600; cursor: pointer; }
+  .acilir > div { padding: 0 var(--b4) var(--b4); display: grid; gap: var(--b3); }
+
+  .ayrilik {
+    display: grid; gap: var(--b2); padding: var(--b4); margin-bottom: var(--b3); border-radius: var(--yaricap);
+    background: color-mix(in srgb, var(--d-icma) 10%, var(--yuzey)); border: 1px solid color-mix(in srgb, var(--d-icma) 30%, var(--yuzey));
+  }
+  .ayrilik strong { color: var(--d-icma); }
+  .mezhepler { display: grid; gap: var(--b3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+  .mezhep {
+    display: grid; gap: var(--b2); align-content: start; padding: var(--b4);
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap);
+  }
+  .mezhep strong { font-family: var(--yazi-baslik); font-size: 1.05rem; }
+  .mezhep p, .ayrilik p { font-size: .98rem; }
+
+  .kaynaklar { padding-left: 1.4em; display: grid; gap: var(--b2); font-size: .95rem; }
+  .kaynaklar a { margin-left: var(--b2); color: var(--vurgu); text-underline-offset: 3px; }
+</style>

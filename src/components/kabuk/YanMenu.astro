@@ -1,0 +1,116 @@
+---
+// Site menüsü. Masaüstünde solda hep açık; telefonda hamburger düğmesiyle açılan çekmece.
+import Ikon, { type IkonAdi } from '../ortak/Ikon.astro';
+import Marka from './Marka.astro';
+import TemaDugmesi from './TemaDugmesi.astro';
+import { BOLUMLER } from '../../site';
+import { suankiMi, yol } from '../../lib/yollar';
+
+const ogeler: { ad: string; ikon: IkonAdi; hedef: string }[] = [
+  { ad: 'Ana sayfa', ikon: 'yildiz', hedef: '/' },
+  ...BOLUMLER.map((b) => ({ ad: b.ad, ikon: b.ikon as IkonAdi, hedef: `/${b.id}/` })),
+];
+const suanki = Astro.url.pathname;
+---
+
+<div class="perde" data-menu-perdesi hidden></div>
+<aside class="yan-menu" id="yan-menu" aria-label="Site menüsü">
+  <div class="ust">
+    <Marka />
+    <button class="kapat" type="button" data-menu-kapat><Ikon ad="kapat" /><span class="gorunmez">Menüyü kapat</span></button>
+  </div>
+  <nav aria-label="Bölümler">
+    <ul>
+      {
+        ogeler.map((oge) => (
+          <li>
+            <a href={yol(oge.hedef)} aria-current={suankiMi(suanki, oge.hedef) ? 'page' : undefined}>
+              <Ikon ad={oge.ikon} />
+              {oge.ad}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+  <div class="alt">
+    <a class="ayarlar" href={yol('/ayarlar/')} aria-current={suankiMi(suanki, '/ayarlar/') ? 'page' : undefined}>
+      <Ikon ad="ayarlar" />Ayarlar
+    </a>
+    <TemaDugmesi />
+    <span>Ücretsiz ve reklamsız.</span>
+  </div>
+</aside>
+
+<script>
+  // Çekmece yalnız dar ekranda devrededir. Kapalıyken "inert" yapılır ki
+  // klavye ve ekran okuyucu görünmeyen bağlantılara girmesin.
+  const menu = document.getElementById('yan-menu')!;
+  const dugme = document.querySelector<HTMLButtonElement>('[data-menu-dugmesi]');
+  const perde = document.querySelector<HTMLElement>('[data-menu-perdesi]')!;
+  const genis = matchMedia('(min-width: 900px)');
+  let acik = false;
+
+  function guncelle() {
+    const cekmece = !genis.matches;
+    document.documentElement.toggleAttribute('data-menu-acik', cekmece && acik);
+    menu.inert = cekmece && !acik;
+    perde.hidden = !(cekmece && acik);
+    dugme?.setAttribute('aria-expanded', String(cekmece && acik));
+  }
+  function ac() {
+    acik = true;
+    guncelle();
+    menu.querySelector<HTMLElement>('a, button')?.focus();
+  }
+  function kapat(odakGeriDon = true) {
+    if (!acik) return;
+    acik = false;
+    guncelle();
+    if (odakGeriDon) dugme?.focus();
+  }
+
+  dugme?.addEventListener('click', () => (acik ? kapat() : ac()));
+  perde.addEventListener('click', () => kapat());
+  menu.querySelector('[data-menu-kapat]')?.addEventListener('click', () => kapat());
+  document.addEventListener('keydown', (olay) => olay.key === 'Escape' && kapat());
+  genis.addEventListener('change', () => {
+    acik = false;
+    guncelle();
+  });
+  guncelle();
+</script>
+
+<style>
+  .yan-menu {
+    position: fixed; inset: 0 auto 0 0; z-index: 10;
+    width: min(86vw, 300px); padding: var(--b4);
+    display: flex; flex-direction: column; overflow-y: auto;
+    background: var(--menu-zemin); color: var(--menu-metin); border-right: 1px solid var(--menu-cizgi);
+    transform: translateX(-100%); visibility: hidden;
+    transition: transform .2s ease, visibility .2s;
+  }
+  :global([data-menu-acik]) .yan-menu { transform: none; visibility: visible; }
+  .perde { position: fixed; inset: 0; z-index: 9; background: rgba(0, 0, 0, .45); }
+  .ust { display: flex; align-items: center; justify-content: space-between; gap: var(--b3); }
+  .kapat {
+    display: inline-grid; place-items: center; width: var(--dokunma); height: var(--dokunma);
+    border: 1px solid var(--menu-cizgi); border-radius: var(--yaricap);
+    background: transparent; color: inherit; cursor: pointer;
+  }
+  ul { list-style: none; margin: var(--b5) 0 0; padding: 0; display: grid; gap: var(--b1); }
+  nav a, .ayarlar {
+    display: flex; align-items: center; gap: var(--b3);
+    min-height: var(--dokunma); padding: var(--b2) var(--b3);
+    border-radius: var(--yaricap); text-decoration: none; color: var(--menu-soluk); font-weight: 500;
+  }
+  nav a[aria-current="page"], .ayarlar[aria-current="page"] { background: var(--menu-secili); color: var(--menu-metin); font-weight: 650; }
+  nav a:hover, .ayarlar:hover { color: var(--menu-metin); }
+  .alt { margin-top: auto; padding-top: var(--b5); display: grid; gap: var(--b3); font-size: .85rem; color: var(--menu-soluk); }
+  .alt .ayarlar { font-size: 1rem; }
+
+  @media (min-width: 900px) {
+    .yan-menu { width: var(--menu-genislik); padding: var(--b5) var(--b4); transform: none; visibility: visible; transition: none; }
+    .kapat, .perde { display: none; }
+  }
+</style>

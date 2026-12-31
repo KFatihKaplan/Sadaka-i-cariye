@@ -1,0 +1,68 @@
+/* TEMEL STİLLER: sıfırlama, tipografi ve birkaç ortak yardımcı sınıf.
+   Bileşene özgü stiller kendi .astro dosyasında durur. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: var(--b7); }
+
+body {
+  margin: 0;
+  background: var(--zemin);
+  color: var(--metin);
+  font-family: var(--yazi-arayuz);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-family: var(--yazi-baslik);
+  font-weight: var(--baslik-agirlik);
+  letter-spacing: var(--baslik-aralik);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+p, ul, ol, figure { margin: 0; }
+a { color: inherit; }
+img, svg { max-width: 100%; }
+button, input { font: inherit; }
+
+:focus-visible { outline: 3px solid var(--sus); outline-offset: 2px; }
+
+/* Yalnız ekran okuyucuya görünen metin */
+.gorunmez {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+
+/* Uzun okuma metni */
+.duzyazi { font-family: var(--yazi-okuma); font-size: 1.08rem; line-height: 1.75; max-width: 66ch; }
+.duzyazi > * + * { margin-top: var(--b4); }
+.duzyazi a { color: var(--vurgu); }
+
+/* Doldurulmamış yer işareti: [KAYNAK GEREKLİ] */
+.eksik { color: var(--d-kiyas); font-style: italic; }
+
+.izgara { display: grid; gap: var(--b4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.izgara.dortlu { grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+
+.bolum-basligi {
+  display: flex; align-items: baseline; justify-content: space-between; gap: var(--b4); flex-wrap: wrap;
+  margin: var(--b7) 0 var(--b4);
+}
+.bolum-basligi h2 { font-size: 1.5rem; }
+.bolum-basligi p { color: var(--metin-soluk); font-size: .9rem; }
+[data-tasarim="a"] .bolum-basligi { border-bottom: 1px solid var(--cizgi); padding-bottom: var(--b2); }
+
+.sayfa-basligi { display: grid; gap: var(--b3); margin-bottom: var(--b6); }
+.sayfa-basligi h1 { font-size: clamp(1.9rem, 5.2vw, 3rem); }
+.sayfa-basligi p { font-family: var(--yazi-govde); font-size: 1.1rem; color: var(--metin-soluk); max-width: 60ch; }
+
+.bos-durum {
+  padding: var(--b6) var(--b5); text-align: center; color: var(--metin-soluk);
+  background: var(--yuzey); border: 1px dashed var(--cizgi); border-radius: var(--yaricap-buyuk);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,12 @@
+{
+  "dosya": "quran-uthmani.txt",
+  "kaynak": "Tanzil Project",
+  "adres": "https://tanzil.net",
+  "indirmeAdresi": "https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2&agree=true",
+  "surum": "Uthmani, Version 1.1",
+  "lisans": "Creative Commons Attribution 3.0 (birebir kopya; değiştirmek yasak)",
+  "lisansAdresi": "https://tanzil.net/docs/Text_License",
+  "indirmeTarihi": "2026-12-31",
+  "ayetSayisi": 6236,
+  "sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
+}

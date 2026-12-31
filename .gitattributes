@@ -1,0 +1,7 @@
+# Metin dosyaları her yerde LF ile saklansın (Windows uyarılarını ve gereksiz farkları önler).
+* text=auto eol=lf
+# Kur'an metni bayt bayt korunmalı: git satır sonlarını dönüştürmesin.
+src/data/kuran/*.txt -text
+*.woff2 binary
+*.ttf binary
+*.png binary

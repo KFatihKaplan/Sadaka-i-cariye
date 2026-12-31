@@ -1,0 +1,48 @@
+---
+// ATIF: bir iddianın kaynağı. Doğrulamayı kolaylaştırmak için kaynağın adresini
+// ve özgün dildeki birebir alıntıyı da gösterir ("Özgün metni göster").
+import type { CollectionEntry } from 'astro:content';
+import ArapcaMetin from '../ortak/ArapcaMetin.astro';
+import Ikon from '../ortak/Ikon.astro';
+import { kaynakGetir } from '../../lib/icerik';
+
+interface Props {
+  atif: CollectionEntry<'konular'>['data']['hukumAdimlari'][number]['atiflar'][number];
+  /** Hata iletisinde hangi içerikte olduğunu göstermek için. */
+  nerede: string;
+}
+const { atif, nerede } = Astro.props;
+const kaynak = await kaynakGetir(atif.kaynak, nerede);
+const kunye = `${kaynak.data.yazar}, ${kaynak.data.eser}, ${atif.yer}`;
+---
+
+<span class="atif">
+  <span class="kunye">
+    {atif.url ? <a href={atif.url} rel="noopener external">{kunye}<Ikon ad="dis" etiket="(dış bağlantı)" /></a> : kunye}
+  </span>
+  {
+    atif.alinti && (
+      <details>
+        <summary>Özgün metni göster</summary>
+        {atif.alintiDili === 'ar' ? (
+          <ArapcaMetin boyut="alinti" etiket="blockquote">{atif.alinti}</ArapcaMetin>
+        ) : (
+          <blockquote class="turkce">{atif.alinti}</blockquote>
+        )}
+      </details>
+    )
+  }
+</span>
+
+<style>
+  .atif { display: grid; gap: var(--b1); font: .85rem/1.5 var(--yazi-arayuz); color: var(--metin-soluk); }
+  .kunye::before { content: "Kaynak: "; font-weight: 600; }
+  a { text-underline-offset: 3px; }
+  a :global(.ikon) { width: 13px; height: 13px; margin-left: 4px; vertical-align: -1px; }
+  summary { cursor: pointer; color: var(--vurgu); font-weight: 600; min-height: 28px; width: fit-content; }
+  details :global(blockquote) {
+    margin: var(--b2) 0 0; padding: var(--b3) var(--b4);
+    color: var(--metin); background: var(--yuzey-2); border-radius: var(--yaricap);
+  }
+  .turkce { font: 1rem/1.7 var(--yazi-okuma); }
+</style>

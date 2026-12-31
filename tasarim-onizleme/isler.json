@@ -1,0 +1,162 @@
+[
+ {
+  "dosya": "tasarim-onizleme/maket/anasayfa.html",
+  "sorgu": "?tasarim=a&tema=acik&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/a-anasayfa-telefon-acik.png",
+  "genislik": 390,
+  "yukseklik": 844,
+  "olcek": 2,
+  "mobil": true,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/anasayfa.html",
+  "sorgu": "?tasarim=a&tema=koyu&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/a-anasayfa-telefon-koyu.png",
+  "genislik": 390,
+  "yukseklik": 844,
+  "olcek": 2,
+  "mobil": true,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/anasayfa.html",
+  "sorgu": "?tasarim=a&tema=acik&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/a-anasayfa-masaustu-acik.png",
+  "genislik": 1280,
+  "yukseklik": 800,
+  "olcek": 1,
+  "mobil": false,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/anasayfa.html",
+  "sorgu": "?tasarim=a&tema=koyu&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/a-anasayfa-masaustu-koyu.png",
+  "genislik": 1280,
+  "yukseklik": 800,
+  "olcek": 1,
+  "mobil": false,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/konu.html",
+  "sorgu": "?tasarim=a&tema=acik&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/a-konu-telefon-acik.png",
+  "genislik": 390,
+  "yukseklik": 844,
+  "olcek": 2,
+  "mobil": true,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/konu.html",
+  "sorgu": "?tasarim=a&tema=koyu&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/a-konu-telefon-koyu.png",
+  "genislik": 390,
+  "yukseklik": 844,
+  "olcek": 2,
+  "mobil": true,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/konu.html",
+  "sorgu": "?tasarim=a&tema=acik&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/a-konu-masaustu-acik.png",
+  "genislik": 1280,
+  "yukseklik": 800,
+  "olcek": 1,
+  "mobil": false,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/konu.html",
+  "sorgu": "?tasarim=a&tema=koyu&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/a-konu-masaustu-koyu.png",
+  "genislik": 1280,
+  "yukseklik": 800,
+  "olcek": 1,
+  "mobil": false,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/anasayfa.html",
+  "sorgu": "?tasarim=b&tema=acik&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/b-anasayfa-telefon-acik.png",
+  "genislik": 390,
+  "yukseklik": 844,
+  "olcek": 2,
+  "mobil": true,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/anasayfa.html",
+  "sorgu": "?tasarim=b&tema=koyu&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/b-anasayfa-telefon-koyu.png",
+  "genislik": 390,
+  "yukseklik": 844,
+  "olcek": 2,
+  "mobil": true,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/anasayfa.html",
+  "sorgu": "?tasarim=b&tema=acik&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/b-anasayfa-masaustu-acik.png",
+  "genislik": 1280,
+  "yukseklik": 800,
+  "olcek": 1,
+  "mobil": false,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/anasayfa.html",
+  "sorgu": "?tasarim=b&tema=koyu&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/b-anasayfa-masaustu-koyu.png",
+  "genislik": 1280,
+  "yukseklik": 800,
+  "olcek": 1,
+  "mobil": false,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/konu.html",
+  "sorgu": "?tasarim=b&tema=acik&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/b-konu-telefon-acik.png",
+  "genislik": 390,
+  "yukseklik": 844,
+  "olcek": 2,
+  "mobil": true,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/konu.html",
+  "sorgu": "?tasarim=b&tema=koyu&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/b-konu-telefon-koyu.png",
+  "genislik": 390,
+  "yukseklik": 844,
+  "olcek": 2,
+  "mobil": true,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/konu.html",
+  "sorgu": "?tasarim=b&tema=acik&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/b-konu-masaustu-acik.png",
+  "genislik": 1280,
+  "yukseklik": 800,
+  "olcek": 1,
+  "mobil": false,
+  "tamSayfa": true
+ },
+ {
+  "dosya": "tasarim-onizleme/maket/konu.html",
+  "sorgu": "?tasarim=b&tema=koyu&cekim=1",
+  "cikti": "tasarim-onizleme/goruntuler/b-konu-masaustu-koyu.png",
+  "genislik": 1280,
+  "yukseklik": 800,
+  "olcek": 1,
+  "mobil": false,
+  "tamSayfa": true
+ }
+]

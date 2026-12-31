@@ -1,0 +1,73 @@
+---
+// HADİS KARTI: sitede hadis yalnız bu bileşenle gösterilir.
+// Her kartta kitap, numara, sıhhat derecesi ve bu hükmü kimin verdiği yazar.
+import ArapcaMetin from '../ortak/ArapcaMetin.astro';
+import DurumRozeti from '../ortak/DurumRozeti.astro';
+import Ikon from '../ortak/Ikon.astro';
+import Metin from '../ortak/Metin.astro';
+import { kaynakGetir, taslaklarGorunur, type Hadis } from '../../lib/icerik';
+
+interface Props {
+  hadis: Hadis;
+}
+const { hadis } = Astro.props;
+const v = hadis.data;
+const kaynak = await kaynakGetir(v.kaynak, `hadisler/${hadis.id}`);
+const SIHHAT = {
+  sahih: 'Sahih',
+  'hasen-sahih': 'Hasen-sahih',
+  hasen: 'Hasen',
+  zayif: 'Zayıf',
+  mevzu: 'Mevzû (uydurma)',
+  belirtilmemis: 'Derecesi belirtilmemiş',
+} as const;
+const kunye = `${kaynak.data.yazar}, ${kaynak.data.eser}, no: ${v.numara}`;
+---
+
+<article class:list={['hadis', v.sihhat]}>
+  <header>
+    <span class="kunye">
+      {v.url ? <a href={v.url} rel="noopener external">{kunye}<Ikon ad="dis" etiket="(dış bağlantı)" /></a> : kunye}
+    </span>
+    {taslaklarGorunur && <DurumRozeti durum={v.durum} />}
+  </header>
+  <p class="ceviri"><Metin metin={v.ceviri} /></p>
+  <details>
+    <summary>Arapça metni göster</summary>
+    <ArapcaMetin boyut="alinti">{v.arapca}</ArapcaMetin>
+  </details>
+  <dl>
+    {v.ravi && <div><dt>Râvi</dt><dd>{v.ravi}</dd></div>}
+    {v.bolum && <div><dt>Bölüm</dt><dd><span class="bolum" lang="ar" dir="rtl">{v.bolum}</span></dd></div>}
+    <div><dt>Sıhhat</dt><dd><strong>{SIHHAT[v.sihhat]}</strong> · <Metin metin={v.hukmuVeren} /></dd></div>
+    <div><dt>Numaralandırma</dt><dd>{v.numaralandirma}</dd></div>
+    {v.digerKaynaklar.length > 0 && <div><dt>Diğer kaynaklar</dt><dd>{v.digerKaynaklar.join(' · ')}</dd></div>}
+    {v.not && <div class="not"><dt>Not</dt><dd><Metin metin={v.not} /></dd></div>}
+  </dl>
+  {v.ceviriTuru === 'editor-meali' && <p class="aciklama">Türkçesi kelime kelime çeviri değil, sitenin kendi ifadesiyle anlam aktarımıdır.</p>}
+</article>
+
+<style>
+  .hadis {
+    display: grid; gap: var(--b3); padding: var(--b4) var(--b5);
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-left: 3px solid var(--d-hadis);
+    border-radius: var(--yaricap);
+  }
+  .hadis.zayif, .hadis.mevzu { border-left-color: var(--d-kiyas); }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: var(--b3); flex-wrap: wrap; }
+  .kunye { font: 600 .85rem var(--yazi-arayuz); color: var(--d-hadis); }
+  .kunye a { text-underline-offset: 3px; }
+  .kunye :global(.ikon) { width: 13px; height: 13px; margin-left: 4px; vertical-align: -1px; }
+  .ceviri { font: 1.05rem/1.7 var(--yazi-okuma); }
+  summary { cursor: pointer; color: var(--vurgu); font: 600 .85rem var(--yazi-arayuz); min-height: 28px; width: fit-content; }
+  details :global(.arapca) { margin-top: var(--b2); padding: var(--b3) var(--b4); background: var(--yuzey-2); border-radius: var(--yaricap); }
+  dl { margin: 0; display: grid; gap: var(--b1); font-size: .85rem; color: var(--metin-soluk); }
+  dl div { display: grid; grid-template-columns: 9.5em 1fr; gap: var(--b2); }
+  dt { font-weight: 600; }
+  dd { margin: 0; }
+  dd strong { color: var(--metin); }
+  .bolum { font: 1.05rem/1.9 var(--yazi-arapca); unicode-bidi: isolate; }
+  .not dd { color: var(--d-kiyas); }
+  .aciklama { font-size: .78rem; color: var(--metin-soluk); }
+  @media (max-width: 520px) { dl div { grid-template-columns: 1fr; gap: 0; } }
+</style>

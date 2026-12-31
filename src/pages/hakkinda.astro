@@ -1,0 +1,46 @@
+---
+import Temel from '../layouts/Temel.astro';
+import { yol } from '../lib/yollar';
+import { SITE } from '../site';
+---
+
+<Temel baslik="Hakkında" aciklama={`${SITE.ad} nedir, içerik nasıl hazırlanır ve nasıl onaylanır?`}>
+  <header class="sayfa-basligi">
+    <h1>Hakkında</h1>
+    <p>{SITE.slogan}</p>
+  </header>
+
+  <div class="duzyazi">
+    <p>
+      {SITE.ad}, Kur'an, kelam ve hadis usulünü sade ve görsel biçimde anlatmayı amaçlayan bir eğitim sitesidir.
+      Tamamen ücretsizdir; reklam, üyelik ve izleme yoktur. Sadaka-i câriye niyetiyle hazırlanmaktadır.
+    </p>
+
+    <h2>İçerik nasıl hazırlanıyor?</h2>
+    <p>
+      Her konu bir soruyla başlar ve üç katmanda anlatılır: kısa bir özet, ayet ve olayla açıklama, ardından
+      tefsir özetleri ve mezhep görüşleriyle derin katman. Hükmün dayanağı (ayet, hadis, icma, kıyas) etiketle gösterilir.
+    </p>
+    <p>
+      Hiçbir bilgi ezberden yazılmaz. Her iddianın yanında kaynağı, cilt ve sayfası, kaynağın açılabileceği adres ve
+      özgün dildeki alıntı yer alır. Görüş ayrılıkları ve zayıf rivayetler açıkça belirtilir.
+    </p>
+
+    <h2>Kim onaylıyor?</h2>
+    <p>
+      Taslaklar bir ilahiyatçı tarafından kaynaklarıyla karşılaştırılarak incelenir. Yalnız onaylanan içerik bu sitede
+      yayımlanır. Bir hata görürseniz düzeltilmesi için bildirmeniz bizi sevindirir.
+    </p>
+
+    <h2>Kaynaklar ve lisanslar</h2>
+    <p>
+      Kur'an metni Tanzil Project'ten değiştirilmeden alınmıştır. Kullanılan bütün metin, yazı tipi ve diğer
+      malzemelerin lisansı <a href={yol('/lisanslar/')}>Lisanslar</a> sayfasında listelenir. Telif durumu belirsiz
+      hiçbir malzeme kullanılmaz.
+    </p>
+  </div>
+</Temel>
+
+<style>
+  h2 { font-size: 1.35rem; margin-top: var(--b6); }
+</style>

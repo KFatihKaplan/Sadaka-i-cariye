@@ -1,0 +1,55 @@
+# Siteyi derler ve GitHub Pages'e yayımlar.
+# main dalına her gönderimde çalışır; elle de başlatılabilir (Actions sekmesi → "Run workflow").
+# Önkoşul: Depo ayarları → Pages → Source: "GitHub Actions".
+name: Yayın
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Aynı anda tek yayın çalışsın; yarıda kalan yayın iptal edilmesin.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci
+      - name: İçerik denetimi
+        run: npm run denetle
+      - name: Tür ve şablon denetimi
+        run: npm run kontrol
+      - id: pages
+        uses: actions/configure-pages@v6
+      - name: Derle (yalnız onaylı içerik)
+        run: npm run build
+        env:
+          # Adres ve alt yol GitHub'dan gelir; kullanıcı adı ve depo adı koda yazılmaz.
+          SITE_ADRESI: ${{ steps.pages.outputs.origin }}
+          ALT_YOL: ${{ steps.pages.outputs.base_path }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  yayimla:
+    needs: derle
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    steps:
+      - id: yayin
+        uses: actions/deploy-pages@v5

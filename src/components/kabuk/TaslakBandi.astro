@@ -1,0 +1,26 @@
+---
+// Onaylanmamış içeriğin üstünde çıkan uyarı. Canlı sitede taslak sayfa hiç üretilmez;
+// bu bant yalnız yerel önizlemede görünür.
+import Ikon from '../ortak/Ikon.astro';
+import { DURUM_ADLARI } from '../../site';
+
+interface Props {
+  durum: 'taslak' | 'incelemede';
+}
+const { durum } = Astro.props;
+---
+
+<p class="taslak-bandi" role="note">
+  <Ikon ad="uyari" />
+  <span><strong>{DURUM_ADLARI[durum].toLocaleUpperCase('tr')}</strong> – bu içerik henüz onaylanmadı. Canlı sitede görünmez.</span>
+</p>
+
+<style>
+  .taslak-bandi {
+    display: flex; align-items: center; gap: var(--b2);
+    padding: var(--b2) var(--b4); margin-bottom: var(--b5);
+    border-radius: var(--yaricap); font-size: .9rem; font-weight: 500; color: var(--d-kiyas);
+    background: color-mix(in srgb, var(--d-kiyas) 12%, var(--yuzey));
+    border: 1px dashed color-mix(in srgb, var(--d-kiyas) 55%, var(--yuzey));
+  }
+</style>

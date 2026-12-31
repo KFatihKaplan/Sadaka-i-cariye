@@ -1,0 +1,24 @@
+---
+// Hükmün dayanağını gösteren etiket: ayet, hadis, icma veya kıyas.
+// Renk tek başına anlam taşımaz; her etikette simge ve yazı da vardır.
+import Ikon from './Ikon.astro';
+import { DAYANAK_ADLARI, type Dayanak } from '../../site';
+
+interface Props {
+  tur: Dayanak;
+}
+const { tur } = Astro.props;
+---
+
+<span class="dayanak" style={`--d: var(--d-${tur})`}><Ikon ad={tur} />{DAYANAK_ADLARI[tur]}</span>
+
+<style>
+  .dayanak {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 3px 10px 3px 8px; border-radius: 999px;
+    font: 600 .8rem var(--yazi-arayuz); color: var(--d);
+    background: color-mix(in srgb, var(--d) 12%, var(--yuzey));
+    border: 1px solid color-mix(in srgb, var(--d) 35%, var(--yuzey));
+  }
+  .dayanak :global(.ikon) { width: 15px; height: 15px; }
+</style>

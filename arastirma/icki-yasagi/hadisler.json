@@ -1,0 +1,579 @@
+{
+  "konu": "icki-yasagi/hadisler",
+  "tarih": "2026-12-31",
+  "kayitlar": [
+    {
+      "id": "omer-dua-ebu-davud-3670",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "2:219; 4:43; 5:91",
+      "eser": "Sünen-i Ebû Dâvûd",
+      "yazar": "Ebû Dâvûd es-Sicistânî",
+      "bolum": "كتاب الأشربة — باب فِي تَحْرِيمِ الْخَمْرِ",
+      "numara": "3670",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 27, Hadis 2",
+      "ravi": "Ömer b. el-Hattâb",
+      "ozgun_metin": "حَدَّثَنَا عَبَّادُ بْنُ مُوسَى الْخُتَّلِيُّ، أَخْبَرَنَا إِسْمَاعِيلُ، - يَعْنِي ابْنَ جَعْفَرٍ - عَنْ إِسْرَائِيلَ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرٍو، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ لَمَّا نَزَلَ تَحْرِيمُ الْخَمْرِ قَالَ عُمَرُ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شِفَاءً فَنَزَلَتِ الآيَةُ الَّتِي فِي الْبَقَرَةِ { يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ } الآيَةَ قَالَ فَدُعِيَ عُمَرُ فَقُرِئَتْ عَلَيْهِ قَالَ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شِفَاءً فَنَزَلَتِ الآيَةُ الَّتِي فِي النِّسَاءِ { يَا أَيُّهَا الَّذِينَ آمَنُوا لاَ تَقْرَبُوا الصَّلاَةَ وَأَنْتُمْ سُكَارَى } فَكَانَ مُنَادِي رَسُولِ اللَّهِ صلى الله عليه وسلم إِذَا أُقِيمَتِ الصَّلاَةُ يُنَادِي أَلاَ لاَ يَقْرَبَنَّ الصَّلاَةَ سَكْرَانُ فَدُعِيَ عُمَرُ فَقُرِئَتْ عَلَيْهِ فَقَالَ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شِفَاءً فَنَزَلَتْ هَذِهِ الآيَةُ { فَهَلْ أَنْتُمْ مُنْتَهُونَ } قَالَ عُمَرُ انْتَهَيْنَا .",
+      "sihhat": "Sahih (el-Elbânî); isnadı sahih (Arnaût). Muhalif görüş: munkatı‘ (el-Vâdiî).",
+      "hukmu_veren": "el-Elbânî, Sahîhu Ebî Dâvûd 3670; Şuayb el-Arnaût, Sünen-i Ebî Dâvûd tahkiki, s. 514; el-Vâdiî, Ehâdîs mu‘alle 317 (Dorar üzerinden)",
+      "url": [
+        "https://sunnah.com/abudawud:3670",
+        "https://shamela.ws/book/117359/3094",
+        "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A8%D9%8A%D9%86%20%D9%84%D9%86%D8%A7%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AE%D9%85%D8%B1"
+      ],
+      "turkce_aktarim": "Ömer b. el-Hattâb anlatıyor: İçkinin haram kılınması indiğinde Ömer, “Allah’ım! İçki hakkında bize şifa verici (yeterli) bir açıklama yap” dedi. Bunun üzerine Bakara sûresindeki “Sana içkiyi ve kumarı sorarlar. De ki: O ikisinde büyük bir günah vardır…” âyeti indi. Ömer çağrıldı ve âyet ona okundu. Yine, “Allah’ım! İçki hakkında bize şifa verici bir açıklama yap” dedi. Bunun üzerine Nisâ sûresindeki “Ey iman edenler! Sarhoşken namaza yaklaşmayın…” âyeti indi. Artık namaz için kamet getirildiğinde Resûlullah’ın (s.a.v.) münâdîsi, “Dikkat edin, sarhoş olan namaza yaklaşmasın!” diye seslenirdi. Ömer çağrıldı ve âyet ona okundu. Yine, “Allah’ım! İçki hakkında bize şifa verici bir açıklama yap” dedi. Bunun üzerine şu âyet indi: “Artık vazgeçtiniz değil mi?” Ömer, “Vazgeçtik” dedi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Aynı rivayet hakkında ihtilaf: Ebû Meysere’nin (Amr b. Şürahbîl) Hz. Ömer’den işitip işitmediği tartışılmıştır. Ebû Zür‘a “mürsel” demiş, Tirmizî mürsel tariki daha sahih bulmuş, el-Vâdiî “ricali sahih ricalidir ama munkatı‘dır” demiştir; Ebû Hâtim işitmeyi kabul etmiş, Ali b. el-Medînî, Hâkim, Ahmed Şâkir, el-Elbânî ve Arnaût sahih saymıştır. “Lemmâ nezele tahrîmü’l-hamr” ifadesi hakkında Müsned muhakkikleri şu açıklamayı verir: Allah içkinin haramlığını indirmeyi murad ettiğinde veya indirmesi yaklaştığında. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "omer-dua-tirmizi-3049",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "2:219; 4:43; 5:91",
+      "eser": "Câmiu’t-Tirmizî (Sünen)",
+      "yazar": "Tirmizî",
+      "bolum": "كتاب تفسير القرآن عن رسول الله صلى الله عليه وسلم — باب وَمِنْ سُورَةِ الْمَائِدَةِ",
+      "numara": "3049",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 47, Hadis 101",
+      "ravi": "Ömer b. el-Hattâb",
+      "ozgun_metin": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ، أَخْبَرَنَا مُحَمَّدُ بْنُ يُوسُفَ، أَخْبَرَنَا إِسْرَائِيلُ، حَدَّثَنَا أَبُو إِسْحَاقَ، عَنْ عَمْرِو بْنِ شُرَحْبِيلَ أَبِي مَيْسَرَةَ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، أَنَّهُ قَالَ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانَ شِفَاءٍ فَنَزَلَتِ الَّتِي فِي الْبَقَرَةِ : ( يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ ) الآيَةَ فَدُعِيَ عُمَرُ فَقُرِئَتْ عَلَيْهِ فَقَالَ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانَ شِفَاءٍ فَنَزَلَتِ الَّتِي فِي النِّسَاءِأَيُّهَا الَّذِينَ آمَنُوا لاَ تَقْرَبُوا الصَّلاَةَ وَأَنْتُمْ سُكَارَى ) فَدُعِيَ عُمَرُ فَقُرِئَتْ عَلَيْهِ فَقَالَ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانَ شِفَاءٍ فَنَزَلَتِ الَّتِي فِي الْمَائِدَةِ : ( إِنَّمَا يُرِيدُ الشَّيْطَانُ أَنْ يُوقِعَ بَيْنَكُمُ الْعَدَاوَةَ وَالْبَغْضَاءَ فِي الْخَمْرِ وَالْمَيْسِرِ ) إِلَى قَوْلِهِ ( فَهَلْ أَنْتُمْ مُنْتَهُونَ ) فَدُعِيَ عُمَرُ فَقُرِئَتْ عَلَيْهِ فَقَالَ انْتَهَيْنَا انْتَهَيْنَا . قَالَ أَبُو عِيسَى وَقَدْ رُوِيَ عَنْ إِسْرَائِيلَ هَذَا الْحَدِيثُ مُرْسَلٌ . حَدَّثَنَا مُحَمَّدُ بْنُ الْعَلاَءِ، حَدَّثَنَا وَكِيعٌ، عَنْ إِسْرَائِيلَ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي مَيْسَرَةَ، عَمْرِو بْنِ شُرَحْبِيلَ أَنَّ عُمَرَ بْنَ الْخَطَّابِ، قَالَ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانَ شِفَاءٍ . فَذَكَرَ نَحْوَهُ وَهَذَا أَصَحُّ مِنْ حَدِيثِ مُحَمَّدِ بْنِ يُوسُفَ .",
+      "sihhat": "İhtilaflı: Tirmizî mürsel tariki daha sahih bulur; el-Elbânî sahih; Darussalam baskısı zayıf (da‘îf).",
+      "hukmu_veren": "Tirmizî (Sünen, 3049, metin içinde); el-Elbânî, Sahîhu’t-Tirmizî 3049 (Dorar üzerinden); Darussalam (sunnah.com)",
+      "url": [
+        "https://sunnah.com/tirmidhi:3049",
+        "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A8%D9%8A%D9%86%20%D9%84%D9%86%D8%A7%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AE%D9%85%D8%B1"
+      ],
+      "turkce_aktarim": "Ömer b. el-Hattâb, “Allah’ım! İçki hakkında bize şifa verici bir açıklama yap” dedi. Bakara sûresindeki “Sana içkiyi ve kumarı sorarlar…” âyeti indi; Ömer çağrılıp âyet ona okundu. “Allah’ım! İçki hakkında bize şifa verici bir açıklama yap” dedi. Nisâ sûresindeki “Ey iman edenler! Sarhoşken namaza yaklaşmayın” âyeti indi; Ömer çağrılıp âyet ona okundu. “Allah’ım! İçki hakkında bize şifa verici bir açıklama yap” dedi. Mâide sûresindeki “Şeytan, içki ve kumarla aranıza ancak düşmanlık ve kin sokmak ister…” âyeti, “Artık vazgeçtiniz değil mi?” kısmına kadar indi; Ömer çağrılıp âyet ona okundu. “Vazgeçtik, vazgeçtik” dedi. Ebû Îsâ (Tirmizî) dedi ki: Bu hadis İsrâîl’den mürsel olarak da rivayet edilmiştir. (Tirmizî ikinci tariki verdikten sonra: “Bu, Muhammed b. Yûsuf’un hadisinden daha sahihtir.”)",
+      "dogrulama": "kismen",
+      "notlar": "Aynı rivayet hakkında ihtilaf: Ebû Meysere’nin (Amr b. Şürahbîl) Hz. Ömer’den işitip işitmediği tartışılmıştır. Ebû Zür‘a “mürsel” demiş, Tirmizî mürsel tariki daha sahih bulmuş, el-Vâdiî “ricali sahih ricalidir ama munkatı‘dır” demiştir; Ebû Hâtim işitmeyi kabul etmiş, Ali b. el-Medînî, Hâkim, Ahmed Şâkir, el-Elbânî ve Arnaût sahih saymıştır. sunnah.com metninde Nisâ âyetinin başında dizgi hatası var (âyetin başındaki “yâ” düşmüş, parantez açılmamış); metin olduğu gibi kopyalandı, yayımlanacaksa basılı nüshadan düzeltilmeli. Bazı baskılarda numarası 3301/3302’dir (Arnaût’un atfı). Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "omer-dua-nesai-5540",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "2:219; 4:43; 5:91",
+      "eser": "Sünen-i Nesâî (el-Müctebâ)",
+      "yazar": "Nesâî",
+      "bolum": "كتاب الأشربة — باب تَحْرِيمِ الْخَمْرِ",
+      "numara": "5540",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 51, Hadis 1",
+      "ravi": "Ömer b. el-Hattâb",
+      "ozgun_metin": "أَخْبَرَنَا أَبُو بَكْرٍ، أَحْمَدُ بْنُ مُحَمَّدِ بْنِ إِسْحَاقَ السُّنِّيُّ قِرَاءَةً عَلَيْهِ فِي بَيْتِهِ قَالَ أَنْبَأَنَا الإِمَامُ أَبُو عَبْدِ الرَّحْمَنِ أَحْمَدُ بْنُ شُعَيْبٍ النَّسَائِيُّ رَحِمَهُ اللَّهُ تَعَالَى قَالَ أَنْبَأَنَا أَبُو دَاوُدَ قَالَ حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى قَالَ أَنْبَأَنَا إِسْرَائِيلُ عَنْ أَبِي إِسْحَاقَ عَنْ أَبِي مَيْسَرَةَ عَنْ عُمَرَ رضى الله عنه قَالَ لَمَّا نَزَلَ تَحْرِيمُ الْخَمْرِ قَالَ عُمَرُ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شَافِيًا. فَنَزَلَتِ الآيَةُ الَّتِي فِي الْبَقَرَةِ فَدُعِيَ عُمَرُ فَقُرِئَتْ عَلَيْهِ فَقَالَ عُمَرُ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شَافِيًا. فَنَزَلَتِ الآيَةُ الَّتِي فِي النِّسَاءِ { يَا أَيُّهَا الَّذِينَ آمَنُوا لاَ تَقْرَبُوا الصَّلاَةَ وَأَنْتُمْ سُكَارَى } فَكَانَ مُنَادِي رَسُولِ اللَّهِ صلى الله عليه وسلم إِذَا أَقَامَ الصَّلاَةَ نَادَى لاَ تَقْرَبُوا الصَّلاَةَ وَأَنْتُمْ سُكَارَى فَدُعِيَ عُمَرُ فَقُرِئَتْ عَلَيْهِ فَقَالَ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شَافِيًا. فَنَزَلَتِ الآيَةُ الَّتِي فِي الْمَائِدَةِ فَدُعِيَ عُمَرُ فَقُرِئَتْ عَلَيْهِ فَلَمَّا بَلَغَ { فَهَلْ أَنْتُمْ مُنْتَهُونَ } قَالَ عُمَرُ رضى الله عنه انْتَهَيْنَا انْتَهَيْنَا.",
+      "sihhat": "İhtilaflı: el-Elbânî sahih; Darussalam baskısı zayıf (da‘îf).",
+      "hukmu_veren": "el-Elbânî, Sahîhu’n-Nesâî 5555 (Dorar üzerinden); Darussalam (sunnah.com)",
+      "url": [
+        "https://sunnah.com/nasai:5540",
+        "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A8%D9%8A%D9%86%20%D9%84%D9%86%D8%A7%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AE%D9%85%D8%B1"
+      ],
+      "turkce_aktarim": "Ömer (r.a.) anlatıyor: İçkinin haram kılınması indiğinde Ömer, “Allah’ım! İçki hakkında bize yeterli bir açıklama yap” dedi. Bakara’daki âyet indi; Ömer çağrılıp âyet ona okundu. Ömer, “Allah’ım! İçki hakkında bize yeterli bir açıklama yap” dedi. Nisâ’daki “Ey iman edenler! Sarhoşken namaza yaklaşmayın” âyeti indi. Resûlullah’ın (s.a.v.) münâdîsi, kamet getirdiğinde “Sarhoşken namaza yaklaşmayın” diye seslenirdi. Ömer çağrılıp âyet ona okundu. “Allah’ım! İçki hakkında bize yeterli bir açıklama yap” dedi. Mâide’deki âyet indi; Ömer çağrılıp âyet ona okundu. “Artık vazgeçtiniz değil mi?” kısmına ulaşınca Ömer (r.a.), “Vazgeçtik, vazgeçtik” dedi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Aynı rivayet hakkında ihtilaf: Ebû Meysere’nin (Amr b. Şürahbîl) Hz. Ömer’den işitip işitmediği tartışılmıştır. Ebû Zür‘a “mürsel” demiş, Tirmizî mürsel tariki daha sahih bulmuş, el-Vâdiî “ricali sahih ricalidir ama munkatı‘dır” demiştir; Ebû Hâtim işitmeyi kabul etmiş, Ali b. el-Medînî, Hâkim, Ahmed Şâkir, el-Elbânî ve Arnaût sahih saymıştır. Aynı hadis bazı baskılarda 5555 numaralıdır. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "omer-dua-ahmed-378",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "2:219; 4:43; 5:91",
+      "eser": "Müsned",
+      "yazar": "Ahmed b. Hanbel",
+      "bolum": "مُسْنَدِ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ",
+      "numara": "378",
+      "numaralandirma": "Risâle baskısı numarası (sunnah.com ile aynı); sunnah.com kitap-içi: Kitap 2, Hadis 279",
+      "ravi": "Ömer b. el-Hattâb",
+      "ozgun_metin": "حَدَّثَنَا خَلَفُ بْنُ الْوَلِيدِ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي مَيْسَرَةَ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ قَالَ لَمَّا نَزَلَ تَحْرِيمُ الْخَمْرِ قَالَ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شَافِيًا فَنَزَلَتْ هَذِهِ الْآيَةُ الَّتِي فِي سُورَةِ الْبَقَرَةِ {يَسْأَلُونَكَ عَنْ الْخَمْرِ وَالْمَيْسِرِ قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ} قَالَ فَدُعِيَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ فَقُرِئَتْ عَلَيْهِ فَقَالَ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شَافِيًا فَنَزَلَتْ الْآيَةُ الَّتِي فِي سُورَةِ النِّسَاءِ {يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى} فَكَانَ مُنَادِي رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا أَقَامَ الصَّلَاةَ نَادَى أَنْ لَا يَقْرَبَنَّ الصَّلَاةَ سَكْرَانُ فَدُعِيَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ فَقُرِئَتْ عَلَيْهِ فَقَالَ اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شَافِيًا فَنَزَلَتْ الْآيَةُ الَّتِي فِي الْمَائِدَةِ فَدُعِيَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ فَقُرِئَتْ عَلَيْهِ فَلَمَّا بَلَغَ {فَهَلْ أَنْتُمْ مُنْتَهُونَ} قَالَ فَقَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ انْتَهَيْنَا انْتَهَيْنَا.",
+      "sihhat": "İsnadı sahih (Arnaût ve ekibi; Ahmed Şâkir). Muhalif görüş: munkatı‘ (el-Vâdiî).",
+      "hukmu_veren": "Şuayb el-Arnaût, Müsned (Risâle) 1/443; Ahmed Şâkir, Müsned tahrîci 1/185 (Dorar üzerinden)",
+      "url": [
+        "https://sunnah.com/ahmad:378",
+        "https://shamela.ws/book/25794/419",
+        "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A8%D9%8A%D9%86%20%D9%84%D9%86%D8%A7%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AE%D9%85%D8%B1"
+      ],
+      "turkce_aktarim": "Ömer b. el-Hattâb (r.a.) anlatıyor: İçkinin haram kılınması indiğinde, “Allah’ım! İçki hakkında bize yeterli bir açıklama yap” dedi. Bakara sûresindeki “Sana içkiyi ve kumarı sorarlar. De ki: O ikisinde büyük bir günah vardır” âyeti indi. Ömer (r.a.) çağrılıp âyet ona okundu. “Allah’ım! İçki hakkında bize yeterli bir açıklama yap” dedi. Nisâ sûresindeki “Ey iman edenler! Sarhoşken namaza yaklaşmayın” âyeti indi. Resûlullah’ın (s.a.v.) münâdîsi kamet getirdiğinde “Sarhoş olan namaza yaklaşmasın” diye seslenirdi. Ömer (r.a.) çağrılıp âyet ona okundu. “Allah’ım! İçki hakkında bize yeterli bir açıklama yap” dedi. Mâide’deki âyet indi; Ömer (r.a.) çağrılıp âyet ona okundu. “Artık vazgeçtiniz değil mi?” kısmına ulaşınca Ömer (r.a.), “Vazgeçtik, vazgeçtik” dedi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Aynı rivayet hakkında ihtilaf: Ebû Meysere’nin (Amr b. Şürahbîl) Hz. Ömer’den işitip işitmediği tartışılmıştır. Ebû Zür‘a “mürsel” demiş, Tirmizî mürsel tariki daha sahih bulmuş, el-Vâdiî “ricali sahih ricalidir ama munkatı‘dır” demiştir; Ebû Hâtim işitmeyi kabul etmiş, Ali b. el-Medînî, Hâkim, Ahmed Şâkir, el-Elbânî ve Arnaût sahih saymıştır. “Lemmâ nezele tahrîmü’l-hamr” ifadesi hakkında Müsned muhakkikleri şu açıklamayı verir: Allah içkinin haramlığını indirmeyi murad ettiğinde veya indirmesi yaklaştığında. Risâle baskısının metninde “beyânen şifâen”, sunnah.com metninde “beyânen şâfiyen” geçer (Risâle dipnotu bir nüshada “şâfiyen” kaydeder). Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "ebu-hureyre-uc-asama-ahmed-8620",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "2:219; 4:43; 5:90",
+      "eser": "Müsned",
+      "yazar": "Ahmed b. Hanbel",
+      "bolum": "Müsnedü Ebî Hüreyre (Risâle baskısı 14/267-269)",
+      "numara": "8620",
+      "numaralandirma": "Risâle baskısı (thk. Arnaût) numarası",
+      "ravi": "Ebû Hüreyre",
+      "ozgun_metin": "عَنْ أَبِي هُرَيْرَةَ، قَالَ: حُرِّمَتِ الْخَمْرُ ثَلَاثَ مَرَّاتٍ، قَدِمَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْمَدِينَةَ وَهُمْ يَشْرَبُونَ الْخَمْرَ، وَيَأْكُلُونَ الْمَيْسِرَ، فَسَأَلُوا رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنْهُمَا، فَأَنْزَلَ اللهُ عَلَى نَبِيِّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ (١) : {يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ وَمَنَافِعُ لِلنَّاسِ} [البقرة: ٢١٩] (٢) إِلَى آخِرِ الْآيَةِ، فَقَالَ النَّاسُ: مَا حَرَّمَ عَلَيْنَا، إِنَّمَا قَالَ: {فِيهِمَا إِثْمٌ كَبِيرٌ} [البقرة: ٢١٩] ، وَكَانُوا يَشْرَبُونَ الْخَمْرَ. حَتَّى إِذَا كَانَ يَوْمٌ (٣) مِنَ الْأَيَّامِ، صَلَّى رَجُلٌ مِنَ الْمُهَاجِرِينَ، أَمَّ أَصْحَابَهُ فِي الْمَغْرِبِ، خَلَطَ فِي قِرَاءَتِهِ، فَأَنْزَلَ اللهُ فِيهَا آيَةً أَغْلَظَ مِنْهَا: {يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى حَتَّى تَعْلَمُوا مَا تَقُولُونَ} [النساء: ٤٣] ، وَكَانَ النَّاسُ يَشْرَبُونَ حَتَّى يَأْتِيَ أَحَدُهُمُ الصَّلَاةَ وَهُوَ مُفِيقٌ. ثُمَّ أُنْزِلَتْ آيَةٌ أَغْلَظُ مِنْ ذَلِكَ: {يَا أَيُّهَا الَّذِينَ آمَنُوا إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنْصَابُ وَالْأَزْلَامُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُونَ} [المائدة: ٩٠] ، فَقَالُوا: انْتَهَيْنَا رَبَّنَا، فَقَالَ النَّاسُ: يَا رَسُولَ اللهِ، نَاسٌ قُتِلُوا فِي سَبِيلِ اللهِ، وَمَاتُوا عَلَى فُرُشِهِمْ كَانُوا يَشْرَبُونَ الْخَمْرَ، وَيَأْكُلُونَ الْمَيْسِرَ، وَقَدْ جَعَلَهُ اللهُ رِجْسًا، مِنْ عَمَلِ الشَّيْطَانِ، فَأَنْزَلَ اللهُ: {لَيْسَ عَلَى الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ جُنَاحٌ فِيمَا طَعِمُوا إِذَا مَا اتَّقَوْا وَآمَنُوا} [المائدة: ٩٣] إِلَى آخِرِ الْآيَةِ، فَقَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: \" لَوْ حُرِّمَتْ عَلَيْهِمْ لَتَرَكُوهَا كَمَا تَرَكْتُمْ \"",
+      "sihhat": "İsnadı zayıf; Arnaût’a göre “hasen li-gayrihî”.",
+      "hukmu_veren": "Şuayb el-Arnaût ve ekibi, Müsned (Risâle) 14/269, dipnot 1",
+      "url": [
+        "https://shamela.ws/book/25794/6902",
+        "https://shamela.ws/book/25794/6903",
+        "https://shamela.ws/book/25794/6904"
+      ],
+      "turkce_aktarim": "Ebû Hüreyre dedi ki: İçki üç defada haram kılındı. Resûlullah (s.a.v.) Medine’ye geldiğinde insanlar içki içiyor ve kumar (kazancı) yiyorlardı. Resûlullah’a (s.a.v.) bu ikisini sordular. Allah, Peygamberine “Sana içkiyi ve kumarı sorarlar. De ki: O ikisinde büyük bir günah ve insanlar için bazı faydalar vardır…” âyetini indirdi. İnsanlar, “Bize haram kılınmadı; yalnızca ‘O ikisinde büyük bir günah vardır’ buyurdu” dediler ve içki içmeye devam ettiler. Nihayet bir gün muhacirlerden bir adam arkadaşlarına akşam namazını kıldırdı ve kıraatini karıştırdı. Allah bu konuda öncekinden daha ağır bir âyet indirdi: “Ey iman edenler! Sarhoşken, ne söylediğinizi bilinceye kadar namaza yaklaşmayın.” İnsanlar, namaza ayık gelecek şekilde içmeyi sürdürdüler. Sonra bundan daha ağır bir âyet indi: “Ey iman edenler! İçki, kumar, dikili taşlar ve fal okları ancak şeytan işi birer pisliktir; ondan kaçının ki kurtuluşa eresiniz.” Bunun üzerine “Vazgeçtik Rabbimiz!” dediler. İnsanlar, “Ey Allah’ın Resûlü! Allah yolunda öldürülen veya yataklarında ölen kimseler vardı; içki içiyor ve kumar yiyorlardı. Allah ise bunu şeytan işi bir pislik saydı” dediler. Bunun üzerine Allah, “İman edip salih ameller işleyenlere, (bundan önce) yiyip içtiklerinden dolayı günah yoktur…” âyetini sonuna kadar indirdi. Peygamber (s.a.v.), “Onlara haram kılınmış olsaydı, sizin bıraktığınız gibi onlar da bırakırlardı” buyurdu.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "ZAYIF İSNAD — sitede işaretlenmeli. Zayıflık sebebi: Ebû Ma‘şer Necîh es-Sindî’nin zayıflığı ve Ebû Vehb’in meçhul oluşu; yalnız Ahmed rivayet etmiştir. “Üç aşama” ifadesini açıkça kuran rivayettir; aynı içerik için Hz. Ömer rivayeti daha kuvvetlidir. Metin 14/268-269’dan birleştirildi, isnad 14/267’dedir; metin içindeki (١)(٢)(٣) işaretleri baskının dipnot numaralarıdır. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "namaz-sarhos-ebu-davud-3671",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "4:43",
+      "eser": "Sünen-i Ebû Dâvûd",
+      "yazar": "Ebû Dâvûd es-Sicistânî",
+      "bolum": "كتاب الأشربة — باب فِي تَحْرِيمِ الْخَمْرِ",
+      "numara": "3671",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 27, Hadis 3",
+      "ravi": "Ali b. Ebî Tâlib",
+      "ozgun_metin": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، حَدَّثَنَا عَطَاءُ بْنُ السَّائِبِ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ السُّلَمِيِّ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، عَلَيْهِ السَّلاَمُ أَنَّ رَجُلاً، مِنَ الأَنْصَارِ دَعَاهُ وَعَبْدَ الرَّحْمَنِ بْنَ عَوْفٍ فَسَقَاهُمَا قَبْلَ أَنْ تُحَرَّمَ الْخَمْرُ فَأَمَّهُمْ عَلِيٌّ فِي الْمَغْرِبِ فَقَرَأَ { قُلْ يَا أَيُّهَا الْكَافِرُونَ } فَخَلَطَ فِيهَا فَنَزَلَتْ { لاَ تَقْرَبُوا الصَّلاَةَ وَأَنْتُمْ سُكَارَى حَتَّى تَعْلَمُوا مَا تَقُولُونَ } .",
+      "sihhat": "Sahih (el-Elbânî); isnadı sahih (Arnaût). Metinde ve isnadda ihtilaf bildirilmiştir (Münzirî).",
+      "hukmu_veren": "el-Elbânî (sunnah.com); Şuayb el-Arnaût, Sünen-i Ebî Dâvûd tahkiki, s. 515; ihtilaf için Münzirî (Avnü’l-Ma‘bûd 10/78)",
+      "url": [
+        "https://sunnah.com/abudawud:3671",
+        "https://shamela.ws/book/117359/3095",
+        "https://shamela.ws/book/5760/3290",
+        "https://shamela.ws/book/5760/3291"
+      ],
+      "turkce_aktarim": "Ali b. Ebî Tâlib’den: Ensardan bir adam, onu ve Abdurrahman b. Avf’ı davet etti ve içki haram kılınmadan önce onlara içki içirdi. Ali akşam namazında onlara imam oldu, “De ki: Ey kâfirler!” (Kâfirûn) sûresini okudu ve onda karıştırdı. Bunun üzerine “Sarhoşken, ne söylediğinizi bilinceye kadar namaza yaklaşmayın” âyeti indi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "İHTİLAF — sitede işaretlenmeli: Namazı kimin kıldırdığı rivayetlerde farklıdır. Ebû Dâvûd ve Tirmizî’de Hz. Ali; Taberî’nin Süfyân es-Sevrî tarikinde (ve Münzirî’ye göre Nesâî ile Nehhâs’ta) Abdurrahman b. Avf; Hâkim ve Bezzâr’da adı verilmeyen “bir adam”. Hâkim, bu kıraati Hz. Ali’ye nispet etmenin Hâricîlerin iddiası olduğunu söyler (Avnü’l-Ma‘bûd 10/77-78). Münzirî ayrıca hadisin yalnız Atâ b. es-Sâib’den geldiğini ve isnadında mürsel/muttasıl ihtilafı bulunduğunu aktarır. Arnaût, Süfyân es-Sevrî’nin Atâ’dan bunu ihtilâtından (hafızası bozulmadan) önce işittiğini belirtir. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "namaz-sarhos-tirmizi-3026",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "4:43",
+      "eser": "Câmiu’t-Tirmizî (Sünen)",
+      "yazar": "Tirmizî",
+      "bolum": "كتاب تفسير القرآن عن رسول الله صلى الله عليه وسلم — باب وَمِنْ سُورَةِ النِّسَاءِ",
+      "numara": "3026",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 47, Hadis 78",
+      "ravi": "Ali b. Ebî Tâlib",
+      "ozgun_metin": "حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ سَعْدٍ، عَنْ أَبِي جَعْفَرٍ الرَّازِيِّ، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ السُّلَمِيِّ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، قَالَ صَنَعَ لَنَا عَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ طَعَامًا فَدَعَانَا وَسَقَانَا مِنَ الْخَمْرِ فَأَخَذَتِ الْخَمْرُ مِنَّا وَحَضَرَتِ الصَّلاَةُ فَقَدَّمُونِي فَقَرَأْتُ : ( قُلْ يَا أَيُّهَا الْكَافِرُونَ ) لاَ أَعْبُدُ مَا تَعْبُدُونَ وَنَحْنُ نَعْبُدُ مَا تَعْبُدُونَ . قَالَ فَأَنْزَلَ اللَّهُ تَعَالَى : ( يَا أَيُّهَا الَّذِينَ آمَنُوا لاَ تَقْرَبُوا الصَّلاَةَ وَأَنْتُمْ سُكَارَى حَتَّى تَعْلَمُوا مَا تَقُولُونَ ) . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ .",
+      "sihhat": "Hasen-sahih-garîb (Tirmizî); hasen (Darussalam).",
+      "hukmu_veren": "Tirmizî (metin içinde); Darussalam (sunnah.com)",
+      "url": [
+        "https://sunnah.com/tirmidhi:3026",
+        "https://shamela.ws/book/5760/3290",
+        "https://shamela.ws/book/5760/3291"
+      ],
+      "turkce_aktarim": "Ali b. Ebî Tâlib anlatıyor: Abdurrahman b. Avf bizim için yemek hazırladı, bizi davet etti ve bize içki ikram etti. İçki bizi etkiledi; namaz vakti geldi, beni öne geçirdiler. Ben de “De ki: Ey kâfirler! Sizin taptığınıza tapmam; biz sizin taptığınıza taparız” diye (yanlış) okudum. Bunun üzerine Allah Teâlâ, “Ey iman edenler! Sarhoşken, ne söylediğinizi bilinceye kadar namaza yaklaşmayın” âyetini indirdi. Ebû Îsâ (Tirmizî): “Bu, hasen-sahih-garîb bir hadistir.”",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "İHTİLAF — sitede işaretlenmeli: Namazı kimin kıldırdığı rivayetlerde farklıdır. Ebû Dâvûd ve Tirmizî’de Hz. Ali; Taberî’nin Süfyân es-Sevrî tarikinde (ve Münzirî’ye göre Nesâî ile Nehhâs’ta) Abdurrahman b. Avf; Hâkim ve Bezzâr’da adı verilmeyen “bir adam”. Hâkim, bu kıraati Hz. Ali’ye nispet etmenin Hâricîlerin iddiası olduğunu söyler (Avnü’l-Ma‘bûd 10/77-78). Münzirî ayrıca hadisin yalnız Atâ b. es-Sâib’den geldiğini ve isnadında mürsel/muttasıl ihtilafı bulunduğunu aktarır. Sayfada bu hadisten önce yer alan başka bir hadisin senedi çıkarıldı. Bu tarikte ev sahibi Abdurrahman b. Avf, Ebû Dâvûd’da ise ensardan bir adamdır. Bazı baskılarda numarası 3275’tir (Arnaût’un atfı). Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "namaz-sarhos-taberi-abdurrahman",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "4:43",
+      "eser": "Câmiu’l-beyân (Tefsîru’t-Taberî), thk. Abdullah et-Türkî",
+      "yazar": "Taberî",
+      "bolum": "Nisâ 4:43 tefsiri",
+      "numara": "c. 7, s. 45-46",
+      "numaralandirma": "Cilt/sayfa (Türkî baskısı, Şâmile)",
+      "ravi": "Ali b. Ebî Tâlib",
+      "ozgun_metin": "حدَّثنا محمدُ بنُ بشَّارٍ، قال: ثنا عبدُ الرحمنِ (٦)، قال: ثنا سفيانُ، عن عطاءِ بن السائبِ، عن أبي عبدِ الرحمنِ عن عليٍّ، أنه كان هو وعبدُ الرحمنِ ورجلٌ آخرُ شرِبوا الخمرَ، فصلَّى بهم عبدُ الرحمنِ، فقرَأ ﴿قُلْ يَاأَيُّهَا الْكَافِرُونَ﴾ فخلَط فيها، فنزَلت: ﴿لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى﴾",
+      "sihhat": "Bu tarik için ayrı bir hüküm bulunamadı; aynı olayın Ebû Dâvûd tariki sahih sayılmıştır.",
+      "hukmu_veren": "—",
+      "url": [
+        "https://shamela.ws/book/7798/4610",
+        "https://shamela.ws/book/7798/4611",
+        "https://shamela.ws/book/5760/3290",
+        "https://shamela.ws/book/5760/3291"
+      ],
+      "turkce_aktarim": "Ali’den: Kendisi, Abdurrahman ve bir başka adam içki içtiler. Abdurrahman onlara namaz kıldırdı, “De ki: Ey kâfirler!” sûresini okudu ve onda karıştırdı. Bunun üzerine “Sarhoşken namaza yaklaşmayın” âyeti indi.",
+      "dogrulama": "kismen",
+      "notlar": "İHTİLAF — sitede işaretlenmeli: Namazı kimin kıldırdığı rivayetlerde farklıdır. Ebû Dâvûd ve Tirmizî’de Hz. Ali; Taberî’nin Süfyân es-Sevrî tarikinde (ve Münzirî’ye göre Nesâî ile Nehhâs’ta) Abdurrahman b. Avf; Hâkim ve Bezzâr’da adı verilmeyen “bir adam”. Hâkim, bu kıraati Hz. Ali’ye nispet etmenin Hâricîlerin iddiası olduğunu söyler (Avnü’l-Ma‘bûd 10/77-78). Münzirî ayrıca hadisin yalnız Atâ b. es-Sâib’den geldiğini ve isnadında mürsel/muttasıl ihtilafı bulunduğunu aktarır. Metin içindeki (٦) baskının dipnot numarasıdır. Taberî aynı yerde (7/48-49) Dahhâk’ın “buradaki sarhoşluk uyku sersemliğidir” görüşünü de aktarır ve içki sarhoşluğu görüşünü tercih eder. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "sad-kavga-muslim-1748",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "5:90",
+      "eser": "Sahîh-i Müslim",
+      "yazar": "Müslim",
+      "bolum": "كتاب فضائل الصحابة رضى الله تعالى عنهم — باب فِي فَضْلِ سَعْدِ بْنِ أَبِي وَقَّاصٍ رضى الله عنه",
+      "numara": "1748c",
+      "numaralandirma": "Standart baskı numarası (1748), “c” harfi sunnah.com tarik ayrımı; sunnah.com kitap-içi: Kitap 44, Hadis 68",
+      "ravi": "Sa‘d b. Ebî Vakkâs",
+      "ozgun_metin": "وَأَتَيْتُ عَلَى نَفَرٍ مِنَ الأَنْصَارِ وَالْمُهَاجِرِينَ فَقَالُوا تَعَالَ نُطْعِمْكَ وَنَسْقِيكَ خَمْرًا . وَذَلِكَ قَبْلَ أَنْ تُحَرَّمَ الْخَمْرُ - قَالَ - فَأَتَيْتُهُمْ فِي حَشٍّ - وَالْحَشُّ الْبُسْتَانُ - فَإِذَا رَأْسُ جَزُورٍ مَشْوِيٌّ عِنْدَهُمْ وَزِقٌّ مِنْ خَمْرٍ - قَالَ - فَأَكَلْتُ وَشَرِبْتُ مَعَهُمْ - قَالَ - فَذُكِرَتِ الأَنْصَارُ وَالْمُهَاجِرُونَ عِنْدَهُمْ فَقُلْتُ الْمُهَاجِرُونَ خَيْرٌ مِنَ الأَنْصَارِ - قَالَ - فَأَخَذَ رَجُلٌ أَحَدَ لَحْيَىِ الرَّأْسِ فَضَرَبَنِي بِهِ فَجَرَحَ بِأَنْفِي فَأَتَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم فَأَخْبَرْتُهُ فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ فِيَّ - يَعْنِي نَفْسَهُ - شَأْنَ الْخَمْرِ { إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالأَنْصَابُ وَالأَزْلاَمُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ}",
+      "sihhat": "Sahîh’te yer alıyor.",
+      "hukmu_veren": "Müslim (Sahîh)",
+      "url": [
+        "https://sunnah.com/muslim:1748c",
+        "https://shamela.ws/book/11314/203",
+        "https://shamela.ws/book/11314/204"
+      ],
+      "turkce_aktarim": "(Sa‘d dedi ki:) Ensar ve muhacirlerden bir topluluğun yanına vardım. “Gel, sana yemek yedirelim ve içki içirelim” dediler. Bu, içki haram kılınmadan önceydi. Bir “haşş”ta, yani bahçede yanlarına gittim. Yanlarında kızartılmış bir deve başı ve bir tulum içki vardı. Onlarla birlikte yedim, içtim. Yanlarında ensar ve muhacirlerin sözü açıldı; ben “Muhacirler ensardan daha hayırlıdır” dedim. Bir adam başın çene kemiklerinden birini alıp bana vurdu ve burnumu yaraladı. Resûlullah’a (s.a.v.) gelip durumu haber verdim. Bunun üzerine Allah (azze ve celle) benim hakkımda —kendisini kastediyor— içkiyle ilgili şu âyeti indirdi: “İçki, kumar, dikili taşlar ve fal okları ancak şeytan işi birer pisliktir…”",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Hadis uzundur; Sa‘d hakkında inen birkaç âyeti anlatır. Buraya yalnız içkiyle ilgili son bölüm alındı, tamamı URL’dedir. Hz. Ömer’in duası (Ebû Dâvûd 3670) ve iki ensar kabilesi (İbn Abbas) rivayetleriyle birlikte 5:90 için birden çok sebep nakledilmiştir; Taberî bunları ayrı görüşler olarak sıralar. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "iki-kabile-ibn-abbas-taberi",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "5:90-91",
+      "eser": "Câmiu’l-beyân (Tefsîru’t-Taberî), thk. Abdullah et-Türkî",
+      "yazar": "Taberî",
+      "bolum": "Mâide 5:90-91 tefsiri",
+      "numara": "c. 8, s. 660-661",
+      "numaralandirma": "Cilt/sayfa (Türkî baskısı, Şâmile)",
+      "ravi": "Abdullah b. Abbas",
+      "ozgun_metin": "حدَّثنا الحسينُ بنُ عليٍّ الصُّدَائيُّ، قال: ثنا حجّاجُ بنُ المِنْهالِ، قال: ثنا ربيعةُ ابن كُلثومِ [بن جبرٍ] (١)، عن أبيه، عن سعيدِ بن جُبَيرٍ، عن ابن عباسٍ، قال: نزَل تحريمُ الخمرِ في قبيلتين من قبائلِ الأنصارِ، شرِبوا حتى إذا ثَمِلوا، عَبِث بعضُهم ببعضٍ (٢)، فلما أن صَحَوا، جعَل الرجلُ منهم يرَى الأثرَ بوجهِه ولحيتِه، فيقولُ: فعَل بي هذا أخي فلانٌ - وكانوا إخوةً ليس في قلوبِهم ضغائنُ - واللهِ لو كان بي رءوفًا رحيمًا ما فعل بى هذا. فوقَعت (٣) في قلوبِهم الضغائنُ، فأنزَل اللهُ: ﴿إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ﴾. إلى قولِه: ﴿فَهَلْ أَنْتُمْ مُنْتَهُونَ﴾. فقال ناسٌ مِن المُتَكَلِّفينَ: هي (٤) رِجْسٌ، [وهى] (٥) في بطنِ فلانٍ قُتِلَ يومَ بدرٍ، وقُتِلَ فلانٌ يومَ أُحُدٍ. فأنزَل اللهُ: ﴿لَيْسَ عَلَى الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ جُنَاحٌ فِيمَا طَعِمُوا﴾ الآية",
+      "sihhat": "İsnadında beis yok (lâ be’se bih).",
+      "hukmu_veren": "İsâm el-Humeydân (Vâhidî, Esbâbü’n-nüzûl tahkiki, s. 206 dipnotu; aynı yerde Heysemî’nin tashihini de nakleder)",
+      "url": [
+        "https://shamela.ws/book/7798/5947",
+        "https://shamela.ws/book/7798/5948",
+        "https://shamela.ws/book/11314/203"
+      ],
+      "turkce_aktarim": "İbn Abbas dedi ki: İçkinin haram kılınması, ensar kabilelerinden iki kabile hakkında indi. İçtiler; sarhoş olunca birbirlerine sataştılar. Ayıldıklarında kişi yüzünde ve sakalında bunun izini görüp, “Bunu bana kardeşim falan yaptı” demeye başladı. Oysa onlar kalplerinde kin bulunmayan kardeşlerdi. “Vallahi bana karşı şefkatli ve merhametli olsaydı bunu yapmazdı” dedi. Böylece kalplerine kin düştü. Bunun üzerine Allah, “İçki, kumar…” âyetini “Artık vazgeçtiniz değil mi?” kısmına kadar indirdi. İşi zorlaştıran bazı kimseler, “O bir pisliktir; Bedir’de öldürülen falanın, Uhud’da öldürülen falanın karnında idi” dediler. Bunun üzerine Allah, “İman edip salih ameller işleyenlere yiyip içtiklerinden dolayı günah yoktur…” âyetini indirdi.",
+      "dogrulama": "kismen",
+      "notlar": "Türkî’nin dipnotuna göre Nesâî (el-Kübrâ 11151), Taberânî (12459), Beyhakî (8/285) ve Hâkim (4/141) de rivayet etmiştir; bu eserler ayrıca açılıp kontrol edilmedi. Heysemî’nin hükmü ikinci elden aktarılmıştır. Metin içindeki rakamlar baskının dipnot işaretleridir. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "nesh-ibn-abbas-ebu-davud-3672",
+      "tur": "hadis",
+      "ayet": "2:219; 4:43; 5:90",
+      "eser": "Sünen-i Ebû Dâvûd",
+      "yazar": "Ebû Dâvûd es-Sicistânî",
+      "bolum": "كتاب الأشربة — باب فِي تَحْرِيمِ الْخَمْرِ",
+      "numara": "3672",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 27, Hadis 4",
+      "ravi": "Abdullah b. Abbas",
+      "ozgun_metin": "حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدٍ الْمَرْوَزِيُّ، حَدَّثَنَا عَلِيُّ بْنُ حُسَيْنٍ، عَنْ أَبِيهِ، عَنْ يَزِيدَ النَّحْوِيِّ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ { يَا أَيُّهَا الَّذِينَ آمَنُوا لاَ تَقْرَبُوا الصَّلاَةَ وَأَنْتُمْ سُكَارَى } وَ { يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ وَمَنَافِعُ لِلنَّاسِ } نَسَخَتْهُمَا الَّتِي فِي الْمَائِدَةِ { إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالأَنْصَابُ } الآيَةَ .",
+      "sihhat": "İsnadı hasen (el-Elbânî); “sahih, bu isnad hasen” (Arnaût).",
+      "hukmu_veren": "el-Elbânî (sunnah.com); Şuayb el-Arnaût, Sünen-i Ebî Dâvûd tahkiki, s. 515",
+      "url": [
+        "https://sunnah.com/abudawud:3672",
+        "https://shamela.ws/book/117359/3095"
+      ],
+      "turkce_aktarim": "İbn Abbas dedi ki: “Ey iman edenler! Sarhoşken namaza yaklaşmayın” âyeti ile “Sana içkiyi ve kumarı sorarlar. De ki: O ikisinde büyük bir günah ve insanlar için bazı faydalar vardır” âyetini, Mâide sûresindeki “İçki, kumar, dikili taşlar…” âyeti neshetmiştir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Mevkuf: Hz. Peygamber’in değil, İbn Abbas’ın sözüdür. Aşamaların nesih ilişkisi için kullanılabilir. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "enes-dokulen-icki-buhari-2464",
+      "tur": "hadis",
+      "ayet": "5:93",
+      "eser": "Sahîh-i Buhârî",
+      "yazar": "Buhârî",
+      "bolum": "كتاب المظالم — باب صَبِّ الْخَمْرِ فِي الطَّرِيقِ",
+      "numara": "2464",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 46, Hadis 25",
+      "ravi": "Enes b. Mâlik",
+      "ozgun_metin": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحِيمِ أَبُو يَحْيَى، أَخْبَرَنَا عَفَّانُ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسٍ ـ رضى الله عنه ـ كُنْتُ سَاقِيَ الْقَوْمِ فِي مَنْزِلِ أَبِي طَلْحَةَ، وَكَانَ خَمْرُهُمْ يَوْمَئِذٍ الْفَضِيخَ، فَأَمَرَ رَسُولُ اللَّهِ صلى الله عليه وسلم مُنَادِيًا يُنَادِي \" أَلاَ إِنَّ الْخَمْرَ قَدْ حُرِّمَتْ \". قَالَ فَقَالَ لِي أَبُو طَلْحَةَ اخْرُجْ فَأَهْرِقْهَا، فَخَرَجْتُ فَهَرَقْتُهَا، فَجَرَتْ فِي سِكَكِ الْمَدِينَةِ فَقَالَ بَعْضُ الْقَوْمِ قَدْ قُتِلَ قَوْمٌ وَهْىَ فِي بُطُونِهِمْ. فَأَنْزَلَ اللَّهُ {لَيْسَ عَلَى الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ جُنَاحٌ فِيمَا طَعِمُوا} الآيَةَ.",
+      "sihhat": "Sahîh’te yer alıyor.",
+      "hukmu_veren": "Buhârî (Sahîh)",
+      "url": [
+        "https://sunnah.com/bukhari:2464"
+      ],
+      "turkce_aktarim": "Enes (r.a.) anlatıyor: Ebû Talha’nın evinde topluluğa içki sunuyordum. O gün içtikleri “fadîh” (ham hurmadan yapılan içki) idi. Resûlullah (s.a.v.) bir münâdîye, “Dikkat edin, içki haram kılınmıştır!” diye seslenmesini emretti. Ebû Talha bana, “Çık, onu dök” dedi. Çıkıp döktüm; Medine sokaklarında aktı. Topluluktan bazıları, “Karınlarında içki varken öldürülenler oldu” dediler. Bunun üzerine Allah, “İman edip salih ameller işleyenlere yiyip içtiklerinden dolayı günah yoktur…” âyetini indirdi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Âyet kısmı 5:93 ile ilgilidir; konumuz olan 5:90-91’in ilanına dair rivayettir. “Fadîh” açıklaması çevirene aittir. Benzer lafız: Buhârî 4620, Müslim 1980. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "enes-dokulen-icki-buhari-4620",
+      "tur": "hadis",
+      "ayet": "5:93",
+      "eser": "Sahîh-i Buhârî",
+      "yazar": "Buhârî",
+      "bolum": "كتاب التفسير — باب {لَيْسَ عَلَى الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ جُنَاحٌ فِيمَا طَعِمُوا} إِلَى قَوْلِهِ {وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ}",
+      "numara": "4620",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 65, Hadis 142",
+      "ravi": "Enes b. Mâlik",
+      "ozgun_metin": "حَدَّثَنَا أَبُو النُّعْمَانِ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسٍ ـ رضى الله عنه ـ أَنَّ الْخَمْرَ، الَّتِي أُهْرِيقَتِ الْفَضِيخُ. وَزَادَنِي مُحَمَّدٌ عَنْ أَبِي النُّعْمَانِ قَالَ كُنْتُ سَاقِيَ الْقَوْمِ فِي مَنْزِلِ أَبِي طَلْحَةَ فَنَزَلَ تَحْرِيمُ الْخَمْرِ، فَأَمَرَ مُنَادِيًا فَنَادَى. فَقَالَ أَبُو طَلْحَةَ اخْرُجْ فَانْظُرْ مَا هَذَا الصَّوْتُ قَالَ فَخَرَجْتُ فَقُلْتُ هَذَا مُنَادٍ يُنَادِي أَلاَ إِنَّ الْخَمْرَ قَدْ حُرِّمَتْ. فَقَالَ لِي اذْهَبْ فَأَهْرِقْهَا. قَالَ فَجَرَتْ فِي سِكَكِ الْمَدِينَةِ. قَالَ وَكَانَتْ خَمْرُهُمْ يَوْمَئِذٍ الْفَضِيخَ فَقَالَ بَعْضُ الْقَوْمِ قُتِلَ قَوْمٌ وَهْىَ فِي بُطُونِهِمْ قَالَ فَأَنْزَلَ اللَّهُ {لَيْسَ عَلَى الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ جُنَاحٌ فِيمَا طَعِمُوا}.",
+      "sihhat": "Sahîh’te yer alıyor.",
+      "hukmu_veren": "Buhârî (Sahîh)",
+      "url": [
+        "https://sunnah.com/bukhari:4620",
+        "https://shamela.ws/book/11314/206"
+      ],
+      "turkce_aktarim": "Enes’ten (r.a.): Dökülen içki “fadîh” idi. (Diğer tarikte:) Ebû Talha’nın evinde topluluğa içki sunuyordum. İçkinin haram kılınması indi; (Hz. Peygamber) bir münâdîye emretti, o da seslendi. Ebû Talha, “Çık bak, bu ses nedir?” dedi. Çıktım ve “Bu, ‘Dikkat edin, içki haram kılınmıştır!’ diye seslenen bir münâdîdir” dedim. Bana, “Git, onu dök” dedi. İçki Medine sokaklarında aktı. O gün içkileri fadîh idi. Topluluktan bazıları, “Karınlarında içki varken öldürülenler oldu” dediler. Bunun üzerine Allah, “İman edip salih ameller işleyenlere yiyip içtiklerinden dolayı günah yoktur” âyetini indirdi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Metnin baş tarafı kısa tarik, devamı Buhârî’nin Muhammed adlı râvi (metinde yalnız “Muhammed” geçer) üzerinden naklettiği ilavedir. 4620 numarası Fethu’l-Bârî numarasıyla aynıdır (Vâhidî tahkikindeki atıf: 8/278). Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "enes-dokulen-icki-muslim-1980",
+      "tur": "hadis",
+      "ayet": "5:93",
+      "eser": "Sahîh-i Müslim",
+      "yazar": "Müslim",
+      "bolum": "كتاب الأشربة — باب تَحْرِيمِ الْخَمْرِ وَبَيَانِ أَنَّهَا تَكُونُ مِنْ عَصِيرِ الْعِنَبِ وَمِنَ التَّمْرِ وَالْبُسْرِ وَالزَّبِيبِ وَغَيْرِهَا مِمَّا يُسْكِرُ",
+      "numara": "1980a",
+      "numaralandirma": "Standart baskı numarası (1980), “a” harfi sunnah.com tarik ayrımı; sunnah.com kitap-içi: Kitap 36, Hadis 5",
+      "ravi": "Enes b. Mâlik",
+      "ozgun_metin": "حَدَّثَنِي أَبُو الرَّبِيعِ، سُلَيْمَانُ بْنُ دَاوُدَ الْعَتَكِيُّ حَدَّثَنَا حَمَّادٌ، - يَعْنِي ابْنَ زَيْدٍ - أَخْبَرَنَا ثَابِتٌ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كُنْتُ سَاقِيَ الْقَوْمِ يَوْمَ حُرِّمَتِ الْخَمْرُ فِي بَيْتِ أَبِي طَلْحَةَ وَمَا شَرَابُهُمْ إِلاَّ الْفَضِيخُ الْبُسْرُ وَالتَّمْرُ . فَإِذَا مُنَادٍ يُنَادِي فَقَالَ اخْرُجْ فَانْظُرْ فَخَرَجْتُ فَإِذَا مُنَادٍ يُنَادِي أَلاَ إِنَّ الْخَمْرَ قَدْ حُرِّمَتْ - قَالَ - فَجَرَتْ فِي سِكَكِ الْمَدِينَةِ فَقَالَ لِي أَبُو طَلْحَةَ اخْرُجْ فَاهْرِقْهَا . فَهَرَقْتُهَا فَقَالُوا أَوْ قَالَ بَعْضُهُمْ قُتِلَ فُلاَنٌ قُتِلَ فُلاَنٌ وَهِيَ فِي بُطُونِهِمْ - قَالَ فَلاَ أَدْرِي هُوَ مِنْ حَدِيثِ أَنَسٍ - فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ { لَيْسَ عَلَى الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ جُنَاحٌ فِيمَا طَعِمُوا إِذَا مَا اتَّقَوْا وَآمَنُوا وَعَمِلُوا الصَّالِحَاتِ}",
+      "sihhat": "Sahîh’te yer alıyor.",
+      "hukmu_veren": "Müslim (Sahîh)",
+      "url": [
+        "https://sunnah.com/muslim:1980a"
+      ],
+      "turkce_aktarim": "Enes b. Mâlik anlatıyor: İçkinin haram kılındığı gün Ebû Talha’nın evinde topluluğa içki sunuyordum. İçtikleri yalnızca fadîh, yani ham ve olgun hurma içkisiydi. Bir münâdînin seslendiği duyuldu. (Ebû Talha) “Çık bak” dedi. Çıktım; bir münâdî “Dikkat edin, içki haram kılınmıştır!” diye sesleniyordu. İçki Medine sokaklarında aktı. Ebû Talha bana, “Çık, onu dök” dedi; ben de döktüm. Onlar —veya bazıları— “Falan öldürüldü, falan öldürüldü; içki karınlarındaydı” dediler. (Râvi: “Bu kısmın Enes’in hadisinden olup olmadığını bilmiyorum.”) Bunun üzerine Allah (azze ve celle), “İman edip salih ameller işleyenlere, sakındıkları, iman edip salih ameller işledikleri takdirde yiyip içtiklerinden dolayı günah yoktur” âyetini indirdi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Râvi, 5:93’ün iniş sebebiyle ilgili son kısmın Enes’in sözünden olup olmadığında tereddüt belirtir; içkinin ilanı ve dökülmesi kısmı bu tereddüdün dışındadır. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "her-sarhos-edici-hamrdir-muslim-2003",
+      "tur": "hadis",
+      "ayet": null,
+      "eser": "Sahîh-i Müslim",
+      "yazar": "Müslim",
+      "bolum": "كتاب الأشربة — باب بَيَانِ أَنَّ كُلَّ مُسْكِرٍ خَمْرٌ وَأَنَّ كُلَّ خَمْرٍ حَرَامٌ",
+      "numara": "2003a",
+      "numaralandirma": "Standart baskı numarası (2003), “a” harfi sunnah.com tarik ayrımı; sunnah.com kitap-içi: Kitap 36, Hadis 92",
+      "ravi": "Abdullah b. Ömer",
+      "ozgun_metin": "حَدَّثَنَا أَبُو الرَّبِيعِ الْعَتَكِيُّ، وَأَبُو كَامِلٍ قَالاَ حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا أَيُّوبُ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" كُلُّ مُسْكِرٍ خَمْرٌ وَكُلُّ مُسْكِرٍ حَرَامٌ وَمَنْ شَرِبَ الْخَمْرَ فِي الدُّنْيَا فَمَاتَ وَهُوَ يُدْمِنُهَا لَمْ يَتُبْ لَمْ يَشْرَبْهَا فِي الآخِرَةِ \" .",
+      "sihhat": "Sahîh’te yer alıyor.",
+      "hukmu_veren": "Müslim (Sahîh)",
+      "url": [
+        "https://sunnah.com/muslim:2003a",
+        "https://sunnah.com/muslim:2003b",
+        "https://sunnah.com/muslim:2003d"
+      ],
+      "turkce_aktarim": "İbn Ömer’den: Resûlullah (s.a.v.) buyurdu ki: “Sarhoşluk veren her şey hamrdır ve sarhoşluk veren her şey haramdır. Kim dünyada içki içer, ona devam ederken tövbe etmeden ölürse, âhirette onu içemez.”",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Kısa hâli 2003b’dedir (“küllü müskirin hamr ve küllü müskirin harâm”). 2003d’de ikinci cümle “her hamr haramdır” şeklindedir ve râvi, merfû oluşunu “ancak Peygamber’den olduğunu biliyorum” diyerek belirtir."
+    },
+    {
+      "id": "cogu-sarhos-edenin-azi-ebu-davud-3681",
+      "tur": "hadis",
+      "ayet": null,
+      "eser": "Sünen-i Ebû Dâvûd",
+      "yazar": "Ebû Dâvûd es-Sicistânî",
+      "bolum": "كتاب الأشربة — باب النَّهْىِ عَنِ الْمُسْكِرِ",
+      "numara": "3681",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 27, Hadis 13",
+      "ravi": "Câbir b. Abdullah",
+      "ozgun_metin": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا إِسْمَاعِيلُ، - يَعْنِي ابْنَ جَعْفَرٍ - عَنْ دَاوُدَ بْنِ بَكْرِ بْنِ أَبِي الْفُرَاتِ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" مَا أَسْكَرَ كَثِيرُهُ فَقَلِيلُهُ حَرَامٌ \" .",
+      "sihhat": "Hasen-sahih (el-Elbânî); “sahih li-gayrihî, bu isnad hasen” (Arnaût).",
+      "hukmu_veren": "el-Elbânî (sunnah.com); Şuayb el-Arnaût, Sünen-i Ebî Dâvûd tahkiki, s. 523",
+      "url": [
+        "https://sunnah.com/abudawud:3681",
+        "https://shamela.ws/book/117359/3103"
+      ],
+      "turkce_aktarim": "Câbir b. Abdullah’tan: Resûlullah (s.a.v.) buyurdu ki: “Çoğu sarhoşluk veren şeyin azı da haramdır.”",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Hadisin birden fazla sahâbîden geldiği Arnaût tahkikinde (s. 523) sıralanır: İbn Ömer, Abdullah b. Amr, Âişe, Sa‘d."
+    },
+    {
+      "id": "cogu-sarhos-edenin-azi-tirmizi-1865",
+      "tur": "hadis",
+      "ayet": null,
+      "eser": "Câmiu’t-Tirmizî (Sünen)",
+      "yazar": "Tirmizî",
+      "bolum": "كتاب الأشربة عن رسول الله صلى الله عليه وسلم — باب مَا جَاءَ مَا أَسْكَرَ كَثِيرُهُ فَقَلِيلُهُ حَرَامٌ",
+      "numara": "1865",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 26, Hadis 5",
+      "ravi": "Câbir b. Abdullah",
+      "ozgun_metin": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، وَحَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، أَخْبَرَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، عَنْ دَاوُدَ بْنِ بَكْرِ بْنِ أَبِي الْفُرَاتِ، عَنِ ابْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" مَا أَسْكَرَ كَثِيرُهُ فَقَلِيلُهُ حَرَامٌ \" . قَالَ وَفِي الْبَابِ عَنْ سَعْدٍ وَعَائِشَةَ وَعَبْدِ اللَّهِ بْنِ عَمْرٍو وَابْنِ عُمَرَ وَخَوَّاتِ بْنِ جُبَيْرٍ . قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ مِنْ حَدِيثِ جَابِرٍ .",
+      "sihhat": "Hasen-garîb (Tirmizî); hasen (Darussalam).",
+      "hukmu_veren": "Tirmizî (metin içinde); Darussalam (sunnah.com)",
+      "url": [
+        "https://sunnah.com/tirmidhi:1865"
+      ],
+      "turkce_aktarim": "Câbir b. Abdullah’tan: Resûlullah (s.a.v.) buyurdu ki: “Çoğu sarhoşluk veren şeyin azı da haramdır.” Tirmizî: “Bu konuda Sa‘d, Âişe, Abdullah b. Amr, İbn Ömer ve Havvât b. Cübeyr’den de rivayet vardır. Bu, Câbir hadisi olarak hasen-garîbdir.”",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Bazı baskılarda numarası 1973’tür (Arnaût’un atfı)."
+    },
+    {
+      "id": "cogu-sarhos-edenin-azi-nesai-5607",
+      "tur": "hadis",
+      "ayet": null,
+      "eser": "Sünen-i Nesâî (el-Müctebâ)",
+      "yazar": "Nesâî",
+      "bolum": "كتاب الأشربة — باب تَحْرِيمِ كُلِّ شَرَابٍ أَسْكَرَ كَثِيرُهُ",
+      "numara": "5607",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 51, Hadis 69",
+      "ravi": "Abdullah b. Amr b. el-Âs (Amr b. Şuayb — babası — dedesi)",
+      "ozgun_metin": "أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، قَالَ حَدَّثَنَا يَحْيَى، - يَعْنِي ابْنَ سَعِيدٍ - عَنْ عُبَيْدِ اللَّهِ، قَالَ حَدَّثَنَا عَمْرُو بْنُ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" مَا أَسْكَرَ كَثِيرُهُ فَقَلِيلُهُ حَرَامٌ \" .",
+      "sihhat": "Hasen (Darussalam); isnadı hasen (Arnaût).",
+      "hukmu_veren": "Darussalam (sunnah.com); Şuayb el-Arnaût, Sünen-i Ebî Dâvûd tahkiki, s. 523",
+      "url": [
+        "https://sunnah.com/nasai:5607",
+        "https://shamela.ws/book/117359/3103"
+      ],
+      "turkce_aktarim": "Peygamber (s.a.v.) buyurdu ki: “Çoğu sarhoşluk veren şeyin azı da haramdır.”",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Aynı tarik İbn Mâce 3394’te de vardır (Darussalam: hasen)."
+    },
+    {
+      "id": "azindan-nehiy-nesai-5608",
+      "tur": "hadis",
+      "ayet": null,
+      "eser": "Sünen-i Nesâî (el-Müctebâ)",
+      "yazar": "Nesâî",
+      "bolum": "كتاب الأشربة — باب تَحْرِيمِ كُلِّ شَرَابٍ أَسْكَرَ كَثِيرُهُ",
+      "numara": "5608",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 51, Hadis 70",
+      "ravi": "Sa‘d b. Ebî Vakkâs",
+      "ozgun_metin": "أَخْبَرَنَا حُمَيْدُ بْنُ مَخْلَدٍ، قَالَ حَدَّثَنَا سَعِيدُ بْنُ الْحَكَمِ، قَالَ أَنْبَأَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالَ حَدَّثَنِي الضَّحَّاكُ بْنُ عُثْمَانَ، عَنْ بُكَيْرِ بْنِ عَبْدِ اللَّهِ بْنِ الأَشَجِّ، عَنْ عَامِرِ بْنِ سَعْدٍ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ \" أَنْهَاكُمْ عَنْ قَلِيلِ مَا أَسْكَرَ كَثِيرُهُ \" .",
+      "sihhat": "Hasen (Darussalam); isnadı kuvvetli (Arnaût).",
+      "hukmu_veren": "Darussalam (sunnah.com); Şuayb el-Arnaût, Sünen-i Ebî Dâvûd tahkiki, s. 523",
+      "url": [
+        "https://sunnah.com/nasai:5608",
+        "https://shamela.ws/book/117359/3103"
+      ],
+      "turkce_aktarim": "Peygamber (s.a.v.) buyurdu ki: “Çoğu sarhoşluk veren şeyin azını size yasaklıyorum.”",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Aynı hükmün farklı lafzı."
+    },
+    {
+      "id": "cogu-sarhos-edenin-azi-ibn-mace-3392",
+      "tur": "hadis",
+      "ayet": null,
+      "eser": "Sünen-i İbn Mâce",
+      "yazar": "İbn Mâce",
+      "bolum": "كتاب الأشربة — باب مَا أَسْكَرَ كَثِيرُهُ فَقَلِيلُهُ حَرَامٌ",
+      "numara": "3392",
+      "numaralandirma": "Standart baskı numarası (sunnah.com ana numarası); sunnah.com kitap-içi: Kitap 30, Hadis 22",
+      "ravi": "Abdullah b. Ömer",
+      "ozgun_metin": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ الْحِزَامِيُّ، حَدَّثَنَا أَبُو يَحْيَى، زَكَرِيَّا بْنُ مَنْظُورٍ عَنْ أَبِي حَازِمٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ \" كُلُّ مُسْكِرٍ حَرَامٌ وَمَا أَسْكَرَ كَثِيرُهُ فَقَلِيلُهُ حَرَامٌ \" .",
+      "sihhat": "Sahih (Darussalam).",
+      "hukmu_veren": "Darussalam (sunnah.com)",
+      "url": [
+        "https://sunnah.com/ibnmajah:3392",
+        "https://sunnah.com/ibnmajah:3393",
+        "https://sunnah.com/ibnmajah:3394"
+      ],
+      "turkce_aktarim": "Abdullah b. Ömer’den: Resûlullah (s.a.v.) buyurdu ki: “Sarhoşluk veren her şey haramdır; çoğu sarhoşluk veren şeyin azı da haramdır.”",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "İbn Mâce aynı babda Câbir (3393) ve Abdullah b. Amr (3394) rivayetlerini de verir; Darussalam ikisine “hasen” der. Bu tarikte Zekeriyyâ b. Manzûr vardır; isnad için ayrı bir muhakkik değerlendirmesi bulunamadı."
+    },
+    {
+      "id": "vahidi-bakara-219",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "2:219",
+      "eser": "Esbâbü’n-nüzûl, thk. İsâm b. Abdülmuhsin el-Humeydân, Dârü’l-Islâh, Demmâm, 2. baskı, 1412/1992",
+      "yazar": "Vâhidî",
+      "bolum": "Bakara sûresi, 2:219",
+      "numara": "s. 71",
+      "numaralandirma": "Cilt/sayfa: Humeydân baskısı (Şâmile, matbu sayfa numarasına uygun)",
+      "ravi": "— (isnadsız)",
+      "ozgun_metin": "نَزَلَتْ فِي عُمَرَ بْنِ الْخَطَّابِ وَمُعَاذِ بْنِ جَبَلٍ وَنَفَرٍ مِنَ الْأَنْصَارِ أَتَوْا رَسُولَ اللَّهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - فَقَالُوا: أَفْتِنَا فِي الْخَمْرِ وَالْمَيْسِرِ فَإِنَّهُمَا مَذْهَبَةٌ لِلْعَقْلِ مَسْلَبَةٌ لِلْمَالِ، فَأَنْزَلَ اللَّهُ تَعَالَى هَذِهِ الْآيَةَ.",
+      "sihhat": "İsnadsız zikredilmiş; muhakkik hüküm vermemiş.",
+      "hukmu_veren": "—",
+      "url": [
+        "https://shamela.ws/book/11314/68"
+      ],
+      "turkce_aktarim": "Ömer b. el-Hattâb, Muâz b. Cebel ve ensardan bir topluluk hakkında inmiştir. Resûlullah’a (s.a.v.) gelip, “İçki ve kumar hakkında bize fetva ver; çünkü bu ikisi aklı giderir, malı yok eder” dediler. Bunun üzerine Allah Teâlâ bu âyeti indirdi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "İSNADSIZ — sitede “Vâhidî isnadsız nakleder” diye işaretlenmeli. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "vahidi-nisa-43",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "4:43",
+      "eser": "Esbâbü’n-nüzûl, thk. İsâm b. Abdülmuhsin el-Humeydân, Dârü’l-Islâh, Demmâm, 2. baskı, 1412/1992",
+      "yazar": "Vâhidî",
+      "bolum": "Nisâ sûresi, 4:43",
+      "numara": "s. 153-154",
+      "numaralandirma": "Cilt/sayfa: Humeydân baskısı (Şâmile, matbu sayfa numarasına uygun)",
+      "ravi": "Ebû Abdurrahman es-Sülemî (mürsel; sahâbî anılmıyor)",
+      "ozgun_metin": "نَزَلَتْ فِي أُنَاسٍ مِنْ أَصْحَابِ رَسُولِ اللَّهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - كَانُوا يَشْرَبُونَ الْخَمْرَ وَيَحْضُرُونَ الصَّلَاةَ وَهُمْ نَشَاوَى، فَلَا يَدْرُونَ كَمْ يُصَلُّونَ وَلَا مَا يَقُولُونَ فِي صَلَاتِهِمْ. (٢) - أَخْبَرَنَا أَبُو بَكْرٍ الْأَصْفَهَانِيُّ قَالَ: أَخْبَرَنَا أَبُو الشَّيْخِ الْحَافِظُ قَالَ: حَدَّثَنَا أَبُو يَحْيَى قَالَ: حَدَّثَنَا سَهْلُ بْنُ عُثْمَانَ قَالَ: حَدَّثَنَا أَبُو عَبْدِ الرَّحْمَنِ الْأَفْرِيقِيُّ قَالَ: حَدَّثَنَا عَطَاءٌ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ قَالَ: صَنَعَ عَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ طَعَامًا وَدَعَا أُنَاسًا مِنْ أَصْحَابِ رَسُولِ اللَّهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - فَطَعِمُوا وَشَرِبُوا، وَحَضَرَتْ صَلَاةُ الْمَغْرِبِ فَتَقَدَّمَ بَعْضَ الْقَوْمِ فَصَلَّى بِهِمُ الْمَغْرِبَ، فقرأ: {قُلْ يَا أَيُّهَا الْكَافِرُونَ} فَلَمْ يُقِمْهَا، فَأَنْزَلَ الله تعالى: {يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى حَتَّى تَعْلَمُوا مَا تَقُولُونَ}",
+      "sihhat": "Bu isnad zayıf; hadis başka tariklerle sahih.",
+      "hukmu_veren": "İsâm el-Humeydân, s. 153 dipnot 2",
+      "url": [
+        "https://shamela.ws/book/11314/150",
+        "https://shamela.ws/book/11314/151"
+      ],
+      "turkce_aktarim": "Resûlullah’ın (s.a.v.) ashabından, içki içip sarhoş hâlde namaza gelen, kaç rekât kıldıklarını ve namazda ne dediklerini bilmeyen bazı kimseler hakkında inmiştir. (İsnadla:) Ebû Abdurrahman dedi ki: Abdurrahman b. Avf yemek hazırladı ve Resûlullah’ın (s.a.v.) ashabından bazılarını davet etti. Yediler, içtiler. Akşam namazı vakti gelince topluluktan biri öne geçip onlara namazı kıldırdı; “De ki: Ey kâfirler!” sûresini okudu, fakat doğru okuyamadı. Bunun üzerine Allah Teâlâ, “Ey iman edenler! Sarhoşken, ne söylediğinizi bilinceye kadar namaza yaklaşmayın” âyetini indirdi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Bu tarikte imamın adı verilmez. Muhakkik, Atâ b. es-Sâib’in ihtilâtı sebebiyle isnadı zayıf sayar; Süfyân ve Hammâd tarikleriyle hadisi sahih bulur. Metin içindeki (٢) dipnot işaretidir. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "vahidi-maide-90-sad",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "5:90",
+      "eser": "Esbâbü’n-nüzûl, thk. İsâm b. Abdülmuhsin el-Humeydân, Dârü’l-Islâh, Demmâm, 2. baskı, 1412/1992",
+      "yazar": "Vâhidî",
+      "bolum": "Mâide sûresi, 5:90",
+      "numara": "s. 206-208",
+      "numaralandirma": "Cilt/sayfa: Humeydân baskısı (Şâmile, matbu sayfa numarasına uygun)",
+      "ravi": "Sa‘d b. Ebî Vakkâs",
+      "ozgun_metin": "أَخْبَرَنَا أَبُو سَعِيدِ بْنُ أَبِي بَكْرٍ الْمُطَّوِّعِيُّ قَالَ: حَدَّثَنَا أَبُو عَمْرٍو مُحَمَّدُ بْنُ أَحْمَدَ الْحِيرِيُّ قَالَ: حَدَّثَنَا أَحْمَدُ بْنُ عَلِيٍّ الْمَوْصِلِيُّ قَالَ: حَدَّثَنَا أَبُو خَيْثَمَةَ قَالَ: حَدَّثَنَا الْحَسَنُ أَبُو مُوسَى قَالَ: حَدَّثَنَا زُهَيْرٌ قَالَ: حَدَّثَنَا سِمَاكُ بْنُ حَرْبٍ قَالَ: حَدَّثَنِي مُصْعَبُ بْنُ سَعْدِ بْنِ أَبِي وَقَّاصٍ، عَنْ أَبِيهِ قَالَ: أَتَيْتُ عَلَى نَفَرٍ مِنَ الْمُهَاجِرِينَ وَالْأَنْصَارِ فَقَالُوا: تعال نطعمك ونسقيك خَمْرًا، وَذَلِكَ قَبْلَ أَنْ يُحَرَّمَ الْخَمْرُ، فَأَتَيْتُهُمْ فِي حُشٍّ، وَالْحُشُّ: الْبُسْتَانُ، وَإِذَا رَأْسُ جَزُورٍ مَشْوِيٌّ عِنْدَهُمْ وَدَنٌّ مِنْ خَمْرٍ، فَأَكَلْتُ وَشَرِبْتُ مَعَهُمْ، وَذَكَرْتُ الْأَنْصَارَ وَالْمُهَاجِرِينَ، فَقُلْتُ: الْمُهَاجِرُونَ خَيْرٌ مِنَ الْأَنْصَارِ، فَأَخَذَ رَجُلٌ أَحَدَ لِحْيَيِ الرَّأْسِ فَضَرَبَنِي بِهِ، فَجَذَعَ أَنْفِي، فَأَتَيْتُ رَسُولَ اللَّهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - فَأَخْبَرْتُهُ، فَأَنْزَلَ اللَّهُ فِيَّ - يَعْنِي نَفْسَهُ - شَأْنَ الْخَمْرِ {إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ} الْآيَةَ. رَوَاهُ مُسْلِمٌ عَنْ أَبِي خَيْثَمَةَ.",
+      "sihhat": "Müslim’de yer alıyor.",
+      "hukmu_veren": "Müslim (Vâhidî ve Humeydân’ın atfıyla)",
+      "url": [
+        "https://shamela.ws/book/11314/203",
+        "https://shamela.ws/book/11314/204",
+        "https://shamela.ws/book/11314/205"
+      ],
+      "turkce_aktarim": "Sa‘d dedi ki: Muhacir ve ensardan bir topluluğun yanına vardım. “Gel, sana yemek yedirelim ve içki içirelim” dediler; bu, içki haram kılınmadan önceydi. Bir bahçede yanlarına gittim; kızartılmış bir deve başı ve bir küp içki vardı. Onlarla yedim, içtim. Ensar ve muhacirlerden söz açtım; “Muhacirler ensardan hayırlıdır” dedim. Bir adam başın çene kemiklerinden birini alıp bana vurdu ve burnumu kesti (yaraladı). Resûlullah’a (s.a.v.) gelip haber verdim. Allah benim hakkımda —kendisini kastediyor— içkiyle ilgili “İçki, kumar…” âyetini indirdi. (Vâhidî:) Bunu Müslim, Ebû Hayseme’den rivayet etmiştir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Müslim 1748 ile aynı hadis; küçük lafız farkları var (Müslim’de tulum “zıkk”, burada küp “denn”). Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "vahidi-maide-90-omer",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "2:219; 4:43; 5:90-91",
+      "eser": "Esbâbü’n-nüzûl, thk. İsâm b. Abdülmuhsin el-Humeydân, Dârü’l-Islâh, Demmâm, 2. baskı, 1412/1992",
+      "yazar": "Vâhidî",
+      "bolum": "Mâide sûresi, 5:90",
+      "numara": "s. 208",
+      "numaralandirma": "Cilt/sayfa: Humeydân baskısı (Şâmile, matbu sayfa numarasına uygun)",
+      "ravi": "Ömer b. el-Hattâb",
+      "ozgun_metin": "أَخْبَرَنَا عَبْدُ الرَّحْمَنِ بْنُ حَمْدَانَ الْعَدْلُ قَالَ: أَخْبَرَنَا أَحْمَدُ بْنُ جَعْفَرِ بْنِ مَالِكٍ قَالَ: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ أَحْمَدَ بْنِ حَنْبَلٍ قَالَ: حَدَّثَنِي أَبِي قَالَ: حَدَّثَنَا خَلَفُ بْنُ الْوَلِيدِ قَالَ: حَدَّثَنَا إِسْرَائِيلُ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي مَيْسَرَةَ، عَنْ عُمَرَ بْنِ الْخَطَّابِ قَالَ: اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شَافِيًا فَنَزَلَتِ الْآيَةُ الَّتِي فِي الْبَقَرَةِ: {يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ} فَدُعِيَ عُمَرُ فَقُرِئَتْ عَلَيْهِ فَقَالَ: اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شَافِيًا، فَنَزَلَتِ الْآيَةُ في النساء: {يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى} فَكَانَ مُنَادِي رَسُولِ اللَّهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - إِذَا أَقَامَ الصَّلَاةَ يُنَادِي لَا يَقْرَبَنَّ الصَّلَاةَ سَكْرَانُ، فَدُعِيَ عُمَرُ فَقُرِئَتْ عَلَيْهِ، فَقَالَ: اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شَافِيًا، فَنَزَلَتْ هَذِهِ الْآيَةُ: {إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ} فَدُعِيَ عُمَرُ فَقُرِئَتْ عَلَيْهِ، فَلَمَّا بَلَغَ {فَهَلْ أَنْتُمْ مُنْتَهُونَ} قَالَ عُمَرُ: انْتَهَيْنَا انْتَهَيْنَا.",
+      "sihhat": "İsnadı sahih (Humeydân); sema ihtilafı kaydedilmiş.",
+      "hukmu_veren": "İsâm el-Humeydân, s. 208 dipnot 1",
+      "url": [
+        "https://shamela.ws/book/11314/205"
+      ],
+      "turkce_aktarim": "Ömer b. el-Hattâb, “Allah’ım! İçki hakkında bize yeterli bir açıklama yap” dedi. Bakara’daki “Sana içkiyi ve kumarı sorarlar” âyeti indi; Ömer çağrılıp ona okundu. “Allah’ım! İçki hakkında bize yeterli bir açıklama yap” dedi. Nisâ’daki “Ey iman edenler! Sarhoşken namaza yaklaşmayın” âyeti indi. Resûlullah’ın (s.a.v.) münâdîsi kamet getirdiğinde “Sarhoş olan namaza yaklaşmasın” diye seslenirdi. Ömer çağrılıp ona okundu. “Allah’ım! İçki hakkında bize yeterli bir açıklama yap” dedi. “İçki, kumar…” âyeti indi; Ömer çağrılıp ona okundu. “Artık vazgeçtiniz değil mi?” kısmına ulaşınca Ömer, “Vazgeçtik, vazgeçtik” dedi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Aynı rivayet hakkında ihtilaf: Ebû Meysere’nin (Amr b. Şürahbîl) Hz. Ömer’den işitip işitmediği tartışılmıştır. Ebû Zür‘a “mürsel” demiş, Tirmizî mürsel tariki daha sahih bulmuş, el-Vâdiî “ricali sahih ricalidir ama munkatı‘dır” demiştir; Ebû Hâtim işitmeyi kabul etmiş, Ali b. el-Medînî, Hâkim, Ahmed Şâkir, el-Elbânî ve Arnaût sahih saymıştır. Vâhidî bunu Ahmed b. Hanbel’in Müsned’i yoluyla nakleder. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    },
+    {
+      "id": "vahidi-maide-90-hamza",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "5:90",
+      "eser": "Esbâbü’n-nüzûl, thk. İsâm b. Abdülmuhsin el-Humeydân, Dârü’l-Islâh, Demmâm, 2. baskı, 1412/1992",
+      "yazar": "Vâhidî",
+      "bolum": "Mâide sûresi, 5:90 (Hz. Hamza ve Hz. Ali’nin develeri kıssası)",
+      "numara": "s. 208-209",
+      "numaralandirma": "Cilt/sayfa: Humeydân baskısı (Şâmile, matbu sayfa numarasına uygun)",
+      "ravi": "Ali b. Ebî Tâlib",
+      "ozgun_metin": "وَكَانَتْ تَحْدُثُ أَشْيَاءُ لِرَسُولِ اللَّهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - بِسَبَبِ شُرْبِ الْخَمْرِ قَبْلَ تَحْرِيمِهَا، مِنْهَا قِصَّةُ عَلِيِّ بْنِ أَبِي طَالِبٍ مَعَ حَمْزَةَ رَضِيَ اللَّهُ عَنْهُمَا […] رَوَاهُ الْبُخَارِيُّ عَنْ أَحْمَدَ بْنِ صَالِحٍ، وَكَانَتْ هَذِهِ الْقِصَّةُ مِنَ الْأَسْبَابِ الْمُوجِبَةِ لِنُزُولِ تَحْرِيمِ الْخَمْرِ.",
+      "sihhat": "Vâhidî, Buhârî’nin rivayet ettiğini söyler; Buhârî’den ayrıca kontrol edilmedi.",
+      "hukmu_veren": "Vâhidî (atıf)",
+      "url": [
+        "https://shamela.ws/book/11314/205",
+        "https://shamela.ws/book/11314/206"
+      ],
+      "turkce_aktarim": "İçki haram kılınmadan önce içilmesi yüzünden Resûlullah’ın (s.a.v.) başına bazı olaylar gelirdi; Ali b. Ebî Tâlib’in Hamza ile olan kıssası bunlardandır. […] Bunu Buhârî, Ahmed b. Sâlih’ten rivayet etmiştir. Bu kıssa, içkiyi haram kılan âyetin inmesini gerektiren sebeplerdendi.",
+      "dogrulama": "kismen",
+      "notlar": "Yalnız Vâhidî’nin giriş ve sonuç cümleleri alındı; aradaki uzun kıssa ([…]) URL’lerden okunabilir. “Sebeplerdendi” değerlendirmesi Vâhidî’nindir. Bedir ganimeti dönemine ait bu olayı doğrudan nüzul sebebi saymak dikkat ister; ilahiyatçı görüşüne sunulmalı."
+    },
+    {
+      "id": "taberi-nahl-67-ibn-abbas",
+      "tur": "sebeb-i-nuzul",
+      "ayet": "16:67",
+      "eser": "Câmiu’l-beyân (Tefsîru’t-Taberî), thk. Abdullah et-Türkî",
+      "yazar": "Taberî",
+      "bolum": "Nahl 16:67 tefsiri",
+      "numara": "c. 14, s. 275-276",
+      "numaralandirma": "Cilt/sayfa (Türkî baskısı, Şâmile)",
+      "ravi": "Abdullah b. Abbas",
+      "ozgun_metin": "فقال بعضهم: عنَى بالسَّكَرِ الخمرَ، وبالرزقِ الحسنِ التمرَ والزبيبَ. وقال: إنما نزلت هذه الآيةُ قبل تحريمِ الخمرِ، ثم حُرَّمت بعدُ. […] حدَّثني محمدُ بنُ عبيدٍ المحاربيُّ، قال: ثنا أيوبُ بن جابرٍ الحنفيُّ (٤)، عن الأسودِ، عن عمرِو بن سفيانَ، عن ابن عباسٍ قولَه: ﴿تَتَّخِذُونَ مِنْهُ سَكَرًا وَرِزْقًا حَسَنًا﴾. قال: السَّكَرُ ما حُرَّم من شرابِه، والرزقُ الحسنُ ما أُحِلَّ من ثمرتِه",
+      "sihhat": "Bu tarik için ayrı bir hüküm bulunamadı; Türkî, Buhârî’nin muallak olarak zikrettiğini belirtir.",
+      "hukmu_veren": "Abdullah et-Türkî’nin dipnotu (Taberî 14/276, dipnot 1)",
+      "url": [
+        "https://shamela.ws/book/7798/9736",
+        "https://shamela.ws/book/7798/9737",
+        "https://shamela.ws/book/7798/9740"
+      ],
+      "turkce_aktarim": "(Taberî:) Bazıları dedi ki: Âyetteki “seker” ile içki, “güzel rızık” ile hurma ve kuru üzüm kastedilmiştir. Bu âyet içki haram kılınmadan önce inmiş, içki sonra haram kılınmıştır. […] İbn Abbas, “Ondan sarhoşluk veren bir içki ve güzel bir rızık edinirsiniz” âyeti hakkında dedi ki: “Seker, onun içeceğinden haram kılınandır; güzel rızık ise meyvesinden helal kılınandır.”",
+      "dogrulama": "kismen",
+      "notlar": "Gerçek bir sebeb-i nüzul rivayeti DEĞİL, tefsir rivayetidir (şema gereği bu türe kondu). Vâhidî’de 16:67 için kayıt yoktur. Taberî görüşü ayrı ayrı sıralar; İbrâhim en-Nehaî, Şa‘bî ve Ebû Rezîn’den “âyet mensuhtur” (14/279) görüşünü de nakleder. Taberî “seker”in anlamında ihtilaf bulunduğunu açıkça belirtir. Âyet kısımlarının Türkçesi serbest aktarımdır; sitede seçilen telifsiz mealle değiştirilebilir."
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "aranan": "Vâhidî’nin Nahl 16:67 için sebeb-i nüzul kaydı",
+      "neden": "Şâmile’deki Humeydân baskısının Nahl sûresi bölümü (sayfa kimlikleri 275-283) tarandı; içki/seker ile ilgili kayıt yok. Yerine Taberî’nin tefsir rivayeti konuldu."
+    },
+    {
+      "aranan": "Dorar.net hadis ansiklopedisinden Enes, Müslim 2003, Ali ve “çoğu sarhoş eden” hadislerinin hüküm listeleri",
+      "neden": "Dorar API’si istekleri 403 ile engelledi; engel aşılmaya çalışılmadı. Dorar hükümleri yalnız Hz. Ömer rivayeti için, engelden önce indirilen arama sayfasından alındı."
+    },
+    {
+      "aranan": "Hâkim (el-Müstedrek), Nesâî (es-Sünenü’l-kübrâ) ve Bezzâr’ın 4:43 rivayetlerinin asıl metinleri",
+      "neden": "Asıl eserler açılmadı; içerikleri yalnız Avnü’l-Ma‘bûd ve tahkik dipnotları üzerinden ikinci elden biliniyor."
+    },
+    {
+      "aranan": "Heysemî’nin (Mecmau’z-zevâid 7/18) İbn Abbas “iki kabile” rivayeti hakkındaki hükmünün asıl metni",
+      "neden": "Asıl eser açılmadı; Humeydân’ın dipnotundan aktarıldı."
+    }
+  ]
+}

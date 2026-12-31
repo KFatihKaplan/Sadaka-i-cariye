@@ -1,0 +1,32 @@
+---
+// Bir konuyu soru olarak tanıtan kart: ana sayfada, bölüm listelerinde ve "ilgili sorular"da kullanılır.
+import DayanakEtiketi from '../ortak/DayanakEtiketi.astro';
+import DurumRozeti from '../ortak/DurumRozeti.astro';
+import Ikon from '../ortak/Ikon.astro';
+import Kart from '../ortak/Kart.astro';
+import { konuYolu, taslaklarGorunur, type Konu } from '../../lib/icerik';
+import { yol } from '../../lib/yollar';
+import { BOLUMLER } from '../../site';
+
+interface Props {
+  konu: Konu;
+}
+const { konu } = Astro.props;
+const v = konu.data;
+const bolumAdi = BOLUMLER.find((b) => b.id === v.bolum)!.ad;
+const GORSEL_ADLARI = { 'zaman-cizgisi': 'Zaman çizgisi', domino: 'Domino animasyonu', agac: 'Tıkladıkça açılan ağaç' } as const;
+---
+
+<Kart href={yol(konuYolu(konu))} bolum={v.bolum} ustEtiket={bolumAdi}>
+  <h3>{v.baslik}</h3>
+  <ul class="etiketler">
+    {v.dayanaklar.map((tur) => <li><DayanakEtiketi tur={tur} /></li>)}
+    {taslaklarGorunur && v.durum !== 'onayli' && <li><DurumRozeti durum={v.durum} /></li>}
+  </ul>
+  {v.gorsel.tur !== 'yok' && <span class="gorsel"><Ikon ad={v.gorsel.tur} />{GORSEL_ADLARI[v.gorsel.tur]}</span>}
+</Kart>
+
+<style>
+  .etiketler { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b2); list-style: none; margin: 0; padding: 0; }
+  .gorsel { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; font-size: .8rem; color: var(--metin-soluk); }
+</style>

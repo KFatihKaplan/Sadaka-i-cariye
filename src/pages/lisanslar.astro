@@ -1,0 +1,19 @@
+---
+// Lisans bilgisi tek yerde durur: depodaki LISANSLAR.md. Bu sayfa o dosyayı gösterir.
+import Temel from '../layouts/Temel.astro';
+import { Content } from '../../LISANSLAR.md';
+---
+
+<Temel baslik="Lisanslar" aciklama="Sitede kullanılan metin, yazı tipi ve diğer malzemelerin kaynakları ve lisansları.">
+  <div class="duzyazi lisanslar"><Content /></div>
+</Temel>
+
+<style>
+  .lisanslar { max-width: 80ch; }
+  .lisanslar :global(h1) { font-size: clamp(1.9rem, 5.2vw, 3rem); margin-bottom: var(--b5); }
+  .lisanslar :global(h2) { font-size: 1.35rem; margin-top: var(--b6); }
+  .lisanslar :global(table) { display: block; overflow-x: auto; border-collapse: collapse; font: .9rem/1.5 var(--yazi-arayuz); }
+  .lisanslar :global(th), .lisanslar :global(td) { text-align: left; vertical-align: top; padding: var(--b2) var(--b3); border: 1px solid var(--cizgi); }
+  .lisanslar :global(th) { background: var(--yuzey-2); }
+  .lisanslar :global(code) { font-size: .85em; overflow-wrap: anywhere; }
+</style>

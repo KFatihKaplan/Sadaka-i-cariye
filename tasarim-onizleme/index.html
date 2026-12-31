@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Tasarım önizlemesi · A ve B</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; font: 16px/1.6 system-ui, "Segoe UI", sans-serif; color: #1c2330; background: #eef0f3; }
+    main { max-width: 1500px; margin: 0 auto; padding: 32px 20px 80px; }
+    h1 { font-size: 1.9rem; margin: 0 0 8px; }
+    h2 { font-size: 1.4rem; margin: 56px 0 6px; padding-top: 20px; border-top: 2px solid #cfd5de; }
+    h3 { font-size: 1.05rem; margin: 28px 0 10px; }
+    p { margin: 0 0 12px; max-width: 78ch; }
+    .not { background: #fff7e0; border: 1px solid #e6c96a; border-radius: 8px; padding: 12px 16px; max-width: 78ch; }
+    table { border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; margin: 12px 0; }
+    th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #e3e7ed; vertical-align: top; }
+    th { background: #f6f7f9; }
+    .ikili { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .dortlu { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    figure { margin: 0; background: #fff; border-radius: 10px; padding: 10px; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+    figcaption { font-weight: 650; font-size: .9rem; padding: 2px 4px 10px; }
+    figure a { display: block; max-height: 760px; overflow: auto; border: 1px solid #d9dee6; border-radius: 6px; }
+    figure img { display: block; width: 100%; height: auto; }
+    .canli a { display: inline-block; margin: 0 8px 8px 0; padding: 10px 16px; border-radius: 999px; background: #1c2330; color: #fff; text-decoration: none; font-weight: 600; }
+    .renk { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 4px; border: 1px solid rgba(0,0,0,.2); }
+    @media (max-width: 900px) { .ikili { grid-template-columns: 1fr; } .dortlu { grid-template-columns: 1fr 1fr; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Tasarım önizlemesi: A “Kâğıt ve Mürekkep” ve B “Çini”</h1>
+  <p>İki öneri de aynı sayfa yapısını kullanır; fark renk, yazı tipi ve biçimdedir. Her görüntü tam sayfadır: kutunun içinde aşağı kaydırabilir, tıklayıp tam boy açabilirsin.</p>
+  <p class="not"><strong>Metinler yer tutucudur.</strong> Soru başlıkları ve etiketler yalnız görünümü göstermek içindir; hiçbir dinî içerik henüz yazılmadı. Arapça ayet (Bakara 219) Tanzil'den betikle, değiştirilmeden alındı. “Delil” geçici addır.</p>
+
+  <h3>Canlı maket (tıklayıp gezebilirsin; sağ alttaki çubukla A/B ve tema değişir)</h3>
+  <p class="canli">
+    <a href="maket/anasayfa.html?tasarim=a">A · Ana sayfa</a>
+    <a href="maket/konu.html?tasarim=a">A · Konu sayfası</a>
+    <a href="maket/anasayfa.html?tasarim=b">B · Ana sayfa</a>
+    <a href="maket/konu.html?tasarim=b">B · Konu sayfası</a>
+  </p>
+
+  <table>
+    <tr><th></th><th>A — Kâğıt ve Mürekkep</th><th>B — Çini</th></tr>
+    <tr><th>His</th><td>Sakin, kitap sayfası gibi; uzun okumaya uygun</td><td>Canlı, kart ağırlıklı; keşfetmeye çağıran</td></tr>
+    <tr><th>Renkler</th>
+      <td><span class="renk" style="background:#FAF6EE"></span>krem <span class="renk" style="background:#1F5C4A"></span>koyu yeşil <span class="renk" style="background:#B0892F"></span>altın</td>
+      <td><span class="renk" style="background:#F6F8FB"></span>soğuk beyaz <span class="renk" style="background:#1E4FA3"></span>kobalt <span class="renk" style="background:#0B7480"></span>turkuaz <span class="renk" style="background:#E4572E"></span>mercan</td></tr>
+    <tr><th>Yazı</th><td>Başlık ve metin Literata (serifli), arayüz Inter</td><td>Başlıklar kalın Inter, uzun metin Literata</td></tr>
+    <tr><th>Biçim</th><td>İnce çizgiler, gölgesiz, köşeler hafif yuvarlak</td><td>Yuvarlak kartlar, yumuşak gölge, bölüm başına renk</td></tr>
+    <tr><th>Menü</th><td>Zeminle aynı tonda, sade</td><td>Koyu lacivert, belirgin</td></tr>
+    <tr><th>Okunabilirlik</th><td colspan="2">İki öneride de tüm metin renkleri, açık ve koyu temada WCAG AA eşiğinin (4,5:1) üstünde ölçüldü; en düşük değer 5,4:1.</td></tr>
+  </table>
+
+  <h2>Ana sayfa</h2>
+  <h3>Masaüstü · açık tema</h3>
+  <div class="ikili">
+    <figure><figcaption>A</figcaption><a href="goruntuler/a-anasayfa-masaustu-acik.png"><img loading="lazy" src="goruntuler/a-anasayfa-masaustu-acik.png" alt="A tasarımı, ana sayfa, masaüstü, açık tema"></a></figure>
+    <figure><figcaption>B</figcaption><a href="goruntuler/b-anasayfa-masaustu-acik.png"><img loading="lazy" src="goruntuler/b-anasayfa-masaustu-acik.png" alt="B tasarımı, ana sayfa, masaüstü, açık tema"></a></figure>
+  </div>
+  <h3>Masaüstü · koyu tema</h3>
+  <div class="ikili">
+    <figure><figcaption>A</figcaption><a href="goruntuler/a-anasayfa-masaustu-koyu.png"><img loading="lazy" src="goruntuler/a-anasayfa-masaustu-koyu.png" alt="A tasarımı, ana sayfa, masaüstü, koyu tema"></a></figure>
+    <figure><figcaption>B</figcaption><a href="goruntuler/b-anasayfa-masaustu-koyu.png"><img loading="lazy" src="goruntuler/b-anasayfa-masaustu-koyu.png" alt="B tasarımı, ana sayfa, masaüstü, koyu tema"></a></figure>
+  </div>
+  <h3>Telefon</h3>
+  <div class="dortlu">
+    <figure><figcaption>A · açık</figcaption><a href="goruntuler/a-anasayfa-telefon-acik.png"><img loading="lazy" src="goruntuler/a-anasayfa-telefon-acik.png" alt="A tasarımı, ana sayfa, telefon, açık tema"></a></figure>
+    <figure><figcaption>A · koyu</figcaption><a href="goruntuler/a-anasayfa-telefon-koyu.png"><img loading="lazy" src="goruntuler/a-anasayfa-telefon-koyu.png" alt="A tasarımı, ana sayfa, telefon, koyu tema"></a></figure>
+    <figure><figcaption>B · açık</figcaption><a href="goruntuler/b-anasayfa-telefon-acik.png"><img loading="lazy" src="goruntuler/b-anasayfa-telefon-acik.png" alt="B tasarımı, ana sayfa, telefon, açık tema"></a></figure>
+    <figure><figcaption>B · koyu</figcaption><a href="goruntuler/b-anasayfa-telefon-koyu.png"><img loading="lazy" src="goruntuler/b-anasayfa-telefon-koyu.png" alt="B tasarımı, ana sayfa, telefon, koyu tema"></a></figure>
+  </div>
+
+  <h2>Konu sayfası (üç katman: Özet, Açıklama, Derin)</h2>
+  <h3>Masaüstü · açık tema</h3>
+  <div class="ikili">
+    <figure><figcaption>A</figcaption><a href="goruntuler/a-konu-masaustu-acik.png"><img loading="lazy" src="goruntuler/a-konu-masaustu-acik.png" alt="A tasarımı, konu sayfası, masaüstü, açık tema"></a></figure>
+    <figure><figcaption>B</figcaption><a href="goruntuler/b-konu-masaustu-acik.png"><img loading="lazy" src="goruntuler/b-konu-masaustu-acik.png" alt="B tasarımı, konu sayfası, masaüstü, açık tema"></a></figure>
+  </div>
+  <h3>Masaüstü · koyu tema</h3>
+  <div class="ikili">
+    <figure><figcaption>A</figcaption><a href="goruntuler/a-konu-masaustu-koyu.png"><img loading="lazy" src="goruntuler/a-konu-masaustu-koyu.png" alt="A tasarımı, konu sayfası, masaüstü, koyu tema"></a></figure>
+    <figure><figcaption>B</figcaption><a href="goruntuler/b-konu-masaustu-koyu.png"><img loading="lazy" src="goruntuler/b-konu-masaustu-koyu.png" alt="B tasarımı, konu sayfası, masaüstü, koyu tema"></a></figure>
+  </div>
+  <h3>Telefon</h3>
+  <div class="dortlu">
+    <figure><figcaption>A · açık</figcaption><a href="goruntuler/a-konu-telefon-acik.png"><img loading="lazy" src="goruntuler/a-konu-telefon-acik.png" alt="A tasarımı, konu sayfası, telefon, açık tema"></a></figure>
+    <figure><figcaption>A · koyu</figcaption><a href="goruntuler/a-konu-telefon-koyu.png"><img loading="lazy" src="goruntuler/a-konu-telefon-koyu.png" alt="A tasarımı, konu sayfası, telefon, koyu tema"></a></figure>
+    <figure><figcaption>B · açık</figcaption><a href="goruntuler/b-konu-telefon-acik.png"><img loading="lazy" src="goruntuler/b-konu-telefon-acik.png" alt="B tasarımı, konu sayfası, telefon, açık tema"></a></figure>
+    <figure><figcaption>B · koyu</figcaption><a href="goruntuler/b-konu-telefon-koyu.png"><img loading="lazy" src="goruntuler/b-konu-telefon-koyu.png" alt="B tasarımı, konu sayfası, telefon, koyu tema"></a></figure>
+  </div>
+
+  <h2>Site adı önerileri</h2>
+  <table>
+    <tr><th>Ad</th><th>Neden</th></tr>
+    <tr><td>Delil</td><td>Kısa, akılda kalır; sitenin özü olan “dayanak” fikrini taşır. Makette geçici olarak bu kullanıldı.</td></tr>
+    <tr><td>Nereden Biliyoruz?</td><td>Çıkış sorusunun kendisi; merak uyandırır, soru-cevap yapısına uyar.</td></tr>
+    <tr><td>Ayetten Hükme</td><td>Sitenin ne yaptığını doğrudan söyler.</td></tr>
+    <tr><td>Hükmün İzinde</td><td>Bir sorudan diğerine geçerek gezme fikrine uyar.</td></tr>
+    <tr><td>Usul Defteri</td><td>Sade ve mütevazı; öğrenme ve not tutma hissi verir.</td></tr>
+  </table>
+</main>
+</body>
+</html>

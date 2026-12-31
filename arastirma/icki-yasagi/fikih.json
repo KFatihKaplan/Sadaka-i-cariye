@@ -1,0 +1,378 @@
+{
+  "konu": "icki-yasagi/fikih",
+  "tarih": "2026-12-31",
+  "eserler": [
+    {
+      "id": "bidayetul-muctehid",
+      "yazar": "İbn Rüşd el-Hafîd (Ebü'l-Velîd Muhammed b. Ahmed)",
+      "vefat": "h. 595",
+      "eser": "Bidâyetü'l-müctehid ve nihâyetü'l-muktesıd",
+      "baski": "Dârü'l-Hadîs, Kahire, 1425/2004, 4 cilt; tahrîc: Ferîd Abdülazîz el-Cündî",
+      "kaynak_url": "https://shamela.ws/book/21739"
+    },
+    {
+      "id": "el-icma",
+      "yazar": "İbnü'l-Münzir (Muhammed b. İbrâhîm en-Nîsâbûrî)",
+      "vefat": "h. 319 (bu kitabın künyesinde yazmıyor; Şâmile'nin aynı müellife ait el-İşrâf sayfasından: https://shamela.ws/book/119492)",
+      "eser": "el-İcmâ'",
+      "baski": "thk. Fuâd Abdülmün'im Ahmed, Dârü'l-Müslim, 1. baskı, 1425/2004",
+      "kaynak_url": "https://shamela.ws/book/12445"
+    },
+    {
+      "id": "meratibul-icma",
+      "yazar": "İbn Hazm (Ebû Muhammed Alî b. Ahmed)",
+      "vefat": "h. 456",
+      "eser": "Merâtibü'l-icmâ'",
+      "baski": "Dârü'l-Kütübi'l-İlmiyye, Beyrut (kaynakta baskı yılı belirtilmiyor)",
+      "kaynak_url": "https://shamela.ws/book/12446"
+    },
+    {
+      "id": "et-temhid",
+      "yazar": "İbn Abdülber (Ebû Ömer Yûsuf b. Abdullah en-Nemerî)",
+      "vefat": "h. 463",
+      "eser": "et-Temhîd limâ fi'l-Muvatta' mine'l-me'ânî ve'l-esânîd",
+      "baski": "thk. Mustafa el-Alevî – Muhammed Abdülkebîr el-Bekrî, Evkaf Bakanlığı, Fas, 1387, 24 cilt",
+      "kaynak_url": "https://shamela.ws/book/1719"
+    },
+    {
+      "id": "serhu-sahihi-muslim",
+      "yazar": "en-Nevevî (Muhyiddîn Yahyâ b. Şeref)",
+      "vefat": "h. 676",
+      "eser": "el-Minhâc şerhu Sahîhi Müslim b. el-Haccâc",
+      "baski": "Dâru İhyâi't-Türâsi'l-Arabî, Beyrut, 2. baskı, 1392, 18 cüz",
+      "kaynak_url": "https://shamela.ws/book/1711"
+    },
+    {
+      "id": "ravzatut-talibin",
+      "yazar": "en-Nevevî (Muhyiddîn Yahyâ b. Şeref)",
+      "vefat": "h. 676",
+      "eser": "Ravzatü't-tâlibîn ve umdetü'l-müftîn",
+      "baski": "el-Mektebü'l-İslâmî (Züheyr eş-Şâvîş gözetiminde), Beyrut-Dımaşk-Amman, 3. baskı, 1412/1991, 12 cilt",
+      "kaynak_url": "https://shamela.ws/book/499"
+    },
+    {
+      "id": "minhacut-talibin",
+      "yazar": "en-Nevevî (Muhyiddîn Yahyâ b. Şeref)",
+      "vefat": "h. 676",
+      "eser": "Minhâcü't-tâlibîn ve umdetü'l-müftîn",
+      "baski": "thk. İvaz Kâsım Ahmed İvaz, Dârü'l-Fikr, 1. baskı, 1425/2005",
+      "kaynak_url": "https://shamela.ws/book/12096"
+    },
+    {
+      "id": "el-mugni",
+      "yazar": "İbn Kudâme (Muvaffakuddîn Abdullah b. Ahmed)",
+      "vefat": "h. 620",
+      "eser": "el-Muğnî",
+      "baski": "Mektebetü'l-Kâhire, 1. baskı, 1388-1389/1968-1969, 10 cilt",
+      "kaynak_url": "https://shamela.ws/book/8463"
+    },
+    {
+      "id": "el-hidaye",
+      "yazar": "el-Mergînânî (Burhânüddîn Alî b. Ebî Bekr)",
+      "vefat": "h. 593",
+      "eser": "el-Hidâye fî şerhi Bidâyeti'l-mübtedî",
+      "baski": "tashih: Talâl Yûsuf, Dâru İhyâi't-Türâsi'l-Arabî, Beyrut, 1. baskı, 1425/2004, 4 cilt",
+      "kaynak_url": "https://shamela.ws/book/11820"
+    },
+    {
+      "id": "bedaius-sanai",
+      "yazar": "el-Kâsânî (Alâüddîn Ebû Bekr b. Mes'ûd)",
+      "vefat": "h. 587",
+      "eser": "Bedâi'u's-sanâi' fî tertîbi'ş-şerâi'",
+      "baski": "1. baskı, 1327-1328; 3-7. ciltler Matbaatü'l-Cemâliyye, Mısır; 7 cilt",
+      "kaynak_url": "https://shamela.ws/book/8183"
+    },
+    {
+      "id": "reddul-muhtar",
+      "yazar": "İbn Âbidîn (Muhammed Emîn); üstteki metin: el-Haskefî, ed-Dürrü'l-muhtâr",
+      "vefat": "İbn Âbidîn h. 1252; el-Haskefî h. 1088",
+      "eser": "Reddü'l-muhtâr ale'd-Dürri'l-muhtâr (Hâşiyetü İbn Âbidîn)",
+      "baski": "Mustafa el-Bâbî el-Halebî, Mısır, 2. baskı, 1386/1966, 6 cilt",
+      "kaynak_url": "https://shamela.ws/book/21613"
+    },
+    {
+      "id": "el-mudevvene",
+      "yazar": "Mâlik b. Enes (soru-cevap: İbnü'l-Kâsım'dan)",
+      "vefat": "h. 179 (Mâlik)",
+      "eser": "el-Müdevvene",
+      "baski": "Dârü'l-Kütübi'l-İlmiyye, 1. baskı, 1415/1994, 4 cilt",
+      "kaynak_url": "https://shamela.ws/book/587"
+    },
+    {
+      "id": "el-kafi",
+      "yazar": "İbn Abdülber (Ebû Ömer Yûsuf b. Abdullah en-Nemerî)",
+      "vefat": "h. 463",
+      "eser": "el-Kâfî fî fıkhi ehli'l-Medîne",
+      "baski": "thk. Muhammed Muhammed Uhayd Vüld Mâdîk el-Mûrîtânî, Mektebetü'r-Riyâdi'l-Hadîse, Riyad, 2. baskı, 1400/1980, 2 cilt",
+      "kaynak_url": "https://shamela.ws/book/7367"
+    },
+    {
+      "id": "ilamul-muvakkiin",
+      "yazar": "İbn Kayyim el-Cevziyye (Muhammed b. Ebî Bekr)",
+      "vefat": "h. 751",
+      "eser": "İ'lâmü'l-muvakkı'în an Rabbi'l-âlemîn",
+      "baski": "nşr. Ebû Ubeyde Meşhûr b. Hasen Âl Selmân, Dâru İbni'l-Cevzî, 1. baskı, 1423, 7 cilt",
+      "kaynak_url": "https://shamela.ws/book/17798"
+    }
+  ],
+  "kayitlar": [
+    {
+      "id": "ibn-munzir-hamr-icma",
+      "eser": "el-icma",
+      "mezhep": "icma",
+      "nokta": "P1",
+      "cilt_sayfa": "s. 117, madde 626",
+      "url": "https://shamela.ws/book/12445/127",
+      "ozgun_metin": "٦٢٦ - وأجمعوا على تحريم الخمر",
+      "turkce_aktarim": "[İbnü'l-Münzir:] [Âlimler] hamrın haram olduğunda icmâ etmiştir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Kısa ve genel bir ifade: miktar, had cezası veya \"hamr\"ın tanımı (yalnız üzüm mü, her sarhoş edici mi) belirtilmiyor. Daha geniş bir icmâya delil gösterilmemeli."
+    },
+    {
+      "id": "ibn-hazm-uzum-suyu-ittifak",
+      "eser": "meratibul-icma",
+      "mezhep": "icma",
+      "nokta": "P1",
+      "cilt_sayfa": "s. 136-137",
+      "url": "https://shamela.ws/book/12446/131",
+      "ozgun_metin": "اتَّفقُوا ان عصير الْعِنَب الَّذِي لم يطْبخ إذا غلي وقدف بالزبد وأسكر أَن كَثِيره وقليله والنقطة مِنْهُ حرَام على غير الْمُضْطَر والمتداوي من عِلّة ظَاهِرَة وَأَن شَاربه وَهُوَ يُعلمهُ فَاسق وَأَن مستحله كَافِر […] وَاخْتلفُوا فِي نَقِيع الزَّبِيب الَّذِي لم يطْبخ وَالَّذِي طبخ وَفِي عصير الْعِنَب إذا طبخ وَفِي كل نَبِيذ أَو عصير طبخ أَو لم يطْبخ حاشا عصير الْعِنَب إذا أسكر كثير كل ذَلِك فكرهه قوم وأباحه آخَرُونَ وَقَالَ قوم هُوَ بِمَنْزِلَة الْعصير من الْعِنَب فِيمَا قدمنَا وَلَا فرق",
+      "turkce_aktarim": "[İbn Hazm:] Pişirilmemiş üzüm suyu kaynayıp (fermente olup) köpüğünü attığında ve sarhoş edici olduğunda; çoğunun da azının da, bir damlasının da haram olduğunda ittifak ettiler — zorda kalan (muztar) ve belirgin bir hastalıktan dolayı tedavi olan hariç. Bunu bilerek içenin fâsık, helal sayanın kâfir olduğunda da ittifak ettiler. […] Pişirilmiş veya pişirilmemiş kuru üzüm şırasında (nakî'), pişirilmiş üzüm suyunda ve üzüm suyu dışındaki, pişmiş veya pişmemiş her nebîz ya da şırada, çoğu sarhoş ediyorsa ihtilaf ettiler: Bir kısmı bunu mekruh gördü, bir kısmı mubah saydı, bir kısmı da \"anlattığımız üzüm suyuyla aynı hükümdedir, fark yoktur\" dedi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "İttifakın konusu yalnız çiğ üzüm suyundan olan sarhoş edici içkidir. İbn Hazm zâhirîdir; dört mezhepten birinin temsilcisi değildir. \"Mubah sayma\" görüşünün kime ait olduğunu söylemiyor. İkinci URL: https://shamela.ws/book/12446/132"
+    },
+    {
+      "id": "ibn-abdilber-uzum-hamri-icma",
+      "eser": "et-temhid",
+      "mezhep": "icma",
+      "nokta": "P1",
+      "cilt_sayfa": "1/245",
+      "url": "https://shamela.ws/book/1719/245",
+      "ozgun_metin": "وَقَدْ أَجْمَعَ عُلَمَاءُ الْمُسْلِمِينَ فِي كُلِّ عَصْرٍ وَبِكُلِّ مِصْرٍ فِيمَا بَلَغَنَا وَصَحَّ عِنْدَنَا أَنَّ عَصِيرَ الْعِنَبِ إِذَا رَمَى بِالزَّبَدِ وَهَدَأَ وَأَسْكَرَ الْكَثِيرُ مِنْهُ أَوِ الْقَلِيلُ أَنَّهُ خَمْرٌ وَأَنَّهُ مَا دَامَ عَلَى حَالِهِ تِلْكَ حَرَامٌ كَالْمَيْتَةِ وَالدَّمِ وَلَحْمِ الْخِنْزِيرِ رِجْسٌ نَجِسٌ كَالْبَوْلِ […] وَالَّذِي عَلَيْهِ عَامَّةُ الْعُلَمَاءِ فِي خَمْرِ الْعِنَبِ مَا ذَكَرْتُ لَكَ عَنْهُمْ مِنْ تَحْرِيمِ قَلِيلِهَا وَكَثِيرِهَا وَأَنَّهَا عِنْدَهُمْ رِجْسٌ كَسَائِرِ النَّجَاسَاتِ",
+      "turkce_aktarim": "[İbn Abdülber:] Bize ulaşan ve bizce sahih olan bilgiye göre her asırda ve her şehirde Müslümanların âlimleri şunda icmâ etmiştir: Üzüm suyu köpüğünü atıp durulduğunda ve çoğu ya da azı sarhoş ettiğinde hamrdır; bu hâlde kaldığı sürece ölü hayvan eti, kan ve domuz eti gibi haramdır, idrar gibi pistir. […] Üzüm hamrı hakkında âlimlerin genelinin görüşü, sana aktardığım gibi, azının da çoğunun da haram olduğu ve bunun onlara göre diğer necis şeyler gibi pis olduğudur.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Atlanan yerde Rebîa'dan, hamr damlalarının necisliği konusunda icmâya aykırı bulduğu bir rivayet anılıyor. Müellif mâlikîdir; burada icmâ naklediyor."
+    },
+    {
+      "id": "nevevi-hamr-ve-had-icma",
+      "eser": "serhu-sahihi-muslim",
+      "mezhep": "icma",
+      "nokta": "P1",
+      "cilt_sayfa": "11/217",
+      "url": "https://shamela.ws/book/1711/2560",
+      "ozgun_metin": "وَأَمَّا الْخَمْرُ فَقَدْ أَجْمَعَ الْمُسْلِمُونَ عَلَى تَحْرِيمِ شُرْبِ الْخَمْرِ وَأَجْمَعُوا عَلَى وُجُوبِ الْحَدِّ عَلَى شَارِبِهَا سَوَاءٌ شَرِبَ قَلِيلًا أَوْ كَثِيرًا وَأَجْمَعُوا عَلَى أَنَّهُ لَا يُقْتَلُ بِشُرْبِهَا وَإِنْ تَكَرَّرَ ذَلِكَ مِنْهُ […] وَاخْتَلَفَ الْعُلَمَاءُ فِي قَدْرِ حَدِّ الْخَمْرِ فَقَالَ الشَّافِعِيُّ وَأَبُو ثَوْرٍ وَدَاوُدُ وَأَهْلُ الظَّاهِرِ وَآخَرُونَ حَدُّهُ أَرْبَعُونَ",
+      "turkce_aktarim": "[Nevevî:] Hamra gelince, Müslümanlar hamr içmenin haram olduğunda icmâ etmiştir. İster az ister çok içsin, içene had cezasının gerekli olduğunda da icmâ etmişlerdir. Tekrarlasa bile içtiği için öldürülmeyeceğinde de icmâ etmişlerdir. […] Hamr haddinin miktarında ise âlimler ihtilaf etti: Şâfiî, Ebû Sevr, Dâvûd, Zâhirîler ve başkaları \"kırk [değnek]tir\" dedi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Haddin varlığında icmâ, miktarında ihtilaf naklediyor (devamında cumhurun seksen dediğini aktarır). Öldürülmeme konusunda Kâdî İyâz'dan şâz bir muhalif grup da naklediyor. Üzüm dışındaki içkilerin haddindeki ihtilaf bir sonraki sayfada (11/218) ayrıca belirtiliyor."
+    },
+    {
+      "id": "ibn-kudame-hamr-icma",
+      "eser": "el-mugni",
+      "mezhep": "icma",
+      "nokta": "P1",
+      "cilt_sayfa": "9/158-159",
+      "url": "https://shamela.ws/book/8463/4072",
+      "ozgun_metin": "الْخَمْرُ مُحَرَّمٌ بِالْكِتَابِ وَالسُّنَّةِ وَالْإِجْمَاعِ […] وَأَجْمَعَتْ الْأُمَّةُ عَلَى تَحْرِيمِهِ، وَإِنَّمَا حُكِيَ عَنْ قُدَامَةَ بْنِ مَظْعُونٍ، وَعَمْرِو بْنِ مَعْدِ يَكْرِبَ، وَأَبِي جَنْدَلِ بْنِ سُهَيْلٍ، أَنَّهُمْ قَالُوا: هِيَ حَلَالٌ […] فَبَيَّنَ لَهُمْ عُلَمَاءُ الصَّحَابَةِ مَعْنَى هَذِهِ الْآيَةِ، وَتَحْرِيمَ الْخَمْرِ، وَأَقَامُوا عَلَيْهِمْ الْحَدَّ؛ لِشُرْبِهِمْ إيَّاهَا، فَرَجَعُوا إلَى ذَلِكَ، فَانْعَقَدَ الْإِجْمَاعُ […] فَالْمُجْمَعُ عَلَى تَحْرِيمِهِ عَصِيرُ الْعِنَبِ، إذَا اشْتَدَّ وَقَذَفَ زَبَدَهُ، وَمَا عَدَاهُ مِنْ الْأَشْرِبَةِ الْمُسْكِرَةِ، فَهُوَ مُحَرَّمٌ، وَفِيهِ اخْتِلَافٌ نَذْكُرُهُ",
+      "turkce_aktarim": "[İbn Kudâme:] Hamr; Kitap, sünnet ve icmâ ile haramdır. […] Ümmet onun haram olduğunda icmâ etmiştir; yalnız Kudâme b. Maz'ûn, Amr b. Ma'dîkerib ve Ebû Cendel b. Süheyl'in \"o helaldir\" dedikleri nakledilmiştir. […] Sahâbe âlimleri onlara bu âyetin [Mâide 5/93] anlamını ve hamrın haram olduğunu açıkladı, içtikleri için onlara had uyguladı; onlar da bu görüşe döndüler ve böylece icmâ gerçekleşti. […] Haramlığında icmâ edilen, kabarıp (keskinleşip) köpüğünü atan üzüm suyudur. Onun dışındaki sarhoş edici içecekler de haramdır; ancak bunda, ileride anacağımız bir ihtilaf vardır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Müellif hanbelîdir; icmânın kapsamını kendisi \"üzüm suyu\" ile sınırlıyor. \"Onun dışındakiler de haramdır\" cümlesi kendi mezhebinin görüşüdür, icmâ değildir. Metin […] ile üç yerde kısaltıldı. İkinci URL: https://shamela.ws/book/8463/4073"
+    },
+    {
+      "id": "ibn-rusd-ittifak-ve-ihtilaf",
+      "eser": "bidayetul-muctehid",
+      "mezhep": "karsilastirmali",
+      "nokta": "P2",
+      "cilt_sayfa": "3/23",
+      "url": "https://shamela.ws/book/21739/480",
+      "ozgun_metin": "أَمَّا الْخَمْرُ فَإِنَّهُمُ اتَّفَقُوا عَلَى تَحْرِيمِ قَلِيلِهَا وَكَثِيرِهَا، أَعْنِي: الَّتِي هِيَ مِنْ عَصِيرِ الْعِنَبِ. وَأَمَّا الْأَنْبِذَةُ فَإِنَّهُمُ اخْتَلَفُوا فِي الْقَلِيلِ مِنْهَا الَّذِي لَا يُسْكِرُ، وَأَجْمَعُوا عَلَى أَنَّ الْمُسْكِرَ مِنْهَا حَرَامٌ، فَقَالَ جُمْهُورُ فُقَهَاءِ الْحِجَازِ وَجُمْهُورُ الْمُحَدِّثِينَ: قَلِيلُ الْأَنْبِذَةِ وَكَثِيرُهَا الْمُسْكِرَةِ حَرَامٌ. وَقَالَ الْعِرَاقِيُّونَ إِبْرَاهِيمُ النَّخَعِيُّ مِنَ التَّابِعِينَ وَسُفْيَانُ الثَّوْرِيُّ، وَابْنُ أَبِي لَيْلَى، وَشَرِيكٌ، وَابْنُ شُبْرُمَةَ، وَأَبُو حَنِيفَةَ وَسَائِرُ فُقَهَاءِ الْكُوفِيِّينَ وَأَكْثَرُ عُلَمَاءِ الْبَصْرِيِّينِ: إِنَّ الْمُحَرَّمَ مِنْ سَائِرِ الْأَنْبِذَةِ الْمُسْكِرَةِ هُوَ السُّكْرُ نَفْسُهُ لَا الْعَيْنُ",
+      "turkce_aktarim": "[İbn Rüşd:] Hamra — yani üzüm suyundan olana — gelince, azının da çoğunun da haram olduğunda ittifak ettiler. Nebîzlere gelince, bunların sarhoş etmeyen az miktarında ihtilaf ettiler; sarhoş edeninin haram olduğunda ise icmâ ettiler. Hicaz fakihlerinin çoğunluğu ve hadisçilerin çoğunluğu: \"Sarhoş edici nebîzlerin azı da çoğu da haramdır\" dedi. Iraklılar — tâbiînden İbrâhîm en-Nehaî, Süfyân es-Sevrî, İbn Ebî Leylâ, Şerîk, İbn Şübrüme, Ebû Hanîfe, diğer Kûfe fakihleri ve Basra âlimlerinin çoğu — ise: \"Diğer sarhoş edici nebîzlerde haram olan, sarhoşluğun kendisidir; içeceğin kendisi değildir\" dedi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Hem P1 (ittifak: üzüm hamrı ve sarhoş eden miktar) hem P2 (ihtilaf: sarhoş etmeyen az miktar) için ana özet. Dikkat: \"Iraklılar\" genellemesi Hanefî metinlerindeki ayrıntıyı (çiğ hurma/kuru üzüm şırasının azının da haram sayılması, İmam Muhammed'in farklı görüşü) yansıtmıyor; el-Hidâye kayıtlarıyla birlikte okunmalı."
+    },
+    {
+      "id": "hidaye-haram-dort-icecek",
+      "eser": "el-hidaye",
+      "mezhep": "hanefi",
+      "nokta": "P2",
+      "cilt_sayfa": "4/393, 4/395",
+      "url": "https://shamela.ws/book/11820/1057",
+      "ozgun_metin": "الأشربة المحرمة أربعة: الخمر وهي عصير العنب إذا غلى واشتد وقذف بالزبد، والعصير إذا طبخ حتى يذهب أقل من ثلثيه\" وهو الطلاء المذكور في الجامع الصغير \"ونقيع التمر وهو السكر، ونقيع الزبيب إذا اشتد وغلى […] وهي النيء من ماء العنب إذا صار مسكرا وهذا عندنا وهو المعروف عند أهل اللغة وأهل العلم وقال بعض الناس: هو اسم لكل مسكر […] حرمة هذه الأشربة دون حرمة الخمر حتى لا يكفر مستحلها، ويكفر مستحل الخمر؛ لأن حرمتها اجتهادية، وحرمة الخمر قطعية، ولا يجب الحد بشربها حتى يسكر، ويجب بشرب قطرة من الخمر",
+      "turkce_aktarim": "[el-Hidâye:] \"Haram içecekler dörttür: (1) Hamr; kaynayıp keskinleştiğinde ve köpüğünü attığında üzüm suyudur. (2) Üçte ikisinden azı gidinceye kadar pişirilen üzüm suyu\" — bu, el-Câmiu's-sağîr'de anılan tılâdır — \"(3) hurma şırası, yani seker; (4) keskinleşip kaynadığında kuru üzüm şırası.\" […] [Hamr,] sarhoş edici hâle gelen çiğ üzüm suyudur; bu bize göre böyledir ve dil bilginleriyle ilim ehli katında bilinen de budur. Bazıları ise \"her sarhoş edicinin adıdır\" demiştir. […] Bu [diğer üç] içeceğin haramlığı hamrın haramlığından aşağıdadır; bu yüzden onları helal sayan kâfir olmaz, hamrı helal sayan ise kâfir olur. Çünkü onların haramlığı ictihadîdir, hamrınki kesindir. Onları içene, sarhoş olmadıkça had gerekmez; hamrda ise bir damla içmekle gerekir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Hanefî metnine göre üzüm hamrı dışında üç içecek türü daha haram sayılıyor; \"Hanefîlere göre yalnız üzüm şarabı haramdır\" demek yanlış olur. Aynı sayfanın devamında köpük atma şartının Ebû Hanîfe'ye ait olduğu, iki öğrencisinin keskinleşmeyi yeterli gördüğü belirtiliyor (4/393). İkinci URL: https://shamela.ws/book/11820/1059"
+    },
+    {
+      "id": "hidaye-muselles-ihtilafi",
+      "eser": "el-hidaye",
+      "mezhep": "hanefi",
+      "nokta": "P2",
+      "cilt_sayfa": "4/397",
+      "url": "https://shamela.ws/book/11820/1061",
+      "ozgun_metin": "وعصير العنب إذا طبخ حتى ذهب ثلثاه وبقي ثلثه حلال وإن اشتد\" وهذا عند أبي حنيفة وأبي يوسف وقال محمد ومالك والشافعي: حرام، وهذا الخلاف فيما إذا قصد به التقوي، أما إذا قصد به التلهي لا يحل بالاتفاق وعن محمد مثل قولهما، وعنه أنه كره ذلك، وعنه أنه توقف فيه […] ولأن المفسد هو القدح المسكر وهو حرام عندنا وإنما يحرم القليل منه؛ لأنه يدعو لرقته ولطافته إلى الكثير فأعطي حكمه، والمثلث لغلظه لا يدعو وهو في نفسه غذاء فبقي على الإباحة",
+      "turkce_aktarim": "[el-Hidâye:] \"Üzüm suyu, üçte ikisi gidip üçte biri kalıncaya kadar pişirilirse keskinleşse bile helaldir.\" Bu, Ebû Hanîfe ve Ebû Yûsuf'a göredir. Muhammed, Mâlik ve Şâfiî ise \"haramdır\" dedi. Bu ihtilaf, onunla güç kazanmak amaçlandığında söz konusudur; eğlenmek (telehhî) amaçlanırsa ittifakla helal olmaz. Muhammed'den, o ikisinin görüşü gibi bir rivayet, bunu mekruh gördüğüne dair bir rivayet ve bu konuda görüş belirtmediğine dair bir rivayet de vardır. […] [Ebû Hanîfe ve Ebû Yûsuf'un gerekçesi:] Bozucu olan, sarhoş eden kadehtir ve o bize göre haramdır. [Hamrın] azı ise, inceliği ve hafifliği sebebiyle çoğuna çağırdığı için haram kılınmış, böylece çoğunun hükmünü almıştır. Müselles ise yoğunluğundan dolayı buna çağırmaz ve kendisi bir gıdadır; bu yüzden mubahlık üzere kalmıştır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Ebû Hanîfe–Ebû Yûsuf ile İmam Muhammed arasındaki farkın ana metni. Helallik kaydı: sarhoş eden miktar haramdır ve eğlence amacı bulunmamalıdır. Köşeli parantez içindeki \"hamrın\" açıklaması çevirene aittir; metinde zamirle geçiyor. Benzer ihtilaf hafifçe pişirilmiş hurma/kuru üzüm nebîzi ile bal, incir ve tahıl nebîzleri için 4/396'da: https://shamela.ws/book/11820/1060"
+    },
+    {
+      "id": "kasani-hamr-ismi-hakikat-mecaz",
+      "eser": "bedaius-sanai",
+      "mezhep": "hanefi",
+      "nokta": "P2",
+      "cilt_sayfa": "5/117",
+      "url": "https://shamela.ws/book/8183/1250",
+      "ozgun_metin": "قَوْلُهُمْ: إنَّ هَذِهِ الْأَشْرِبَةَ خَمْرٌ لِوُجُودِ مَعْنَى الْخَمْرِ فِيهَا، وَهُوَ صِفَةُ مُخَامَرَةِ الْعَقْلِ قُلْنَا: اسْمُ الْخَمْرِ لِلنِّيءِ مِنْ مَاءِ الْعِنَبِ إذَا صَارَ مُسْكِرًا حَقِيقَةٌ، وَلِسَائِرِ الْأَشْرِبَةِ مَجَازٌ؛ لِأَنَّ مَعْنَى الْإِسْكَارِ وَالْمُخَامَرَةِ فِيهِ كَامِلٌ، وَفِي غَيْرِهِ مِنْ الْأَشْرِبَةِ نَاقِصٌ […] وَإِذَا لَمْ يَكُنْ بِطَرِيقِ الْحَقِيقَةِ تَعَيَّنَ أَنَّهُ بِطَرِيقِ الْمَجَازِ فَلَا يَتَنَاوَلُهَا مُطْلَقُ اسْمِ الْخَمْرِ",
+      "turkce_aktarim": "[Kâsânî, karşı görüşü cevaplıyor:] Onların, \"Bu içecekler hamrdır; çünkü onlarda hamrın anlamı, yani aklı örtme niteliği vardır\" sözlerine karşı deriz ki: Hamr adı, sarhoş edici hâle gelen çiğ üzüm suyu için hakikat, diğer içecekler için mecazdır. Çünkü sarhoş etme ve aklı örtme anlamı onda tam, diğer içeceklerde eksiktir. […] Hakikat yoluyla olmadığına göre mecaz yoluyla olduğu belli olur; dolayısıyla mutlak olarak söylenen \"hamr\" adı onları kapsamaz.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Hamrın tanımı tartışmasında Hanefî gerekçesi (Ebû Hanîfe ve Ebû Yûsuf'un görüşünü savunma bağlamında). Atlanan yerde ortak/genel lafız tartışması var."
+    },
+    {
+      "id": "ibn-abidin-fetva-imam-muhammed",
+      "eser": "reddul-muhtar",
+      "mezhep": "hanefi",
+      "nokta": "P2",
+      "cilt_sayfa": "6/454-455",
+      "url": "https://shamela.ws/book/21613/3896",
+      "ozgun_metin": "(وَحَرَّمَهَا مُحَمَّدٌ) أَيْ الْأَشْرِبَةَ الْمُتَّخَذَةَ مِنْ الْعَسَلِ وَالتِّينِ وَنَحْوِهِمَا قَالَهُ الْمُصَنِّفُ (مُطْلَقًا) قَلِيلَهَا وَكَثِيرَهَا […] (وَبِهِ يُفْتَى) […] (قَوْلُهُ وَبِهِ يُفْتَى) أَيْ بِقَوْلِ مُحَمَّدٍ، وَهُوَ قَوْلُ الْأَئِمَّةِ الثَّلَاثَةِ […] الْفَتْوَى فِي زَمَانِنَا بِقَوْلِ مُحَمَّدٍ لِغَلَبَةِ الْفَسَادِ […] لَكِنْ يُسْتَثْنَى مِنْهُ الْحَدُّ فَإِنَّهُ لَا يَجِبُ إلَّا بِالسُّكْرِ، بِخِلَافِ الْخَمْرِ",
+      "turkce_aktarim": "[ed-Dürrü'l-muhtâr (Haskefî):] Muhammed bunları — yani bal, incir ve benzerlerinden yapılan içecekleri, musannifin dediğine göre — azıyla çoğuyla mutlak olarak haram saymıştır. […] Fetva da buna göre verilir. […] [İbn Âbidîn'in açıklaması:] \"Fetva buna göre verilir\", yani Muhammed'in görüşüne göre; bu aynı zamanda [diğer] üç imamın görüşüdür. […] [İbn Âbidîn'in birçok Hanefî eserden aktardığı ifade:] Zamanımızda fetva, bozulmanın yaygınlığı sebebiyle Muhammed'in görüşüne göredir. […] Ancak had bundan istisna edilir: Hamrdan farklı olarak [bu içeceklerde] had, yalnız sarhoş olmakla gerekir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Hanefî mezhebinde sonraki fetvanın İmam Muhammed'in görüşüne göre verildiğini açıkça söyleyen metin. İbn Âbidîn'in andığı eserler arasında el-Mültekâ, el-Kifâye, en-Nihâye, el-Mi'râc ve Aynî var. Parçalar iki sayfadan alındı; ikinci URL: https://shamela.ws/book/21613/3897"
+    },
+    {
+      "id": "mudevvene-sarhos-eden-hamrdir",
+      "eser": "el-mudevvene",
+      "mezhep": "maliki",
+      "nokta": "P2",
+      "cilt_sayfa": "4/523-524",
+      "url": "https://shamela.ws/book/587/2286",
+      "ozgun_metin": "قُلْتُ لِابْنِ الْقَاسِمِ: هَلْ كَانَ مَالِكٌ يَكْرَهُ الْمُسْكِرَ مِنْ النَّبِيذِ؟ قَالَ: قَالَ مَالِكٌ: مَا أَسْكَرَ مِنْ الْأَشْرِبَةِ كُلِّهَا فَهُوَ خَمْرٌ يُضْرَبُ صَاحِبُهُ فِيهِ ثَمَانِينَ […] قُلْتُ: مِنْ حِنْطَةٍ كَانَ هَذَا النَّبِيذُ أَوْ مِنْ شَعِيرٍ؟ قَالَ: نَعَمْ، وَالسُّكْرُكَةُ وَغَيْرُهَا فَإِنَّهَا عِنْدَهُ خَمْرٌ إذَا كَانَتْ تُسْكِرُ […] وَهُوَ عِنْدَ مَالِكٍ نَبِيذٌ كُلُّهُ، الْعَصِيرُ وَنَبِيذُ التَّمْرِ وَجَمِيعُ الْأَنْبِذَةِ حَلَالٌ مَا لَمْ يُسْكِرْ، فَإِذَا أَسْكَرَتْ فَهِيَ خَمْرٌ كُلُّهَا",
+      "turkce_aktarim": "[Soran:] İbnü'l-Kâsım'a dedim ki: \"Mâlik sarhoş edici nebîzi kötü görür müydü?\" Dedi ki: \"Mâlik şöyle dedi: İçeceklerin hangisi sarhoş ederse o hamrdır; içene bundan dolayı seksen [değnek] vurulur.\" […] Dedim ki: \"Bu nebîz buğdaydan da olsa arpadan da olsa mı?\" Dedi ki: \"Evet; sükürke ve başkaları da. Sarhoş ediyorsa bunlar ona göre hamrdır.\" […] [İbnü'l-Kâsım:] Mâlik'e göre bunların hepsi nebîzdir: üzüm suyu, hurma nebîzi ve bütün nebîzler sarhoş etmedikçe helaldir; sarhoş edici olunca hepsi hamrdır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Metin her sarhoş edici içeceği \"hamr\" sayıyor. Seçilen parça \"sarhoş etmeyen az miktar\" meselesini kelimesi kelimesine sormuyor; bunun açık ifadesi el-Kâfî kaydındadır. \"Sükürke\" bir tahıl içkisi adı olarak geçiyor; hangi tahıldan olduğu bu metinde açıklanmıyor. İkinci URL: https://shamela.ws/book/587/2287"
+    },
+    {
+      "id": "ibn-abdilber-kafi-azi-da-haram",
+      "eser": "el-kafi",
+      "mezhep": "maliki",
+      "nokta": "P2",
+      "cilt_sayfa": "1/442",
+      "url": "https://shamela.ws/book/7367/377",
+      "ozgun_metin": "الخمر شراب العنب المسكر وكل شراب أسكر كثيره أو قليله فهو خمر وكثيره وقليله حرام من جميع الأشربة وهو قول جماعة من أهل الحجاز والشام […] والذي يحل من الأشربة ما لا يسكر كثيره من عصير العنب وغيره",
+      "turkce_aktarim": "[İbn Abdülber:] Hamr, sarhoş edici üzüm içeceğidir. Çoğu veya azı sarhoş eden her içecek de hamrdır; içeceklerin tümünde bunun çoğu da azı da haramdır. Bu, Hicaz ve Şam ehlinden bir topluluğun görüşüdür. […] İçeceklerden helal olan, üzüm suyundan olsun başkasından olsun, çoğu sarhoş etmeyendir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Mâlikî mezhebine göre yazılmış fıkıh metni. Devamında dayanak olarak hadisler sıralanıyor."
+    },
+    {
+      "id": "minhac-cogu-sarhos-edenin-azi",
+      "eser": "minhacut-talibin",
+      "mezhep": "safii",
+      "nokta": "P2",
+      "cilt_sayfa": "s. 303",
+      "url": "https://shamela.ws/book/12096/336",
+      "ozgun_metin": "كل شراب أسكر كثيرة حرم قليله وحد شاربه",
+      "turkce_aktarim": "[Nevevî:] Çoğu sarhoş eden her içeceğin azı da haramdır ve içene had uygulanır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Metnin devamı haddin istisnalarını (çocuk, akıl hastası, zorlanan vb.) sayıyor. Kaynak sayfada \"كثيرة\" biçiminde yazılmış; bağlam \"كثيره\" (çoğu) olmasını gerektiriyor, metne dokunulmadı."
+    },
+    {
+      "id": "ravza-diger-sarhos-ediciler",
+      "eser": "ravzatut-talibin",
+      "mezhep": "safii",
+      "nokta": "P2",
+      "cilt_sayfa": "10/168",
+      "url": "https://shamela.ws/book/499/4097",
+      "ozgun_metin": "قَالَ الْأَصْحَابُ: عَصِيرُ الْعِنَبِ إِذَا اشْتَدَّ وَقُذِفَ بِالزُّبْدِ حَرَامٌ بِالْإِجْمَاعِ، وَسَوَاءً قَلِيلُهُ وَكَثِيرُهُ، وَيَفْسُقُ شَارِبُهُ وَيَلْزَمُهُ الْحَدُّ، وَمَنِ اسْتَحَلَّهُ كَفَرَ […] أَمَّا سَائِرُ الْأَشْرِبَةِ الْمُسْكِرَةِ، فَهِيَ فِي التَّحْرِيمِ وَوُجُوبِ الْحَدِّ عِنْدَنَا كَعَصِيرِ الْعِنَبِ، لَكِنْ لَا يَكْفُرُ مُسْتَحِلُّهَا؛ لِاخْتِلَافِ الْعُلَمَاءِ فِيهَا، وَذَكَرَ الْأَصْحَابُ خِلَافًا فِي أَنَّ اسْمَ الْخَمْرِ هَلْ يَتَنَاوَلُهَا؟ وَالْأَكْثَرُونَ عَلَى الْمَنْعِ",
+      "turkce_aktarim": "[Nevevî:] [Şâfiî] âlimlerimiz dedi ki: Üzüm suyu keskinleşip köpüğünü attığında icmâ ile haramdır; azı çoğu birdir. İçen fâsık olur ve had gerekir; helal sayan kâfir olur. […] Diğer sarhoş edici içeceklere gelince, bunlar haramlıkta ve haddin gerekmesinde bize göre üzüm suyu gibidir; ancak âlimler bunlarda ihtilaf ettiği için onları helal sayan kâfir olmaz. [Şâfiî] âlimlerimiz, \"hamr\" adının bunları kapsayıp kapsamadığında bir görüş ayrılığı zikretmiştir; çoğunluk kapsamadığı görüşündedir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Önemli ayrıntı: Bu metne göre Şâfiîlerin çoğunluğu hükümde eşitliği kabul edip isim olarak \"hamr\" demeyi kabul etmiyor. Aynı müellifin Müslim şerhinde (13/148) ise bütün sarhoş edici nebîzler için \"hamr diye adlandırılır, mezhebimiz budur\" deniyor. İki ifade arasındaki farkı ilahiyatçı değerlendirmeli. Dayanağı (nas/kıyas) etiketlerken önemlidir."
+    },
+    {
+      "id": "ibn-kudame-her-sarhos-edici",
+      "eser": "el-mugni",
+      "mezhep": "hanbeli",
+      "nokta": "P2",
+      "cilt_sayfa": "9/159-160",
+      "url": "https://shamela.ws/book/8463/4073",
+      "ozgun_metin": "أَنَّ كُلَّ مُسْكِرٍ حَرَامٌ، قَلِيلُهُ وَكَثِيرُهُ، وَهُوَ خَمْرٌ حُكْمُهُ حُكْمُ عَصِيرِ الْعِنَبِ فِي تَحْرِيمِهِ، وَوُجُوبِ الْحَدِّ عَلَى شَارِبِهِ […] وَقَالَ أَبُو حَنِيفَةَ، فِي عَصِيرِ الْعِنَبِ إذَا طُبِخَ فَذَهَبَ ثُلُثَاهُ، وَنَقِيعِ التَّمْرِ وَالزَّبِيبِ إذَا طُبِخَ وَإِنْ لَمْ يَذْهَبْ ثُلُثَاهُ، وَنَبِيذِ الْحِنْطَةِ، وَالذُّرَةِ وَالشَّعِيرِ، وَنَحْوِ ذَلِكَ نَقِيعًا كَانَ أَوْ مَطْبُوخًا: كُلُّ ذَلِكَ حَلَالٌ، إلَّا مَا بَلَغَ السُّكْرَ، فَأَمَّا عَصِيرُ الْعِنَبِ إذَا اشْتَدَّ، وَقَذَفَ زَبَدَهُ، أَوَطُبِخَ فَذَهَبَ أَقَلُّ مِنْ ثُلُثَيْهِ، وَنَقِيعُ التَّمْرِ وَالزَّبِيبِ إذَا اشْتَدَّ بِغَيْرِ طَبْخٍ، فَهَذَا مُحَرَّمٌ، قَلِيلُهُ وَكَثِيرُهُ […] وَلِأَنَّهُ مُسْكِرٌ، فَأَشْبَهَ عَصِيرَ الْعِنَبِ",
+      "turkce_aktarim": "[İbn Kudâme:] Her sarhoş edici haramdır, azı da çoğu da; o hamrdır, haramlığında ve içene haddin gerekmesinde hükmü üzüm suyunun hükmüdür. […] [Ebû Hanîfe'nin görüşünü aktarıyor:] Ebû Hanîfe; pişirilip üçte ikisi giden üzüm suyu, üçte ikisi gitmese de pişirilen hurma ve kuru üzüm şırası, buğday, darı, arpa vb. nebîzi — ister ıslatılarak ister pişirilerek yapılsın — hakkında \"bunların hepsi, sarhoşluğa varan miktar dışında helaldir\" dedi; keskinleşip köpüğünü atan veya pişirilip üçte ikisinden azı giden üzüm suyu ile pişirilmeden keskinleşen hurma ve kuru üzüm şırası ise haramdır, azı da çoğu da. […] [Kendi delillerinden, hadislerden sonra:] Bir de o sarhoş edicidir; bu yüzden üzüm suyuna benzer.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Son cümle hadislerin ardından ek olarak getirilen kıyas gerekçesidir (P3 için de kullanılabilir). Ebû Hanîfe'ye dair kısım bir Hanbelî müellifin aktarımıdır. İkinci URL: https://shamela.ws/book/8463/4074"
+    },
+    {
+      "id": "nevevi-iskar-illeti-kiyas",
+      "eser": "serhu-sahihi-muslim",
+      "mezhep": "safii",
+      "nokta": "P3",
+      "cilt_sayfa": "13/148-149",
+      "url": "https://shamela.ws/book/1711/2957",
+      "ozgun_metin": "وَاحْتَجَّ الْجُمْهُورُ بِالْقُرْآنِ وَالسُّنَّةِ أَمَّا الْقُرْآنُ فَهُوَ أَنَّ اللَّهَ تَعَالَى نَبَّهَ عَلَى أَنَّ عِلَّةَ تَحْرِيمِ الْخَمْرِ كَوْنُهَا تَصُدُّ عَنْ ذِكْرِ اللَّهِ وَعَنِ الصَّلَاةِ وَهَذِهِ الْعِلَّةُ مَوْجُودَةٌ فِي جَمِيعِ الْمُسْكِرَاتِ فَوَجَبَ طَرْدُ الْحُكْمِ فِي الْجَمِيعِ […] فَوَجَبَ جَعْلُ الْجَمِيعِ سَوَاءً فِي الْحُكْمِ وَأَنَّ الْإِسْكَارَ هُوَ عِلَّةُ التَّحْرِيمِ هَذِهِ إِحْدَى الطَّرِيقَتَيْنِ فِي الِاسْتِدْلَالِ لِمَذْهَبِ الْجُمْهُورِ وَالثَّانِيَةُ الْأَحَادِيثُ الصَّحِيحَةُ الْكَثِيرَةُ الَّتِي ذَكَرَهَا مُسْلِمٌ وَغَيْرُهُ كَقَوْلِهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كُلُّ مُسْكِرٍ حَرَامٌ وَقَوْلِهِ نَهَى عَنْ كُلِّ مُسْكِرٍ وحديث كل مسكر خمر",
+      "turkce_aktarim": "[Nevevî:] Çoğunluk, Kur'an ve sünneti delil getirdi. Kur'an'a gelince: Allah Teâlâ hamrın haram kılınma illetinin, Allah'ı anmaktan ve namazdan alıkoyması olduğuna dikkat çekmiştir. Bu illet bütün sarhoş edicilerde vardır; öyleyse hükmün hepsine yürütülmesi gerekir. […] [Mâzerî'den nakledilen ikinci istidlalin sonucu:] Öyleyse hepsini hükümde eşit saymak gerekir; haram kılmanın illeti sarhoş etmedir. Bu, çoğunluğun görüşüne delil getirme yollarından biridir. İkincisi ise Müslim'in ve başkalarının zikrettiği çok sayıdaki sahih hadistir: Hz. Peygamber'in (s.a.v.) \"Her sarhoş edici haramdır\" sözü, \"her sarhoş ediciyi yasakladı\" sözü ve \"Her sarhoş edici hamrdır\" hadisi gibi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Çoğunluğun iki ayrı yolunu yan yana veriyor: illet üzerinden genelleme ve doğrudan hadis metni. Metinde \"kıyas\" kelimesi değil \"hükmü yürütme\" (tardü'l-hükm) ifadesi geçiyor. İkinci bölümün başındaki görüş kaynakta \"المازني\" yazımıyla geçiyor; \"Mâzerî\" okunuşu çevirenin tahminidir, doğrulanmalı. İkinci URL: https://shamela.ws/book/1711/2958"
+    },
+    {
+      "id": "tahavi-kiyasla-genelleme",
+      "eser": "et-temhid",
+      "mezhep": "hanefi",
+      "nokta": "P3",
+      "cilt_sayfa": "1/256",
+      "url": "https://shamela.ws/book/1719/256",
+      "ozgun_metin": "قَالَ ثُمَّ لَا تَخْلُو الْخَمْرُ مِنْ أَنْ يَكُونَ التَّحْرِيمُ مُعَلَّقًا بِهَا فَقَطْ غَيْرَ مَقِيسٍ عَلَيْهَا غَيْرُهَا أَوْ يَجِبَ الْقِيَاسُ عَلَيْهَا فَوَجَدْنَاهُمْ جَمِيعًا قَدْ قَاسُوا عَلَيْهَا نَقِيعَ التَّمْرِ إِذَا غَلَا وَأَسْكَرَ كَثِيرُهُ وَكَذَلِكَ نَقِيعُ الزَّبِيبِ قَالَ فَوَجَبَ قِيَاسًا عَلَى ذَلِكَ أَنْ يُحَرَّمَ كُلُّ مَا أَسْكَرَ مِنَ الْأَشْرِبَةِ قَالَ وَقَدْ رُوِيَ عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وسلم أَنَّهُ قَالَ كُلُّ مُسْكِرٍ حَرَامٌ وَاسْتُغْنِيَ عَنْ ذِكْرِ سَنَدِهِ لِقَبُولِ الْجَمِيعِ لَهُ وَإِنَّمَا الْخِلَافُ بَيْنَهُمْ فِي تَأْوِيلِهِ فَقَالَ بَعْضُهُمْ أَرَادَ بِهِ مَا يَقَعُ السُّكْرُ عِنْدَهُ كَمَا لَا يُسَمَّى قَاتِلًا إِلَّا مَعَ وُجُودِ الْقَتْلِ وَقَالَ آخَرُونَ أَرَادَ بِهِ جِنْسَ مَا يُسْكِرُ",
+      "turkce_aktarim": "[İbn Abdülber, Tahâvî'nin ihtilaf konusundaki büyük kitabından aktarıyor:] Sonra hamr hakkında iki ihtimal vardır: Ya haramlık yalnız ona bağlıdır, başkası ona kıyas edilmez; ya da ona kıyas gerekir. Baktık ki hepsi, kaynayıp çoğu sarhoş ettiğinde hurma şırasını ona kıyas etmişler; kuru üzüm şırasını da aynı şekilde. [Tahâvî] dedi ki: Buna kıyasla, içeceklerden sarhoş eden her şeyin haram olması gerekir. Yine dedi ki: Hz. Peygamber'den (s.a.v.) \"Her sarhoş edici haramdır\" dediği rivayet edilmiştir; herkes bunu kabul ettiği için senedini anmaya gerek yoktur. Aralarındaki ihtilaf yalnız yorumundadır: Bir kısmı \"bununla, sarhoşluğun kendisiyle gerçekleştiği miktarı kastetti\" dedi — nitekim öldürme gerçekleşmedikçe kimseye katil denmez —; başkaları ise \"sarhoş eden şeyin cinsini kastetti\" dedi.",
+      "dogrulama": "kismen",
+      "notlar": "Kıyas sözcüğüyle açık genelleme. İkinci elden nakil: Tahâvî'nin kendi kitabına ulaşılıp karşılaştırılmadı, bu yüzden \"kısmen\" işaretlendi. Bu, bir Hanefî âlimin istidlalidir; Hanefî mezhebinin ortak görüşü olarak sunulmamalı (el-Hidâye 4/394 hamrın haramlığının başka içeceklere taşınmayacağını söyler)."
+    },
+    {
+      "id": "hidaye-hukum-tasinmaz",
+      "eser": "el-hidaye",
+      "mezhep": "hanefi",
+      "nokta": "P3",
+      "cilt_sayfa": "4/394",
+      "url": "https://shamela.ws/book/11820/1058",
+      "ozgun_metin": "أن عينها حرام غير معلول بالسكر ولا موقوف عليه […] ثم هو غير معلول عندنا حتى لا يتعدى حكمه إلى سائر المسكرات، والشافعي ﵀ يعديه إليها، وهذا بعيد؛ لأنه خلاف السنة المشهورة وتعليله لتعدية الاسم، والتعليل في الأحكام لا في الأسماء",
+      "turkce_aktarim": "[el-Hidâye:] [Hamrın] kendisi (aynı) haramdır; bu, sarhoşlukla illetlendirilmiş değildir ve ona bağlı da değildir. […] Ayrıca bize göre bu hüküm bir illete bağlanmaz; bu yüzden hükmü diğer sarhoş edicilere geçmez. Şâfiî ise hükmü onlara geçirir. Bu uzak bir görüştür; çünkü meşhur sünnete aykırıdır ve ismi [başkasına] taşımak için illetlendirmedir; oysa illetlendirme isimlerde değil hükümlerde yapılır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Kıyasla genellemeye Hanefî itirazı. \"Uzak görüş\" değerlendirmesi Mergînânî'ye aittir. Çevirideki \"ismi başkasına taşımak\" kısmı teknik bir usul ifadesidir, kontrol edilmeli."
+    },
+    {
+      "id": "ibn-rusd-kiyas-ve-nas",
+      "eser": "bidayetul-muctehid",
+      "mezhep": "karsilastirmali",
+      "nokta": "P3",
+      "cilt_sayfa": "3/26",
+      "url": "https://shamela.ws/book/21739/483",
+      "ozgun_metin": "وَقَالَ الْمُتَأَخِّرُونَ مِنْ أَهْلِ النَّظَرِ: حُجَّةُ الْحِجَازِيِّينَ مِنْ طَرِيقِ السَّمْعِ أَقْوَى، وَحُجَّةُ الْعِرَاقِيِّينَ مِنْ طَرِيقِ الْقِيَاسِ أَظْهَرُ. وَإِذَا كَانَ هَذَا كَمَا قَالُوا فَيَرْجِعُ الْخِلَافُ إِلَى اخْتِلَافِهِمْ فِي تَغْلِيبِ الْأَثَرِ عَلَى الْقِيَاسِ، أَوْ تَغْلِيبِ الْقِيَاسِ عَلَى الْأَثَرِ إِذَا تَعَارَضَا […] وَقَدْ ثَبَتَ مِنْ حَالِ الشَّرْعِ بِالْإِجْمَاعِ أَنَّهُ اعْتَبَرَ فِي الْخَمْرِ الْجِنْسَ دُونَ الْقَدْرِ الْوَاجِبِ، فَوَجَبَ كُلُّ مَا وُجِدَتْ فِيهِ عِلَّةُ الْخَمْرِ أَنْ يُلْحَقَ بِالْخَمْرِ، وَأَنْ يَكُونَ عَلَى مَنْ زَعَمَ وُجُودَ الْفَرْقِ إِقَامَةُ الدَّلِيلِ عَلَى ذَلِكَ […] فَإِنَّهُمْ إِنْ سَلَّمُوهُ لَمْ يَجِدُوا انْفِكَاكًا فَإِنَّهُ نَصٌّ فِي مَوْضِعِ الْخِلَافِ، وَلَا يَصِحُّ أَنْ تُعَارَضَ النُّصُوصُ بِالْمَقَايِيسِ",
+      "turkce_aktarim": "[İbn Rüşd:] Sonraki nazar ehli dedi ki: Hicazlıların nakil yönünden delili daha güçlü, Iraklıların kıyas yönünden delili daha açıktır. Durum dedikleri gibiyse ihtilaf, çatıştıklarında rivayeti kıyasa mı yoksa kıyası rivayete mi üstün tutacaklarındaki ihtilafa döner. […] [Kendi değerlendirmesi:] Şeriatın hamrda miktarı değil cinsi esas aldığı icmâ ile sabittir. Öyleyse hamrın illetinin bulunduğu her şeyin hamra katılması gerekir; fark bulunduğunu iddia edenin buna delil getirmesi gerekir. […] Eğer onlar bunu [\"çoğu sarhoş edenin azı da haramdır\" hadisinin sahihliğini] kabul ederlerse bundan kurtuluş bulamazlar; çünkü o, ihtilaf konusunda açık bir nastır ve nasların kıyaslarla çatıştırılması doğru değildir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "İki dayanağı da (hamra illet yoluyla katma ve açık hadis) kullanıyor. Aynı eserin 3/25. sayfasında Kûfelilerin de kıyasa dayandığı, illeti yalnız sarhoş eden miktarda gördükleri aktarılıyor: https://shamela.ws/book/21739/482 — yani \"kıyas\" tek tarafın delili değildir."
+    },
+    {
+      "id": "ibn-kayyim-nas-yeter",
+      "eser": "ilamul-muvakkiin",
+      "mezhep": "hanbeli",
+      "nokta": "P3",
+      "cilt_sayfa": "2/486",
+      "url": "https://shamela.ws/book/17798/793",
+      "ozgun_metin": "تقصير (٣) طائفة من الفقهاء في معرفة حد الخمر حيث خصُّوه بنوع خاص من المسكرات، فلما احتاجوا إلى تقرير تحريم كل مسكر سلكوا طريق القياس، وقاسوا ما عدا ذلك النوع في التحريم عليه، فنازعهم الآخرون في هذا القياس، وقالوا: لا يجري في الأسباب، وطال النزاع بينهم، وكَثُر السؤال والجواب، وكل هذا من تقصيرهم في معرفة حد الخمر؛ فإنَّ صاحب الشرع قد حدَّه بحد يتناول كلَّ فردٍ من أفراد المسكر فقال: \"كل مسكر خمر\" (٤) فأغنانا (٥) هذا الحدُّ عن بابٍ طويلٍ عريضٍ كثيرِ التَّعب من القياس، وأثبتنا التحريم بنصّه لا بالرأي والقياس",
+      "turkce_aktarim": "[İbn Kayyim:] Fakihlerden bir grubun hamrın tanımını bilmedeki eksikliği [buna örnektir]: Onu sarhoş edicilerin özel bir türüne ayırdılar. Her sarhoş edicinin haramlığını ortaya koymaya ihtiyaç duyunca kıyas yolunu tuttular ve bu türün dışındakileri haramlıkta ona kıyas ettiler. Başkaları da bu kıyasta onlara karşı çıkıp \"sebeplerde kıyas geçerli olmaz\" dediler; aralarındaki tartışma uzadı, soru ve cevap çoğaldı. Bütün bunlar hamrın tanımını bilmedeki eksikliklerindendir. Çünkü şeriatın sahibi onu, sarhoş edicinin her ferdini kapsayan bir tanımla tanımlayıp \"Her sarhoş edici hamrdır\" buyurmuştur. Bu tanım bizi uzun, geniş ve çok yorucu bir kıyas bahsinden müstağni kıldı; haramlığı görüş ve kıyasla değil, onun nassıyla sabit kıldık.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "\"Nas yeter, kıyasa gerek yok\" görüşünün en açık metni. Metindeki rakamlı parantezler basılı nüshanın dipnot numaralarıdır. Müellif Hanbelî çevredendir; bu kendi usul değerlendirmesidir, mezhebin resmî görüşü olarak sunulmamalı. Aynı fikir 3/163'te tekrarlanıyor: https://shamela.ws/book/17798/957"
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "aranan": "İbnü'l-Münzir, el-İşrâf: hamrın haramlığına dair icmâ ifadesinin kendi yeri",
+      "neden": "Kitabu'l-Eşribe'nin yalnız ilk on sayfasına (8/191-200) bakıldı; bu sayfalarda ifade geçmiyor. Kitabın kalanı taranmadı. Yerine aynı müellifin el-İcmâ' eseri kullanıldı."
+    },
+    {
+      "aranan": "Tahâvî'nin kıyas istidlalinin kendi eserindeki asıl metni",
+      "neden": "Kendi eserinde aranmadı; yalnız İbn Abdülber'in et-Temhîd'deki nakli görüldü. Kayıt bu yüzden 'kismen' işaretli."
+    },
+    {
+      "aranan": "Nevevî, el-Mecmû' içinde eşribe bölümü",
+      "neden": "Şâmile nüshasının (2186) ana fihristinde eşribe başlığı görülmedi; ayrıntılı aranmadı. Şâfiî mezhebi için Minhâc ve Ravza kullanıldı."
+    },
+    {
+      "aranan": "Halîl'in Muhtasar'ı ve şerhleri (Mâlikî sonraki dönem metni)",
+      "neden": "Bu çalışmada aranmadı; Mâlikî mezhebi için el-Müdevvene ve el-Kâfî kullanıldı."
+    }
+  ]
+}

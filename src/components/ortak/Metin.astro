@@ -1,0 +1,13 @@
+---
+// Düz metni basar; içindeki [KAYNAK GEREKLİ] / [YER TUTUCU] işaretlerini görünür kılar.
+interface Props {
+  metin: string;
+}
+const parcalar = Astro.props.metin.split(/(\[(?:KAYNAK GEREKLİ|YER TUTUCU)\])/);
+---
+
+{parcalar.map((parca, sira) => (sira % 2 === 1 ? <mark class="eksik">{parca}</mark> : parca))}
+
+<style>
+  mark { background: none; }
+</style>

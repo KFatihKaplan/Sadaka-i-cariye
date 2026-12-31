@@ -1,0 +1,17 @@
+---
+// Arapça metin: sağdan sola, harekeleri doğru gösteren yazı tipiyle.
+// Satır yüksekliği bilerek büyük: Amiri Quran'da harekeler üst satıra değmesin diye.
+interface Props {
+  boyut?: 'ayet' | 'alinti';
+  etiket?: 'p' | 'span' | 'blockquote';
+}
+const { boyut = 'ayet', etiket: Etiket = 'p' } = Astro.props;
+---
+
+<Etiket class:list={['arapca', boyut]} lang="ar" dir="rtl"><slot /></Etiket>
+
+<style>
+  .arapca { direction: rtl; text-align: right; font-family: var(--yazi-arapca); margin: 0; }
+  .ayet { font-size: clamp(1.55rem, 4.6vw, 2rem); line-height: 2.5; }
+  .alinti { font-size: 1.3rem; line-height: 2.3; }
+</style>

@@ -1,0 +1,70 @@
+{
+  "_aciklama": "Bu dosyayı scripts/meal-al.mjs üretir; elle düzenlemeyin.",
+  "kaynakSitesi": "https://www.kuranmeali.com/",
+  "mealler": {
+    "izmirli": {
+      "2:219": {
+        "metin": "Sana şaraptan, kumardan soruyorlar. Onlara de ki ikisinde de hem büyük günah, hem insanlar için menfaatler vardır. Onların günahları ise menfaatlerinden daha büyüktür. Yine sana ne harcedeceklerini soruyorlar. Onlara de ki kolay bir şey verin. Allah âyetleri size böyle beyân ediyor.",
+        "ham": "Sana şaraptan, kumardan soruyorlar. Onlara de ki ikisinde de hem büyük günah, hem insanlar için menfaatler vardır. Onların günahları ise menfaatlerinden daha büyüktür. Yine sana ne harcedeceklerini soruyorlar. Onlara de ki kolay bir şey [⁶] verin. Allah âyetleri size böyle beyân ediyor.",
+        "adres": "https://www.kuranmeali.com/AyetKarsilastirma.php?sure=2&ayet=219",
+        "alinmaTarihi": "2026-12-31"
+      },
+      "4:43": {
+        "metin": "Ey iman edenler! Sarhoş iken dediğinizi bilmedikçe namaza yaklaşmayın. Cünüp halinde de gusül edinceye kadar böyle. Meğer ki yolda gidiyorsanız. Eğer keyifsiz veya yolcuysanız yahut biriniz ayak yolundan geliyorsanız veya kadınlara dokunmuşsanız su da bulmazsanız pâk olan yer yüzünün temiz olan şeyi ile teyemmüm edin. Artık yüzlerinize, ellerinize sürün. Çünkü Allah affeden yarlıgayan bir zattır.",
+        "ham": "Ey iman edenler! Sarhoş iken dediğinizi bilmedikçe namaza [⁶] yaklaşmayın [⁷]. Cünüp halinde de gusül edinceye kadar böyle. Meğer ki yolda gidiyorsanız. Eğer keyifsiz veya yolcuysanız yahut biriniz ayak yolundan geliyorsanız veya kadınlara dokunmuşsanız su da bulmazsanız pâk olan yer yüzünün temiz olan şeyi [⁸] ile teyemmüm edin. Artık yüzlerinize, ellerinize sürün. Çünkü Allah affeden yarlıgayan bir zattır.",
+        "adres": "https://www.kuranmeali.com/AyetKarsilastirma.php?sure=4&ayet=43",
+        "alinmaTarihi": "2026-12-31"
+      },
+      "5:90": {
+        "metin": "Ey iman edenler! Şarap da, kumar da dikili taşlar da fal okları da Şeytanın murdar bir işinden başka birşey değildir. Artık ondan kaçının ki felâh bulasınız.",
+        "ham": "Ey iman edenler! Şarap da, kumar da dikili taşlar da [¹] fal okları da Şeytanın murdar bir işinden başka birşey değildir. Artık ondan kaçının ki felâh bulasınız.",
+        "adres": "https://www.kuranmeali.com/AyetKarsilastirma.php?sure=5&ayet=90",
+        "alinmaTarihi": "2026-12-31"
+      },
+      "5:91": {
+        "metin": "Şeytan; yalnız şarap ve kumar ile aranıza düşmanlık, sevmemezlik bırakmak, sizi de Allah'ı anmadan alıkoymak ister; daha vaz geçemeyecek misiniz.",
+        "ham": "Şeytan; yalnız şarap ve kumar ile aranıza düşmanlık, sevmemezlik bırakmak, sizi de Allah/ı anmadan alıkoymak ister; daha vaz geçemeyecek misiniz [²].",
+        "adres": "https://www.kuranmeali.com/AyetKarsilastirma.php?sure=5&ayet=91",
+        "alinmaTarihi": "2026-12-31"
+      },
+      "16:67": {
+        "metin": "Size hurma ağaçlarının meyvesini, üzümleri de yediririz ki siz onlardan şıra, güzel bir rızk edinirsiniz, bunda aklı eren kavim için ibret vardır.",
+        "ham": "Size hurma ağaçlarının meyvesini, üzümleri de yediririz ki siz onlardan şıra [²], güzel bir rızk [³] edinirsiniz, bunda aklı eren kavim için ibret vardır.",
+        "adres": "https://www.kuranmeali.com/AyetKarsilastirma.php?sure=16&ayet=67",
+        "alinmaTarihi": "2026-12-31"
+      }
+    },
+    "elmalili": {
+      "2:219": {
+        "metin": "Sana hamr-ü meysirden soruyorlar, de ki bu ikisinde büyük bir günah bir de nasa ba'zı menfeatler var fakat günahları menfeatlerinden daha büyüktür, yine sana soruyorlar: Neyi infak edecekler? de ki sıkmayanını, böyle beyan ediyor Allah size âyetlerini ki düşünesiniz",
+        "ham": "Sana hamr-ü meysirden soruyorlar, de ki bu iksindbüyük bir günah bir de nasa ba'zı menfeatler var fakat günahları menfeatlerinden daha büyüktür, yine sana soruyorlar: Neyi infak edecekler? de ki sıkmayanını, böyle beyan ediyor Allah size âyetlerini ki düşünesiniz",
+        "adres": "https://www.kuranmeali.com/AyetKarsilastirma.php?sure=2&ayet=219",
+        "alinmaTarihi": "2026-12-31"
+      },
+      "4:43": {
+        "metin": "Ey o bütün iyman edenler! Sarhoş iken namaza yaklaşmayın: Söylediğinizi bilinceye kadar, cünüb iken de -yoldan geçmeniz başka- guslünüzü edinceye kadar, ve eğer hasta olur veya seferde bulunursanız veya biriniz hacet yerinden gelir veya kadınlara dokunursanız da suya güç yetiremezseniz o zaman temiz bir toprağa teyemmüm edin: Niyyetle yüzünüze ve ellerinize mesheyleyin, cidden Allah afvi çok bir gafur bulunuyor",
+        "ham": "Ey o bütün iyman edenler! Sarhoş iken namaza yaklaşmayın: Söylediğinizi bilinceye kadar, cünüb iken de -yoldan geçmeniz başka- guslünüzü edinceye kadar, ve eğer hasta olur veya seferde bulunursanız veya biriniz hacet yerinden gelir veya kadınlara dokunursanız da suya güç yetiremezseniz o zaman temiz bir toprağa teyemmüm edin: Niyyetle yüzünüze ve ellerinize mesheyleyin, cidden Allah afvi çok bir gafur bulunuyor",
+        "adres": "https://www.kuranmeali.com/AyetKarsilastirma.php?sure=4&ayet=43",
+        "alinmaTarihi": "2026-12-31"
+      },
+      "5:90": {
+        "metin": "Ey o bütün iyman edenler! İçki, kumar, putlar, kısmet çekilen zarlar hep Şeytan işi murdar bir şeydir, onun için siz ondan kaçının ki yakayı kurtarasınız",
+        "ham": "Ey o bütün iyman edenler! İçki, kumar, putlar, kısmet çekilen zarlar hep Şeytan işi murdar bir şeydir, onun için siz ondan kaçının ki yakayı kurtarasınız",
+        "adres": "https://www.kuranmeali.com/AyetKarsilastirma.php?sure=5&ayet=90",
+        "alinmaTarihi": "2026-12-31"
+      },
+      "5:91": {
+        "metin": "İçki ile kumarda Şeytan sırf aranıza adavet ve kin düşürmeyi ve Sizi Allahı anmaktan ve namaz kılmaktan alıkoymayı ister, artık vaz geçiyorsunuz değil mi?",
+        "ham": "İçki ile kumarda Şeytan sırf aranıza adavet ve kin düşürmeyi ve Sizi Allahı anmaktan ve namaz kılmaktan alıkoymayı ister, artık vaz geçiyorsunuz değil mi?",
+        "adres": "https://www.kuranmeali.com/AyetKarsilastirma.php?sure=5&ayet=91",
+        "alinmaTarihi": "2026-12-31"
+      },
+      "16:67": {
+        "metin": "Hurmalıkların ve üzümlüklerin meyvalarından da, bundan hem bir müskir çıkarırsınız hem de bir güzel rızık, her halde bunda aklı olan bir kavm için elbet bir âyet var",
+        "ham": "Hurmalıkların ve üzümlüklerin meyvalarından da, bundan hem bir müskir çıkarırsınız hem de bir güzel rızık, her halde bunda aklı olan bir kavm için elbet bir âyet var",
+        "adres": "https://www.kuranmeali.com/AyetKarsilastirma.php?sure=16&ayet=67",
+        "alinmaTarihi": "2026-12-31"
+      }
+    }
+  }
+}

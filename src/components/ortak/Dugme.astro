@@ -1,0 +1,24 @@
+---
+// Düğme. "href" verilirse bağlantı, verilmezse <button> olur.
+interface Props {
+  href?: string;
+  tur?: 'dolu' | 'cizgili';
+  class?: string;
+  [ozellik: string]: unknown;
+}
+const { href, tur = 'dolu', class: sinif, ...diger } = Astro.props;
+const Etiket = href ? 'a' : 'button';
+---
+
+<Etiket class:list={['dugme', tur, sinif]} href={href} type={href ? undefined : 'button'} {...diger}><slot /></Etiket>
+
+<style>
+  .dugme {
+    display: inline-flex; align-items: center; justify-content: center; gap: var(--b2);
+    min-height: 48px; padding: 0 var(--b5);
+    border-radius: var(--yaricap-dugme); border: 1.5px solid var(--vurgu);
+    background: var(--vurgu); color: var(--vurgu-metin);
+    font: 600 1rem var(--yazi-arayuz); text-decoration: none; cursor: pointer;
+  }
+  .dugme.cizgili { background: transparent; color: var(--vurgu); }
+</style>

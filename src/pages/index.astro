@@ -1,0 +1,107 @@
+---
+// ANA SAYFA: öne çıkan soru, soru kartları ve dört bölüme giriş.
+// (Arama kutusu ve "Beni şaşırt" düğmesi 2. aşamada eklenecek.)
+import Temel from '../layouts/Temel.astro';
+import SoruKarti from '../components/konu/SoruKarti.astro';
+import DayanakEtiketi from '../components/ortak/DayanakEtiketi.astro';
+import Dugme from '../components/ortak/Dugme.astro';
+import Ikon, { type IkonAdi } from '../components/ortak/Ikon.astro';
+import Kart from '../components/ortak/Kart.astro';
+import { konulariGetir, konuYolu } from '../lib/icerik';
+import { yol } from '../lib/yollar';
+import { BOLUMLER, DAYANAK_ADLARI, SITE, type Dayanak } from '../site';
+
+const konular = await konulariGetir();
+const oneCikan = konular[0];
+const dayanaklar = Object.keys(DAYANAK_ADLARI) as Dayanak[];
+---
+
+<Temel>
+  <section class="kahraman" aria-labelledby="kahraman-baslik">
+    <p class="ust-etiket"><Ikon ad="yildiz" />{oneCikan ? 'Öne çıkan soru' : SITE.ad}</p>
+    <h1 id="kahraman-baslik">{oneCikan ? oneCikan.data.baslik : SITE.slogan}</h1>
+    <p class="tanitim">
+      {oneCikan ? SITE.slogan : 'İçerikler ilahiyatçı onayından geçtikçe burada yayımlanacak. Ücretsiz ve reklamsız.'}
+    </p>
+    {
+      oneCikan && (
+        <div class="eylemler">
+          <Dugme href={yol(konuYolu(oneCikan))}>Cevabı gör <Ikon ad="ok" /></Dugme>
+        </div>
+      )
+    }
+  </section>
+
+  {
+    konular.length > 0 && (
+      <>
+        <div class="bolum-basligi">
+          <h2>Merak edilenler</h2>
+          <ul class="dayanaklar" aria-label="Dayanak türleri">
+            {dayanaklar.map((tur) => <li><DayanakEtiketi tur={tur} /></li>)}
+          </ul>
+        </div>
+        <div class="izgara">{konular.map((konu) => <SoruKarti konu={konu} />)}</div>
+      </>
+    )
+  }
+
+  <div class="bolum-basligi">
+    <h2>Bölümler</h2>
+    <p>Dört kapıdan biriyle başla.</p>
+  </div>
+  <div class="izgara dortlu">
+    {
+      BOLUMLER.map((bolum, sira) => (
+        <Kart href={yol(`/${bolum.id}/`)} bolum={bolum.id} class="bolum-karti">
+          <span class="simge"><Ikon ad={bolum.ikon as IkonAdi} /></span>
+          <span class="rakam">{String(sira + 1).padStart(2, '0')}</span>
+          <h3>{bolum.ad}</h3>
+          <p>{bolum.aciklama}</p>
+        </Kart>
+      ))
+    }
+  </div>
+</Temel>
+
+<style>
+  .kahraman {
+    position: relative; overflow: hidden; display: grid; gap: var(--b5);
+    padding: var(--kahraman-bosluk); border-radius: var(--kahraman-yaricap); border-bottom: var(--kahraman-alt-cizgi);
+    background: var(--kahraman-zemin); color: var(--kahraman-metin);
+  }
+  .kahraman > * { position: relative; z-index: 1; }
+  .ust-etiket {
+    display: inline-flex; align-items: center; gap: var(--b2);
+    font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--kahraman-etiket);
+  }
+  h1 { font-size: clamp(2.1rem, 6.2vw, 3.6rem); max-width: 18ch; }
+  .tanitim { font-family: var(--yazi-govde); font-size: 1.15rem; color: var(--kahraman-soluk); max-width: 46ch; }
+  .eylemler { display: flex; flex-wrap: wrap; gap: var(--b3); }
+  .eylemler :global(.dugme) {
+    background: var(--kahraman-dugme-zemin); color: var(--kahraman-dugme-metin); border-color: var(--kahraman-dugme-cizgi);
+  }
+
+  /* Süsleme: soyut geometrik desen (canlı tasviri yok) */
+  .kahraman::after { content: ""; position: absolute; z-index: 0; pointer-events: none; }
+  :global([data-tasarim="a"]) .kahraman::after {
+    right: -40px; top: -20px; width: 300px; height: 300px; opacity: .55;
+    background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%23B0892F' stroke-opacity='.45' stroke-width='.6'%3E%3Crect x='22' y='22' width='56' height='56'/%3E%3Crect x='22' y='22' width='56' height='56' transform='rotate(45 50 50)'/%3E%3Ccircle cx='50' cy='50' r='39.6'/%3E%3Ccircle cx='50' cy='50' r='20'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  :global([data-tasarim="b"]) .kahraman::after {
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.16' stroke-width='1.5'%3E%3Crect x='24' y='24' width='36' height='36'/%3E%3Crect x='24' y='24' width='36' height='36' transform='rotate(45 42 42)'/%3E%3C/g%3E%3C/svg%3E");
+    -webkit-mask-image: linear-gradient(to left, #000, transparent 62%); mask-image: linear-gradient(to left, #000, transparent 62%);
+  }
+  @media (min-width: 900px) { :global([data-tasarim="b"]) .kahraman { padding: var(--b7); } }
+
+  .dayanaklar { display: flex; flex-wrap: wrap; gap: var(--b2); list-style: none; margin: 0; padding: 0; }
+  .simge {
+    width: 44px; height: 44px; display: grid; place-items: center; border-radius: var(--yaricap);
+    color: var(--bolum-renk, var(--vurgu)); border: 1px solid var(--kart-kenar);
+    background: color-mix(in srgb, var(--bolum-renk, var(--vurgu)) 12%, var(--yuzey));
+  }
+  :global([data-tasarim="a"]) .simge { background: transparent; }
+  .rakam { font-family: var(--yazi-baslik); font-size: .9rem; color: var(--ikincil); }
+  :global(.bolum-karti) p { color: var(--metin-soluk); font-family: var(--yazi-govde); }
+</style>

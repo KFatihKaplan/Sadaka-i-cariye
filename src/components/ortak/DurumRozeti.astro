@@ -1,0 +1,21 @@
+---
+// İçeriğin onay durumunu gösterir. Onaylı içerikte rozet çıkmaz.
+import { DURUM_ADLARI } from '../../site';
+
+interface Props {
+  durum: keyof typeof DURUM_ADLARI;
+}
+const { durum } = Astro.props;
+---
+
+{durum !== 'onayli' && <span class="rozet">{DURUM_ADLARI[durum]}</span>}
+
+<style>
+  .rozet {
+    display: inline-block; padding: 1px 8px; border-radius: 999px;
+    font: 700 .7rem var(--yazi-arayuz); letter-spacing: .06em; text-transform: uppercase;
+    color: var(--d-kiyas);
+    background: color-mix(in srgb, var(--d-kiyas) 12%, var(--yuzey));
+    border: 1px dashed color-mix(in srgb, var(--d-kiyas) 55%, var(--yuzey));
+  }
+</style>

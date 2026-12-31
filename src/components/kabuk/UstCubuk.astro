@@ -1,0 +1,31 @@
+---
+// Telefon ve tablette görünen üst çubuk: hamburger düğmesi, site adı, tema düğmesi.
+// Masaüstünde gizlenir; orada yan menü hep açıktır.
+import Ikon from '../ortak/Ikon.astro';
+import Marka from './Marka.astro';
+import TemaDugmesi from './TemaDugmesi.astro';
+---
+
+<header class="ust-cubuk">
+  <button class="menu-dugmesi" type="button" data-menu-dugmesi aria-controls="yan-menu" aria-expanded="false">
+    <Ikon ad="menu" /><span class="gorunmez">Menü</span>
+  </button>
+  <Marka />
+  <TemaDugmesi yalnizSimge />
+</header>
+
+<style>
+  .ust-cubuk {
+    position: sticky; top: 0; z-index: 5;
+    display: flex; align-items: center; gap: var(--b3);
+    padding: var(--b2) var(--b4);
+    background: var(--menu-zemin); color: var(--menu-metin); border-bottom: 1px solid var(--menu-cizgi);
+  }
+  .ust-cubuk :global(.marka) { margin-right: auto; }
+  .menu-dugmesi {
+    display: inline-grid; place-items: center; width: var(--dokunma); height: var(--dokunma);
+    border: 1px solid var(--menu-cizgi); border-radius: var(--yaricap);
+    background: transparent; color: inherit; cursor: pointer;
+  }
+  @media (min-width: 900px) { .ust-cubuk { display: none; } }
+</style>

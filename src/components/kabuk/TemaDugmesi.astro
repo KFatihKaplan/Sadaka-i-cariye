@@ -1,0 +1,30 @@
+---
+// Açık ↔ koyu tema düğmesi. Tıklama mantığı src/scripts/gorunum.ts içindedir.
+// Hangi simge ve yazının görüneceğini CSS, <html data-tema> değerine göre belirler.
+import Ikon from '../ortak/Ikon.astro';
+
+interface Props {
+  /** Üst çubukta yalnız simge görünür; yazı ekran okuyucuya kalır. */
+  yalnizSimge?: boolean;
+}
+const { yalnizSimge = false } = Astro.props;
+---
+
+<button class:list={['tema-dugmesi', { 'yalniz-simge': yalnizSimge }]} type="button" data-tema-dugmesi>
+  <span class="koyuya"><Ikon ad="ay" /><span class:list={{ gorunmez: yalnizSimge }}>Koyu tema</span></span>
+  <span class="aciga"><Ikon ad="gunes" /><span class:list={{ gorunmez: yalnizSimge }}>Açık tema</span></span>
+</button>
+
+<style>
+  .tema-dugmesi {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: var(--dokunma); min-width: var(--dokunma); padding: 0 var(--b3);
+    border: 1px solid var(--menu-cizgi); border-radius: var(--yaricap-dugme);
+    background: transparent; color: var(--menu-metin); cursor: pointer;
+  }
+  .tema-dugmesi.yalniz-simge { padding: 0; border-radius: var(--yaricap); }
+  .koyuya, .aciga { display: inline-flex; align-items: center; gap: var(--b2); }
+  .aciga { display: none; }
+  :global([data-tema="koyu"]) .koyuya { display: none; }
+  :global([data-tema="koyu"]) .aciga { display: inline-flex; }
+</style>

@@ -1,0 +1,40 @@
+---
+// Genel kart. "href" verilirse tamamı bağlantı olur. "bolum" üst şeridin rengini belirler.
+import type { BolumKimligi } from '../../site';
+
+interface Props {
+  href?: string;
+  bolum?: BolumKimligi;
+  ustEtiket?: string;
+  class?: string;
+}
+const { href, bolum, ustEtiket, class: sinif } = Astro.props;
+const Etiket = href ? 'a' : 'div';
+const stil = bolum ? `--bolum-renk: var(--bolum-${bolum})` : undefined;
+---
+
+<Etiket class:list={['kart', sinif]} href={href} style={stil}>
+  {ustEtiket && <span class="ust-etiket">{ustEtiket}</span>}
+  <slot />
+</Etiket>
+
+<style>
+  .kart {
+    position: relative; overflow: hidden;
+    display: flex; flex-direction: column; gap: var(--b3);
+    padding: calc(var(--b5) + var(--kart-serit)) var(--b5) var(--b5);
+    background: var(--yuzey); color: var(--metin); text-decoration: none;
+    border: 1px solid var(--kart-kenar); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+  }
+  .kart::before {
+    content: ""; position: absolute; inset: 0 0 auto 0; height: var(--kart-serit);
+    background: var(--bolum-renk, var(--vurgu));
+  }
+  .ust-etiket {
+    font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--bolum-renk, var(--ikincil));
+  }
+  .kart :global(h3) { font-size: 1.2rem; }
+  a.kart { transition: transform var(--gecis), box-shadow var(--gecis); }
+  a.kart:hover { transform: translateY(-2px); }
+</style>

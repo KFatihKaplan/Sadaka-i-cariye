@@ -1,0 +1,15 @@
+---
+// Klavye kullanıcıları için: ilk Tab'da görünür, menüyü atlayıp içeriğe götürür.
+---
+
+<a class="atla" href="#icerik">İçeriğe geç</a>
+
+<style>
+  .atla {
+    position: fixed; left: var(--b3); top: var(--b3); z-index: 100;
+    padding: var(--b3) var(--b4); border-radius: var(--yaricap);
+    background: var(--vurgu); color: var(--vurgu-metin); font-weight: 600; text-decoration: none;
+    transform: translateY(-200%);
+  }
+  .atla:focus { transform: none; }
+</style>

@@ -1,0 +1,362 @@
+{
+  "konu": "icki-yasagi/tefsirler",
+  "tarih": "2026-12-31",
+  "eserler": [
+    {
+      "id": "taberi",
+      "yazar": "Ebû Ca‘fer Muhammed b. Cerîr et-Taberî",
+      "vefat": "310 h.",
+      "eser": "Câmi‘u’l-beyân an te’vîli âyi’l-Kur’ân",
+      "baski": "تحقيق: د عبد الله بن عبد المحسن التركي | الناشر: دار هجر للطباعة والنشر والتوزيع والإعلان - القاهرة، مصر | الطبعة: الأولى، ١٤٢٢ هـ - ٢٠٠١ م",
+      "kaynak_url": "https://shamela.ws/book/7798"
+    },
+    {
+      "id": "ibn-kesir",
+      "yazar": "Ebü’l-Fidâ İsmâil b. Ömer İbn Kesîr",
+      "vefat": "774 h.",
+      "eser": "Tefsîru’l-Kur’âni’l-azîm",
+      "baski": "المحقق: سامي بن محمد السلامة | الناشر: دار طيبة للنشر والتوزيع، الرياض - السعودية | الطبعة: الثانية، ١٤٢٠ هـ - ١٩٩٩ م",
+      "kaynak_url": "https://shamela.ws/book/8473"
+    },
+    {
+      "id": "kurtubi",
+      "yazar": "Ebû Abdullah Muhammed b. Ahmed el-Kurtubî",
+      "vefat": "671 h. (vefat yılı eser sayfasında yok; aynı sitenin yazar sayfasından: https://shamela.ws/author/115)",
+      "eser": "el-Câmi‘ li-ahkâmi’l-Kur’ân",
+      "baski": "تحقيق: أحمد البردوني وإبراهيم أطفيش | الناشر: دار الكتب المصرية - القاهرة | الطبعة: الثانية، ١٣٨٤ هـ - ١٩٦٤ م",
+      "kaynak_url": "https://shamela.ws/book/20855"
+    },
+    {
+      "id": "razi",
+      "yazar": "Fahreddin er-Râzî",
+      "vefat": "606 h.",
+      "eser": "Mefâtîhu’l-gayb (et-Tefsîru’l-kebîr)",
+      "baski": "الناشر: دار إحياء التراث العربي - بيروت | الطبعة: الثالثة - ١٤٢٠ هـ",
+      "kaynak_url": "https://shamela.ws/book/23635"
+    },
+    {
+      "id": "cessas",
+      "yazar": "Ebû Bekir Ahmed b. Alî er-Râzî el-Cessâs (Hanefî)",
+      "vefat": "370 h.",
+      "eser": "Ahkâmü’l-Kur’ân",
+      "baski": "المحقق: عبد السلام محمد علي شاهين | الناشر: دار الكتب العلمية بيروت - لبنان | الطبعة: الأولى، ١٤١٥هـ/١٩٩٤م",
+      "kaynak_url": "https://shamela.ws/book/7370"
+    }
+  ],
+  "kayitlar": [
+    {
+      "id": "taberi-2-219-katade-uc-asama",
+      "eser": "taberi",
+      "ayet": "2:219",
+      "soru": "Q1",
+      "cilt_sayfa": "3/685",
+      "url": "https://shamela.ws/book/7798/2336",
+      "ozgun_metin": "عن قتادةَ قولَه: ﴿يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ وَمَنَافِعُ لِلنَّاسِ﴾: فذمَّهما اللهُ ولم يحرِّمْهما، لِمَا أراد أن يبلُغَ بهما من المدةِ والأجَلِ، ثم أنزَل اللهُ في سورةِ \"النساءِ\" أشدَّ منها: ﴿لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى حَتَّى تَعْلَمُوا مَا تَقُولُونَ﴾ فكانوا يشرَبونها، حتى إذا حضَرت الصلاةُ سكَتُوا عنها، فكان السُّكْرُ عليهم حرامًا، ثم أنزلَ اللهُ جلَّ وعزَّ في سورةِ \"المائدةِ\" بعدَ غَزْوةِ الأحزابِ: ﴿يَاأَيُّهَا الَّذِينَ آمَنُوا إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ﴾ إلى قولِه: ﴿لَعَلَّكُمْ تُفْلِحُونَ﴾. فجاء تحريمُها في هذه الآيةِ قليلِها وكثيرِها، ما أسكَر منها وما لَمْ يُسكِرْ",
+      "turkce_aktarim": "Taberî, tâbiînden Katâde'nin şu açıklamasını senediyle nakleder (Taberî'nin kendi cümlesi değildir): “Sana içki ve kumarı soruyorlar…” âyetiyle Allah bu ikisini yerdi, fakat haram kılmadı; çünkü onlar için belirlediği süreye ulaşılmasını murat etmişti. Sonra Nisâ sûresinde bundan daha ağırını indirdi: “Sarhoşken, ne söylediğinizi bilinceye kadar namaza yaklaşmayın.” Bunun üzerine içki içiyorlar, namaz vakti gelince ondan uzak duruyorlardı; böylece sarhoşluk onlara haram olmuştu. Sonra Allah, Ahzâb gazvesinden sonra Mâide sûresinde “Ey iman edenler! İçki, kumar…” âyetini indirdi. İçkinin azının da çoğunun da, sarhoş edeninin de etmeyeninin de haramlığı bu âyetle geldi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Üç aşamalı sıralama: Bakara 219 → Nisâ 43 → Mâide 90. Nahl 67 bu rivayette sayılmaz. Q3 ve Q4 için de kullanılabilir. Mâide âyetini Ahzâb gazvesinden sonraya koyar; Kurtubî (6/285) ise yasağı hicrî 3. yıla, Uhud sonrasına tarihler. Metindeki “سكتوا عنها” kelimesi kelimesine “ona karşı sustular”dır; “uzak duruyorlardı” yorumlu çeviridir. İkinci kaynak: alıntının kilit cümlesi https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya219.html sayfasında da görüldü (tam metin karşılaştırması değildir)."
+    },
+    {
+      "id": "taberi-2-219-sabi-dort-ayet",
+      "eser": "taberi",
+      "ayet": "2:219",
+      "soru": "Q1",
+      "cilt_sayfa": "3/683",
+      "url": "https://shamela.ws/book/7798/2334",
+      "ozgun_metin": "عن الشعبيُّ، قال: نزَلتْ في الخَمرِ أربعُ آياتٍ: ﴿يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ قُلْ فِيهِمَآ إِثْمٌ كَبِيرٌ وَمَنَافِعُ لِلنَّاسِ﴾ فترَكوها، ثم نزلتْ: ﴿تَتَّخِذُونَ مِنْهُ سَكَرًا وَرِزْقًا حَسَنًا﴾ [النحل: ٦٧]. فشرِبوها، ثم نزلتِ الآيتان في \"المائدةِ\": ﴿إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنْصَابُ وَالْأَزْلَامُ﴾ إلى قولِه: ﴿فَهَلْ أَنْتُمْ مُنْتَهُونَ﴾.",
+      "turkce_aktarim": "Taberî, Şa‘bî'den nakleder (Taberî'nin kendi görüşü değildir): İçki hakkında dört âyet indi. “Sana içki ve kumarı soruyorlar…” indi, bunun üzerine içkiyi bıraktılar. Sonra “Ondan seker ve güzel bir rızık edinirsiniz” [Nahl 67] indi, bunun üzerine içtiler. Sonra Mâide'deki iki âyet indi: “İçki, kumar, dikili taşlar ve fal okları…”dan “Artık vazgeçtiniz mi?” sözüne kadar.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "DİKKAT: “Dört âyet” ifadesi burada yaygın dört aşamalı şemadan farklıdır: Nahl 67'yi Bakara 219'dan SONRAYA koyar ve Nisâ 43'ü anmaz; dört sayısına Mâide'nin iki âyetiyle ulaşıldığı anlaşılıyor. Bu sıra, Nahl 67'nin Mekkî olduğunda ittifak bulunduğunu söyleyen nakille (Kurtubî 10/128) uyuşmaz. Ayrıca İbn Kesîr (1/579) Şa‘bî'yi, ilk inen âyetin Bakara 219, sonra Nisâ, sonra Mâide olduğunu söyleyenler arasında sayar. İkinci kaynak: alıntının kilit cümlesi https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya219.html sayfasında da görüldü (tam metin karşılaştırması değildir)."
+    },
+    {
+      "id": "ibn-kesir-2-219-omer-duasi",
+      "eser": "ibn-kesir",
+      "ayet": "2:219",
+      "soru": "Q1",
+      "cilt_sayfa": "1/578",
+      "url": "https://shamela.ws/book/8473/627",
+      "ozgun_metin": "عن عمر أنَّه قال: لما نزل تحريم الخمر قال: اللهم بَيِّن لنا في الخمر بيانًا شافيًا. فنزلت هذه الآية التي في البقرة: (يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ [وَمَنَافِعُ لِلنَّاسِ]) فدُعي عمر فقرئتْ عليه، فقال: اللهم بين لنا في الخمر بيانًا شافيًا. فنزلت الآية التي في النساء: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا لا تَقْرَبُوا الصَّلاةَ وَأَنْتُمْ سُكَارَى﴾ [النساء: ٤٣]، فكان منادي رسول الله ﷺ إذا أقام الصلاة نادى: ألا يقربنّ الصلاة سكرانُ. فدُعي عمر فقرئت عليه، فقال: اللهم بين لنا في الخمر بيانًا شافيًا. فنزلت الآية التي في المائدة. فدعي عمر، فقرئت عليه، فلما بلغ: ﴿فَهَلْ أَنْتُمْ مُنْتَهُونَ﴾ [المائدة: ٩١]؟ قال عمر: انتهينا، انتهينا. […] وليس له عنه سواه، لكن قال أبو زُرْعَة: لم يسمع منه. والله أعلم. وقال علي بن المديني: هذا إسناد صالح وصحّحه الترمذي.",
+      "turkce_aktarim": "İbn Kesîr, Ahmed b. Hanbel'in rivayetini aktarır: Ömer, içkinin yasaklanması süreci başladığında “Allahım, içki hakkında bize yeterli bir açıklama yap” dedi; Bakara'daki âyet indi. Ömer çağrılıp âyet ona okundu; aynı duayı tekrarladı. Nisâ'daki “Sarhoşken namaza yaklaşmayın” âyeti indi; Resûlullah'ın münâdisi namaz için kamet getirirken “Sarhoş olan namaza yaklaşmasın!” diye seslenirdi. Âyet Ömer'e okundu, yine aynı duayı etti. Bunun üzerine Mâide'deki âyet indi; “Artık vazgeçtiniz mi?” kısmına gelince Ömer “Vazgeçtik, vazgeçtik” dedi. İbn Kesîr ardından senedi değerlendirir: [Ebû Meysere'nin] Ömer'den bundan başka rivayeti yoktur; Ebû Zür‘a “Ondan işitmemiştir” demiştir. Ali b. el-Medînî ise “Bu, sâlih bir isnaddır” demiş, Tirmizî de sahih saymıştır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Rivayetin sıhhatinde ihtilaf bizzat bu sayfada belirtilir: Ebû Zür‘a'ya göre senedde kopukluk var, İbnü'l-Medînî ve Tirmizî ise kabul ediyor. “لما نزل تحريم الخمر” sözü kelimesi kelimesine “içkinin yasağı indiğinde” demektir; devamıyla uyumlu olsun diye “süreç başladığında” diye yorumlanarak çevrildi, ilahiyatçı kontrol etmeli. Aynı rivayet Taberî 8/657-658'de ve Kurtubî 5/200'de de geçer."
+    },
+    {
+      "id": "ibn-kesir-2-219-ilk-ayet",
+      "eser": "ibn-kesir",
+      "ayet": "2:219",
+      "soru": "Q1",
+      "cilt_sayfa": "1/579",
+      "url": "https://shamela.ws/book/8473/628",
+      "ozgun_metin": "قال ابن عمر، والشعبي، ومجاهد، وقتادة، والرّبيع بن أنس، وعبد الرحمن بن زيد بن أسلم: هذه أوّل آية نزلت في الخمر: (يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ [وَمَنَافِعُ لِلنَّاسِ]) ثم نزلت الآية التي في سورة النساء، ثم التي في المائدة، فحرمت الخمر.",
+      "turkce_aktarim": "İbn Kesîr, İbn Ömer, Şa‘bî, Mücâhid, Katâde, Rebî‘ b. Enes ve Abdurrahman b. Zeyd b. Eslem'in görüşünü aktarır: İçki hakkında inen ilk âyet “Sana içki ve kumarı soruyorlar. De ki: İkisinde de büyük günah vardır…” âyetidir. Sonra Nisâ sûresindeki, ardından Mâide'deki âyet indi ve içki haram kılındı.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Üç aşamalı sıralamanın en açık ifadesi. Nahl 67 burada sayılmaz. Râzî'nin 6/396'da Rebî‘ b. Enes'ten “Bakara 219 yasaktan sonra indi” diye naklettiği söz bununla çelişir."
+    },
+    {
+      "id": "kurtubi-2-219-tedric",
+      "eser": "kurtubi",
+      "ayet": "2:219",
+      "soru": "Q1",
+      "cilt_sayfa": "3/52",
+      "url": "https://shamela.ws/book/20855/960",
+      "ozgun_metin": "قَالَ بَعْضُ الْمُفَسِّرِينَ: إِنَّ اللَّهَ تَعَالَى لَمْ يَدَعْ شَيْئًا مِنَ الْكَرَامَةِ وَالْبِرِّ إِلَّا أَعْطَاهُ هَذِهِ الْأُمَّةَ، وَمِنْ كَرَامَتِهِ وَإِحْسَانِهِ أَنَّهُ لَمْ يُوجِبْ عَلَيْهِمُ الشَّرَائِعَ دَفْعَةً وَاحِدَةً، وَلَكِنْ أَوْجَبَ عَلَيْهِمْ مَرَّةً بَعْدَ مَرَّةٍ، فَكَذَلِكَ تَحْرِيمُ الْخَمْرِ. وَهَذِهِ الْآيَةُ أَوَّلُ مَا نَزَلَ فِي أَمْرِ الْخَمْرِ، ثُمَّ بَعْدَهُ:\" لَا تَقْرَبُوا الصَّلاةَ وَأَنْتُمْ سُكارى \" ثُمَّ قَوْلُهُ:\" إِنَّما يُرِيدُ الشَّيْطانُ أَنْ يُوقِعَ بَيْنَكُمُ الْعَداوَةَ وَالْبَغْضاءَ فِي الْخَمْرِ وَالْمَيْسِرِ وَيَصُدَّكُمْ عَنْ ذِكْرِ اللَّهِ وَعَنِ الصَّلاةِ فَهَلْ أَنْتُمْ مُنْتَهُونَ\" ثُمَّ قَوْلُهُ:\" إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنْصابُ وَالْأَزْلامُ رِجْسٌ مِنْ عَمَلِ الشَّيْطانِ فَاجْتَنِبُوهُ\" عَلَى مَا يَأْتِي بَيَانُهُ فِي\" الْمَائِدَةِ\".",
+      "turkce_aktarim": "Kurtubî, “bazı müfessirler”in sözü olarak aktarır: Allah bu ümmete vermediği hiçbir ikram ve iyilik bırakmamıştır; ikram ve ihsanından biri de hükümleri bir defada değil, peyderpey farz kılmasıdır. İçkinin haram kılınması da böyledir. İçki konusunda ilk inen bu âyettir [Bakara 219]; sonra “Sarhoşken namaza yaklaşmayın”; sonra “Şeytan içki ve kumarla aranıza düşmanlık ve kin sokmak… ister; artık vazgeçtiniz mi?”; sonra “İçki, kumar, dikili taşlar ve fal okları şeytan işi birer pisliktir; ondan kaçının” âyeti gelmiştir. Açıklaması Mâide'de gelecektir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Dört basamak sayılır, ama yaygın dört aşamalı şemadan farklıdır: Nahl 67 yoktur; Mâide 91 ile 90 ayrı basamak sayılır ve 91, 90'dan önce anılır. “Bazı müfessirler” ifadesinin nerede bittiği (sıralamanın Kurtubî'ye mi onlara mı ait olduğu) metinden kesin anlaşılmıyor."
+    },
+    {
+      "id": "kurtubi-5-90-tedric",
+      "eser": "kurtubi",
+      "ayet": "5:90",
+      "soru": "Q1",
+      "cilt_sayfa": "6/286",
+      "url": "https://shamela.ws/book/20855/2383",
+      "ozgun_metin": "تَحْرِيمُ الْخَمْرِ كَانَ بِتَدْرِيجٍ وَنَوَازِلَ كَثِيرَةٍ، فَإِنَّهُمْ كَانُوا مُولَعِينَ بِشُرْبِهَا، وَأَوَّلُ مَا نَزَلَ فِي شأنها\" يَسْئَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ قُلْ فِيهِما إِثْمٌ كَبِيرٌ وَمَنافِعُ لِلنَّاسِ\"] البقرة: ٢١٩] أَيْ فِي تِجَارَتِهِمْ، فَلَمَّا نَزَلَتْ هَذِهِ الْآيَةُ تَرَكَهَا بَعْضُ النَّاسِ وَقَالُوا: لَا حَاجَةَ لَنَا فِيمَا فِيهِ إِثْمٌ كَبِيرٌ، وَلَمْ يَتْرُكْهَا بَعْضُ النَّاسِ وَقَالُوا: نَأْخُذُ مَنْفَعَتَهَا وَنَتْرُكُ إِثْمَهَا فَنَزَلَتْ هَذِهِ الْآيَةُ\" لَا تَقْرَبُوا الصَّلاةَ وَأَنْتُمْ سُكارى \" [النساء: ٤٣] فَتَرَكَهَا بَعْضُ النَّاسِ وَقَالُوا: لَا حَاجَةَ لَنَا فِيمَا يَشْغَلُنَا عَنِ الصَّلَاةِ، وَشَرِبَهَا بَعْضُ النَّاسِ فِي غَيْرِ أَوْقَاتِ الصَّلَاةِ حَتَّى نَزَلَتْ:\" يَا أَيُّهَا الَّذِينَ آمَنُوا إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنْصابُ وَالْأَزْلامُ رِجْسٌ\" الْآيَةَ- فَصَارَتْ حَرَامًا عَلَيْهِمْ حَتَّى صَارَ يَقُولُ بَعْضُهُمْ: مَا حَرَّمَ اللَّهُ شَيْئًا أَشَدَّ مِنَ الْخَمْرِ.",
+      "turkce_aktarim": "Kurtubî kendi anlatımıyla şöyle der: İçkinin haram kılınması tedricen ve birçok olay üzerine oldu; çünkü insanlar içkiye düşkündü. Hakkında ilk inen, “Sana içki ve kumarı soruyorlar. De ki: İkisinde büyük günah ve insanlar için faydalar vardır” âyetidir; [fayda] yani ticaretlerinde. Bu âyet inince bazıları “İçinde büyük günah olan şeye ihtiyacımız yok” diyerek içkiyi bıraktı; bazıları ise “Faydasını alır, günahını bırakırız” diyerek bırakmadı. Sonra “Sarhoşken namaza yaklaşmayın” âyeti indi; bazıları “Bizi namazdan alıkoyan şeye ihtiyacımız yok” deyip bıraktı, bazıları da namaz vakitleri dışında içti. Nihayet “Ey iman edenler! İçki, kumar, dikili taşlar ve fal okları pisliktir…” âyeti indi ve içki onlara haram oldu; öyle ki bazıları “Allah içkiden daha ağır bir şey haram kılmadı” der oldu.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Site için en derli toplu üç aşamalı anlatım; Q3'e de (bazı sahâbîler Bakara 219 üzerine bıraktı mı?) “evet, bir kısmı” cevabını verir. Kurtubî bu özet için senet vermez. Aynı bahsin başında (6/285) yasağın hicrî 3. yılda, Uhud'dan sonra indiğini söyler; Taberî'nin Katâde'den naklettiği “Ahzâb'dan sonra” bilgisiyle farklıdır."
+    },
+    {
+      "id": "razi-2-219-dort-ayet-ve-hikmet",
+      "eser": "razi",
+      "ayet": "2:219",
+      "soru": "Q1",
+      "cilt_sayfa": "6/395; 6/396",
+      "url": "https://shamela.ws/book/23635/1014",
+      "ozgun_metin": "قَالُوا: نَزَلَتْ فِي الْخَمْرِ أَرْبَعُ آيَاتٍ، نَزَلَ بِمَكَّةَ قَوْلُهُ تَعَالَى: وَمِنْ ثَمَراتِ النَّخِيلِ وَالْأَعْنابِ تَتَّخِذُونَ مِنْهُ سَكَراً وَرِزْقاً حَسَناً [النَّحْلِ: ٦٧] وَكَانَ الْمُسْلِمُونَ يَشْرَبُونَهَا وَهِيَ حَلَالٌ لَهُمْ، ثُمَّ إن عمر وَمُعَاذًا وَنَفَرًا مِنَ الصَّحَابَةِ قَالُوا: يَا رَسُولَ اللَّهِ أَفْتِنَا فِي الْخَمْرِ، فَإِنَّهَا مُذْهِبَةٌ لِلْعَقْلِ، مُسْلِبَةٌ لِلْمَالِ، فَنَزَلَ فِيهَا قَوْلُهُ تَعَالَى: قُلْ فِيهِما إِثْمٌ كَبِيرٌ وَمَنافِعُ لِلنَّاسِ فَشَرِبَهَا قَوْمٌ وَتَرَكَهَا آخَرُونَ، ثُمَّ دَعَا عَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ نَاسًا مِنْهُمْ، فَشَرِبُوا وَسَكِرُوا، فَقَامَ بَعْضُهُمْ يصلي فقرأ: قل يا أيها الكافرون لا أَعْبُدُ مَا تَعْبُدُونَ، فَنَزَلَتْ: لَا تَقْرَبُوا الصَّلاةَ وَأَنْتُمْ سُكارى [النِّسَاءِ: ٤٣] فَقَلَّ مَنْ شَرِبَهَا […] فَقَالَ عُمَرُ: اللَّهُمَّ بَيِّنْ لَنَا فِي الْخَمْرِ بَيَانًا شَافِيًا فَنَزَلَ: إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ إِلَى قَوْلِهِ: فَهَلْ أَنْتُمْ مُنْتَهُونَ [الْمَائِدَةِ: ٩١] فَقَالَ عُمَرُ: انْتَهَيْنَا يَا رَبِّ […] قَالَ الْقَفَّالُ رَحِمَهُ اللَّهُ: وَالْحِكْمَةُ فِي وُقُوعِ التَّحْرِيمِ عَلَى هَذَا التَّرْتِيبِ أَنَّ اللَّهَ تَعَالَى عَلِمَ أَنَّ الْقَوْمَ قَدْ كَانُوا أَلِفُوا شُرْبَ الْخَمْرِ، وَكَانَ انْتِفَاعُهُمْ بِذَلِكَ كَثِيرًا، فَعَلِمَ أَنَّهُ لَوْ مَنَعَهُمْ دَفْعَةً وَاحِدَةً لَشَقَّ ذَلِكَ عَلَيْهِمْ، فَلَا جَرَمَ اسْتَعْمَلَ فِي التَّحْرِيمِ هَذَا التَّدْرِيجَ، وَهَذَا الرِّفْقَ",
+      "turkce_aktarim": "Râzî “dediler ki” diye aktarır: İçki hakkında dört âyet indi. Mekke'de “Hurma ağaçlarının meyvelerinden ve üzümlerden seker ve güzel bir rızık edinirsiniz” [Nahl 67] indi; Müslümanlar içki içiyordu ve bu onlara helâldi. Sonra Ömer, Muâz ve bir grup sahâbî “Ey Allah'ın Resûlü, içki hakkında bize fetva ver; çünkü o aklı giderir, malı tüketir” dediler; “De ki: İkisinde büyük günah ve insanlar için faydalar vardır” indi. Kimileri içti, kimileri bıraktı. Sonra Abdurrahman b. Avf bazılarını davet etti; içip sarhoş oldular, biri namazda Kâfirûn sûresini yanlış okudu ve “Sarhoşken namaza yaklaşmayın” indi; artık içenler azaldı. […] Ömer “Allahım, içki hakkında bize yeterli bir açıklama yap” dedi; “İçki, kumar…”dan “Artık vazgeçtiniz mi?”ye kadar olan âyetler indi. Ömer “Vazgeçtik yâ Rab” dedi. Râzî ardından Kaffâl'in yorumunu nakleder: Yasağın bu sırayla gelmesinin hikmeti şudur: Allah, bu insanların içkiye alışmış olduğunu ve ondan çok yararlandıklarını, bir defada yasaklasa bunun onlara ağır geleceğini biliyordu; bu yüzden yasaklamada bu tedriciliği ve yumuşaklığı uyguladı.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Diğer sayfa(lar): https://shamela.ws/book/23635/1015 . Yaygın DÖRT AŞAMALI şemanın (Nahl 67 → Bakara 219 → Nisâ 43 → Mâide 90-91) bu taramada bulunan açık ifadesi. Râzî bunu senetsiz ve “قالوا” (dediler) kalıbıyla verir; hikmet yorumu Kaffâl'e aittir. Sayfada âyet metni noktalama olmadan akar; “قل يا أيها الكافرون لا أعبد” ibaresinde kişinin okuyuş hatası baskıda görünmüyor (İbn Kesîr 2/309-310'da hatalı okuyuş açıktır). “Yanlış okudu” açıklaması bağlamdan eklenmiştir."
+    },
+    {
+      "id": "taberi-16-67-hamr-ve-nesih-gorusu",
+      "eser": "taberi",
+      "ayet": "16:67",
+      "soru": "Q2",
+      "cilt_sayfa": "14/275; 14/279; 14/280",
+      "url": "https://shamela.ws/book/7798/9736",
+      "ozgun_metin": "فقال بعضهم: عنَى بالسَّكَرِ الخمرَ، وبالرزقِ الحسنِ التمرَ والزبيبَ. وقال: إنما نزلت هذه الآيةُ قبل تحريمِ الخمرِ، ثم حُرَّمت بعدُ. […] عن إبراهيمَ في قولِه: ﴿تَتَّخِذُونَ مِنْهُ سَكَرًا وَرِزْقًا حَسَنًا﴾. قال: هي منسوخةٌ، نسخَهَا تحريُم الخمرِ. […] عن قتادةَ قولَه: ﴿وَمِنْ ثَمَرَاتِ النَّخِيلِ وَالْأَعْنَابِ تَتَّخِذُونَ مِنْهُ سَكَرًا وَرِزْقًا حَسَنًا﴾: أما السَّكَرُ فخمورُ هذه الأعاجمِ، وأما الرزقُ الحسنُ فما تنتبِذون وما تُخَلِّلون وما تأكُلُون، ونزَلت هذه الآيةُ و [لم تُحرَّمِ] الخمرُ يومَئِذٍ، وإنما جاء تحريُمها بعد ذلك في سورةِ \"المائدةِ\".",
+      "turkce_aktarim": "Taberî birinci görüşü aktarır (kendi tercihi değildir): Bazıları “seker ile içki, güzel rızık ile hurma ve kuru üzüm kastedildi” demiş ve bu âyetin içki yasağından önce indiğini, içkinin sonradan haram kılındığını söylemiştir. Bu görüştekilerden İbrâhim [en-Nehaî]: “Bu âyet mensuhtur; onu içkinin haram kılınması neshetmiştir.” Katâde: “Seker, şu Acemlerin içkileridir; güzel rızık ise şıra yaptığınız, sirke yaptığınız ve yediğiniz şeylerdir. Bu âyet indiğinde içki henüz haram kılınmamıştı; haramlığı daha sonra Mâide sûresinde geldi.”",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Diğer sayfa(lar): https://shamela.ws/book/7798/9740 , https://shamela.ws/book/7798/9741 . Taberî bu gruba İbn Abbas, Saîd b. Cübeyr, Ebû Rezîn, Hasan, Mücâhid vb. rivayetleri de ekler (14/275-281). Taberî'nin kendi tercihi için “taberi-16-67-diger-gorusler-ve-tercih” kaydına bakınız."
+    },
+    {
+      "id": "taberi-16-67-diger-gorusler-ve-tercih",
+      "eser": "taberi",
+      "ayet": "16:67",
+      "soru": "Q2",
+      "cilt_sayfa": "14/281; 14/283; 14/284; 14/285",
+      "url": "https://shamela.ws/book/7798/9742",
+      "ozgun_metin": "وقال آخرون: السَّكَر بمنزلةِ الخمرِ في التحريمِ، وليس بخمرٍ. وقالوا: هو نَقيعُ التمرِ والزبيبِ إذا اشتدَّ وصار يُسكِرُ شاربَه. […] وقال آخرون: السَّكَرُ هو كلُّ ما كان حلالًا شربه؛ كالنبيذِ الحلالِ، والخلِّ، والرُّبِّ، والرزقُ الحسنُ التمرُ والزبيبُ. […] وعلى هذا التأويلِ، الآية غيرُ منسوخةٍ، بل حكمُها ثابتٌ. وهذا التأويلُ عندى هو أولى الأقوالِ بتأويلِ هذه الآيةِ […] إذ لم يكنْ في نفسِ التنزيلِ دليلٌ على أنه منسوخٌ، أو ورد بأنه منسوخٌ خبرٌ من الرسولِ، ولا أجمعت عليه الأمةُ، فوجَب القولُ بما قلنا، من أن معنى السَّكَرِ في هذا الموضع هو كلُّ ما حلَّ شربه، مما يُتَّخذُ من ثمرِ النخلِ والكَرْمِ",
+      "turkce_aktarim": "Taberî iki görüş daha aktarır: (a) Başkaları “seker haramlıkta içki gibidir ama içki (hamr) değildir; sertleşip içeni sarhoş eder hale gelen hurma ve kuru üzüm şırasıdır” dedi. (b) Başkaları da “seker, helâl nebîz, sirke ve pekmez gibi içilmesi helâl olan her şeydir; güzel rızık ise hurma ve kuru üzümdür” dedi. Sonra kendi hükmünü verir: Bu [son] yoruma göre âyet mensuh değildir, hükmü sabittir; bence bu âyetin yorumunda en uygun görüş budur. Gerekçesi: Âyetin mensuh olduğuna dair ne vahyin kendisinde bir delil, ne Peygamber'den gelen bir haber, ne de ümmetin icmâı vardır. O halde burada “seker”, hurma ve üzümden elde edilen, içilmesi helâl olan her şeydir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Diğer sayfa(lar): https://shamela.ws/book/7798/9744 , https://shamela.ws/book/7798/9745 , https://shamela.ws/book/7798/9746 . ÖNEMLİ İHTİLAF: Taberî'ye göre âyet içkiden söz etmez ve nesih yoktur; çoğunluk ise (Kurtubî 10/128) “seker = içki” der. (b) görüşü için Taberî Şa‘bî ve bir rivayette Mücâhid'i zikreder (14/283-284). Son alıntı uzun bir cümlenin ortasından başlar. “الرُّبّ” (koyulaştırılmış meyve özü) “pekmez” diye çevrildi. İkinci kaynak: alıntının kilit cümlesi https://quran.ksu.edu.sa/tafseer/tabary/sura16-aya67.html sayfasında da görüldü (tam metin karşılaştırması değildir)."
+    },
+    {
+      "id": "ibn-kesir-16-67-mubahlik-sonra-tahrim",
+      "eser": "ibn-kesir",
+      "ayet": "16:67",
+      "soru": "Q2",
+      "cilt_sayfa": "4/581",
+      "url": "https://shamela.ws/book/8473/2380",
+      "ozgun_metin": "ثَنَّى بذكر ما يتخذه الناس من الأشربة، من ثمرات النخيل والأعناب، وما كانوا يصنعون من النبيذ المسكر قبل تحريمه؛ ولهذا امتن به عليهم فقال: (وَمِنْ ثَمَرَاتِ النَّخِيلِ وَالأعْنَابِ تَتَّخِذُونَ مِنْهُ سَكَرًا) دل على إباحته شرعا قبل تحريمه […] قال: السَّكَر: ما حرم من ثمرتيهما، والرزق الحسن ما أحل من ثمرتيهما. […] ولهذا حرم الله على هذه الأمة الأشربة المسكرة صيانة لعقولها",
+      "turkce_aktarim": "İbn Kesîr kendi açıklamasında şöyle der: [Allah sütten sonra] insanların hurma ve üzümden yaptıkları içecekleri ve yasaklanmasından önce yaptıkları sarhoş edici nebîzi andı; bunu onlara bir nimet olarak hatırlatıp “Hurma ağaçlarının meyvelerinden ve üzümlerden seker edinirsiniz” buyurdu. Bu, onun haram kılınmadan önce şer‘an mubah olduğunu gösterir. Ardından İbn Abbas'ın sözünü nakleder: “Seker, bu ikisinin meyvesinden haram kılınan; güzel rızık ise helâl kılınandır.” Âyetin sonunda aklın anılması hakkında da şunu söyler: Bu yüzden Allah, akıllarını korumak için bu ümmete sarhoş edici içecekleri haram kılmıştır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "İbn Kesîr âyeti yasaktan önceki mubahlığa delil sayar; bu sayfada “nesih” kelimesini kullanmaz. Taberî'nin “içkiden söz etmiyor” tercihinden ayrılır. İkinci kaynak: alıntının kilit cümlesi https://quran.ksu.edu.sa/tafseer/katheer/sura16-aya67.html sayfasında da görüldü (tam metin karşılaştırması değildir)."
+    },
+    {
+      "id": "kurtubi-16-67-cumhur-ve-nesih",
+      "eser": "kurtubi",
+      "ayet": "16:67",
+      "soru": "Q2",
+      "cilt_sayfa": "10/128",
+      "url": "https://shamela.ws/book/20855/3845",
+      "ozgun_metin": "السَّكَرُ مَا يُسْكِرُ، هَذَا هُوَ الْمَشْهُورُ فِي اللُّغَةِ. قَالَ ابْنُ عَبَّاسٍ: نَزَلَتْ هَذِهِ الْآيَةُ قَبْلَ تَحْرِيمِ الْخَمْرِ. وَأَرَادَ بِالسَّكَرِ الْخَمْرَ […] وَقَدْ قِيلَ: إِنَّ السَّكَرَ الْخَلُّ بِلُغَةِ الْحَبَشَةِ، وَالرِّزْقُ الْحَسَنُ الطَّعَامُ. […] وَالصَّحِيحُ أَنَّ ذَلِكَ كَانَ قَبْلَ تَحْرِيمِ الْخَمْرِ فَتَكُونُ مَنْسُوخَةً، فَإِنَّ هَذِهِ الْآيَةَ مَكِّيَّةٌ بِاتِّفَاقٍ مِنَ الْعُلَمَاءِ، وَتَحْرِيمَ الْخَمْرِ مَدَنِيٌّ. […] قُلْتُ: فَعَلَى أن السكر الخمر أَوِ الْعَصِيرُ الْحُلْوُ لَا نَسْخَ، وَتَكُونُ الْآيَةُ مُحْكَمَةٌ وَهُوَ حَسَنٌ. […] إِلَّا أَنَّ الْجُمْهُورَ عَلَى أَنَّ السَّكَرَ الْخَمْرُ، مِنْهُمُ ابْنُ مَسْعُودٍ وَابْنُ عُمَرَ وَأَبُو رَزِينٍ وَالْحَسَنُ وَمُجَاهِدٌ وَابْنُ أَبِي لَيْلَى وَالْكَلْبِيُّ وَغَيْرُهُمْ مِمَّنْ تَقَدَّمَ ذِكْرُهُمْ",
+      "turkce_aktarim": "Kurtubî: Seker, sarhoş eden şeydir; dilde yaygın olan budur. İbn Abbas “Bu âyet içki haram kılınmadan önce indi” demiş ve sekerle içkiyi kastetmiştir. Bir görüşe göre ise seker Habeş dilinde sirkedir, güzel rızık da yiyecektir. [İbnü'l-Arabî'den naklen:] Doğrusu, bunun içki yasağından önce olduğu, dolayısıyla âyetin mensuh olduğudur; çünkü bu âyet âlimlerin ittifakıyla Mekkîdir, içki yasağı ise Medenîdir. Kurtubî “Derim ki” diye ekler: Seker'in [sirke] veya tatlı meyve suyu olduğu görüşüne göre nesih yoktur, âyet muhkemdir; bu da güzeldir. Ne var ki çoğunluk sekerin içki olduğu görüşündedir; İbn Mes‘ûd, İbn Ömer, Ebû Rezîn, Hasan, Mücâhid, İbn Ebî Leylâ, Kelbî ve daha önce anılanlar bunlardandır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Sayfada “فعلى أن السكر الخمر أو العصير الحلو لا نسخ” (içki veya tatlı şıra) yazar; aynı pasaj https://quran.ksu.edu.sa/tafseer/qortobi/sura16-aya67.html adresinde “السكر الخل أو العصير الحلو” (sirke veya tatlı şıra) olarak geçer; anlam da bunu gerektirir, shamela metnindeki dizgi hatası olmalıdır. Arapça metin sayfadaki gibi bırakıldı, çeviride köşeli parantezle gösterildi; basılı nüshadan kontrol edilmeli. “والصحيح…” cümlesi İbnü'l-Arabî alıntısının devamı olarak okundu."
+    },
+    {
+      "id": "kurtubi-16-67-taberi-ve-hanefiler",
+      "eser": "kurtubi",
+      "ayet": "16:67",
+      "soru": "Q2",
+      "cilt_sayfa": "10/129; 10/130",
+      "url": "https://shamela.ws/book/20855/3846",
+      "ozgun_metin": "وَهَذَا اخْتِيَارُ الطَّبَرِيِّ أَنَّ السَّكَرَ مَا يُطْعَمُ مِنَ الطَّعَامِ وَحَلَّ شُرْبُهُ مِنْ ثِمَارِ النَّخِيلِ وَالْأَعْنَابِ، وَهُوَ الرِّزْقُ الْحَسَنُ […] وَقَالَ الْحَنَفِيُّونَ: الْمُرَادُ بِقَوْلِهِ:\" سَكَراً\" مَا لَا يُسْكِرُ مِنَ الْأَنْبِذَةِ، وَالدَّلِيلُ عَلَيْهِ أَنَّ اللَّهَ سُبْحَانَهُ وَتَعَالَى امْتَنَّ عَلَى عِبَادِهِ بِمَا خَلَقَ لَهُمْ مِنْ ذَلِكَ، وَلَا يَقَعُ الِامْتِنَانُ إِلَّا بِمُحَلَّلٍ لَا بِمُحَرَّمٍ، فَيَكُونُ ذَلِكَ دَلِيلًا عَلَى جَوَازِ شُرْبِ مَا دُونَ الْمُسْكِرِ مِنَ النَّبِيذِ، فَإِذَا انْتَهَى إِلَى السُّكْرِ لَمْ يَجُزْ […] وَالْجَوَابُ أَنَّ قَوْلَهُمْ: إِنَّ اللَّهَ سُبْحَانَهُ وَتَعَالَى امْتَنَّ عَلَى عِبَادِهِ وَلَا يَكُونُ امْتِنَانُهُ إِلَّا بِمَا أَحَلَّ فَصَحِيحٌ، بَيْدَ أَنَّهُ يَحْتَمِلُ أَنْ يَكُونَ ذَلِكَ قَبْلَ تَحْرِيمِ الْخَمْرِ كَمَا بَيَّنَّاهُ فَيَكُونُ مَنْسُوخًا كَمَا قَدَّمْنَاهُ.",
+      "turkce_aktarim": "Kurtubî başkalarının görüşlerini aktarır: Taberî'nin tercihi, sekerin hurma ve üzüm meyvelerinden yenen ve içilmesi helâl olan şey, yani güzel rızkın kendisi olduğudur. Hanefîler ise şöyle demiştir: “Seker” ile kastedilen, nebîzlerin sarhoş etmeyenidir. Delili, Allah'ın bunu kullarına nimet olarak hatırlatmasıdır; nimet ise haramla değil ancak helâlle hatırlatılır. Bu, nebîzin sarhoş etmeyen miktarını içmenin caiz olduğuna delildir; sarhoşluğa varırsa caiz olmaz. Kurtubî'nin cevabı: “Nimet ancak helâl olanla hatırlatılır” sözleri doğrudur; ancak bunun içki yasağından önce olması muhtemeldir, o zaman da daha önce söylediğimiz gibi mensuh olur.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Diğer sayfa(lar): https://shamela.ws/book/20855/3847 . Hanefî görüşü burada Mâlikî bir müfessirin (Kurtubî) aktarımıyla verilmiştir; Hanefî kaynaktan ayrıca doğrulanmadı. Kurtubî, Hanefîlerin dayandığı hadislerin ilk ikisini zayıf sayar (10/130). Türkiye'deki okur için hassas nokta: üzüm dışı içkilerin az miktarı tartışması."
+    },
+    {
+      "id": "taberi-2-219-yasaktan-once",
+      "eser": "taberi",
+      "ayet": "2:219",
+      "soru": "Q3",
+      "cilt_sayfa": "3/680; 3/681",
+      "url": "https://shamela.ws/book/7798/2331",
+      "ozgun_metin": "وإنما اخترنا ما قلنا في ذلك من التأويل؛ لتواتُرِ الأخبارِ وتظاهُرِها بأنّ هذه الآيةَ نزَلتْ قبلَ تحريمِ الخمرِ والميسرِ، فكان معلومًا بذلك أن الإثمَ الذي ذكَرَه اللهُ في هذه الآيةِ فأضافه إليهما، إنما عنَى به الإثمَ الذي يحدُثُ عن أسبابِهما، على ما وصَفْنا، لا الإثمَ بعدَ التحريمِ. […] سعيدِ بنِ جُبيرٍ، قال: لما نزَلتْ: ﴿يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ وَمَنَافِعُ لِلنَّاسِ﴾ فكرِهَها قومٌ لقولِه: ﴿فِيهِمَا إِثْمٌ كَبِيرٌ﴾. وشَرِبها قومٌ لقولِه: ﴿وَمَنَافِعُ لِلنَّاسِ﴾ حتى نزَلتْ: ﴿يَاأَيُّهَا الَّذِينَ آمَنُوا لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى حَتَّى تَعْلَمُوا مَا تَقُولُونَ﴾ [النساء: ٤٣]. قال: فكانوا يدَعونَها في حينِ الصلاةِ ويشْربونَها في غيرِ حينِ الصلاةِ",
+      "turkce_aktarim": "Taberî kendi görüşünü açıklar: Bu yorumu seçmemizin sebebi, bu âyetin içki ve kumar yasağından önce indiğine dair haberlerin birbirini destekleyecek kadar çok (mütevâtir) olmasıdır. Buradan anlaşılır ki Allah'ın bu âyette içki ve kumara nispet ettiği günah, yasaktan sonraki günah değil, onların yol açtığı kötülüklerden doğan günahtır. Buna delil olarak Saîd b. Cübeyr'den nakleder: Âyet inince bir grup “ikisinde büyük günah vardır” sözü sebebiyle içkiden hoşlanmadı, bir grup da “insanlar için faydalar vardır” sözü sebebiyle içti; ta ki “Sarhoşken namaza yaklaşmayın” inene kadar. O zaman namaz vaktinde bırakıyor, namaz vakti dışında içiyorlardı.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Diğer sayfa(lar): https://shamela.ws/book/7798/2332 . Taberî'ye göre Bakara 219 içkiyi haram kılmamıştır. Karşıt görüş: Cessâs (1/390) ve Râzî (6/396). “Bir kısmı bıraktı” bilgisi Katâde ve Mücâhid'den de nakledilir (3/684); Süddî rivayetinde ise bu âyetten sonra içmeye devam ettikleri söylenir (3/683-684)."
+    },
+    {
+      "id": "ibn-kesir-2-219-hazirlayici-ayet",
+      "eser": "ibn-kesir",
+      "ayet": "2:219",
+      "soru": "Q3",
+      "cilt_sayfa": "1/579",
+      "url": "https://shamela.ws/book/8473/628",
+      "ozgun_metin": "ولكن هذه المصالح لا توازي مضرّته ومفسدته الراجحة، لتعلقها بالعقل والدين، ولهذا قال: (وَإِثْمُهُمَا أَكْبَرُ مِنْ نَفْعِهِمَا)؛ ولهذا كانت هذه الآية ممهدة لتحريم الخمر على البتات، ولم تكن مصرحة بل معرضة […] حتى نزل التصريح بتحريمها في سورة المائدة",
+      "turkce_aktarim": "İbn Kesîr kendi değerlendirmesinde şöyle der: Fakat bu yararlar, içki ve kumarın ağır basan zarar ve kötülüğüne denk değildir; çünkü zarar akıl ve dinle ilgilidir. Bu yüzden Allah “Günahları faydalarından büyüktür” buyurmuştur. Yine bu yüzden bu âyet, içkinin kesin olarak haram kılınmasına zemin hazırlamış, ama bunu açıkça söylemeyip üstü kapalı ima etmiştir. […] Nihayet haramlığının açık ifadesi Mâide sûresinde inmiştir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Site için anahtar ifade: “ممهدة لتحريم الخمر… ولم تكن مصرحة بل معرضة” (hazırlayan, açıkça söylemeyen, ima eden). İkinci kaynak: alıntının kilit cümlesi https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya219.html sayfasında da görüldü (tam metin karşılaştırması değildir)."
+    },
+    {
+      "id": "kurtubi-2-219-haram-kildi-mi",
+      "eser": "kurtubi",
+      "ayet": "2:219",
+      "soru": "Q3",
+      "cilt_sayfa": "3/60; 3/61",
+      "url": "https://shamela.ws/book/20855/968",
+      "ozgun_metin": "قَالَ قَوْمٌ مِنْ أَهْلِ النَّظَرِ: حُرِّمَتِ الْخَمْرُ بِهَذِهِ الْآيَةِ، لِأَنَّ اللَّهَ تَعَالَى قَدْ قَالَ:\" قُلْ إِنَّما حَرَّمَ رَبِّيَ الْفَواحِشَ مَا ظَهَرَ مِنْها وَما بَطَنَ وَالْإِثْمَ \" فَأَخْبَرَ فِي هَذِهِ الْآيَةِ أَنَّ فِيهَا إِثْمًا فَهُوَ حَرَامٌ. […] قَالَ ابْنُ عَطِيَّةَ: لَيْسَ هَذَا النَّظَرُ بِجَيِّدٍ، لِأَنَّ الْإِثْمَ الَّذِي فِيهَا هُوَ الْحَرَامُ، لَا هِيَ بِعَيْنِهَا عَلَى مَا يَقْتَضِيهِ هَذَا النَّظَرُ. […] وَقَدْ قَالَ قَتَادَةُ: إِنَّمَا في هذه الْآيَةِ ذَمُّ الْخَمْرِ، فَأَمَّا التَّحْرِيمُ فَيُعْلَمُ بِآيَةٍ أُخْرَى وَهِيَ آيَةُ\" الْمَائِدَةِ\" وَعَلَى هَذَا أَكْثَرُ المفسرين.",
+      "turkce_aktarim": "Kurtubî tartışmayı aktarır: Bazı nazar (akıl yürütme) ehli “İçki bu âyetle haram kılındı; çünkü Allah ‘Rabbim ancak hayâsızlıkları… ve günahı haram kıldı’ [A‘râf 33] buyurmuş, burada da içkide günah olduğunu bildirmiştir; öyleyse içki haramdır” dedi. İbn Atıyye buna itiraz etti: “Bu akıl yürütme iyi değildir; çünkü haram olan, içkideki günahtır, bu akıl yürütmenin gerektirdiği gibi içkinin kendisi değildir.” Katâde de şöyle demiştir: “Bu âyette yalnızca içkinin yerilmesi vardır; haramlığı ise başka bir âyetten, Mâide âyetinden bilinir.” Müfessirlerin çoğu bu görüştedir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Diğer sayfa(lar): https://shamela.ws/book/20855/969 . Kurtubî, “içki burada günah diye adlandırıldı” deliline kendisi de “bu da iyi değil” diye karşı çıkar (3/60). “Çoğunluk” kaydı Kurtubî'nindir. Haram kıldı diyenler için bkz. Cessâs ve Râzî kayıtları. İkinci kaynak: alıntının kilit cümlesi https://quran.ksu.edu.sa/tafseer/qortobi/sura2-aya219.html sayfasında da görüldü (tam metin karşılaştırması değildir)."
+    },
+    {
+      "id": "cessas-2-219-tek-basina-yeterli",
+      "eser": "cessas",
+      "ayet": "2:219",
+      "soru": "Q3",
+      "cilt_sayfa": "1/390",
+      "url": "https://shamela.ws/book/7370/510",
+      "ozgun_metin": "هَذِهِ الْآيَةُ قَدْ اقْتَضَتْ تَحْرِيمَ الْخَمْرِ لَوْ لَمْ يَرِدْ غَيْرُهَا فِي تَحْرِيمِهَا لَكَانَتْ كَافِيَةً مُغْنِيَةً وَذَلِكَ لِقَوْلِهِ: {قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ} ، وَالْإِثْمُ كُلُّهُ مُحَرَّمٌ بِقَوْلِهِ تَعَالَى: {قُلْ إِنَّمَا حَرَّمَ رَبِّيَ الْفَوَاحِشَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ وَالْأِثْمَ} فَأَخْبَرَ أَنَّ الْإِثْمَ مُحَرَّمٌ، وَلَمْ يَقْتَصِرْ عَلَى إخْبَارِهِ بِأَنَّ فِيهَا إثْمًا حَتَّى وَصَفَهُ بِأَنَّهُ كبير، تأكيدا لحظرها. […] لَا دَلَالَةَ فِيهِ عَلَى إبَاحَتِهَا; لِأَنَّ الْمُرَادَ مَنَافِعُ الدُّنْيَا",
+      "turkce_aktarim": "Hanefî âlim Cessâs kendi görüşünü söyler: Bu âyet içkinin haramlığını gerektirmiştir; haramlığı hakkında başka âyet gelmeseydi bile yeterdi. Çünkü “De ki: İkisinde büyük günah vardır” buyrulmuştur; günahın tamamı ise “De ki: Rabbim ancak hayâsızlıkların açığını, gizlisini ve günahı haram kıldı” âyetiyle haramdır. Allah, içkide günah olduğunu bildirmekle yetinmemiş, yasağını pekiştirmek için onu “büyük” diye nitelemiştir. “İnsanlar için faydalar” sözünde ise mubahlığa delil yoktur; çünkü kastedilen dünya faydalarıdır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "ÖNEMLİ İHTİLAF: Taberî, İbn Kesîr ve Kurtubî'nin “çoğunluk” dediği görüşün karşısındadır. Âyetin indiği dönemde sahâbîlerin bir kısmının içmeye devam ettiği rivayetleriyle nasıl uzlaştırıldığı ayrıca incelenmeli."
+    },
+    {
+      "id": "razi-2-219-tahrime-delalet",
+      "eser": "razi",
+      "ayet": "2:219",
+      "soru": "Q3",
+      "cilt_sayfa": "6/396",
+      "url": "https://shamela.ws/book/23635/1015",
+      "ozgun_metin": "وَعَنِ الرَّبِيعِ بْنِ أَنَسٍ أَنَّ هَذِهِ الْآيَةَ نَزَلَتْ بَعْدَ تَحْرِيمِ الْخَمْرِ. […] اعْلَمْ أَنَّ عِنْدَنَا أَنَّ هَذِهِ الْآيَةَ دَالَّةٌ عَلَى تَحْرِيمِ الْخَمْرِ",
+      "turkce_aktarim": "Râzî önce bir rivayet aktarır: Rebî‘ b. Enes'e göre bu âyet [Bakara 219] içki haram kılındıktan sonra inmiştir. Sonra kendi görüşünü söyler: “Bilesin ki bize göre bu âyet içkinin haramlığına delâlet eder.”",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Râzî de Cessâs gibi âyeti haramlığa delil sayar. Rebî‘ b. Enes nakli, aynı kişiden Taberî (3/685-686) ve İbn Kesîr'de (1/579) gelen “önce Bakara, sonra Nisâ, sonra Mâide” rivayetiyle çelişir; Râzî bu nakil için senet vermez."
+    },
+    {
+      "id": "taberi-4-43-yasak-ve-nesih",
+      "eser": "taberi",
+      "ayet": "4:43",
+      "soru": "Q4",
+      "cilt_sayfa": "7/47; 7/48; 7/49",
+      "url": "https://shamela.ws/book/7798/4612",
+      "ozgun_metin": "عن مجاهدٍ في قولِه: ﴿وَأَنْتُمْ سُكَارَى حَتَّى تَعْلَمُوا مَا تَقُولُونَ﴾. قال: نُهُوا أن يُصَلُّوا وهم سكارى، ثم نسَخها تحريمُ الخمرِ. […] عن قتادةَ في قولِه: ﴿لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى﴾. قال: كانوا يَجْتَنِبون السُّكْرَ عندَ حضورِ الصلواتِ، ثم نُسِخ [في تحريمِ] الخمرِ. […] وقال آخَرون: معنى ذلك: لا تَقْرَبوا الصلاةَ وأنتم سُكارى من النومِ. […] وأولى القولين في ذلك بتأويلِ الآية، تأويلُ من قال: ذلك نهيٌ من اللهِ المؤمنين عن أن يقرَبوا الصلاةَ وهم سكارى من الشراب قبلَ تحريمِ الخمرِ؛ للأخبارِ المتظاهرةِ عن أصحابِ رسولِ اللهِ ﷺ، بأن ذلك كذلك، وأن هذه الآيةَ نزَلت فيمن ذُكِرت أنها نزَلت فيه.",
+      "turkce_aktarim": "Taberî önce nakleder: Mücâhid, “Sarhoşken namaz kılmaları yasaklandı; sonra içkinin haram kılınması bunu neshetti” demiştir. Katâde: “Namaz vakitleri geldiğinde sarhoşluktan kaçınırlardı; sonra bu, içkinin haram kılınmasıyla neshedildi.” Başkaları ise âyetin “uykudan sersemlemişken namaza yaklaşmayın” anlamında olduğunu söylemiştir. Ardından Taberî kendi tercihini belirtir: Bu iki görüşten âyetin yorumuna en uygunu, bunun, içki haram kılınmadan önce müminlerin içkiden sarhoşken namaza yaklaşmalarına Allah'ın getirdiği bir yasak olduğunu söyleyenlerin görüşüdür. Çünkü Resûlullah'ın ashabından gelen birbirini destekleyen haberler böyle olduğunu ve âyetin, hakkında indiği anılan kimseler için indiğini gösterir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Diğer sayfa(lar): https://shamela.ws/book/7798/4613 , https://shamela.ws/book/7798/4614 . Kısıtlanan şey içkinin kendisi değil, sarhoş halde namazdır. Nesih ifadesi Mücâhid ve Katâde'nindir; Taberî'nin okunan sayfalarda (7/47-49) nesih hakkında kendi açık hükmü görülmedi. “Uyku” görüşü Dahhâk'indir (7/48-49)."
+    },
+    {
+      "id": "ibn-kesir-4-43-ima-yoluyla",
+      "eser": "ibn-kesir",
+      "ayet": "4:43",
+      "soru": "Q4",
+      "cilt_sayfa": "2/310",
+      "url": "https://shamela.ws/book/8473/1092",
+      "ozgun_metin": "وقال عبد الرزاق، عن معمر عن قتادة: كانوا يجتنبون السُّكْرَ عند حضور الصلوات ثم نسخ بتحريم الخمر. […] وقال الضَّحَّاكُ في قوله: (يَا أَيُّهَا الَّذِينَ آمَنُوا لا تَقْرَبُوا الصَّلاةَ وَأَنْتُمْ سُكَارَى) لم يعن بها سُكْرَ الخمر، وإنما عنى بها سُكْرَ النوم. […] وقد يحتمل أن يكون المراد التعريض بالنهي عن السُّكْر بالكلية؛ لكونهم مأمورين بالصلاة في الخمسة الأوقات من الليل والنهار، فلا يتمكن شارب الخمر من أداء الصلاة في أوقاتها دائما، والله أعلم.",
+      "turkce_aktarim": "İbn Kesîr nakleder: Katâde “Namaz vakitleri geldiğinde sarhoşluktan kaçınırlardı; sonra bu, içkinin haram kılınmasıyla neshedildi” dedi. Dahhâk ise “Bununla içki sarhoşluğu değil, uyku sersemliği kastedildi” dedi. İbn Kesîr kendi yorumunu bir ihtimal olarak ekler: Âyetle, sarhoşluğun tamamen yasaklanmasına üstü kapalı işaret edilmiş olabilir; çünkü müminler gece ve gündüz beş vakit namazla yükümlüdür, içki içen kişi ise namazı her zaman vaktinde kılamaz. Allah en iyisini bilir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Son yorumu İbn Kesîr “قد يحتمل” (muhtemeldir) diye verir; kesin hüküm gibi sunulmamalı. Nesih ifadesi Katâde'den nakildir; İbn Kesîr burada nesih için kendi hükmünü açıkça belirtmez."
+    },
+    {
+      "id": "kurtubi-4-43-nesih-ihtilafi",
+      "eser": "kurtubi",
+      "ayet": "4:43",
+      "soru": "Q4",
+      "cilt_sayfa": "5/201",
+      "url": "https://shamela.ws/book/20855/1871",
+      "ozgun_metin": "وَالْجُمْهُورُ مِنَ الْعُلَمَاءِ وَجَمَاعَةُ الْفُقَهَاءِ عَلَى أَنَّ الْمُرَادَ بِالسُّكْرِ سُكْرُ الْخَمْرِ، إِلَّا الضَّحَّاكَ فَإِنَّهُ قَالَ: الْمُرَادُ سُكْرُ النَّوْمِ […] وَقَالَ ابْنُ عَبَّاسٍ: إِنَّ قَوْلُهُ تَعَالَى: (يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَقْرَبُوا الصَّلاةَ وَأَنْتُمْ سُكارى) مَنْسُوخٌ بِآيَةِ الْمَائِدَةِ: (إِذا قُمْتُمْ إِلَى الصَّلاةِ فَاغْسِلُوا) الْآيَةَ. فَأُمِرُوا عَلَى هَذَا الْقَوْلِ بِأَلَّا يُصَلُّوا سُكَارَى، ثُمَّ أُمِرُوا بِأَنْ يُصَلُّوا عَلَى كُلِّ حَالٍ، وَهَذَا قَبْلَ التَّحْرِيمِ. وَقَالَ مُجَاهِدٌ: نُسِخَتْ بِتَحْرِيمِ الْخَمْرِ. وَكَذَلِكَ قَالَ عِكْرِمَةُ وَقَتَادَةُ، وَهُوَ الصَّحِيحُ فِي الْبَابِ لِحَدِيثِ عَلِيٍّ الْمَذْكُورِ. […] وَعَلَى قَوْلِ الضَّحَّاكِ وَعَبِيدَةَ الْآيَةُ مُحْكَمَةٌ لَا نَسْخَ فِيهَا.",
+      "turkce_aktarim": "Kurtubî: Âlimlerin çoğunluğu ve fakihler topluluğu, “sarhoşluk”tan maksadın içki sarhoşluğu olduğu görüşündedir; yalnız Dahhâk “maksat uyku sersemliğidir” demiştir. İbn Abbas'a göre bu âyet, Mâide'deki “Namaza kalktığınızda yıkayın…” [Mâide 6] âyetiyle neshedilmiştir; bu görüşe göre önce sarhoşken namaz kılmamaları, sonra her halde kılmaları emredilmiştir ve bu, yasaktan öncedir. Mücâhid ise “İçkinin haram kılınmasıyla neshedildi” demiştir; İkrime ve Katâde de böyle demiştir. Kurtubî “Bu konuda doğru olan budur” der ve Ali hadisini delil gösterir. Dahhâk ve Abîde'nin görüşüne göre ise âyet muhkemdir, onda nesih yoktur.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Nesih konusunda üç görüş: (1) içki yasağıyla mensuh (Mücâhid, İkrime, Katâde; Kurtubî'nin tercihi), (2) Mâide 6 ile mensuh (İbn Abbas'a nispet), (3) nesih yok (Dahhâk ve Abîde'nin yorumuna göre). Kurtubî 6/286'da Ebû Dâvûd'dan, İbn Abbas'ın Nisâ 43 ve Bakara 219'un Mâide'deki içki âyetiyle neshedildiğini söylediğini de nakleder; yani İbn Abbas'tan iki farklı nakil vardır. İkinci kaynak: alıntının kilit cümlesi https://quran.ksu.edu.sa/tafseer/qortobi/sura4-aya43.html sayfasında da görüldü (tam metin karşılaştırması değildir)."
+    },
+    {
+      "id": "taberi-5-90-rics-ve-ictinab",
+      "eser": "taberi",
+      "ayet": "5:90-91",
+      "soru": "Q5",
+      "cilt_sayfa": "8/656; 8/657; 8/662; 8/663",
+      "url": "https://shamela.ws/book/7798/5943",
+      "ozgun_metin": "تَسْتَقْسِمون بها، ﴿رِجْسٌ﴾. يقولُ: إثمٌ ونَتْنٌ، سَخِطَه اللَّهُ وكَرِهَه لكم […] ﴿فَاجْتَنِبُوهُ﴾. يقولُ: فاترُكوه وارفضُوه ولا تعملُوه […] إنما يريدُ لكم الشيطانُ شُرْبَ الخمرِ، والمياسرةَ بالقِداحِ، ويُحَسِّنُ ذلك لكم؛ إرادةً منه أن يُوقِعَ بينكم العداوةَ والبغضاءَ في شُرْبِكم الخمرَ ومياسرتِكم بالقداحِ، ليُعادِىَ بعضُكم بعضًا، ويُبَغِّضَ بعضَكم إلى بعضٍ، فيُشَتِّتَ أمرَكم بعدَ تأليفِ اللهِ بينكم بالإيمانِ، وجمعِه بينكم بأُخوةِ الإسلامِ […] يقولُ: فهل أنتم مُنْتهون عن شُرب هذه، والمياسرةِ بهذا […] والصوابُ مِن القولِ في ذلك عندَنا أن يقالَ: إن الله تعالى قد سمَّى هذه الأشياءَ التي سمَّاها في هذه الآيةِ رِجْسًا، وأمَر باجتنابِها. […] فَرْضٌ على جميعِ من بَلَغَتْه الآيةُ مِن التكليفِ اجتنابُ جميعِ ذلك",
+      "turkce_aktarim": "Taberî'nin kendi açıklaması: “Rics”, Allah'ın gazap ettiği ve sizin için hoş görmediği günah ve pis kokulu şey demektir. “Ondan kaçının”: onu bırakın, reddedin ve yapmayın. Şeytan, içki içmenizi ve oklarla kumar oynamanızı ister ve bunu size güzel gösterir ki aranıza düşmanlık ve kin düşürsün; birbirinize düşman olasınız ve Allah sizi imanla kaynaştırmış, İslâm kardeşliğiyle birleştirmişken işiniz dağılsın. “Artık vazgeçtiniz mi?”: bunu içmekten ve böyle kumar oynamaktan vazgeçiyor musunuz? Taberî sonunda şöyle der: Bize göre doğru olan, Allah'ın bu âyette saydığı şeylere “rics” adını verdiği ve onlardan kaçınılmasını emrettiğidir. Âyetin ulaştığı her yükümlüye bütün bunlardan kaçınmak farzdır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Diğer sayfa(lar): https://shamela.ws/book/7798/5944 , https://shamela.ws/book/7798/5949 , https://shamela.ws/book/7798/5950 . Taberî hükmü “rics diye adlandırma + kaçınma emri” ikilisine bağlar ve farz oluşu “فاجتنبوه” ile delillendirir (8/663). Âyetin iniş sebebinde ihtilaf (Ömer'in duası / Sa‘d'ın yaralanması / kumar kaynaklı düşmanlık) aktarır, hiçbirinin kesin olmadığını, ama hükmün bundan etkilenmediğini söyler (8/657-663). İkinci kaynak: alıntının kilit cümlesi https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya90.html sayfasında da görüldü (tam metin karşılaştırması değildir)."
+    },
+    {
+      "id": "ibn-kesir-5-90-rics-tergib-terhib",
+      "eser": "ibn-kesir",
+      "ayet": "5:90-91",
+      "soru": "Q5",
+      "cilt_sayfa": "3/179",
+      "url": "https://shamela.ws/book/8473/1444",
+      "ozgun_metin": "(رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ) قال علي بن أبي طلحة، عن ابن عباس: أي سَخَط من عمل الشيطان. وقال سعيد بن جبير: إثم. وقال زيد بن أسلم: أي شر من عمل الشيطان. (فَاجْتَنِبُوهُ) الضمير عائد على الرجس، أي اتركوه (لَعَلَّكُمْ تُفْلِحُونَ) وهذا ترغيب. […] (إِنَّمَا يُرِيدُ الشَّيْطَانُ أَنْ يُوقِعَ بَيْنَكُمُ الْعَدَاوَةَ وَالْبَغْضَاءَ فِي الْخَمْرِ وَالْمَيْسِرِ وَيَصُدَّكُمْ عَنْ ذِكْرِ اللَّهِ وَعَنِ الصَّلاةِ فَهَلْ أَنْتُمْ مُنْتَهُونَ) وهذا تهديد وترهيب.",
+      "turkce_aktarim": "İbn Kesîr “şeytan işi rics” ifadesi için önce nakleder: İbn Abbas'a göre şeytan işinden olan gazap [sebebi], Saîd b. Cübeyr'e göre günah, Zeyd b. Eslem'e göre şeytan işinden bir kötülüktür. Sonra kendisi açıklar: “Ondan kaçının”daki zamir “rics”e döner, yani onu bırakın. “Umulur ki kurtuluşa erersiniz” ise özendirmedir. Ardından gelen “Şeytan içki ve kumarla aranıza düşmanlık ve kin sokmak, sizi Allah'ı anmaktan ve namazdan alıkoymak ister; artık vazgeçtiniz mi?” sözü ise tehdit ve sakındırmadır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Âyetin kendi saydığı gerekçeler alıntıda açıkça yer alır: düşmanlık ve kin; Allah'ı anmaktan ve namazdan alıkoyma. İbn Kesîr burada tek bir kelimeyi “kesin yasak lafzı” olarak ayırmaz; kesin/açık yasağın Mâide'de olduğunu 1/579'da söyler."
+    },
+    {
+      "id": "kurtubi-5-90-ictinab-emri",
+      "eser": "kurtubi",
+      "ayet": "5:90-91",
+      "soru": "Q5",
+      "cilt_sayfa": "6/288; 6/292",
+      "url": "https://shamela.ws/book/20855/2385",
+      "ozgun_metin": "قَوْلُهُ تَعَالَى:\" فَاجْتَنِبُوهُ\" يُرِيدُ أَبْعِدُوهُ وَاجْعَلُوهُ نَاحِيَةً، فَأَمَرَ اللَّهُ تَعَالَى بِاجْتِنَابِ هَذِهِ الْأُمُورِ، وَاقْتَرَنَتْ بِصِيغَةِ الْأَمْرِ مَعَ نُصُوصِ الْأَحَادِيثِ وَإِجْمَاعِ الْأُمَّةِ، فَحَصَلَ الِاجْتِنَابُ فِي جِهَةِ التَّحْرِيمِ، فَبِهَذَا حُرِّمَتِ الْخَمْرُ. وَلَا خِلَافَ بَيْنَ عُلَمَاءِ الْمُسْلِمِينَ أَنَّ سُورَةَ\" الْمَائِدَةِ\" نَزَلَتْ بِتَحْرِيمِ الْخَمْرِ، وَهِيَ مَدَنِيَّةٌ مِنْ آخِرِ مَا نَزَلَ، وَوَرَدَ التَّحْرِيمُ فِي الْمَيْتَةِ وَالدَّمِ وَلَحْمِ الْخِنْزِيرِ فِي قَوْلِهِ تَعَالَى:\" قُلْ لَا أَجِدُ\" وَغَيْرِهَا مِنَ الْآيِ خَبَرًا، وَفِي الْخَمْرِ نَهْيًا وَزَجْرًا، وَهُوَ أَقْوَى التَّحْرِيمِ وَأَوْكَدُهُ. […] ثُمَّ عَلَّقَ\" لَعَلَّكُمْ تُفْلِحُونَ\" فَعَلَّقَ الْفَلَاحَ بِالْأَمْرِ، وَذَلِكَ يَدُلُّ عَلَى تَأْكِيدِ الْوُجُوبِ. […] أَعْلَمَ اللَّهُ تَعَالَى عِبَادَهُ أَنَّ الشَّيْطَانَ إِنَّمَا يُرِيدُ أَنْ يُوقِعَ الْعَدَاوَةَ وَالْبَغْضَاءَ بَيْنَنَا بِسَبَبِ الْخَمْرِ وَغَيْرِهِ، فَحَذَّرَنَا مِنْهَا، وَنَهَانَا عَنْهَا. […] (فَهَلْ أَنْتُمْ مُنْتَهُونَ) لَمَّا عَلِمَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ أَنَّ هَذَا وَعِيدٌ شَدِيدٌ زَائِدٌ عَلَى مَعْنَى انْتَهُوا قَالَ: انْتَهَيْنَا.",
+      "turkce_aktarim": "Kurtubî'nin kendi açıklaması: “Ondan kaçının”, onu uzaklaştırın ve bir kenara koyun demektir. Allah bu şeylerden kaçınmayı emretmiştir; emir kipi hadis nasları ve ümmetin icmâı ile birleşince kaçınma haramlık yönünde kesinleşmiştir. İçki bununla haram kılınmıştır. Mâide sûresinin içkiyi haram kılarak indiğinde İslâm âlimleri arasında ihtilaf yoktur; bu sûre Medenîdir ve son inenlerdendir. Ölü hayvan, kan ve domuz etinin haramlığı haber kipiyle, içkininki ise yasaklama ve alıkoyma kipiyle gelmiştir; bu, haram kılmanın en güçlü ve en pekiştirilmiş şeklidir. Kurtuluşun emre bağlanması da farz oluşu pekiştirir. Allah, şeytanın içki ve benzeri sebebiyle aramıza düşmanlık ve kin sokmak istediğini bildirip bizi sakındırmış ve bundan menetmiştir. Ömer, “Artık vazgeçtiniz mi?” sözünün, “vazgeçin” anlamından öte ağır bir tehdit olduğunu anlayınca “Vazgeçtik” demiştir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Diğer sayfa(lar): https://shamela.ws/book/20855/2389 . Kurtubî açıkça “فبهذا حرمت الخمر” der: belirleyici lafız “fectenibûhu” (hadisler ve icmâ ile birlikte). Çoğunluğun “rics”ten içkinin necisliğini de çıkardığını, Rebîa, Leys b. Sa‘d ve Müzenî'nin ise içkiyi temiz, yalnız içilmesini haram saydığını kaydeder (6/288). Metindeki “أبعدوه” kelimesi “uzaklaştırın” diye çevrildi. İkinci kaynak: alıntının kilit cümlesi https://quran.ksu.edu.sa/tafseer/qortobi/sura5-aya90.html sayfasında da görüldü (tam metin karşılaştırması değildir)."
+    },
+    {
+      "id": "cessas-5-90-uc-lafiz",
+      "eser": "cessas",
+      "ayet": "5:90-91",
+      "soru": "Q5",
+      "cilt_sayfa": "1/391",
+      "url": "https://shamela.ws/book/7370/511",
+      "ozgun_metin": "وَمِمَّا نَزَلَ فِي شَأْنِ الْخَمْرِ مِمَّا لَا مَسَاغَ لِلتَّأْوِيلِ فِيهِ قَوْله تَعَالَى: {إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنْصَابُ وَالْأَزْلامُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ} [المائدة: ٩٠] إلَى قَوْلِهِ: {فَهَلْ أَنْتُمْ مُنْتَهُونَ} [المائدة: ٩١] فَتَضَمَّنَتْ هَذِهِ الْآيَاتُ ذِكْرَ تَحْرِيمِهَا مِنْ وُجُوهٍ: أَحَدُهَا قَوْلُهُ: {رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ} [المائدة: ٩١] وَذَلِكَ لَا يَصِحُّ إطْلَاقُهُ إلَّا فِيمَا كَانَ مَحْظُورًا مُحَرَّمًا، ثُمَّ أَكَّدَهُ بِقَوْلِهِ: {فَاجْتَنِبُوهُ} [المائدة: ٩١] وَذَلِكَ أَمْرٌ يَقْتَضِي لُزُومَ اجْتِنَابِهِ، ثُمَّ قَالَ تَعَالَى: {فَهَلْ أَنْتُمْ مُنْتَهُونَ} [المائدة: ٩١] وَمَعْنَاهُ: فَانْتَهُوا.",
+      "turkce_aktarim": "Cessâs kendi görüşünü söyler: İçki hakkında inen ve yoruma (te'vile) hiç yer bırakmayan âyetler de “İçki, kumar, dikili taşlar ve fal okları şeytan işi birer pisliktir; ondan kaçının”dan “Artık vazgeçtiniz mi?”ye kadar olan âyetlerdir. Bu âyetler içkinin haramlığını birkaç yönden içerir: Birincisi “şeytan işi rics” sözüdür; bu ifade ancak yasak ve haram olan için kullanılabilir. Sonra bunu “ondan kaçının” sözüyle pekiştirmiştir; bu, kaçınmayı zorunlu kılan bir emirdir. Sonra da “Artık vazgeçtiniz mi?” buyurmuştur; anlamı “vazgeçin”dir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Q5'in en doğrudan cevabı: üç lafzın her biri ayrı delil sayılır. Dizgi hatası: sayfa “rics” ve “fectenibûhu” lafızlarını [المائدة: ٩١] diye etiketler; doğrusu, aynı sayfanın yukarısında da belirtildiği gibi, 90. âyettir. Cessâs aynı sayfada Nisâ 43 için, sarhoş etmeyen miktarın haramlığına delil olmadığını, sarhoş eden miktarın haramlığına ise delil bulunduğunu söyler (Q4 için ek görüş)."
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "aranan": "Bütün alıntıların ikinci bir dijital kaynakla tam karşılaştırması",
+      "neden": "Yalnız 10 kaydın kilit cümlesi quran.ksu.edu.sa üzerinden kontrol edildi (ilgili kayıtların notunda yazar). Kalan kayıtlar, Râzî ve Cessâs dahil, yalnız shamela.ws sayfasına dayanır."
+    },
+    {
+      "aranan": "Basılı nüshalarla (matbu cilt/sayfa) karşılaştırma",
+      "neden": "Yapılmadı. Cilt/sayfa bilgisi shamela.ws sayfa başlığından alındı; site eserler için “ترقيم الكتاب موافق للمطبوع” (numaralama basılıya uygundur) der. Dijital metinde dizgi hataları görüldü."
+    },
+    {
+      "aranan": "Taberî, İbn Kesîr veya Kurtubî'de Nahl 67 → Bakara 219 → Nisâ 43 → Mâide 90-91 biçiminde açık DÖRT AŞAMALI sıralama",
+      "neden": "Okunan sayfalarda bulunamadı. Bu üç eserde üçlü sıralama öne çıkar; dörtlü şema açık olarak yalnız Râzî'de (6/395-396) görüldü. Eserlerin tamamı taranmadığı için “yoktur” denemez."
+    },
+    {
+      "aranan": "Taberî ve İbn Kesîr'in 4:43'ün neshine dair kendi açık hükümleri",
+      "neden": "Okunan sayfalarda (Taberî 7/47-49; İbn Kesîr 2/309-311) nesih yalnız tâbiînden nakil olarak geçiyor; müfessirlerin kendi hükmü görülmedi."
+    },
+    {
+      "aranan": "Râzî'nin Nahl 67, Nisâ 43 ve Mâide 90-91 tefsirleri; Cessâs'ın Nahl 67 ve Mâide 90 bölümleri",
+      "neden": "Kapsam gereği aranmadı (bu iki eser ek kaynaktı; yalnız Bakara 219 bölümleri okundu)."
+    },
+    {
+      "aranan": "Alıntılardaki rivayetlerin bağımsız hadis tahkiki",
+      "neden": "Yapılmadı. Notlardaki sıhhat bilgisi yalnız ilgili sayfada yazandan ibarettir."
+    }
+  ]
+}

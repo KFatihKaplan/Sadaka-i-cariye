@@ -1,0 +1,113 @@
+---
+// AYARLAR: ziyaretçi iki görünümden birini ve temayı seçer.
+// Seçim yalnız kendi tarayıcısında saklanır (bkz. src/scripts/gorunum.ts).
+import Temel from '../layouts/Temel.astro';
+
+const tasarimlar = [
+  { deger: 'a', ad: 'Kâğıt ve Mürekkep', aciklama: 'Sakin, kitap sayfası gibi. Uzun okumaya uygun.' },
+  { deger: 'b', ad: 'Çini', aciklama: 'Canlı, kart ağırlıklı. Keşfetmeye çağıran.' },
+];
+const temalar = [
+  { deger: 'sistem', ad: 'Cihazıma uy', aciklama: 'Telefonun veya bilgisayarın ayarını izler.' },
+  { deger: 'acik', ad: 'Açık', aciklama: 'Her zaman açık zemin.' },
+  { deger: 'koyu', ad: 'Koyu', aciklama: 'Her zaman koyu zemin.' },
+];
+---
+
+<Temel baslik="Ayarlar" aciklama="Sitenin görünümünü ve temasını seç.">
+  <header class="sayfa-basligi">
+    <h1>Ayarlar</h1>
+    <p>Seçimlerin yalnız bu cihazda saklanır; üyelik gerekmez.</p>
+  </header>
+
+  <form class="ayarlar" data-ayarlar>
+    <fieldset>
+      <legend>Görünüm</legend>
+      <div class="secenekler">
+        {
+          tasarimlar.map((t) => (
+            <label class="secenek">
+              <input type="radio" name="tasarim" value={t.deger} />
+              <span class="onizleme" data-tasarim={t.deger} data-tema="acik" aria-hidden="true">
+                <span class="oz-menu" />
+                <span class="oz-govde">
+                  <span class="oz-baslik">Aa</span>
+                  <span class="oz-kart" />
+                  <span class="oz-dugme" />
+                </span>
+              </span>
+              <span class="yazi"><strong>{t.ad}</strong><span>{t.aciklama}</span></span>
+            </label>
+          ))
+        }
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Tema</legend>
+      <div class="secenekler uclu">
+        {
+          temalar.map((t) => (
+            <label class="secenek">
+              <input type="radio" name="tema" value={t.deger} />
+              <span class="yazi"><strong>{t.ad}</strong><span>{t.aciklama}</span></span>
+            </label>
+          ))
+        }
+      </div>
+    </fieldset>
+    <p class="durum" role="status" aria-live="polite" data-ayar-durumu></p>
+    <noscript><p class="bos-durum">Ayarları değiştirmek için tarayıcıda JavaScript açık olmalı.</p></noscript>
+  </form>
+</Temel>
+
+<script>
+  import { tasarimAyarla, tasarimSecimi, temaAyarla, temaSecimi, type Tasarim, type TemaSecimi } from '../scripts/gorunum';
+
+  const form = document.querySelector<HTMLFormElement>('[data-ayarlar]')!;
+  const durum = document.querySelector<HTMLElement>('[data-ayar-durumu]')!;
+  const isaretle = (ad: string, deger: string) => {
+    const kutu = form.querySelector<HTMLInputElement>(`input[name="${ad}"][value="${deger}"]`);
+    if (kutu) kutu.checked = true;
+  };
+  isaretle('tasarim', tasarimSecimi());
+  isaretle('tema', temaSecimi());
+  // Hızlı tema düğmesiyle değişirse buradaki seçim de güncellensin.
+  document.addEventListener('tema-degisti', () => isaretle('tema', temaSecimi()));
+
+  form.addEventListener('change', (olay) => {
+    const kutu = olay.target as HTMLInputElement;
+    if (kutu.name === 'tasarim') tasarimAyarla(kutu.value as Tasarim);
+    if (kutu.name === 'tema') temaAyarla(kutu.value as TemaSecimi);
+    durum.textContent = 'Kaydedildi.';
+  });
+</script>
+
+<style>
+  .ayarlar { display: grid; gap: var(--b6); max-width: 760px; }
+  fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+  legend { padding: 0; margin-bottom: var(--b3); font: var(--baslik-agirlik) 1.3rem var(--yazi-baslik); letter-spacing: var(--baslik-aralik); }
+  .secenekler { display: grid; gap: var(--b3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+  .secenekler.uclu { grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
+  .secenek {
+    position: relative; display: grid; gap: var(--b3); padding: var(--b4); cursor: pointer;
+    background: var(--yuzey); border: 2px solid var(--cizgi); border-radius: var(--yaricap-buyuk);
+  }
+  .secenek:has(input:checked) { border-color: var(--vurgu); background: var(--vurgu-yumusak); }
+  .secenek:has(input:focus-visible) { outline: 3px solid var(--sus); outline-offset: 2px; }
+  .secenek input { position: absolute; top: var(--b4); right: var(--b4); width: 20px; height: 20px; accent-color: var(--vurgu); outline: none; }
+  .yazi { display: grid; gap: 2px; padding-right: var(--b6); }
+  .yazi span { font-size: .9rem; color: var(--metin-soluk); }
+  .durum { min-height: 1.6em; color: var(--vurgu); font-weight: 600; }
+
+  /* Küçük önizleme: kendi data-tasarim değeri sayesinde o tasarımın belirteçlerini kullanır. */
+  .onizleme {
+    display: grid; grid-template-columns: 28% 1fr; height: 110px; overflow: hidden;
+    background: var(--zemin); border: 1px solid var(--cizgi); border-radius: var(--yaricap);
+  }
+  .oz-menu { background: var(--menu-zemin); border-right: 1px solid var(--menu-cizgi); }
+  .oz-govde { display: grid; gap: 8px; align-content: center; padding: 12px; }
+  .oz-baslik { font: var(--baslik-agirlik) 1.4rem/1 var(--yazi-baslik); color: var(--metin); }
+  .oz-kart { height: 26px; background: var(--yuzey); border: 1px solid var(--kart-kenar); border-top: var(--kart-serit) solid var(--vurgu); border-radius: var(--yaricap); box-shadow: var(--golge); }
+  .oz-dugme { width: 56px; height: 16px; background: var(--vurgu); border-radius: var(--yaricap-dugme); }
+</style>

@@ -1,0 +1,111 @@
+---
+// AYET BLOĞU: sitede ayet yalnız bu bileşenle gösterilir (tek doğrulama noktası).
+// Arapça metin Tanzil dosyasından, meal veri dosyasından gelir; ikisi de elle yazılmaz.
+// Seçili meal "onayli" değilse canlı derleme durur; yerelde "doğrulanmadı" notuyla görünür.
+import ArapcaMetin from '../ortak/ArapcaMetin.astro';
+import { taslaklarGorunur } from '../../lib/icerik';
+import { ayetAdi, ayetleriGetir, DIGER_MEALLER, mealMetni, SECILI_MEAL } from '../../lib/kuran';
+
+interface Props {
+  ref: string;
+  kimlik?: string;
+}
+const { ref, kimlik } = Astro.props;
+const ayetler = ayetleriGetir(ref);
+
+if (SECILI_MEAL && SECILI_MEAL.durum !== 'onayli' && !taslaklarGorunur) {
+  throw new Error(
+    `Ayet ${ref}: seçili meal ("${SECILI_MEAL.ad}") onaylanmamış. Canlı sitede göstermek için src/data/kuran/meal-ayarlari.json içinde durumu "onayli" yapılmalı.`
+  );
+}
+const adaylar = taslaklarGorunur ? DIGER_MEALLER.filter((m) => ayetler.some((a) => mealMetni(m.kimlik, a.anahtar))) : [];
+
+/** Ayet sonu işareti için rakamı Arap-Hint rakamlarına çevirir (yalnız gösterim; metne dahil değildir). */
+const arapRakam = (sayi: number) => String(sayi).replace(/\d/g, (r) => '٠١٢٣٤٥٦٧٨٩'[Number(r)]!);
+---
+
+<article class="ayet" id={kimlik}>
+  <header>
+    <h3>{ayetAdi(ref)}</h3>
+    <span class="ref">{ref}</span>
+  </header>
+  <ArapcaMetin>
+    {
+      ayetler.map((a) => (
+        <>
+          <span>{a.arapca}</span>
+          <span class="isaret" aria-hidden="true">{`\u06DD${arapRakam(a.ayet)}`}</span>{' '}
+        </>
+      ))
+    }
+  </ArapcaMetin>
+  <div class="meal">
+    {
+      ayetler.map((a) => {
+        const meal = SECILI_MEAL && mealMetni(SECILI_MEAL.kimlik, a.anahtar);
+        return (
+          <>
+            <p>
+              {ayetler.length > 1 && <span class="no">{a.ayet}.</span>}
+              {meal ? meal.metin : <mark class="eksik">[KAYNAK GEREKLİ] Bu ayetin meali henüz eklenmedi.</mark>}
+            </p>
+            {meal?.not && <p class="meal-notu">Not: {meal.not}</p>}
+          </>
+        );
+      })
+    }
+    <small>
+      Meal: {SECILI_MEAL ? <a href={SECILI_MEAL.adres} rel="noopener external">{SECILI_MEAL.kunye}</a> : '[KAYNAK GEREKLİ]'}
+      {SECILI_MEAL && SECILI_MEAL.durum !== 'onayli' && <span class="dogrulanmadi"> · Doğrulanmadı: {SECILI_MEAL.dogrulama}</span>}
+    </small>
+    {
+      adaylar.map((aday) => (
+        <details>
+          <summary>Diğer meal adayı: {aday.ad}</summary>
+          {ayetler.map((a) => {
+            const meal = mealMetni(aday.kimlik, a.anahtar);
+            return (
+              meal && (
+                <p>
+                  {ayetler.length > 1 && <span class="no">{a.ayet}.</span>}
+                  {meal.metin}
+                </p>
+              )
+            );
+          })}
+          <small>{aday.kunye} · {aday.dogrulama}</small>
+        </details>
+      ))
+    }
+  </div>
+  <footer>Kur'an metni: <a href="https://tanzil.net" rel="noopener external">Tanzil Project (tanzil.net)</a></footer>
+</article>
+
+<style>
+  .ayet {
+    overflow: hidden; background: var(--yuzey);
+    border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+  }
+  header {
+    display: flex; align-items: center; justify-content: space-between; gap: var(--b3);
+    padding: var(--b3) var(--b5); border-bottom: 1px solid var(--cizgi); background: var(--yuzey-2);
+  }
+  h3 { font: 650 1rem var(--yazi-arayuz); letter-spacing: 0; }
+  .ref { font-size: .85rem; color: var(--metin-soluk); font-variant-numeric: tabular-nums; }
+  .ayet :global(.arapca) { padding: var(--b4) var(--b5); }
+  .isaret { color: var(--ikincil); }
+  .meal {
+    display: grid; gap: var(--b2); padding: var(--b4) var(--b5); border-top: 1px solid var(--cizgi);
+    font: 1.08rem/1.7 var(--yazi-okuma);
+  }
+  .no { font-weight: 650; color: var(--ikincil); margin-right: var(--b1); }
+  mark { background: none; }
+  small, footer, .meal-notu { font: .8rem/1.5 var(--yazi-arayuz); color: var(--metin-soluk); }
+  .meal-notu, .dogrulanmadi { color: var(--d-kiyas); }
+  footer { padding: var(--b3) var(--b5); border-top: 1px solid var(--cizgi); }
+  small a, footer a { text-underline-offset: 3px; }
+  details { display: grid; gap: var(--b2); padding-top: var(--b2); border-top: 1px dashed var(--cizgi); }
+  summary { cursor: pointer; color: var(--vurgu); font: 600 .85rem var(--yazi-arayuz); min-height: 28px; width: fit-content; }
+  details p { font-size: 1rem; margin-top: var(--b2); }
+  details small { display: block; margin-top: var(--b2); }
+</style>

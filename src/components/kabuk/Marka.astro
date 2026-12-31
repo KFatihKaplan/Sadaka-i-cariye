@@ -1,0 +1,18 @@
+---
+// Site adı ve simgesi; ana sayfaya götürür.
+import Ikon from '../ortak/Ikon.astro';
+import { SITE } from '../../site';
+import { yol } from '../../lib/yollar';
+---
+
+<a class="marka" href={yol('/')}><Ikon ad="yildiz" />{SITE.ad}</a>
+
+<style>
+  .marka {
+    display: inline-flex; align-items: center; gap: var(--b2);
+    font-family: var(--yazi-baslik); font-weight: var(--baslik-agirlik); font-size: 1.3rem;
+    letter-spacing: var(--baslik-aralik); text-decoration: none; color: inherit;
+    min-height: var(--dokunma);
+  }
+  .marka :global(.ikon) { width: 26px; height: 26px; color: var(--sus); }
+</style>

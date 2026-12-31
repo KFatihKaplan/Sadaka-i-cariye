@@ -1,0 +1,27 @@
+---
+// Bir bölümün giriş sayfası: o bölümdeki konuları listeler, yoksa "hazırlanıyor" der.
+import Temel from '../../layouts/Temel.astro';
+import SoruKarti from './SoruKarti.astro';
+import { konulariGetir } from '../../lib/icerik';
+import { BOLUMLER, type BolumKimligi } from '../../site';
+
+interface Props {
+  bolum: BolumKimligi;
+}
+const bolum = BOLUMLER.find((b) => b.id === Astro.props.bolum)!;
+const konular = bolum.id === 'kitaplik' ? [] : await konulariGetir(bolum.id);
+---
+
+<Temel baslik={bolum.ad} aciklama={bolum.aciklama}>
+  <header class="sayfa-basligi">
+    <h1>{bolum.ad}</h1>
+    <p>{bolum.aciklama}</p>
+  </header>
+  {
+    konular.length > 0 ? (
+      <div class="izgara">{konular.map((konu) => <SoruKarti konu={konu} />)}</div>
+    ) : (
+      <p class="bos-durum">Bu bölüm hazırlanıyor. İçerikler ilahiyatçı onayından geçtikçe burada yayımlanacak.</p>
+    )
+  }
+</Temel>
