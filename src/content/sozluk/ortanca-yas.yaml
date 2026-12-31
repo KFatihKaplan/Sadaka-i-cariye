@@ -1,0 +1,10 @@
+# musluman-nufusu konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
+terim: "Ortanca yaş"
+kisaAciklama: >-
+  Bir topluluk gençten yaşlıya dizildiğinde tam ortadaki kişinin yaşı. Düşükse topluluk gençtir.
+durum: "incelemede"
+atiflar:
+  - kaynak: "pew-dinlerin-gelecegi-2026"
+    yer: "s. 23"
+    url: >-
+      https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf

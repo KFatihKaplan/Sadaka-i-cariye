@@ -1,0 +1,57 @@
+[
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/b-acik-360-tasma.png",
+  "genislik": 360,
+  "yukseklik": 900,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('[data-durum=\"koca-kiz-kardes\"]').click();document.querySelectorAll('details').forEach(d=>d.open=true);document.querySelector('[data-miras] .aciklik').scrollIntoView();document.querySelector('[data-miras] .not').textContent='genişlik '+document.documentElement.scrollWidth+' / '+innerWidth+' yükseklik '+document.documentElement.scrollHeight;new Promise(r=>setTimeout(r,500))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/sayfa-8.png",
+  "genislik": 1280,
+  "yukseklik": 1900,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelectorAll('details').forEach(d=>{if(!d.closest('.atif'))d.open=true});window.scrollTo(0,14800);new Promise(r=>setTimeout(r,500))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/sayfa-9.png",
+  "genislik": 1280,
+  "yukseklik": 1900,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelectorAll('details').forEach(d=>{if(!d.closest('.atif'))d.open=true});window.scrollTo(0,16650);new Promise(r=>setTimeout(r,500))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/sayfa-10.png",
+  "genislik": 1280,
+  "yukseklik": 1900,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelectorAll('details').forEach(d=>{if(!d.closest('.atif'))d.open=true});window.scrollTo(0,18500);new Promise(r=>setTimeout(r,500))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/sayfa-11.png",
+  "genislik": 1280,
+  "yukseklik": 1900,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelectorAll('details').forEach(d=>{if(!d.closest('.atif'))d.open=true});window.scrollTo(0,20350);new Promise(r=>setTimeout(r,500))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/sayfa-12.png",
+  "genislik": 1280,
+  "yukseklik": 1900,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelectorAll('details').forEach(d=>{if(!d.closest('.atif'))d.open=true});window.scrollTo(0,22200);new Promise(r=>setTimeout(r,500))"
+ }
+]

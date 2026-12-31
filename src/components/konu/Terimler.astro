@@ -1,0 +1,58 @@
+---
+// BU SAYFADAKİ TERİMLER: terime dokununca ortak sözlükteki kısa açıklama açılır.
+// Tarayıcının yerleşik Popover özelliği kullanılır (Esc ile kapanır, klavyeyle erişilir); JS gerekmez.
+import ArapcaMetin from '../ortak/ArapcaMetin.astro';
+import Metin from '../ortak/Metin.astro';
+import { sozluguGetir } from '../../lib/icerik';
+import { yol } from '../../lib/yollar';
+
+interface Props {
+  /** Sözlük kimlikleri. Sözlükte henüz olmayan (ya da onaylanmamış) terim gösterilmez. */
+  kimlikler: string[];
+}
+const sozluk = await sozluguGetir();
+const terimler = Astro.props.kimlikler.map((kimlik) => sozluk.find((t) => t.id === kimlik)).filter((t) => t !== undefined);
+---
+
+{
+  terimler.length > 0 && (
+    <div class="terimler">
+      <span class="baslik">Bu sayfadaki terimler</span>
+      <ul>
+        {terimler.map((t) => (
+          <li>
+            <button type="button" popovertarget={`terim-${t.id}`}>{t.data.terim}</button>
+            <div class="kutu" popover id={`terim-${t.id}`}>
+              <strong>{t.data.terim}</strong>
+              {t.data.arapca && <ArapcaMetin boyut="alinti" etiket="span">{t.data.arapca}</ArapcaMetin>}
+              <p><Metin metin={t.data.kisaAciklama} /></p>
+              <a href={yol(`/sozluk/#${t.id}`)}>Sözlükte gör</a>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+<style>
+  .terimler { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b2) var(--b3); }
+  .baslik { font: 600 .8rem var(--yazi-arayuz); color: var(--metin-soluk); }
+  ul { display: flex; flex-wrap: wrap; gap: var(--b2); list-style: none; margin: 0; padding: 0; }
+  button {
+    min-height: 36px; padding: 0 var(--b3); cursor: pointer;
+    font: 600 .85rem var(--yazi-arayuz); color: var(--vurgu);
+    background: transparent; border: 1px dashed var(--vurgu); border-radius: 999px;
+  }
+  button:hover { background: var(--vurgu-yumusak); }
+  .kutu {
+    width: min(92vw, 360px); padding: var(--b4) var(--b5); margin: auto;
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+  }
+  .kutu:popover-open { display: grid; gap: var(--b2); }
+  .kutu::backdrop { background: color-mix(in srgb, var(--metin) 25%, transparent); }
+  .kutu strong { font: 700 1.1rem var(--yazi-baslik); }
+  .kutu p { font: 1rem/1.6 var(--yazi-okuma); }
+  .kutu a { font: 600 .85rem var(--yazi-arayuz); color: var(--vurgu); text-underline-offset: 3px; }
+  .kutu :global(.arapca) { font-size: 1.3rem; line-height: 1.9; }
+</style>

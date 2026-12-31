@@ -1,0 +1,803 @@
+{
+ "kayitlar": [
+  {
+   "id": "buhari-6922",
+   "eser": "buhari",
+   "cilt_sayfa": "c. 9, s. 15",
+   "url": "https://shamela.ws/book/1681/10338",
+   "ozgun_metin": "أُتِيَ عَلِيٌّ ﵁ بِزَنَادِقَةٍ فَأَحْرَقَهُمْ، فَبَلَغَ ذَلِكَ ابْنَ عَبَّاسٍ فَقَالَ: لَوْ كُنْتُ أَنَا لَمْ أُحْرِقْهُمْ، لِنَهْيِ رَسُولِ اللهِ ﷺ: وَلَقَتَلْتُهُمْ، لِقَوْلِ رَسُولِ اللهِ ﷺ: مَنْ بَدَّلَ دِينَهُ فَاقْتُلُوهُ",
+   "turkce_aktarim": "Hz. Ali zındıkları yaktırdı; İbn Abbas: yakmazdım, “dinini değiştireni öldürün” sözü yüzünden öldürürdüm.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "buhari-6878",
+   "eser": "buhari",
+   "cilt_sayfa": "c. 9, s. 5",
+   "url": "https://shamela.ws/book/1681/10267",
+   "ozgun_metin": "لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ، يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنِّي رَسُولُ اللهِ، إِلَّا بِإِحْدَى ثَلَاثٍ: النَّفْسُ بِالنَّفْسِ، وَالثَّيِّبُ الزَّانِي، وَالْمَارِقُ مِنَ الدِّينِ التَّارِكُ الْجَمَاعَةَ",
+   "turkce_aktarim": "Üç sebep dışında Müslümanın kanı helal olmaz.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "buhari-3015",
+   "eser": "buhari",
+   "cilt_sayfa": "c. 4, s. 61",
+   "url": "https://shamela.ws/book/1681/4778",
+   "ozgun_metin": "وُجِدَتِ امْرَأَةٌ مَقْتُولَةً فِي بَعْضِ مَغَازِي رَسُولِ اللهِ ﷺ فَنَهَى رَسُولُ اللهِ ﷺ عَنْ قَتْلِ النِّسَاءِ وَالصِّبْيَانِ",
+   "turkce_aktarim": "Savaşta kadın ve çocukların öldürülmesi yasaklandı.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "buhari-1883",
+   "eser": "buhari",
+   "cilt_sayfa": "c. 3, s. 22",
+   "url": "https://shamela.ws/book/1681/3008",
+   "ozgun_metin": "جَاءَ أَعْرَابِيٌّ النَّبِيَّ ﷺ فَبَايَعَهُ عَلَى الْإِسْلَامِ، فَجَاءَ مِنَ الْغَدِ مَحْمُومًا، فَقَالَ: أَقِلْنِي، فَأَبَى، ثَلَاثَ مِرَارٍ، فَقَالَ: الْمَدِينَةُ كَالْكِيرِ تَنْفِي خَبَثَهَا، وَيَنْصَعُ طَيِّبُهَا",
+   "turkce_aktarim": "Biatını geri isteyen bedevî; kabul edilmedi.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "buhari-6923",
+   "eser": "buhari",
+   "cilt_sayfa": "c. 9, s. 15",
+   "url": "https://shamela.ws/book/1681/10339",
+   "ozgun_metin": "ثُمَّ اتَّبَعَهُ مُعَاذُ بْنُ جَبَلٍ، فَلَمَّا قَدِمَ عَلَيْهِ أَلْقَى لَهُ وِسَادَةً، قَالَ: انْزِلْ، وَإِذَا رَجُلٌ عِنْدَهُ مُوثَقٌ، قَالَ: مَا هَذَا؟ قَالَ: كَانَ يَهُودِيًّا فَأَسْلَمَ ثُمَّ تَهَوَّدَ، قَالَ: اجْلِسْ، قَالَ: لَا أَجْلِسُ حَتَّى يُقْتَلَ، قَضَاءُ اللهِ وَرَسُولِهِ، ثَلَاثَ مَرَّاتٍ. فَأَمَرَ بِهِ فَقُتِلَ",
+   "turkce_aktarim": "Muâz: Allah ve Resulünün hükmü.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "buhari-3617",
+   "eser": "buhari",
+   "cilt_sayfa": "c. 4, s. 202",
+   "url": "https://shamela.ws/book/1681/5538",
+   "ozgun_metin": "كَانَ رَجُلٌ نَصْرَانِيًّا فَأَسْلَمَ وَقَرَأَ الْبَقَرَةَ وَآلَ عِمْرَانَ فَكَانَ يَكْتُبُ لِلنَّبِيِّ ﷺ فَعَادَ نَصْرَانِيًّا فَكَانَ يَقُولُ مَا يَدْرِي مُحَمَّدٌ إِلَّا مَا كَتَبْتُ لَهُ فَأَمَاتَهُ اللهُ",
+   "turkce_aktarim": "Müslüman olup vahiy yazan, sonra Hristiyanlığa dönen adam.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "buhari-233",
+   "eser": "buhari",
+   "cilt_sayfa": "c. 1, s. 56",
+   "url": "https://shamela.ws/book/1681/407",
+   "ozgun_metin": "فَهَؤُلَاءِ سَرَقُوا وَقَتَلُوا، وَكَفَرُوا بَعْدَ إِيمَانِهِمْ، وَحَارَبُوا اللهَ وَرَسُولَهُ",
+   "turkce_aktarim": "Ebû Kılâbe: çaldılar, öldürdüler, dinden döndüler, savaştılar.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ebu-davud-4353",
+   "eser": "ebu-davud",
+   "cilt_sayfa": "c. 6, s. 409",
+   "url": "https://shamela.ws/book/117359/3648",
+   "ozgun_metin": "لا يَحِلُّ دم امرئٍ مُسلِم يشهدُ أن لا إله إلا اللهُ وأن محمداً رسولُ الله، إلا بإحدى ثلاثٍ (١): رجُلٌ زَنى بعدَ إحصانٍ فإنه يُرجَمُ، ورجلٌ خرَجَ محارباً لله ورسوله فإنَّه يُقتل أو يُصلَبُ أو يُنفَى من الأرضِ، أو يقتل نفساً فيُقتَلُ بِها",
+   "turkce_aktarim": "Üç sebep; biri Allah ve Resulüne savaş açarak çıkan kişi.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ebu-davud-4353-hukum",
+   "eser": "ebu-davud",
+   "cilt_sayfa": "c. 6, s. 409",
+   "url": "https://shamela.ws/book/117359/3648",
+   "ozgun_metin": "صحيح بلفظ الحديث الذي قبله، وهذا إسناد رجاله ثقات لكن إبراهيم بن طهمان يغرب، وقد أغرب في متن الحديث إذ قال: ورجل خرج محارباً لله ورسوله، فإنه يقتل أو يُصلب أو ينفى من الأرض",
+   "turkce_aktarim": "Arnaût: râvi metni garip biçimde aktarmış.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ebu-davud-4358",
+   "eser": "ebu-davud",
+   "cilt_sayfa": "c. 6, s. 414",
+   "url": "https://shamela.ws/book/117359/3653",
+   "ozgun_metin": "كان عبدُ اللهِ بنُ سعْد بن أبي السَّرحِ يكتبُ لرسولِ الله - صلَّى الله عليه وسلم -، فأزلَّهُ الشيطانُ، فلَحِقَ بالكُفَّار، فأمرَ به رسولُ الله - صلَّى الله عليه وسلم - أن يقتل يومَ الفتحِ، فاستجارَ له عثمانُ بن عفان، فأجاره رسولُ الله",
+   "turkce_aktarim": "İbn Ebî Serh.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mugni-tanim",
+   "eser": "el-mugni",
+   "cilt_sayfa": "c. 9, s. 3",
+   "url": "https://shamela.ws/book/8463/3917",
+   "ozgun_metin": "الْمُرْتَدُّ: هُوَ الرَّاجِعُ عَنْ دِينِ الْإِسْلَامِ إلَى الْكُفْرِ",
+   "turkce_aktarim": "Mürted, İslam dininden küfre dönendir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mugni-icma",
+   "eser": "el-mugni",
+   "cilt_sayfa": "c. 9, s. 3",
+   "url": "https://shamela.ws/book/8463/3917",
+   "ozgun_metin": "وَأَجْمَعَ أَهْلُ الْعِلْمِ عَلَى وُجُوبِ قَتْلِ الْمُرْتَدِّ. وَرُوِيَ ذَلِكَ عَنْ أَبِي بَكْرٍ، وَعُمَرَ وَعُثْمَانَ، وَعَلِيٍّ، وَمُعَاذٍ، وَأَبِي مُوسَى، وَابْنِ عَبَّاسٍ، وَخَالِدٍ، وَغَيْرِهِمْ، وَلَمْ يُنْكَرْ ذَلِكَ، فَكَانَ إجْمَاعًا",
+   "turkce_aktarim": "Mürtedin öldürülmesi gerektiğinde âlimler birleşti.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mugni-kadin",
+   "eser": "el-mugni",
+   "cilt_sayfa": "c. 9, s. 3",
+   "url": "https://shamela.ws/book/8463/3917",
+   "ozgun_metin": "أَنَّهُ لَا فَرْقَ بَيْنَ الرِّجَالِ وَالنِّسَاءِ فِي وُجُوبِ الْقَتْلِ. رُوِيَ ذَلِكَ عَنْ أَبِي بَكْرٍ، وَعَلِيٍّ - رَضِيَ اللَّهُ عَنْهُمَا -. وَبِهِ قَالَ الْحَسَنُ، وَالزُّهْرِيُّ، وَالنَّخَعِيُّ، وَمَكْحُولٌ، وَحَمَّادٌ، وَمَالِكٌ، وَاللَّيْثُ، وَالْأَوْزَاعِيُّ، وَالشَّافِعِيُّ، وَإِسْحَاقُ",
+   "turkce_aktarim": "Kadın erkek farkı yok.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mugni-asli",
+   "eser": "el-mugni",
+   "cilt_sayfa": "c. 9, s. 4",
+   "url": "https://shamela.ws/book/8463/3918",
+   "ozgun_metin": "وَيُخَالِفُ الْكُفْرُ الْأَصْلِيُّ الطَّارِئَ؛ بِدَلِيلِ أَنَّ الرَّجُلَ يُقَرُّ عَلَيْهِ، وَلَا يُقْتَلُ أَهْلُ الصَّوَامِعِ، وَالشُّيُوخُ وَالْمَكَافِيفُ، وَلَا تُجْبَرُ الْمَرْأَةُ عَلَى تَرْكِهِ بِضَرْبٍ وَلَا حَبْسٍ",
+   "turkce_aktarim": "Aslî inkârcı kendi hâline bırakılır.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mugni-akil",
+   "eser": "el-mugni",
+   "cilt_sayfa": "c. 9, s. 4",
+   "url": "https://shamela.ws/book/8463/3918",
+   "ozgun_metin": "أَنَّ الرِّدَّةَ لَا تَصِحُّ إلَّا مِنْ عَاقِلٍ، فَأَمَّا مَنْ لَا عَقْلَ لَهُ، كَالطِّفْلِ الَّذِي لَا عَقْلَ لَهُ، وَالْمَجْنُونِ، وَمَنْ زَالَ عَقْلُهُ بِإِغْمَاءٍ، أَوْ نَوْمٍ، أَوْ مَرَضٍ، أَوْ شُرْبِ دَوَاءٍ يُبَاحُ شُرْبُهُ، فَلَا تَصِحُّ رِدَّتُهُ، وَلَا حُكْمَ لِكَلَامِهِ، بِغَيْرِ خِلَافٍ",
+   "turkce_aktarim": "Akıl şartı.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mugni-istitabe",
+   "eser": "el-mugni",
+   "cilt_sayfa": "c. 9, s. 4",
+   "url": "https://shamela.ws/book/8463/3918",
+   "ozgun_metin": "أَنَّهُ لَا يُقْتَلُ حَتَّى يُسْتَتَابَ ثَلَاثًا. هَذَا قَوْلُ أَكْثَرِ أَهْلِ الْعِلْمِ؛ مِنْهُمْ عُمَرُ، وَعَلِيٌّ، وَعَطَاءٌ، وَالنَّخَعِيُّ، وَمَالِكٌ، وَالثَّوْرِيُّ، وَالْأَوْزَاعِيُّ، وَإِسْحَاقُ، وَأَصْحَابُ الرَّأْيِ",
+   "turkce_aktarim": "Üç gün tövbeye çağrı çoğunluğun görüşü.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mugni-omer",
+   "eser": "el-mugni",
+   "cilt_sayfa": "c. 9, s. 5",
+   "url": "https://shamela.ws/book/8463/3919",
+   "ozgun_metin": "فَهَلَّا حَبَسْتُمُوهُ ثَلَاثًا، فَأَطْعَمْتُمُوهُ كُلَّ يَوْمٍ رَغِيفًا، وَاسْتَتَبْتُمُوهُ، لَعَلَّهُ يَتُوبُ، أَوْ يُرَاجِعُ أَمْرَ اللَّهِ؟ اللَّهُمَّ إنِّي لَمْ أَحْضُرْ، وَلَمْ آمُرْ، وَلَمْ أَرْضَ إذْ بَلَغَنِي",
+   "turkce_aktarim": "Hz. Ömer: keşke üç gün tutsaydınız.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mugni-nehai",
+   "eser": "el-mugni",
+   "cilt_sayfa": "c. 9, s. 6",
+   "url": "https://shamela.ws/book/8463/3920",
+   "ozgun_metin": "وَقَالَ النَّخَعِيُّ: يُسْتَتَابُ أَبَدًا. وَهَذَا يُفْضِي إلَى أَنْ لَا يُقْتَلَ أَبَدًا، وَهُوَ مُخَالِفٌ لِلسُّنَّةِ وَالْإِجْمَاعِ",
+   "turkce_aktarim": "Nehaî: sürekli tövbeye çağrılır; İbn Kudâme bunu sünnet ve icmaa aykırı bulur.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mugni-imam",
+   "eser": "el-mugni",
+   "cilt_sayfa": "c. 9, s. 8",
+   "url": "https://shamela.ws/book/8463/3922",
+   "ozgun_metin": "وَقَتْلُ الْمُرْتَدِّ إلَى الْإِمَامِ، حُرًّا كَانَ أَوْ عَبْدًا. وَهَذَا قَوْلُ عَامَّةِ أَهْلِ الْعِلْمِ",
+   "turkce_aktarim": "Uygulama devlet başkanına aittir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mugni-kufur",
+   "eser": "el-mugni",
+   "cilt_sayfa": "c. 9, s. 8",
+   "url": "https://shamela.ws/book/8463/3922",
+   "ozgun_metin": "فَإِنَّهُ قُتِلَ لِكُفْرِهِ، لَا حَدًّا فِي حَقِّهِ",
+   "turkce_aktarim": "Öldürülmesi inkârı sebebiyledir, had değildir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mebsut-erkek",
+   "eser": "el-mebsut",
+   "cilt_sayfa": "c. 10, s. 98",
+   "url": "https://shamela.ws/book/5423/2103",
+   "ozgun_metin": "وَإِذَا ارْتَدَّ الْمُسْلِمُ عُرِضَ عَلَيْهِ الْإِسْلَامُ، فَإِنْ أَسْلَمَ، وَإِلَّا قُتِلَ مَكَانَهُ إلَّا أَنْ يَطْلُبَ أَنْ يُؤَجَّلَ فَإِذَا طَلَبَ ذَلِكَ أُجِّلَ ثَلَاثَةَ أَيَّامٍ",
+   "turkce_aktarim": "Önce İslam teklif edilir; dönmezse öldürülür.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mebsut-ahiret",
+   "eser": "el-mebsut",
+   "cilt_sayfa": "c. 10, s. 110",
+   "url": "https://shamela.ws/book/5423/2115",
+   "ozgun_metin": "أَنَّ تَبْدِيلَ الدِّينِ، وَأَصْلُ الْكُفْرِ مِنْ أَعْظَمِ الْجِنَايَاتِ، وَلَكِنَّهَا بَيْنَ الْعَبْدِ وَبَيْنَ رَبِّهِ فَالْجَزَاءُ عَلَيْهَا مُؤَخَّرٌ إلَى دَارِ الْجَزَاءِ، وَمَا عُجِّلَ فِي الدُّنْيَا سِيَاسَاتٌ مَشْرُوعَةٌ لِمَصَالِحَ تَعُودُ إلَى الْعِبَادِ",
+   "turkce_aktarim": "Din değiştirmek kul ile Rabbi arasındadır; karşılığı ahirete bırakılmıştır.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mebsut-savas",
+   "eser": "el-mebsut",
+   "cilt_sayfa": "c. 10, s. 110",
+   "url": "https://shamela.ws/book/5423/2115",
+   "ozgun_metin": "وَبِالْإِصْرَارِ عَلَى الْكُفْرِ يَكُونُ مُحَارِبًا لِلْمُسْلِمِينَ فَيُقْتَلُ لِدَفْعِ الْمُحَارَبَةِ",
+   "turkce_aktarim": "İnkârda ısrarla Müslümanlara savaşan sayılır; savaşı savmak için öldürülür.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mebsut-kadin",
+   "eser": "el-mebsut",
+   "cilt_sayfa": "c. 10, s. 110",
+   "url": "https://shamela.ws/book/5423/2115",
+   "ozgun_metin": "فَإِذَا ثَبَتَ أَنَّ الْقَتْلَ بِاعْتِبَارِ الْمُحَارَبَةِ، وَلَيْسَ لِلْمَرْأَةِ بِنِيَّةٍ صَالِحَةٍ لِلْمُحَارَبَةِ فَلَا تُقْتَلُ فِي الْكُفْرِ الْأَصْلِيِّ، وَلَا فِي الْكُفْرِ الطَّارِئِ، وَلَكِنَّهَا تُحْبَسُ",
+   "turkce_aktarim": "Kadın savaşacak yapıda görülmediğinden öldürülmez, hapsedilir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-humam-gerekce",
+   "eser": "fethul-kadir",
+   "cilt_sayfa": "c. 6, s. 72",
+   "url": "https://shamela.ws/book/21744/2646",
+   "ozgun_metin": "يَجِبُ فِي الْقَتْلِ بِالرِّدَّةِ أَنْ يَكُونَ لِدَفْعِ شَرِّ حِرَابِهِ لَا جَزَاءٍ عَلَى فِعْلِ الْكُفْرِ؛ لِأَنَّ جَزَاءَهُ أَعْظَمُ مِنْ ذَلِكَ عِنْدَ اللَّهِ تَعَالَى، فَيَخْتَصُّ بِمَنْ يَتَأَتَّى مِنْهُ الْحِرَابُ وَهُوَ الرَّجُلُ",
+   "turkce_aktarim": "Ceza, savaş zararını savmak içindir; inkârın karşılığı değildir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-humam-kadin",
+   "eser": "fethul-kadir",
+   "cilt_sayfa": "c. 6, s. 72",
+   "url": "https://shamela.ws/book/21744/2646",
+   "ozgun_metin": "لَوْ كَانَتْ الْمُرْتَدَّةُ ذَاتَ رَأْيٍ وَتَبَعٍ تُقْتَلُ لَا لِرِدَّتِهَا بَلْ؛ لِأَنَّهَا حِينَئِذٍ تَسْعَى فِي الْأَرْضِ بِالْفَسَادِ",
+   "turkce_aktarim": "Savaşa önderlik eden kadın öldürülür; dinden döndüğü için değil, bozgunculuk için.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-humam-izinsiz",
+   "eser": "fethul-kadir",
+   "cilt_sayfa": "c. 6, s. 71",
+   "url": "https://shamela.ws/book/21744/2645",
+   "ozgun_metin": "إذَا فَعَلَ ذَلِكَ: أَيْ الْقَتْلَ أَوْ الْقَطْعَ بِغَيْرِ إذْنِ الْإِمَامِ أُدِّبَ",
+   "turkce_aktarim": "Yöneticinin izni olmadan yapan cezalandırılır.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "hidaye-suphe",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 2, s. 406",
+   "url": "https://shamela.ws/book/11820/547",
+   "ozgun_metin": "فإن كانت له شبهة كشفت عنه\" لأنه عساه اعترته شبهة فتزاح",
+   "turkce_aktarim": "Şüphesi varsa giderilir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "kasani-tanim",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 7, s. 134",
+   "url": "https://shamela.ws/book/8183/1865",
+   "ozgun_metin": "فَهُوَ إجْرَاءُ كَلِمَةِ الْكُفْرِ عَلَى اللِّسَانِ بَعْدَ وُجُودِ الْإِيمَانِ، إذْ الرِّدَّةُ عِبَارَةٌ عَنْ الرُّجُوعِ عَنْ الْإِيمَانِ",
+   "turkce_aktarim": "Mürtedlik, iman bulunduktan sonra inkâr sözünü söylemektir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "kasani-ikrah",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 7, s. 134",
+   "url": "https://shamela.ws/book/8183/1865",
+   "ozgun_metin": "وَمِنْهَا الطَّوْعُ، فَلَا تَصِحُّ رِدَّةُ الْمُكْرَهِ عَلَى الرِّدَّةِ اسْتِحْسَانًا إذَا كَانَ قَلْبُهُ مُطْمَئِنًّا بِالْإِيمَانِ",
+   "turkce_aktarim": "Zorlanan kişi mürted sayılmaz.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "kasani-lazim",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 7, s. 134",
+   "url": "https://shamela.ws/book/8183/1865",
+   "ozgun_metin": "وَالْقَتْلُ لَيْسَ مِنْ لَوَازِمِ الرِّدَّةِ عِنْدَنَا فَإِنَّ الْمُرْتَدَّةَ لَا تُقْتَلُ بِلَا خِلَافٍ بَيْنَ أَصْحَابِنَا، وَالرِّدَّةُ مَوْجُودَةٌ",
+   "turkce_aktarim": "Öldürme, mürtedliğin ayrılmaz sonucu değildir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "kasani-omer-suphe",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 7, s. 135",
+   "url": "https://shamela.ws/book/8183/1866",
+   "ozgun_metin": "وَلِأَنَّ مِنْ الْجَائِزِ أَنَّهُ عَرَضَتْ لَهُ شُبْهَةٌ حَمَلَتْهُ عَلَى الرِّدَّةِ، فَيُؤَجَّلُ ثَلَاثًا لَعَلَّهَا تَنْكَشِفُ فِي هَذِهِ الْمُدَّةِ",
+   "turkce_aktarim": "Bir şüphe yüzünden dönmüş olabilir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "kasani-kadin",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 7, s. 135",
+   "url": "https://shamela.ws/book/8183/1866",
+   "ozgun_metin": "وَأَمَّا الْمَرْأَةُ فَلَا يُبَاحُ دَمُهَا إذَا ارْتَدَّتْ، وَلَا تُقْتَلُ عِنْدَنَا، وَلَكِنَّهَا تُجْبَرُ عَلَى الْإِسْلَامِ، وَإِجْبَارُهَا عَلَى الْإِسْلَامِ أَنْ تُحْبَسَ وَتَخْرُجَ فِي كُلِّ يَوْمٍ فَتُسْتَتَابُ وَيُعْرَضُ عَلَيْهَا الْإِسْلَامُ، فَإِنْ أَسْلَمَتْ وَإِلَّا حُبِسَتْ ثَانِيًا، هَكَذَا إلَى أَنْ تُسْلِمَ أَوْ تَمُوتَ",
+   "turkce_aktarim": "Kadın öldürülmez; Müslüman oluncaya veya ölünceye dek hapsedilir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "kasani-aile",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 7, s. 135",
+   "url": "https://shamela.ws/book/8183/1866",
+   "ozgun_metin": "صَبِيٌّ أَبَوَاهُ مُسْلِمَانِ حَتَّى حُكِمَ بِإِسْلَامِهِ تَبَعًا لِأَبَوَيْهِ، فَبَلَغَ كَافِرًا وَلَمْ يُسْمَعْ مِنْهُ إقْرَارٌ بِاللِّسَانِ بَعْدَ الْبُلُوغِ لَا يُقْتَلُ؛ لِانْعِدَامِ الرِّدَّةِ مِنْهُ إذْ هِيَ اسْمٌ لِلتَّكْذِيبِ بَعْدَ سَابِقَةِ التَّصْدِيقِ",
+   "turkce_aktarim": "Müslüman ana babanın çocuğu ergenlikten sonra hiç ikrar etmemişse öldürülmez.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "kasani-aile-hapis",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 7, s. 135",
+   "url": "https://shamela.ws/book/8183/1866",
+   "ozgun_metin": "فَلَمْ يَكُنْ الْمَوْجُودُ مِنْهُ رِدَّةً حَقِيقَةً فَلَا يُقْتَلُ، وَلَكِنَّهُ يُحْبَسُ",
+   "turkce_aktarim": "Yine de hapsedilir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "bidaye-ittifak",
+   "eser": "bidayetul-muctehid",
+   "cilt_sayfa": "c. 4, s. 242",
+   "url": "https://shamela.ws/book/21739/929",
+   "ozgun_metin": "وَالْمُرْتَدُّ إِذَا ظُفِرَ بِهِ قَبْلَ أَنْ يُحَارِبَ فَاتَّفَقُوا عَلَى أَنَّهُ يُقْتَلُ الرَّجُلُ؛ لِقَوْلِهِ - عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ -: «مَنْ بَدَّلَ دِينَهُ فَاقْتُلُوهُ» . وَاخْتَلَفُوا فِي قَتْلِ الْمَرْأَةِ، وَهَلْ تُسْتَتَابُ قَبْلَ أَنْ تُقْتَلَ؟ فَقَالَ الْجُمْهُورُ: تُقْتَلُ الْمَرْأَةُ، وَقَالَ أَبُو حَنِيفَةَ: لَا تُقْتَلُ، وَشَبَّهَهَا بِالْكَافِرَةِ الْأَصْلِيَّةِ",
+   "turkce_aktarim": "Savaşmadan önce yakalanan erkek mürtedin öldürüleceğinde birleştiler; kadında ayrıldılar.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "bidaye-istitabe",
+   "eser": "bidayetul-muctehid",
+   "cilt_sayfa": "c. 4, s. 242",
+   "url": "https://shamela.ws/book/21739/929",
+   "ozgun_metin": "وَأَمَّا الِاسْتِتَابَةُ فَإِنَّ مَالِكًا شَرَطَ فِي قَتْلِهِ ذَلِكَ عَلَى مَا رَوَاهُ عَنْ عُمَرَ",
+   "turkce_aktarim": "Mâlik tövbeye çağrıyı şart koştu.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "umm-kadin",
+   "eser": "el-umm",
+   "cilt_sayfa": "c. 6, s. 181",
+   "url": "https://shamela.ws/book/1655/1663",
+   "ozgun_metin": "قُلْت أَقُولُ إنَّ قَتْلَهَا نَصٌّ فِي سَنَةِ رَسُولِ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - لِقَوْلِهِ «مَنْ بَدَّلَ دِينَهُ فَاقْتُلُوهُ» وَقَوْلُهُ «لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إلَّا بِإِحْدَى ثَلَاثٍ كُفْرٌ بَعْدَ إيمَانٍ أَوْ زِنًا بَعْدَ إحْصَانٍ أَوْ قَتْلُ نَفْسٍ بِغَيْرِ نَفْسٍ» كَانَتْ كَافِرَةً بَعْدَ إيمَانٍ فَحَلَّ دَمُهَا",
+   "turkce_aktarim": "Şâfiî: kadın da hadisin kapsamındadır.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "kurtubi-kadin",
+   "eser": "kurtubi",
+   "cilt_sayfa": "c. 3, s. 48",
+   "url": "https://shamela.ws/book/20855/956",
+   "ozgun_metin": "وَقَالَ الثَّوْرِيُّ وَأَبُو حَنِيفَةَ وَأَصْحَابُهُ: لَا تُقْتَلُ الْمُرْتَدَّةُ، وَهُوَ قَوْلُ ابْنِ شُبْرُمَةَ، وَإِلَيْهِ ذَهَبَ ابْنُ عُلَيَّةَ، وَهُوَ قَوْلُ عَطَاءٍ وَالْحَسَنِ",
+   "turkce_aktarim": "Kadın mürted hakkında ayrılık.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "kurtubi-istitabe",
+   "eser": "kurtubi",
+   "cilt_sayfa": "c. 3, s. 47",
+   "url": "https://shamela.ws/book/20855/955",
+   "ozgun_metin": "وَاخْتَلَفَ الْعُلَمَاءُ فِي الْمُرْتَدِّ هَلْ يُسْتَتَابُ أَمْ لَا",
+   "turkce_aktarim": "Tövbeye çağrı ihtilaflı.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "kurtubi-2-256",
+   "eser": "kurtubi",
+   "cilt_sayfa": "c. 3, s. 280",
+   "url": "https://shamela.ws/book/20855/1188",
+   "ozgun_metin": "اخْتَلَفَ الْعُلَمَاءُ فِي [مَعْنَى ] هَذِهِ الْآيَةِ عَلَى سِتَّةِ أَقْوَالٍ",
+   "turkce_aktarim": "Bakara 256 hakkında altı görüş.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-kesir-2-256",
+   "eser": "ibn-kesir",
+   "cilt_sayfa": "c. 1, s. 682",
+   "url": "https://shamela.ws/book/8473/731",
+   "ozgun_metin": "أي: لا تكرهوا أحدًا على الدخول في دين الإسلام فإنه بين واضح جلي دلائله وبراهينه لا يحتاج إلى أن يكره أحد على الدخول فيه",
+   "turkce_aktarim": "Kimseyi İslam’a girmeye zorlamayın.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "taberi-2-256",
+   "eser": "taberi",
+   "cilt_sayfa": "c. 4, s. 553",
+   "url": "https://shamela.ws/book/7798/2963",
+   "ozgun_metin": "وأَوْلَى هذه الأقوالِ بالصوابِ قولُ مَن قال: نزَلتْ هذه الآيةُ في خاصٍّ من الناسِ. وقال: عنَى بقولِه تعالى ذكرُه: ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾. أهلَ الكتابَين والمجوسَ، وكلَّ مَن جاز (٣) إقرارُه على دينِه المخالفِ دينَ الحقِّ، وأَخْذُ الجزيةِ منه",
+   "turkce_aktarim": "Belirli kimseler hakkında: kendi dininde kalması kabul edilenler.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "taberi-3-86",
+   "eser": "taberi",
+   "cilt_sayfa": "c. 5, s. 557",
+   "url": "https://shamela.ws/book/7798/3674",
+   "ozgun_metin": "كان رجلٌ من الأنصارِ أسلَم، ثم ارتدَّ ولَحقِ بالشركِ، ثم نَدِم، فأرسَل إلى قومِه: أرسِلوا إلى رسولِ اللهِ ﷺ، هل لى مِن توبةٍ",
+   "turkce_aktarim": "Ensardan bir adam döndü, pişman oldu, tövbesini sordu.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-kesir-16-106",
+   "eser": "ibn-kesir",
+   "cilt_sayfa": "c. 4, s. 606",
+   "url": "https://shamela.ws/book/8473/2405",
+   "ozgun_metin": "اتفق العلماء على أنه يجوز أن يُوَالى المكرَه على الكفر، إبقاءً لمهجته",
+   "turkce_aktarim": "Zorlanan kişi canını kurtarmak için söyleyebilir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-kesir-4-137",
+   "eser": "ibn-kesir",
+   "cilt_sayfa": "c. 2, s. 434",
+   "url": "https://shamela.ws/book/8473/1216",
+   "ozgun_metin": "يخبر تعالى عمن دخل في الإيمان ثم رجع عنه، ثم عاد فيه ثم رجع، واستمر على ضلاله (١) وازداد حتى مات",
+   "turkce_aktarim": "İman edip dönen, sonra yine dönen ve ölünceye dek süren.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "menar-4-90",
+   "eser": "tefsirul-menar",
+   "cilt_sayfa": "c. 5, s. 266",
+   "url": "https://shamela.ws/book/12304/1759",
+   "ozgun_metin": "وَفِي الْآيَةِ مِنَ الْأَحْكَامِ عَلَى قَوْلِ مَنْ قَالُوا: إِنَّهُمْ كَانُوا مُسْلِمِينَ أَوْ مَظْهِرِينَ لِلْإِسْلَامِ ثُمَّ ارْتَدُّوا أَنَّ الْمُرْتَدِّينَ لَا يُقْتَلُونَ إِذَا كَانُوا مُسَالِمِينَ لَا يُقَاتِلُونَ، وَلَا يُوجَدُ فِي الْقُرْآنِ نَصٌّ بِقَتْلِ الْمُرْتَدِّ",
+   "turkce_aktarim": "Barış içindeki mürtedler öldürülmez; Kur’an’da mürtedin öldürülmesi hakkında açık hüküm yok.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "menar-hadis",
+   "eser": "tefsirul-menar",
+   "cilt_sayfa": "c. 5, s. 266",
+   "url": "https://shamela.ws/book/12304/1759",
+   "ozgun_metin": "ثَبَتَ فِي الْحَدِيثِ الصَّحِيحِ الْأَمْرُ بِقَتْلِ مَنْ بَدَّلَ دِينَهُ وَعَلَيْهِ الْجُمْهُورُ",
+   "turkce_aktarim": "Sahih hadiste öldürme emri vardır; çoğunluk da bu görüştedir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ebu-davud-4356",
+   "eser": "ebu-davud",
+   "cilt_sayfa": "c. 6, s. 413",
+   "url": "https://shamela.ws/book/117359/3652",
+   "ozgun_metin": "فأتي أبو موسى برجُلٍ قد ارتدَّ عن الإِسلام، فدعاه عشرين ليلةً أو قريباً منها، فجاء معاذٌ، فدعاه، فأبى، فضربَ عُنقَه",
+   "turkce_aktarim": "Ebû Mûsâ yirmi gece kadar davet etti; Muâz da davet etti, adam reddetti.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mebsut-ayet",
+   "eser": "el-mebsut",
+   "cilt_sayfa": "c. 10, s. 98",
+   "url": "https://shamela.ws/book/5423/2103",
+   "ozgun_metin": "وَالْأَصْلُ فِي وُجُوبِ قَتْلِ الْمُرْتَدِّينَ قَوْله تَعَالَى {أَوْ يُسْلِمُونَ} [الفتح: ١٦] قِيلَ: الْآيَةُ فِي الْمُرْتَدِّينَ",
+   "turkce_aktarim": "Serahsî, Fetih 16’yı da “denildi ki” diyerek delil gösterir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "mebsut-ozurlu",
+   "eser": "el-mebsut",
+   "cilt_sayfa": "c. 10, s. 111",
+   "url": "https://shamela.ws/book/5423/2116",
+   "ozgun_metin": "فَعَلَى هَذَا الْقَوْلِ لَا يُقْتَلُونَ بَعْدَ الرِّدَّةِ كَمَا لَا يُقْتَلُونَ فِي الْكُفْرِ الْأَصْلِيِّ",
+   "turkce_aktarim": "Bir görüşe göre savaşamayacak durumdaki erkek mürtedler de öldürülmez.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "menar-ridde",
+   "eser": "tefsirul-menar",
+   "cilt_sayfa": "c. 5, s. 266",
+   "url": "https://shamela.ws/book/12304/1759",
+   "ozgun_metin": "لِأَنَّ الَّذِينَ ارْتَدُّوا صَارُوا إِلَى عَادَةِ الْجَاهِلِيَّةِ حَرْبًا لِكُلِّ أَحَدٍ لَمْ يُعَاهِدُوهُ",
+   "turkce_aktarim": "Dönenler anlaşması olmayan herkese karşı savaşır hâle gelmişti.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-hacer-cemaat",
+   "eser": "fethul-bari",
+   "cilt_sayfa": "c. 12, s. 201",
+   "url": "https://shamela.ws/book/1673/7188",
+   "ozgun_metin": "وَالْمُرَادُ بِالْجَمَاعَةِ جَمَاعَةُ الْمُسْلِمِينَ أَيْ فَارَقَهُمْ أَوْ تَرَكَهُمْ بِالِارْتِدَادِ، فَهِيَ صِفَةٌ لِلتَّارِكِ أَوِ الْمُفَارِقِ لَا صِفَةٌ",
+   "turkce_aktarim": "“Cemaatten ayrılan”, dinden dönmenin niteliğidir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-hacer-bedevi",
+   "eser": "fethul-bari",
+   "cilt_sayfa": "c. 4, s. 97",
+   "url": "https://shamela.ws/book/1673/2387",
+   "ozgun_metin": "ظَاهِرُهُ أَنَّهُ سَأَلَ الْإِقَالَةَ مِنَ الْإِسْلَامِ وَبِهِ جَزَمَ عِيَاضٌ، وَقَالَ غَيْرُهُ إِنَّمَا اسْتَقَالَهُ مِنَ الْهِجْرَةِ وَإِلَّا لَكَانَ قَتَلَهُ عَلَى الرِّدَّةِ",
+   "turkce_aktarim": "Bedevî İslam’dan mı hicretten mi dönmek istedi?",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-hacer-nehai",
+   "eser": "fethul-bari",
+   "cilt_sayfa": "c. 12, s. 270",
+   "url": "https://shamela.ws/book/1673/7257",
+   "ozgun_metin": "وَعَنِ النَّخَعِيِّ: يُسْتَتَابُ أَبَدًا كَذَا نُقِلَ عَنْهُ مُطْلَقًا، وَالتَّحْقِيقُ أَنَّهُ فِي مَنْ تَكَرَّرَتْ مِنْهُ الرِّدَّةُ",
+   "turkce_aktarim": "Nehaî’nin sözü tekrar tekrar dönen kişi hakkındadır.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-dakik",
+   "eser": "fethul-bari",
+   "cilt_sayfa": "c. 12, s. 202",
+   "url": "https://shamela.ws/book/1673/7189",
+   "ozgun_metin": "الرِّدَّةُ سَبَبٌ لِإِبَاحَةِ دَمِ الْمُسْلِمِ بِالْإِجْمَاعِ فِي الرَّجُلِ، وَأَمَّا الْمَرْأَةُ فَفِيهَا خِلَافٌ",
+   "turkce_aktarim": "Erkekte icma, kadında ayrılık.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-teymiyye-ikili",
+   "eser": "es-sarimul-meslul",
+   "cilt_sayfa": "s. 368",
+   "url": "https://shamela.ws/book/7344/371",
+   "ozgun_metin": "وقد رأينا سنة رسول الله صلى الله عليه وسلم فرقت بين النوعين فقبل توبة جماعة من المرتدين ثم إنه أمر بقتل مقيس بن حبابة يوم الفتح من غير استتابة لما ضم إلى ردته قتل المسلم وأخذ المال ولم يتب قبل القدرة عليه وأمر بقتل العرنيين لما ضموا ردتهم نحوا من ذلك وكذلك أمر بقتل ابن خطل لما ضم إلى ردته السب وقتل المسلم وأمر بقتل ابن أبي سرح لما ضم إلى ردته الطعن عليه والافتراء",
+   "turkce_aktarim": "Sünnet iki türü ayırdı.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-teymiyye-mucerred",
+   "eser": "es-sarimul-meslul",
+   "cilt_sayfa": "s. 368",
+   "url": "https://shamela.ws/book/7344/371",
+   "ozgun_metin": "ولأن المرتد المجرد إنما نقتله لمقامه على التبديل فإذا عاود الدين الحق زال المبيح لدمه",
+   "turkce_aktarim": "Yalın mürted, dönüşünde ısrar ettiği için öldürülür; dönerse sebep kalkar.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "abdurrezzak-omer",
+   "eser": "musannef-abdurrezzak",
+   "cilt_sayfa": "c. 9, s. 344",
+   "url": "https://shamela.ws/book/84/4753",
+   "ozgun_metin": "كُنْتُ عَارِضًا عَلَيْهِمُ الْبَابَ الَّذِي خَرَجُوا مِنْهُ أَنْ يَدْخُلُوا فِيهِ، فَإِنْ فَعَلُوا ذَلِكَ قَبِلْتُ مِنْهُمْ، وإِلَّا (٦) اسْتَوْدَعْتُهُمُ السِّجْنَ",
+   "turkce_aktarim": "Hz. Ömer: dönmezlerse hapsederdim.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "abdurrezzak-nehai",
+   "eser": "musannef-abdurrezzak",
+   "cilt_sayfa": "c. 9, s. 344",
+   "url": "https://shamela.ws/book/84/4753",
+   "ozgun_metin": "عَنْ إِبْرَاهِيمَ قَالَ فِي الْمُرْتَدِّ: يُسْتَتَابُ أَبَدًا. قَالَ سُفْيَانُ: هَذَا الَّذِي نَأْخُذُ بِهِ",
+   "turkce_aktarim": "Nehaî: sürekli tövbeye çağrılır; Süfyân: biz de bunu alırız.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-abbas-kadin-hanefi",
+   "eser": "fethul-kadir",
+   "cilt_sayfa": "c. 6, s. 72",
+   "url": "https://shamela.ws/book/21744/2646",
+   "ozgun_metin": "وَقَدْ رَوَى أَبُو يُوسُفَ عَنْ أَبِي حَنِيفَةَ عَنْ عَاصِمِ بْنِ أَبِي النَّجُودِ عَنْ أَبِي رَزِينٍ عَنْ ابْنِ عَبَّاسٍ ﵄ قَالَ: لَا تُقْتَلْ",
+   "turkce_aktarim": "Hanefîlerin İbn Abbas’tan aktarımı: kadın öldürülmez.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-abbas-kadin-hacer",
+   "eser": "fethul-bari",
+   "cilt_sayfa": "c. 12, s. 272",
+   "url": "https://shamela.ws/book/1673/7259",
+   "ozgun_metin": "وَتُعُقِّبَ بِأَنَّ ابْنَ عَبَّاسٍ رَاوِيَ الْخَبَرِ قَدْ قَالَ: تُقْتَلُ الْمُرْتَدَّةُ",
+   "turkce_aktarim": "İbn Hacer: İbn Abbas “mürted kadın öldürülür” demiştir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "kurtubi-tercih",
+   "eser": "kurtubi",
+   "cilt_sayfa": "c. 3, s. 48",
+   "url": "https://shamela.ws/book/20855/956",
+   "ozgun_metin": "فَعَمَّ كُلَّ مَنْ كَفَرَ بَعْدَ إِيمَانِهِ، وَهُوَ أَصَحُّ",
+   "turkce_aktarim": "Kurtubî kadını da kapsayan görüşü daha doğru bulur.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ifta-seltut",
+   "eser": "darul-ifta-misir",
+   "cilt_sayfa": "4435 no.lu yazı (Şeltût, “el-İslâm akîde ve şerîa”, s. 103’ten aktarır)",
+   "url": "https://www.dar-alifta.org/ar/articles/details/4435/x",
+   "dil": "ar",
+   "ozgun_metin": "وقد يتغير وجه النظر في المسألة؛ إذ لوحظ أن كثيرًا من العلماء يرى أن الحدود لا تثبُت بحديث الآحاد، وأن الكفر بنفسه ليس مبيحًا للدم، وإنما المبيح هو محاربة المسلمين والعدوان عليهم ومحاولة فتنتهم عن دينهم، وأن ظواهر القرآن الكريم في كثير من الآيات تأبى الإكراه في الدين",
+   "turkce_aktarim": "Şeltût: inkâr tek başına kanı helal kılmaz.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ifta-ihanet",
+   "eser": "darul-ifta-misir",
+   "cilt_sayfa": "4435 no.lu yazı",
+   "url": "https://www.dar-alifta.org/ar/articles/details/4435/x",
+   "dil": "ar",
+   "ozgun_metin": "لم تعنِ الخروج من الإسلام بقدر ما عنت الخروج على الإسلام الذي يُعدُّ جرمًا ضد النظام العام في الدولة، كما أنه خروجٌ على أحكام الدين الذي تعتنقه الأمة، ويُعتَبر حينذاك مرادفًا لجريمة الخيانة العظمى",
+   "turkce_aktarim": "İslam’dan çıkmak değil, İslam’a karşı çıkmak; vatana ihanete denk.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ifta-sonuc",
+   "eser": "darul-ifta-misir",
+   "cilt_sayfa": "4435 no.lu yazı",
+   "url": "https://www.dar-alifta.org/ar/articles/details/4435/x",
+   "dil": "ar",
+   "ozgun_metin": "فقتل المرتد لم يكن لمجرد الارتداد، وإنما للإتيان بأمر زائد مما يفرق جماعة المسلمين",
+   "turkce_aktarim": "Yalnız dönme yüzünden değildi.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "karadavi-cumhur",
+   "eser": "karadavi-ridde",
+   "cilt_sayfa": "IslamOnline, 1160 no.lu yazı",
+   "url": "https://fiqh.islamonline.net/1160",
+   "dil": "ar",
+   "ozgun_metin": "أجمع فقهاء الإسلام على عقوبة المرتد &#8211; وإن اختلفوا في تحديدها &#8211; وجمهورهم على أنها القتل، وهو رأي المذاهب الأربعة",
+   "turkce_aktarim": "Fakihler cezada birleşti; çoğunluğa göre öldürme.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "karadavi-ayrim",
+   "eser": "karadavi-ridde",
+   "cilt_sayfa": "IslamOnline, 1160 no.lu yazı",
+   "url": "https://fiqh.islamonline.net/1160",
+   "dil": "ar",
+   "ozgun_metin": "وكذلك يجب أن نفرق في أمر الردة بين الردة الغليظة والخفيفة، وفي أمر المرتدين بين الداعية وغير الداعية",
+   "turkce_aktarim": "Çağıran ile çağırmayan ayrılmalı.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "karadavi-alinabilir",
+   "eser": "karadavi-ridde",
+   "cilt_sayfa": "IslamOnline, 1160 no.lu yazı",
+   "url": "https://fiqh.islamonline.net/1160",
+   "dil": "ar",
+   "ozgun_metin": "وإلا فيمكن الأخذ بقول النخعي والثوري وهو ما روي عن الفاروق عمر",
+   "turkce_aktarim": "Aksi hâlde Nehaî, Sevrî ve Hz. Ömer’den gelen görüş alınabilir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "karadavi-ferd",
+   "eser": "karadavi-ridde",
+   "cilt_sayfa": "IslamOnline, 1160 no.lu yazı",
+   "url": "https://fiqh.islamonline.net/1160",
+   "dil": "ar",
+   "ozgun_metin": "إن إعطاء عامة الأفراد حق الحكم على شخص ما بالردة، ثم الحكم عليه باستحقاق العقوبة، وتحديدها بأنها القتل لا غير، وتنفيذ ذلك بلا هوادة &#8211; يحمل خطورة شديدة على دماء الناس وأموالهم وأعراضهم",
+   "turkce_aktarim": "Kişilere hüküm verme ve uygulama hakkı tanımak büyük tehlikedir.",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ince-peygamber",
+   "eser": "ince-irtidat-tubitak",
+   "cilt_sayfa": "TÜBİTAK Ansiklopedi “İrtidat” maddesi (Habertürk aktarımı)",
+   "url": "https://www.haberturk.com/tubitak-ansiklopedi/irtidat-nedir",
+   "dil": "tr",
+   "ozgun_metin": "sadece dinden döndüğü için bir insanın cezalandırıldığına dair örnek bulunmamaktadır",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "ince-bugun",
+   "eser": "ince-irtidat-tubitak",
+   "cilt_sayfa": "TÜBİTAK Ansiklopedi “İrtidat” maddesi (Habertürk aktarımı)",
+   "url": "https://www.haberturk.com/tubitak-ansiklopedi/irtidat-nedir",
+   "dil": "tr",
+   "ozgun_metin": "halen tartışılan bir konudur",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "irmakli-ayet",
+   "eser": "irmakli-irtidat-2021",
+   "cilt_sayfa": "sy. 1 (2021)",
+   "url": "https://dergipark.org.tr/en/download/article-file/2515979",
+   "dil": "tr",
+   "ozgun_metin": "mürtedin cezası hususunda dünyevî bir hükümden bahsedilmediği dikkat çekmektedir",
+   "turkce_aktarim": "",
+   "dogrulama": "pdf-metninden-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "irmakli-saf",
+   "eser": "irmakli-irtidat-2021",
+   "cilt_sayfa": "sy. 1 (2021)",
+   "url": "https://dergipark.org.tr/en/download/article-file/2515979",
+   "dil": "tr",
+   "ozgun_metin": "sadece bir din değiştirme değil, toplumunu, tarafını, devletini değiştirme durumu yaşanmaktadır",
+   "turkce_aktarim": "",
+   "dogrulama": "pdf-metninden-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "irmakli-sonuc",
+   "eser": "irmakli-irtidat-2021",
+   "cilt_sayfa": "sy. 1 (2021)",
+   "url": "https://dergipark.org.tr/en/download/article-file/2515979",
+   "dil": "tr",
+   "ozgun_metin": "ölüm cezasının inkârın yanında ifsadın sonucu olarak uygulandığını, söz konusu uygulamada dinini terk etmekten öte Müslümanlara karşı savaşması gibi sebeplerin etkin olduğunu söylemek mümkündür",
+   "turkce_aktarim": "",
+   "dogrulama": "pdf-metninden-kopyalandi",
+   "notlar": ""
+  },
+  {
+   "id": "irmakli-ittifak",
+   "eser": "irmakli-irtidat-2021",
+   "cilt_sayfa": "sy. 1 (2021)",
+   "url": "https://dergipark.org.tr/en/download/article-file/2515979",
+   "dil": "tr",
+   "ozgun_metin": "Müslümanlar aleyhine fiilen girişimde bulunan mürtedin cezalandırılması konusunda ittifak edilmekle beraber",
+   "turkce_aktarim": "",
+   "dogrulama": "pdf-metninden-kopyalandi",
+   "notlar": ""
+  }
+ ],
+ "bulunamayanlar": [
+  {
+   "konu": "TDV İslâm Ansiklopedisi “İrtidad / Ridde” maddeleri",
+   "neden": "Site 403 döndürdü; açılamadı."
+  },
+  {
+   "konu": "Diyanet Din İşleri Yüksek Kurulu’nun mürtedin cezası hakkında resmî kararı",
+   "neden": "Aramalarda kurula ait bir karar sayfası çıkmadı; yalnız bir kurul üyesinin kişisel makalesi bulundu."
+  },
+  {
+   "konu": "Şeltût’un kitabının kendisi",
+   "neden": "Açılamadı; söz Mısır Dârü’l-İftâ yazısından aktarıldı."
+  },
+  {
+   "konu": "Abdürrezzâk 19895 (Hz. Ömer, Tüster rivayeti) için sıhhat hükmü",
+   "neden": "Açılan sayfalarda bir âlimin hükmü görülmedi."
+  },
+  {
+   "konu": "Bugün hangi ülkelerin yasasında ceza bulunduğu (Pew)",
+   "neden": "pewresearch.org 403 döndürdü; sayı sayfaya yazılmadı."
+  },
+  {
+   "konu": "sunnah.com",
+   "neden": "403 döndürdü; hadis metinleri shamela.ws’deki baskılardan alındı."
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+﻿import {shamela} from './al.mjs';const [,,k,...p]=process.argv;for(const s of p){const r=await shamela(k,s);console.log('\n## '+k+'/'+s+' '+r.baslik.slice(0,90)+'\n'+r.metin.replace(/[\u064B-\u0652\u0670]/g,'').split('\n').filter(x=>!/^\(\S{1,3}\)/.test(x)).join('\n'))}

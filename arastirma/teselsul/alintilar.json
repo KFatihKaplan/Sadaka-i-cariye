@@ -1,0 +1,572 @@
+{
+  "kayitlar": [
+    {
+      "id": "tanim",
+      "eser": "dusturul-ulema",
+      "yer": "c. 1, s. 198",
+      "url": "https://shamela.ws/book/7038/192",
+      "dil": "ar",
+      "ozgun_metin": "وَفِي الِاصْطِلَاح ترَتّب أُمُور غير متناهية مجتمعة فِي الْوُجُود",
+      "turkce_aktarim": "Terim olarak: birlikte var olan sonsuz şeylerin bir sıra içinde dizilmesi.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "tatbik-elestiri-dustur",
+      "eser": "dusturul-ulema",
+      "yer": "c. 1, s. 198",
+      "url": "https://shamela.ws/book/7038/192",
+      "dil": "ar",
+      "ozgun_metin": "وَفِيه أَن التَّضْعِيف من خَواص الْأَعْدَاد المتناهية ففرضه فِي الْأُمُور الْغَيْر المتناهية فرض محَال فَجَاز أَن يسْتَلْزم محالا آخر وَهُوَ تناهي غير المتناهي",
+      "turkce_aktarim": "Katlama sonlu sayılara özgüdür; sonsuza uygulamak imkânsız bir varsayımdır.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "iktisad-kiyas",
+      "eser": "el-iktisad",
+      "yer": "s. 24",
+      "url": "https://shamela.ws/book/9217/16",
+      "dil": "ar",
+      "ozgun_metin": "كل حادث فلحدوثه سبب، والعالم حادث فيلزم منه إن له سبباً",
+      "turkce_aktarim": "Her hâdisin bir sebebi vardır; âlem hâdistir; öyleyse bir sebebi vardır.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "iktisad-hadis",
+      "eser": "el-iktisad",
+      "yer": "s. 25",
+      "url": "https://shamela.ws/book/9217/17",
+      "dil": "ar",
+      "ozgun_metin": "فانا نعني بالحادث ما كان معدوماً ثم صار موجوداً",
+      "turkce_aktarim": "Hâdis: yokken sonra var olan.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "iktisad-muraccih",
+      "eser": "el-iktisad",
+      "yer": "s. 25",
+      "url": "https://shamela.ws/book/9217/17",
+      "dil": "ar",
+      "ozgun_metin": "والحاصل أن المعدوم المستمر العدم لا يتبدل عدمه بالوجود ما لم يتحقق أمر من الأمور يرجح جانب الوجود على استمرار العدم",
+      "turkce_aktarim": "Yok olan şey, varlığını yokluğuna tercih ettiren bir şey olmadıkça var olmaz.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "iktisad-teselsul",
+      "eser": "el-iktisad",
+      "yer": "s. 30",
+      "url": "https://shamela.ws/book/9217/22",
+      "dil": "ar",
+      "ozgun_metin": "ندعي أن السبب الذي أثبتناه لوجود العالم قديم فإنه لو كان حادثاً لافتقر إلى سبب آخر، وكذلك السبب الآخر ويتسلسل إما إلى غير نهاية وهو محال، وإما أن ينتهي إلى قديم لا محالة يقف عنده وهو الذي نطلبه ونسميه صانع العالم",
+      "turkce_aktarim": "Âlemin sebebi hâdis olsaydı başka sebebe muhtaç olurdu; zincir ya sonsuza gider (muhal) ya da kadîm bir varlıkta durur.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "iktisad-kadim",
+      "eser": "el-iktisad",
+      "yer": "s. 30",
+      "url": "https://shamela.ws/book/9217/22",
+      "dil": "ar",
+      "ozgun_metin": "ولا نعني بقولنا قديم إلا أن وجوده غير مسبوق بعدم",
+      "turkce_aktarim": "Kadîm derken yalnız, varlığından önce yokluk bulunmamasını kastederiz.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "iktisad-gecmis",
+      "eser": "el-iktisad",
+      "yer": "s. 28",
+      "url": "https://shamela.ws/book/9217/20",
+      "dil": "ar",
+      "ozgun_metin": "أن ذلك لو ثبت لكان قد انقضى ما لا نهاية له، ووقع الفراغ منه وانتهى، ولا فرق بين قولنا انقضى ولا بين قولنا انتهى ولا بين قولنا تناهى، فيلزم أن يقال قد تناهى ما لا يتناهى، ومن المحال البين أن يتناهى ما لا يتناهى وأن ينتهي وينقضي ما لا يتناهى",
+      "turkce_aktarim": "Başlangıçsız olaylar varsa sonsuz olan bitmiş olur; bitmeyenin bitmesi açık bir imkânsızlıktır.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "tehafut-ilk",
+      "eser": "tehafutul-felasife",
+      "yer": "s. 155 (4. mesele)",
+      "url": "https://shamela.ws/book/11055/65",
+      "dil": "ar",
+      "ozgun_metin": "وإن كان العالم موجوداً بنفسه لا علة له فقد ظهر المبدأ الأول، فإنا لم نعن به إلا موجوداً لا علة له، وهو ثابت بالضرورة",
+      "turkce_aktarim": "(Filozofların sözü) Âlem kendi başına, sebepsiz varsa ilk ilke yine ortaya çıkmış olur; sebebi olmayan bir varlık zorunlu olarak sabittir.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "tehafut-sifat",
+      "eser": "tehafutul-felasife",
+      "yer": "s. 156 (4. mesele)",
+      "url": "https://shamela.ws/book/11055/66",
+      "dil": "ar",
+      "ozgun_metin": "والمقصود أن موجوداً لا علة لوجوده ثابت بالضرورة والاتفاق. وإنما الخلاف في الصفات وهو الذي نعنيه بالمبدأ الأول",
+      "turkce_aktarim": "(Filozofların sözü) Sebebi olmayan bir varlık zorunlu olarak ve ittifakla sabittir; ihtilaf yalnız sıfatlardadır.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "tehafut-itiraz",
+      "eser": "tehafutul-felasife",
+      "yer": "s. 156 (4. mesele)",
+      "url": "https://shamela.ws/book/11055/66",
+      "dil": "ar",
+      "ozgun_metin": "وإذا جاز أن يدخل في الوجود ما لا نهاية له فلم يبعد أن يكون بعضها علة للبعض، وينتهي من الطرف الأخير إلى معلول لا معلول له، ولا ينتهي من الجانب الآخر إلى علة لا علة لها",
+      "turkce_aktarim": "Sonsuz olan varlığa girebiliyorsa bir kısmının ötekine sebep olması da uzak görülmez.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "tehafut-toplam",
+      "eser": "tehafutul-felasife",
+      "yer": "s. 158 (4. mesele)",
+      "url": "https://shamela.ws/book/11055/68",
+      "dil": "ar",
+      "ozgun_metin": "وليس كل ما صدق على الآحاد يلزم أن يصدق على المجموع، إذ يصدق على كل واحد أنه واحد وأنه بعض وأنه جزء ولا يصدق على المجموع",
+      "turkce_aktarim": "Tek tek parçalar için doğru olan, toplam için doğru olmak zorunda değildir.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "tehafut-sonuc",
+      "eser": "tehafutul-felasife",
+      "yer": "s. 158 (4. mesele)",
+      "url": "https://shamela.ws/book/11055/68",
+      "dil": "ar",
+      "ozgun_metin": "فتبين أن من يجوز حوادث لا أول لها، وهي صور العناصر الأربعة والمتغيرات، فلا يتمكن من إنكار علل لا نهاية لها",
+      "turkce_aktarim": "Başlangıçsız olayları mümkün gören, sonsuz sebepleri inkâr edemez.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "razi-toplam",
+      "eser": "mealimu-usulid-din",
+      "yer": "s. 44",
+      "url": "https://shamela.ws/book/6372/22",
+      "dil": "ar",
+      "ozgun_metin": "والتسلسل إِلَى غير النِّهَايَة بَاطِل لِأَن ذَلِك الْمَجْمُوع مفتقر إِلَى كل وَاحِد من تِلْكَ الْآحَاد وكل وَاحِد مِنْهُمَا مُمكن والمفتقر إِلَى الْمُمكن أولى بالإمكان فَذَلِك الْمَجْمُوع مُمكن وَله مُؤثر",
+      "turkce_aktarim": "Sonsuz zincir bâtıldır; çünkü toplam, her biri mümkün olan parçalara muhtaçtır; öyleyse toplam da mümkündür ve bir etkileyeni vardır.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "razi-harici",
+      "eser": "mealimu-usulid-din",
+      "yer": "s. 44",
+      "url": "https://shamela.ws/book/6372/22",
+      "dil": "ar",
+      "ozgun_metin": "وَإِمَّا أَن يكون الْمُؤثر فِي ذَلِك الْمَجْمُوع أمرا خَارِجا عَن ذَلِك الْمَجْمُوع لَكِن من الْمَعْلُوم أَن الْخَارِج عَن كل الممكنات لَا يكون مُمكنا بل يكون وَاجِبا وَحِينَئِذٍ يلْزم انْتِهَاء جَمِيع الممكنات لذاتها إِلَى وجود وَاجِب الْوُجُود لذاته وَهُوَ الْمَطْلُوب",
+      "turkce_aktarim": "Etkileyen, toplamın dışında olmalıdır; bütün mümkünlerin dışında olan ise mümkün değil, zorunludur.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-tur",
+      "eser": "kurtubi",
+      "yer": "c. 17, s. 74",
+      "url": "https://shamela.ws/book/20855/6341",
+      "dil": "ar",
+      "ozgun_metin": "قَالَ ابْنُ عَبَّاسٍ «١»: مِنْ غَيْرِ رَبٍّ خَلَقَهُمْ وَقَدَّرَهُمْ",
+      "turkce_aktarim": "İbn Abbas: Onları yaratan ve ölçüp biçen bir Rab olmadan mı?",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-tur2",
+      "eser": "kurtubi",
+      "yer": "c. 17, s. 74",
+      "url": "https://shamela.ws/book/20855/6341",
+      "dil": "ar",
+      "ozgun_metin": "وَقِيلَ: مِنْ غَيْرِ أُمٍّ وَلَا أَبٍ، فَهُمْ كَالْجَمَادِ لَا يَعْقِلُونَ",
+      "turkce_aktarim": "Bir görüş: ana babasız, cansız varlıklar gibi mi yaratıldılar?",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-tur3",
+      "eser": "kurtubi",
+      "yer": "c. 17, s. 74",
+      "url": "https://shamela.ws/book/20855/6341",
+      "dil": "ar",
+      "ozgun_metin": "وَقَالَ ابْنُ كَيْسَانَ: أَمْ خُلِقُوا عَبَثًا وَتُرِكُوا سدى (مِنْ غَيْرِ شَيْءٍ) أي لغير شي فَ (مِنْ) بِمَعْنَى اللَّامِ",
+      "turkce_aktarim": "İbn Keysân: Boşuna mı yaratıldılar, bir amaç olmadan mı?",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "ibnkesir-tur",
+      "eser": "ibn-kesir",
+      "yer": "c. 7, s. 437",
+      "url": "https://shamela.ws/book/8473/3935",
+      "dil": "ar",
+      "ozgun_metin": "أوجدوا من غير موجد؟ أم هم أوجدوا أنفسهم؟ أي: لا هذا ولا هذا، بل الله هو الذي خلقهم وأنشأهم بعد أن لم يكونوا شيئا مذكورا",
+      "turkce_aktarim": "Var eden olmadan mı var oldular, yoksa kendilerini mi var ettiler? Ne o ne bu; onları Allah yarattı.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "ibnkesir-cubeyr",
+      "eser": "ibn-kesir",
+      "yer": "c. 7, s. 437",
+      "url": "https://shamela.ws/book/8473/3935",
+      "dil": "ar",
+      "ozgun_metin": "وجبير بن مطعم كان قد قدم على النبي ﷺ بعد وقعة بدر في فداء الأسارى، وكان إذ ذاك مشركا، وكان سماعه هذه الآية من هذه السورة من جملة ما حمله على الدخول في الإسلام بعد ذلك",
+      "turkce_aktarim": "Cübeyr o sırada müşrikti; bu ayeti işitmesi, sonradan İslam'a girmesini sağlayan şeylerdendi.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "razi-tur",
+      "eser": "razi",
+      "yer": "c. 28, s. 216",
+      "url": "https://shamela.ws/book/23635/5296",
+      "dil": "ar",
+      "ozgun_metin": "مَا الْمُرَادُ مِنْ قَوْلِهِ تَعَالَى: مِنْ غَيْرِ شَيْءٍ نَقُولُ فِيهِ وُجُوهٌ الْمَنْقُولُ مِنْهَا أَنَّهُمْ/ خُلِقُوا مِنْ غَيْرِ خَالِقٍ وَقِيلَ إِنَّهُمْ خُلِقُوا لَا لِشَيْءٍ عَبَثًا، وَقِيلَ إِنَّهُمْ خُلِقُوا مِنْ غَيْرِ أَبٍ وَأُمٍّ",
+      "turkce_aktarim": "Yaratıcısız, boşuna, ana babasız: “min gayri şey'” için aktarılan anlamlar.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-evvel",
+      "eser": "kurtubi",
+      "yer": "c. 17, s. 236",
+      "url": "https://shamela.ws/book/20855/6503",
+      "dil": "ar",
+      "ozgun_metin": "اخْتُلِفَ فِي مَعَانِي هَذِهِ الْأَسْمَاءِ وَقَدْ بَيَّنَّاهَا فِي الْكِتَابِ الْأَسْنَى. وَقَدْ شَرَحَهَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَرْحًا يُغْنِي عَنْ قَوْلِ كُلِّ قَائِلٍ، فَقَالَ فِي صَحِيحِ مُسْلِمٍ مِنْ حَدِيثِ أَبِي هُرَيْرَةَ: (اللَّهُمَّ أَنْتَ الْأَوَّلُ فليس قبلك شي",
+      "turkce_aktarim": "Bu isimlerin anlamında ihtilaf edildi; Resûlullah bunu açıkladı: Sen ilksin, senden önce hiçbir şey yoktur.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "teymiyye-iki",
+      "eser": "der-u-tearuz",
+      "yer": "c. 1, s. 321 (Reşâd Sâlim neşri)",
+      "url": "https://shamela.ws/book/21506/320",
+      "dil": "ar",
+      "ozgun_metin": "ولفظ التسلسل يراد به التسلسل في العلل والفاعلين والمؤثرات: بأن يكون للفاعل فاعل، وللفاعل فاعل إلى ما لا نهاية له، وهذا متفق على امتناعه بين العقلاء. والثاني: التسلسل في الآثار: بأن يكون الحدث الثاني موقوفا على حادث قبله، وذلك الحادث موقوف على حادث قبل ذلك، وهلم جراً، فهذا في جوازه قولان مشهوران للعقلاء، وأئمة السنة والحديث ـ مع كثير من النظار أهل الكلام والفلاسفة ـ يجوزون ذلك، وكثير من النظار وغيرهم يحيلون ذلك",
+      "turkce_aktarim": "Teselsül ya faillerde olur (imkânsızlığında ittifak vardır) ya da eserlerde, yani art arda gelen olaylarda olur (iki meşhur görüş vardır).",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "teymiyye-hadis",
+      "eser": "der-u-tearuz",
+      "yer": "c. 1, s. 363 (Reşâd Sâlim neşri)",
+      "url": "https://shamela.ws/book/21506/362",
+      "dil": "ar",
+      "ozgun_metin": "ولفظ التسلسل يراد به التسلسل في المؤثرات، وهو أن يكون للحادث فاعل وللفاعل فاعل، وهذا باطل بصريح العقل واتفاق العقلاء، وهذا هو التسلسل الذي أمر التبي صلى الله عليه وسلم بأن يستعاذ بالله منه، وأمر بالانتهاء عنه، وأن يقول القائل: آمنت بالله ورسله",
+      "turkce_aktarim": "Hadiste Allah'a sığınılması ve durulması istenen, faillerdeki bu teselsüldür.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "mazeri",
+      "eser": "serhu-sahihi-muslim",
+      "yer": "c. 2, s. 155",
+      "url": "https://shamela.ws/book/1711/399",
+      "dil": "ar",
+      "ozgun_metin": "أَنَّ الْخَوَاطِرَ عَلَى قِسْمَيْنِ فَأَمَّا الَّتِي لَيْسَتْ بِمُسْتَقِرَّةٍ وَلَا اجْتَلَبَتْهَا شُبْهَةٌ طَرَأَتْ فَهِيَ الَّتِي تُدْفَعُ بِالْإِعْرَاضِ عَنْهَا وَعَلَى هَذَا يُحْمَلُ الْحَدِيثُ وَعَلَى مِثْلِهَا يَنْطَلِقُ اسْمُ الْوَسْوَسَةِ فَكَأَنَّهُ لَمَّا كَانَ أَمْرًا طَارِئًا بِغَيْرِ أَصْلٍ دُفِعَ بغير نظر فى دليل اذلا أَصْلَ لَهُ يُنْظَرُ فِيهِ وَأَمَّا الْخَوَاطِرُ الْمُسْتَقِرَّةُ الَّتِي أَوْجَبَتْهَا الشُّبْهَةُ فَإِنَّهَا لَا تُدْفَعُ إِلَّا بِالِاسْتِدْلَالِ وَالنَّظَرِ فِي إِبْطَالِهَا",
+      "turkce_aktarim": "Vesvese iki türlüdür: Kökü olmayan, yüz çevirerek savılır; bir şüpheden doğup yerleşen ise ancak delil ve düşünmeyle giderilir.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "ibnhacer-tevhid",
+      "eser": "fethul-bari",
+      "yer": "c. 13, s. 410",
+      "url": "https://shamela.ws/book/1673/7841",
+      "dil": "ar",
+      "ozgun_metin": "وَهِيَ أَصَرْحُ فِي الرَّدِّ عَلَى مَنْ أَثْبَتَ حَوَادِثَ لَا أَوَّلَ لَهَا مِنْ رِوَايَةِ الْبَابِ، وَهِيَ مِنْ مُسْتَشْنَعِ الْمَسَائِلِ الْمَنْسُوبَةِ لِابْنِ تَيْمِيَّةَ، وَوَقَفْتُ فِي كَلَامٍ لَهُ عَلَى هَذَا الْحَدِيثِ، يُرَجِّحُ الرِّوَايَةَ الَّتِي فِي هَذَا الْبَابِ عَلَى غَيْرِهَا، مَعَ أَنَّ قَضِيَّةَ الْجَمْعِ بَيْنَ الرِّوَايَتَيْنِ تَقْتَضِي حَمْلَ هَذِهِ عَلَى الَّتِي فِي بَدْءِ الْخَلْقِ لَا الْعَكْسَ",
+      "turkce_aktarim": "Bu lafız, başlangıçsız olaylar bulunduğunu söyleyenlere karşı daha açıktır; bu, İbn Teymiyye'ye nispet edilen yadırganmış meselelerdendir. O, öteki lafzı tercih eder; oysa iki rivayeti uzlaştırmak, ötekini buna göre anlamayı gerektirir.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "ibnhacer-hudus",
+      "eser": "fethul-bari",
+      "yer": "c. 13, s. 410",
+      "url": "https://shamela.ws/book/1673/7841",
+      "dil": "ar",
+      "ozgun_metin": "وَاسْتُدِلَّ بِهِ عَلَى أَنَّ الْعَالَمَ حَادِثٌ؛ لِأَنَّ قَوْلَهُ: وَلَمْ يَكُنْ شَيْءٌ غَيْرُهُ ظَاهِرٌ فِي ذَلِكَ، فَإِنَّ كُلَّ شَيْءٍ سِوَى اللَّهِ وُجِدَ بَعْدَ أَنْ لَمْ يَكُنْ مَوْجُودًا",
+      "turkce_aktarim": "Hadis âlemin sonradan var olduğuna delil getirilmiştir; “başka hiçbir şey yoktu” sözü bunda açıktır.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "taftazani-tanim",
+      "eser": "serhul-makasid",
+      "yer": "c. 1, s. 164",
+      "url": "https://raw.githubusercontent.com/OpenITI/0800AH/master/data/0792IbnCumarTaftazani/0792IbnCumarTaftazani.SharhMaqasid/0792IbnCumarTaftazani.SharhMaqasid.ShamAY0033884-ara1",
+      "dil": "ar",
+      "ozgun_metin": "وهي أن يتراقى عروض العلية والمعلولية لا إلى نهاية بأن يكون كل ما هو معروض للعلية معروضا للمعلولية ولا ينتهي إلى ما تعرض له العلية دون المعلولية فإن كانت المعروضات متناهية فهو الدور بمرتبة إن كانا اثنتين وبمراتب إن كانت فوق الاثنتين وإلا فهو التسلسل",
+      "turkce_aktarim": "Sebep zincirinin, sebebi olmayan bir sebepte bitmeden sürmesi: sonluysa devir, değilse teselsül.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": "Metin OpenITI dijital nüshasından; basılı kitapla karşılaştırılmadı."
+    },
+    {
+      "id": "taftazani-toplam",
+      "eser": "serhul-makasid",
+      "yer": "c. 1, s. 165",
+      "url": "https://raw.githubusercontent.com/OpenITI/0800AH/master/data/0792IbnCumarTaftazani/0792IbnCumarTaftazani.SharhMaqasid/0792IbnCumarTaftazani.SharhMaqasid.ShamAY0033884-ara1",
+      "dil": "ar",
+      "ozgun_metin": "الأول أنه لو تسلسلت العلل والمعلولات من غير أن ينتهي إلى علة محضة لا يكون معلولا لشيء لكان هناك جملة هي نفس مجموع الممكنات الموجودة المعلول كل من آحادها لواحد منها",
+      "turkce_aktarim": "Birinci delil: Zincir bitmezse elimizde, her biri ötekinin eseri olan mümkünlerin toplamı olur.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": "Metin OpenITI dijital nüshasından; basılı kitapla karşılaştırılmadı."
+    },
+    {
+      "id": "taftazani-on",
+      "eser": "serhul-makasid",
+      "yer": "c. 1, s. 167",
+      "url": "https://raw.githubusercontent.com/OpenITI/0800AH/master/data/0792IbnCumarTaftazani/0792IbnCumarTaftazani.SharhMaqasid/0792IbnCumarTaftazani.SharhMaqasid.ShamAY0033884-ara1",
+      "dil": "ar",
+      "ozgun_metin": "لانم افتقار الجملة المفروضة إلى علة غير علل الآحاد وإنما يلزم لو كان لها وجود مغاير لوجودات الآحاد المعللة كل منها لعلته وقولهم أنها ممكن مجرد عبارة بل هي ممكنات تحقق كل منها بعلته فمن أين يلزم الافتقار إلى علة أخرى وهذا كالعشرة من الرجال لا يفتقر إلى غير علل الآحاد",
+      "turkce_aktarim": "Toplamın, tek tek parçaların sebepleri dışında bir sebebe muhtaç olduğunu kabul etmeyiz; on adamın toplamı da böyledir.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": "Metin OpenITI dijital nüshasından; basılı kitapla karşılaştırılmadı."
+    },
+    {
+      "id": "taftazani-tatbik",
+      "eser": "serhul-makasid",
+      "yer": "c. 1, s. 167-168",
+      "url": "https://raw.githubusercontent.com/OpenITI/0800AH/master/data/0792IbnCumarTaftazani/0792IbnCumarTaftazani.SharhMaqasid/0792IbnCumarTaftazani.SharhMaqasid.ShamAY0033884-ara1",
+      "dil": "ar",
+      "ozgun_metin": "ويسمى برهان التطبيق وعليه التعويل في كل ما يدعى تناهيه أنه لو وجدت سلسلة غير متناهية إلى علة محضة تنقص من طرفها المتناهي واحد فتحصل جملتان إحداهما من المعلول المحض والثانية من الذي فوقه ثم تطبق بينهما فإن وقع بإزاء كل جزء من التامة جزء من الناقصة لزم تساوي الكل والجزء وهو محال وإن لم يقع ولا يتصور ذلك إلا بأن يوجد جزء من التامة لا يكون بإذائه جزء من الناقصة لزم انقطاع الناقصة بالضرورة والتامة لا يزيد عليها إلا بواحد على ما هو المفروض فيلزم تناهيها",
+      "turkce_aktarim": "Burhân-ı tatbîk: Zincir ile bir eksiği eşleştirilir; ya parça bütüne eşit olur ya da zincir sonludur.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": "Metin OpenITI dijital nüshasından; basılı kitapla karşılaştırılmadı."
+    },
+    {
+      "id": "taftazani-sonsuz",
+      "eser": "serhul-makasid",
+      "yer": "c. 1, s. 168",
+      "url": "https://raw.githubusercontent.com/OpenITI/0800AH/master/data/0792IbnCumarTaftazani/0792IbnCumarTaftazani.SharhMaqasid/0792IbnCumarTaftazani.SharhMaqasid.ShamAY0033884-ara1",
+      "dil": "ar",
+      "ozgun_metin": "وحاصل الاعتراض أنا نختار أنه يقع بإزاء كل جزء من التامة جزء من الناقصة ولانم لزوم تساويهما فإن ذلك كما يكون للتساوي فقد يكون لعدم التناهي",
+      "turkce_aktarim": "İtiraz: Birebir eşleşme eşitlikten olabileceği gibi sonsuzluktan da olabilir.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": "Metin OpenITI dijital nüshasından; basılı kitapla karşılaştırılmadı."
+    },
+    {
+      "id": "taftazani-hak",
+      "eser": "serhul-makasid",
+      "yer": "c. 1, s. 169",
+      "url": "https://raw.githubusercontent.com/OpenITI/0800AH/master/data/0792IbnCumarTaftazani/0792IbnCumarTaftazani.SharhMaqasid/0792IbnCumarTaftazani.SharhMaqasid.ShamAY0033884-ara1",
+      "dil": "ar",
+      "ozgun_metin": "والحق أن تحصيل الجملتين من سلسلة واحدة ثم مقابلة جزء من هذه بجزء من تلك إنما هو بحسب العقل دون الخارج فإن كفى في تمام الدليل حكم العقل بأنه لا بد أن يقع بإزاء كل جزء جزء أو لا يقع فالدليل جار في الأعداد وفي الموجودات المتعاقبة والمجتمعة المترتبة وغير المترتبة لأن للعقل أن يفرض ذلك في الكل وإن لم يكف ذلك بل اشتراط ملاحظة إجراء الجملتين على التفصيل لم يتم الدليل في الموجودات المترتبة فضلا عما عداها",
+      "turkce_aktarim": "Doğrusu, eşleştirme dışarıda değil akıldadır; akla bu yeterliyse delil sayılara da uygulanır, yetmiyorsa sıralı varlıklarda bile tamamlanmaz.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": "Metin OpenITI dijital nüshasından; basılı kitapla karşılaştırılmadı."
+    },
+    {
+      "id": "hume-yirmi",
+      "eser": "hume-diyaloglar",
+      "yer": "IX. bölüm",
+      "url": "https://www.gutenberg.org/ebooks/4583",
+      "dil": "en",
+      "ozgun_metin": "Did I show you the particular causes of each individual in a collection of twenty particles of matter, I should think it very unreasonable, should you afterwards ask me, what was the cause of the whole twenty. This is sufficiently explained in explaining the cause of the parts.",
+      "turkce_aktarim": "Yirmi parçacığın her birinin sebebini gösterdiysem bir de yirmisinin birden sebebini sormak makul olmaz.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hume-evren",
+      "eser": "hume-diyaloglar",
+      "yer": "IX. bölüm",
+      "url": "https://www.gutenberg.org/ebooks/4583",
+      "dil": "en",
+      "ozgun_metin": "why may not the material universe be the necessarily existent Being, according to this pretended explication of necessity?",
+      "turkce_aktarim": "Zorunlu varlık neden maddi evrenin kendisi olmasın?",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hume-ezeli",
+      "eser": "hume-diyaloglar",
+      "yer": "IX. bölüm",
+      "url": "https://www.gutenberg.org/ebooks/4583",
+      "dil": "en",
+      "ozgun_metin": "How can any thing, that exists from eternity, have a cause, since that relation implies a priority in time, and a beginning of existence?",
+      "turkce_aktarim": "Ezelden beri var olanın nasıl sebebi olabilir?",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-russell",
+      "eser": "sep-kozmolojik",
+      "yer": "§5.2",
+      "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+      "dil": "en",
+      "ozgun_metin": "Bertrand Russell denies that the universe needs an explanation ( premise 2 ); it just is.",
+      "turkce_aktarim": "Russell, evrenin açıklamaya ihtiyacı olmadığını söyler: Evren vardır, o kadar.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-terkip",
+      "eser": "sep-kozmolojik",
+      "yer": "§5.2",
+      "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+      "dil": "en",
+      "ozgun_metin": "Sometimes the totality has the same quality as the parts because of the nature of the parts invoked—the wall is brick (composed of baked clay) because it is built of bricks",
+      "turkce_aktarim": "Bazen bütün, parçaların doğası gereği onlarla aynı özelliği taşır: tuğladan duvar tuğladır.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-rowe",
+      "eser": "sep-kozmolojik",
+      "yer": "§5.3 (Rowe'dan)",
+      "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+      "dil": "en",
+      "ozgun_metin": "For it is one thing for there to be an explanation of the existence of each dependent being and quite another thing for there to be an explanation of why there are dependent beings at all.",
+      "turkce_aktarim": "Her bağımlı varlığın açıklanması başka, bağımlı varlıkların neden bulunduğunun açıklanması başkadır.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-oberle",
+      "eser": "sep-kozmolojik",
+      "yer": "§5.3",
+      "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+      "dil": "en",
+      "ozgun_metin": "if each of the contingent facts is explained by or grounded in other contingent facts, even to infinity, then the plurality of contingent facts is explained.",
+      "turkce_aktarim": "Oberle: Her biri ötekiyle açıklanıyorsa, sonsuza dek de gitse, hepsi açıklanmış olur.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-kaba-olgu",
+      "eser": "sep-kozmolojik",
+      "yer": "§5.1",
+      "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+      "dil": "en",
+      "ozgun_metin": "is the brute fact of the universe any more unacceptable as a complete explanation than the brute fact of a necessary being such as God?",
+      "turkce_aktarim": "Evrenin “öylece var olması”, zorunlu bir varlığın öylece var olmasından daha mı kabul edilemez?",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-cantor",
+      "eser": "sep-kozmolojik",
+      "yer": "§8.2",
+      "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+      "dil": "en",
+      "ozgun_metin": "They see the fact that an infinite set can be put into one-to-one correspondence with one of its own proper subsets as one of the defining characteristics of an infinite set, not an absurdity.",
+      "turkce_aktarim": "Matematikçiler, sonsuz kümenin kendi parçasıyla eşleşmesini saçmalık değil sonsuzluğun tanımlayıcı özelliği sayar.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-gecmis",
+      "eser": "sep-kozmolojik",
+      "yer": "§8.3 (Morriston'dan)",
+      "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+      "dil": "en",
+      "ozgun_metin": "Why couldn't there have been an infinite series of years in which there was no first year?",
+      "turkce_aktarim": "İlk yılı olmayan sonsuz bir yıllar dizisi neden olamasın?",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-kuantum",
+      "eser": "sep-kozmolojik",
+      "yer": "§8.1",
+      "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+      "dil": "en",
+      "ozgun_metin": "quantum events are not completely devoid of causal conditions.",
+      "turkce_aktarim": "Craig: Kuantum olayları da sebep niteliğindeki şartlardan tümüyle yoksun değildir.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-kuantum-itiraz",
+      "eser": "sep-kozmolojik",
+      "yer": "§8.1",
+      "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+      "dil": "en",
+      "ozgun_metin": "On the quantum level, the connection between cause and effect, if not entirely broken, is to some extent loosened.",
+      "turkce_aktarim": "Kuantum düzeyinde sebep-sonuç bağı kopmasa bile bir ölçüde gevşer.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-hangi-tanri",
+      "eser": "sep-kozmolojik",
+      "yer": "§10",
+      "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+      "dil": "en",
+      "ozgun_metin": "even if the cosmological argument is sound or cogent, the difficult task remains to show, as part of natural theology, whether the being to which the cosmological argument concludes is the God of religion, and if so, of which religion and what properties it might have.",
+      "turkce_aktarim": "Delil sağlam olsa bile, vardığı varlığın dinin anlattığı Tanrı olup olmadığını göstermek ayrı ve zor bir iştir.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-tartismali",
+      "eser": "sep-kozmolojik",
+      "yer": "§10",
+      "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+      "dil": "en",
+      "ozgun_metin": "it is clear that every thesis and argument we have considered, whether in support or critical of the cosmological argument, is seriously contested.",
+      "turkce_aktarim": "Lehte ve aleyhte her tez ciddi biçimde tartışmalıdır.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-kelam",
+      "eser": "sep-kozmolojik",
+      "yer": "§1",
+      "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+      "dil": "en",
+      "ozgun_metin": "Islamic philosophy enriches the tradition, developing two types of arguments.",
+      "turkce_aktarim": "İslam felsefesi bu geleneği zenginleştirdi ve iki tür delil geliştirdi.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "ger-borc",
+      "eser": "sep-sonsuz-gerileme",
+      "yer": "§2",
+      "url": "https://plato.stanford.edu/entries/infinite-regress/",
+      "dil": "en",
+      "ozgun_metin": "But if the chain never ends, Anne ends up with a bag of sugar that doesn't seem to have come from anybody, as nobody has lost any bags of sugar—they all just borrowed it to pass it on.",
+      "turkce_aktarim": "Zincir hiç bitmezse Anne'in elinde kimseden gelmemiş görünen bir şeker torbası kalır.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "ger-bliss",
+      "eser": "sep-sonsuz-gerileme",
+      "yer": "§2",
+      "url": "https://plato.stanford.edu/entries/infinite-regress/",
+      "dil": "en",
+      "ozgun_metin": "If all we want is an account of why each thing exists, then it is benign; but if we want an account of why there are things at all, it is vicious.",
+      "turkce_aktarim": "Tek tek şeylerin neden var olduğunu soruyorsak sonsuz zincir zararsızdır; neden bir şeylerin var olduğunu soruyorsak kusurludur.",
+      "dogrulama": "indirilen sayfadan betikle kopyalandı",
+      "notlar": ""
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "ne": "TDV İslâm Ansiklopedisi teselsül, devir, burhân-ı tatbîk, imkân, hudûs, isbât-ı vâcib maddeleri",
+      "neden": "Site otomatik isteği engelledi (Cloudflare); içeriği görülmediği için kullanılmadı."
+    },
+    {
+      "ne": "sunnah.com hadis sayfaları",
+      "neden": "Tarayıcı doğrulaması istedi; metin Shamela Sultâniyye nüshasından alındı."
+    },
+    {
+      "ne": "Cürcânî, et-Ta‘rîfât (kendi sayfası)",
+      "neden": "Shamela sayfası bulunamadı; tanım Destûru'l-ulemâ'dan verildi."
+    },
+    {
+      "ne": "Russell-Copleston tartışmasının özgün metni",
+      "neden": "Telifli; Stanford Felsefe Ansiklopedisi üzerinden özetlendi."
+    }
+  ]
+}

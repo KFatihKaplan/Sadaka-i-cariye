@@ -14,7 +14,7 @@ interface Props {
 const { konu } = Astro.props;
 const v = konu.data;
 const bolumAdi = BOLUMLER.find((b) => b.id === v.bolum)!.ad;
-const GORSEL_ADLARI = { 'zaman-cizgisi': 'Zaman çizgisi', domino: 'Domino animasyonu', agac: 'Tıkladıkça açılan ağaç' } as const;
+const gorselAdi = v.gorsel.ad ?? (v.gorsel.tur === 'zaman-cizgisi' ? 'Zaman çizgisi' : 'Etkileşimli görsel');
 ---
 
 <Kart href={yol(konuYolu(konu))} bolum={v.bolum} ustEtiket={bolumAdi}>
@@ -23,7 +23,7 @@ const GORSEL_ADLARI = { 'zaman-cizgisi': 'Zaman çizgisi', domino: 'Domino anima
     {v.dayanaklar.map((tur) => <li><DayanakEtiketi tur={tur} /></li>)}
     {taslaklarGorunur && v.durum !== 'onayli' && <li><DurumRozeti durum={v.durum} /></li>}
   </ul>
-  {v.gorsel.tur !== 'yok' && <span class="gorsel"><Ikon ad={v.gorsel.tur} />{GORSEL_ADLARI[v.gorsel.tur]}</span>}
+  {v.gorsel.tur !== 'yok' && <span class="gorsel"><Ikon ad={v.gorsel.tur} />{gorselAdi}</span>}
 </Kart>
 
 <style>

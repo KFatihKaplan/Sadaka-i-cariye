@@ -1,0 +1,123 @@
+{
+  "konu": "zina",
+  "kayitlar": [
+    {
+      "id": "mugni-haram",
+      "eser": "el-mugni",
+      "cilt_sayfa": "c. 9, s. 34",
+      "url": "https://shamela.ws/book/8463/3948",
+      "ozgun_metin": "الزِّنَى حَرَامٌ، وَهُوَ مِنْ الْكَبَائِرِ الْعِظَامِ بِدَلِيلِ قَوْلِ اللَّهِ تَعَالَى: {وَلا تَقْرَبُوا الزِّنَا إِنَّهُ كَانَ فَاحِشَةً وَسَاءَ سَبِيلا",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Zina haramdır ve büyük günahlardandır."
+    },
+    {
+      "id": "ibn-rusd-tanim",
+      "eser": "bidayetul-muctehid",
+      "cilt_sayfa": "c. 4, s. 215",
+      "url": "https://shamela.ws/book/21739/903",
+      "ozgun_metin": "فَأَمَّا الزِّنَى فَهُوَ كُلُّ وَطْءٍ وَقَعَ عَلَى غَيْرِ نِكَاحٍ، وَلَا شُبْهَةِ نِكَاحٍ، وَلَا مِلْكِ يَمِينٍ. وَهَذَا مُتَّفَقٌ عَلَيْهِ بِالْجُمْلَةِ مِنْ عُلَمَاءِ الْإِسْلَامِ",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Zina; nikâh, nikâh şüphesi ve mülk-i yemin dışında gerçekleşen her cinsel ilişkidir. Bunda genel olarak ittifak vardır."
+    },
+    {
+      "id": "ibn-rusd-bekar",
+      "eser": "bidayetul-muctehid",
+      "cilt_sayfa": "c. 4, s. 219",
+      "url": "https://shamela.ws/book/21739/906",
+      "ozgun_metin": "وَأَمَّا الْأَبْكَارُ فَإِنَّ الْمُسْلِمِينَ أَجْمَعُوا عَلَى أَنَّ حَدَّ الْبِكْرِ فِي الزِّنَى جَلْدُ مِائَةً؛ لِقَوْلِهِ تَعَالَى: {الزَّانِيَةُ وَالزَّانِي فَاجْلِدُوا كُلَّ وَاحِدٍ مِنْهُمَا مِائَةَ جَلْدَةٍ} [النور: ٢] . وَاخْتَلَفُوا فِي التَّغْرِيبِ مَعَ الْجَلْدِ؛ فَقَالَ أَبُو حَنِيفَةَ وَأَصْحَابُهُ: لَا تَغْرِيبَ أَصْلًا، وَقَالَ الشَّافِعِيُّ: لَا بُدَّ مِنَ التَّغْرِيبِ مَعَ الْجَلْدِ لِكُلِّ زَانٍ ذَكَرًا كَانَ أَوْ أُنْثَى، حُرًّا كَانَ أَوْ عَبْدًا. وَقَالَ مَالِكٌ: يُغَرَّبُ الرَّجُلُ، وَلَا تُغَرَّبُ الْمَرْأَةُ",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Bekârın cezasının yüz değnek olduğunda icmâ vardır; sürgünde ayrılık vardır."
+    },
+    {
+      "id": "ibn-rusd-recm",
+      "eser": "bidayetul-muctehid",
+      "cilt_sayfa": "c. 4, s. 218",
+      "url": "https://shamela.ws/book/21739/905",
+      "ozgun_metin": "فَإِنَّ الْمُسْلِمِينَ أَجْمَعُوا عَلَى أَنَّ حَدَّهُمُ الرَّجْمُ إِلَّا فِرْقَةً مِنْ أَهْلِ الْأَهْوَاءِ فَإِنَّهُمْ رَأَوْا أَنَّ حَدَّ كُلِّ زَانٍ الْجَلْدُ، وَإِنَّمَا صَارَ الْجُمْهُورُ لِلرَّجْمِ؛ لِثُبُوتِ أَحَادِيثِ الرَّجْمِ",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Evlenmiş olanın cezasının recm olduğunda, heva ehlinden bir grup dışında, Müslümanlar icmâ etmiştir; cumhur bunu recm hadislerine dayandırır."
+    },
+    {
+      "id": "mugni-recm-harici",
+      "eser": "el-mugni",
+      "cilt_sayfa": "c. 9, s. 35",
+      "url": "https://shamela.ws/book/8463/3949",
+      "ozgun_metin": "وَهَذَا قَوْلُ عَامَّةِ أَهْلِ الْعِلْمِ مِنْ الصَّحَابَةِ، وَالتَّابِعِينَ، وَمَنْ بَعْدَهُمْ مِنْ عُلَمَاءِ الْأَمْصَارِ فِي جَمِيعِ الْأَعْصَارِ، وَلَا نَعْلَمُ فِيهِ مُخَالِفًا إلَّا الْخَوَارِجَ، فَإِنَّهُمْ قَالُوا: الْجَلْدُ لِلْبِكْرِ وَالثَّيِّبِ",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Recm, ilim ehlinin genelinin görüşüdür; Hâricîler dışında bir muhalif bilmiyoruz; onlar değneğin bekâr için de evli için de geçerli olduğunu söyledi."
+    },
+    {
+      "id": "mugni-surgun",
+      "eser": "el-mugni",
+      "cilt_sayfa": "c. 9, s. 42",
+      "url": "https://shamela.ws/book/8463/3956",
+      "ozgun_metin": "وَإِذَا زَنَى الْحُرُّ الْبِكْرُ، جُلِدَ مِائَةً، وَغُرِّبَ عَامًا",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Hür bekâr zina ederse yüz değnek vurulur ve bir yıl sürgün edilir."
+    },
+    {
+      "id": "ibn-rusd-dort-sahit",
+      "eser": "bidayetul-muctehid",
+      "cilt_sayfa": "c. 4, s. 223",
+      "url": "https://shamela.ws/book/21739/910",
+      "ozgun_metin": "فَإِنَّ الْعُلَمَاءَ اتَّفَقُوا عَلَى أَنَّهُ يَثْبُتُ الزِّنَى بِالشُّهُودِ، وَأَنَّ الْعَدَدَ الْمُشْتَرَطَ فِي الشُّهُودِ أَرْبَعَةٌ بِخِلَافِ سَائِرِ الْحُقُوقِ؛ لِقَوْلِهِ تَعَالَى: {ثُمَّ لَمْ يَأْتُوا بِأَرْبَعَةِ شُهَدَاءَ} [النور: ٤] ، وَأَنَّ مِنْ صِفَتِهِمْ أَنْ يَكُونُوا عُدُولًا. وَأَنَّ مِنْ شَرْطِ هَذِهِ الشَّهَادَةِ أَنْ تَكُونَ بِمُعَايَنَةِ […] وَالظَّاهِرُ مِنَ الشَّرْعِ قَصْدُهُ إِلَى التَّوَثُّقِ فِي ثُبُوتِ هَذَا الْحَدِّ أَكْثَرَ مِنْهُ فِي سَائِرِ الْحُدُودِ",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Zinanın ispatı için dört âdil şahit şarttır. Şeriatın bu cezanın ispatını diğer hadlerden daha sıkı tutmak istediği görülür."
+    },
+    {
+      "id": "mugni-imam",
+      "eser": "el-mugni",
+      "cilt_sayfa": "c. 9, s. 52",
+      "url": "https://shamela.ws/book/8463/3966",
+      "ozgun_metin": "الْأَصْلَ تَفْوِيضُ الْحَدِّ إلَى الْإِمَامِ",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Asıl olan, had cezasının devlet başkanına bırakılmasıdır.",
+      "notlar": "Bağlam: efendinin köleye had uygulaması tartışması; asıl kural olarak söylenir."
+    },
+    {
+      "id": "mugni-mukrehe",
+      "eser": "el-mugni",
+      "cilt_sayfa": "c. 9, s. 59",
+      "url": "https://shamela.ws/book/8463/3973",
+      "ozgun_metin": "وَلَا حَدَّ عَلَى مُكْرَهَةٍ فِي قَوْلِ عَامَّةِ أَهْلِ الْعِلْمِ. رُوِيَ ذَلِكَ عَنْ عُمَرَ، وَالزُّهْرِيِّ، وَقَتَادَةَ، وَالثَّوْرِيِّ، وَالشَّافِعِيِّ، وَأَصْحَابِ الرَّأْيِ. وَلَا نَعْلَمُ فِيهِ مُخَالِفًا؛ وَذَلِكَ لِقَوْلِ رَسُولِ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ -: «عُفِيَ لِأُمَّتِي عَنْ الْخَطَأِ، وَالنِّسْيَانِ، وَمَا اُسْتُكْرِهُوا عَلَيْهِ",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Zorlanan kadına ceza yoktur; bunda bir muhalif bilmiyoruz."
+    },
+    {
+      "id": "nevevi-mecazi-zina",
+      "eser": "serhu-sahihi-muslim",
+      "cilt_sayfa": "c. 16, s. 206",
+      "url": "https://shamela.ws/book/1711/3697",
+      "ozgun_metin": "معنى الحديث أن بن آدم قدر عليه نصيب من الزنى فَمِنْهُمْ مَنْ يَكُونُ زِنَاهُ حَقِيقِيًّا بِإِدْخَالِ الْفَرْجِ فِي الْفَرْجِ الْحَرَامِ وَمِنْهُمْ مَنْ يَكُونُ زِنَاهُ مجازا بالنظر الحرام اوالاستماع إلى الزنى وَمَا يَتَعَلَّقُ بِتَحْصِيلِهِ أَوْ بِالْمَسِّ بِالْيَدِ بِأَنْ يَمَسَّ أَجْنَبِيَّةً بِيَدِهِ أَوْ يُقَبِّلُهَا أَوْ بِالْمَشْيِ بالرجل إلى الزنى اوالنظر أَوِ اللَّمْسِ أَوِ الْحَدِيثِ الْحَرَامِ مَعَ أَجْنَبِيَّةٍ وَنَحْوِ ذَلِكَ أَوْ بِالْفِكْرِ بِالْقَلْبِ فَكُلُّ هَذِهِ انواع من الزنى الْمَجَازِيِّ وَالْفَرْجُ يُصَدِّقُ ذَلِكَ كُلَّهُ أَوْ يُكَذِّبُهُ معناه أنه قد يحقق الزنى بالفرج وقد لا يحققه بأن لا يُولِجُ الْفَرْجُ فِي الْفَرْجِ وَإِنْ قَارَبَ ذَلِكَ",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Kimi gerçek zinaya düşer; kiminin “zina”sı ise mecazîdir: harama bakmak, dinlemek, dokunmak, bunun için yürümek, konuşmak veya kalpte kurmak. Son organ bunu ya gerçekleştirir ya gerçekleştirmez."
+    },
+    {
+      "id": "ibn-kayyim-zincir",
+      "eser": "ed-da-ved-deva",
+      "cilt_sayfa": "s. 153",
+      "url": "https://shamela.ws/book/158/147",
+      "ozgun_metin": "وَالنَّظَرُ أَصْلُ عَامَّةِ الْحَوَادِثِ الَّتِي تُصِيبُ الْإِنْسَانَ، فَالنَّظْرَةُ تُوَلِّدُ خَطْرَةً، ثُمَّ تُوَلِّدُ الْخَطْرَةُ فِكْرَةً، ثُمَّ تُوَلِّدُ الْفِكْرَةُ شَهْوَةً، ثُمَّ تُوَلِّدُ الشَّهْوَةُ إِرَادَةً، ثُمَّ تَقْوَى فَتَصِيرُ عَزِيمَةً جَازِمَةً، فَيَقَعُ الْفِعْلُ وَلَا بُدَّ، مَا لَمْ يَمْنَعْ مِنْهُ مَانِعٌ، وَفِي هَذَا قِيلَ: الصَّبْرُ عَلَى غَضِّ الْبَصَرِ أَيْسَرُ مِنَ الصَّبْرِ عَلَى أَلَمِ مَا بَعْدَهُ",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Bakış hatırayı, o düşünceyi, o şehveti, o iradeyi doğurur; güçlenip kesin karara dönüşür ve bir engel çıkmadıkça fiil gerçekleşir. “Gözü sakınmaya sabretmek, sonrasının acısına sabretmekten kolaydır.”"
+    },
+    {
+      "id": "ibn-kayyim-dort-kapi",
+      "eser": "ed-da-ved-deva",
+      "cilt_sayfa": "s. 152",
+      "url": "https://shamela.ws/book/158/146",
+      "ozgun_metin": "مَنْ حَفِظَ هَذِهِ الْأَرْبَعَةَ أَحْرَزَ دِينَهُ: اللَّحَظَاتِ، وَالْخَطَرَاتِ، وَاللَّفَظَاتِ، وَالْخُطُوَاتِ. فَيَنْبَغِي لِلْعَبْدِ أَنْ يَكُونَ بَوَّابَ نَفْسِهِ عَلَى هَذِهِ الْأَبْوَابِ الْأَرْبَعَةِ",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Şu dördünü koruyan dinini korur: bakışlar, akla gelenler, sözler, adımlar. İnsan bu dört kapıda kendi kapıcısı olmalıdır."
+    },
+    {
+      "id": "ibn-kayyim-hatira",
+      "eser": "ed-da-ved-deva",
+      "cilt_sayfa": "s. 154",
+      "url": "https://shamela.ws/book/158/148",
+      "ozgun_metin": "وَأَمَّا الْخَطَرَاتُ: فَشَأْنُهَا أَصْعَبُ، فَإِنَّهَا مَبْدَأُ الْخَيْرِ وَالشَّرِّ، وَمِنْهَا تَتَوَلَّدُ الْإِرَادَاتُ وَالْهِمَمُ وَالْعَزَائِمُ، فَمَنْ رَاعَى خَطَرَاتِهِ مَلَكَ زِمَامَ نَفْسِهِ وَقَهَرَ هَوَاهُ […] وَلَا تَزَالُ الْخَطَرَاتُ تَتَرَدَّدُ عَلَى الْقَلْبِ حَتَّى تَصِيرَ مُنًى بَاطِلَةً",
+      "dogrulama": "sayfadan-kopyalandi (betikle)",
+      "turkce_aktarim": "Akla gelenleri gözeten nefsinin dizginini eline alır. Bunlar kalpte dönüp durdukça boş kuruntulara dönüşür."
+    }
+  ]
+}

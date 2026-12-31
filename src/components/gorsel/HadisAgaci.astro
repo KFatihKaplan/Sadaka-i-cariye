@@ -1,0 +1,223 @@
+---
+// HadisAgaci: hadis türlerini, "Ehl-i hadis / Hanefî" düğmesiyle dalları değişen ve tıkladıkça açılan bir ağaçta gösterir.
+// Bütün metinler konu dosyasındaki gorsel.veri içinden gelir. Dallar gerçek <details> öğesidir: JS kapalıyken de
+// iki ağaç alt alta durur ve açılıp kapanır.
+type Hukum = 'delil' | 'sartli' | 'degil' | 'notr';
+interface Tur {
+  id: string; ad: string; hukum: Hukum; tanim: string; ornek: string; neden: string;
+  kaynaklar: { ad: string; url: string }[];
+  obur?: { id: string; yazi: string };
+}
+interface Dal { ad: string; not?: string; turler: Tur[] }
+interface Agac { id: string; ad: string; soru: string; aciklama: string; dallar: Dal[] }
+interface Veri { baslik: string; uyari: string; hukumler: Record<Hukum, string>; agaclar: Agac[] }
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+const SIMGE: Record<Hukum, string> = { delil: '✓', sartli: '◐', degil: '✕', notr: '○' };
+const hukumler = Object.keys(SIMGE) as Hukum[];
+---
+
+<figure class="gorsel" data-gorsel data-hadis-agaci>
+  <figcaption>{veri.baslik}</figcaption>
+  <p class="uyari">{veri.uyari}</p>
+
+  <div class="secim" role="group" aria-label="Hangi geleneğin ağacı?" data-denetim hidden>
+    {veri.agaclar.map((a, i) => <button type="button" data-agac-sec={a.id} aria-pressed={i === 0 ? 'true' : 'false'}>{a.ad}</button>)}
+  </div>
+
+  <ul class="anahtar" aria-label="Etiketlerin anlamı">
+    {hukumler.map((h) => <li class="rozet" data-hukum={h}><span aria-hidden="true">{SIMGE[h]}</span> {veri.hukumler[h]}</li>)}
+  </ul>
+
+  {
+    veri.agaclar.map((a) => (
+      <section class="agac" data-agac={a.id} aria-label={`${a.ad} ağacı`}>
+        <div class="kok">
+          <h3>{a.ad}</h3>
+          <p class="soru">{a.soru}</p>
+          <p class="aciklama">{a.aciklama}</p>
+        </div>
+        <ul class="dallar">
+          {a.dallar.map((d) => (
+            <li class="dal">
+              <details data-dal>
+                <summary><span class="ok" aria-hidden="true"></span><span class="ad">{d.ad}</span><span class="sayi">{d.turler.length} tür</span></summary>
+                {d.not && <p class="not">{d.not}</p>}
+                <ul class="turler">
+                  {d.turler.map((t) => (
+                    <li class="tur">
+                      <details id={`tur-${t.id}`} data-tur>
+                        <summary>
+                          <span class="ok" aria-hidden="true"></span>
+                          <span class="ad" data-ad>{t.ad}</span>
+                          <span class="rozet" data-hukum={t.hukum}><span aria-hidden="true">{SIMGE[t.hukum]}</span> {veri.hukumler[t.hukum]}</span>
+                        </summary>
+                        <dl>
+                          <div><dt>Tanım</dt><dd>{t.tanim}</dd></div>
+                          <div class="ornek"><dt>Örnek</dt><dd>{t.ornek}</dd></div>
+                          <div><dt>Neden bu türde?</dt><dd>{t.neden}</dd></div>
+                        </dl>
+                        {t.obur && <p><a class="obur" href={`#tur-${t.obur.id}`} data-obur>{t.obur.yazi} <span aria-hidden="true">⇄</span></a></p>}
+                        <p class="kaynak">
+                          Kaynak:{' '}
+                          {t.kaynaklar.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener external">{k.ad}</a></>)}
+                        </p>
+                      </details>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+
+  <div class="denetim" data-denetim hidden>
+    <button type="button" data-hepsi>Bütün dalları aç</button>
+    <button type="button" data-kapat>Hepsini kapat</button>
+  </div>
+  <p class="durum" aria-live="polite" data-durum></p>
+</figure>
+
+<style>
+  .gorsel {
+    margin: 0; padding: var(--b5); display: grid; gap: var(--b4); min-width: 0;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+    font-family: var(--yazi-arayuz); --hat: 2px solid var(--vurgu);
+  }
+  figcaption { font: var(--baslik-agirlik) 1.2rem/1.35 var(--yazi-baslik); letter-spacing: var(--baslik-aralik); }
+  .gorsel p, .gorsel ul, .gorsel dl, .gorsel dd, .gorsel h3 { margin: 0; }
+  .gorsel ul { list-style: none; padding: 0; }
+  .gorsel a { color: var(--vurgu); text-underline-offset: 3px; }
+  .uyari, .not, .kaynak { font-size: .85rem; line-height: 1.5; color: var(--metin-soluk); }
+
+  button {
+    min-height: var(--dokunma); padding: 0 var(--b4); font: 600 .9rem var(--yazi-arayuz); cursor: pointer;
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+    transition: background var(--gecis), border-color var(--gecis);
+  }
+  button:hover { border-color: var(--vurgu); }
+  button[aria-pressed="true"] { background: var(--vurgu); color: var(--vurgu-metin); border-color: var(--vurgu); }
+  button[aria-pressed="true"]::before { content: "✓ "; }
+  .secim, .denetim { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  .secim[hidden], .denetim[hidden], .agac[hidden] { display: none; }
+  .secim button { flex: 1 1 130px; }
+  .durum { min-height: 1.4em; font-size: .92rem; }
+
+  .anahtar { display: flex; flex-wrap: wrap; gap: var(--b1) var(--b2); }
+  .rozet {
+    --renk: var(--metin-soluk);
+    display: inline-block; padding: 1px var(--b2); border: 1px solid var(--renk); border-radius: var(--yaricap-dugme);
+    font-size: .78rem; font-weight: 600; line-height: 1.5; color: var(--metin); background: var(--yuzey);
+  }
+  .rozet[data-hukum="delil"] { --renk: var(--vurgu); border-width: 2px; }
+  .rozet[data-hukum="sartli"] { --renk: var(--ikincil); border-style: dashed; border-width: 2px; }
+  .rozet[data-hukum="degil"] { --renk: var(--metin); }
+
+  .agac { min-width: 0; }
+  .kok { display: grid; gap: var(--b1); padding: var(--b3) var(--b4); background: var(--vurgu-yumusak); border: 1px solid var(--vurgu); border-radius: var(--yaricap); }
+  .kok h3 { font: var(--baslik-agirlik) 1.05rem/1.35 var(--yazi-baslik); }
+  .soru { font: 600 1.02rem/1.45 var(--yazi-okuma); }
+  .aciklama { font-size: .88rem; line-height: 1.5; color: var(--metin-soluk); }
+
+  /* Gövde soldan iner, her dal sağa çıkar. */
+  .dallar { padding-left: var(--b3) !important; }
+  .turler { padding: 0 0 var(--b2) var(--b3) !important; }
+  .dal, .tur { position: relative; min-width: 0; padding: var(--b2) 0 0 var(--b4); }
+  .dal::before, .tur::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: var(--hat); }
+  .dal:last-child::before, .tur:last-child::before { bottom: auto; height: calc(var(--b2) + var(--dokunma) / 2); }
+  .dal::after, .tur::after { content: ""; position: absolute; left: 0; top: calc(var(--b2) + var(--dokunma) / 2); width: var(--b4); border-top: var(--hat); }
+
+  summary {
+    display: flex; flex-wrap: wrap; align-items: center; gap: var(--b1) var(--b2); min-height: var(--dokunma); padding: var(--b1) var(--b3);
+    cursor: pointer; list-style: none; border: 1px solid var(--cizgi); border-radius: var(--yaricap); background: var(--yuzey-2);
+    font-weight: 700; line-height: 1.35; overflow-wrap: anywhere;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover { border-color: var(--vurgu); }
+  .ad { flex: 1 1 0; min-width: 9ch; }
+  .sayi { font-size: .8rem; font-weight: 500; color: var(--metin-soluk); }
+  .ok { flex: none; width: 1em; text-align: center; color: var(--vurgu); }
+  .ok::before { content: "+"; }
+  details[open] > summary > .ok::before { content: "−"; }
+  details[open] > summary { border-color: var(--vurgu); }
+  .tur summary { background: var(--yuzey); font-size: .95rem; }
+  .not { padding: var(--b2) 0 0 var(--b3); }
+
+  .tur > details[open] { border: 1px solid var(--vurgu); border-radius: var(--yaricap); }
+  .tur > details[open] > summary { border-width: 0 0 1px; border-radius: var(--yaricap) var(--yaricap) 0 0; background: var(--vurgu-yumusak); }
+  .tur > details > :not(summary) { padding: 0 var(--b3); }
+  .tur > details > :last-child { padding-bottom: var(--b3); }
+  dl { display: grid; gap: var(--b3); padding-block: var(--b3) !important; font-size: .95rem; line-height: 1.55; }
+  dt { font-size: .74rem; font-weight: 700; letter-spacing: .05em; color: var(--metin-soluk); }
+  .ornek { padding-left: var(--b3); border-left: 4px solid var(--ikincil); }
+  .obur { display: inline-flex; align-items: center; gap: var(--b1); min-height: var(--dokunma); font-size: .9rem; font-weight: 600; }
+
+  @media (min-width: 900px) {
+    dl { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--b4); }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    details[open] > :not(summary) { animation: belir .25s ease both; }
+    @keyframes belir { from { opacity: 0; transform: translateY(-4px); } }
+  }
+  @media (max-width: 420px) {
+    .gorsel { padding: var(--b4) var(--b3); }
+    .dallar { padding-left: 0 !important; }
+    .turler { padding-left: 0 !important; }
+    .dal, .tur { padding-left: var(--b3); }
+    .dal::after, .tur::after { width: var(--b3); }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-hadis-agaci]').forEach((kok) => {
+    const agaclar = [...kok.querySelectorAll<HTMLElement>('[data-agac]')];
+    const dugmeler = [...kok.querySelectorAll<HTMLButtonElement>('[data-agac-sec]')];
+    const durum = kok.querySelector<HTMLElement>('[data-durum]')!;
+    const etkin = () => agaclar.find((a) => !a.hidden)!;
+
+    const sec = (id: string) => {
+      agaclar.forEach((a) => { a.hidden = a.dataset.agac !== id; });
+      dugmeler.forEach((d) => d.setAttribute('aria-pressed', String(d.dataset.agacSec === id)));
+    };
+    const anlat = () => {
+      const a = etkin();
+      const ad = dugmeler.find((d) => d.dataset.agacSec === a.dataset.agac)!.textContent;
+      durum.textContent = `${ad} ağacı: ${a.querySelectorAll('[data-dal]').length} dal, ${a.querySelectorAll('[data-tur]').length} tür. Açmak için bir dala dokun.`;
+    };
+    // Başka ağaçtaki (ya da kapalı bir daldaki) türü açıp ona götürür.
+    const git = (id: string) => {
+      const tur = kok.querySelector<HTMLDetailsElement>(`#${CSS.escape(id)}`);
+      if (!tur) return false;
+      const agac = tur.closest<HTMLElement>('[data-agac]')!;
+      sec(agac.dataset.agac!);
+      tur.closest<HTMLDetailsElement>('[data-dal]')!.open = true;
+      tur.open = true;
+      const baslik = tur.querySelector('summary')!;
+      baslik.focus({ preventScroll: true });
+      tur.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      durum.textContent = `${agac.getAttribute('aria-label')}: ${tur.querySelector('[data-ad]')!.textContent} açıldı.`;
+      return true;
+    };
+
+    dugmeler.forEach((d) => d.addEventListener('click', () => { sec(d.dataset.agacSec!); anlat(); }));
+    kok.querySelectorAll<HTMLAnchorElement>('[data-obur]').forEach((b) => b.addEventListener('click', (o) => {
+      if (git(b.hash.slice(1))) o.preventDefault();
+    }));
+    kok.querySelector('[data-hepsi]')!.addEventListener('click', () => {
+      const dallar = etkin().querySelectorAll<HTMLDetailsElement>('[data-dal]');
+      dallar.forEach((d) => { d.open = true; });
+      durum.textContent = `${dallar.length} dalın hepsi açıldı. Tanım ve örnek için bir türe dokun.`;
+    });
+    kok.querySelector('[data-kapat]')!.addEventListener('click', () => {
+      etkin().querySelectorAll('details').forEach((d) => { d.open = false; });
+      durum.textContent = 'Bütün dallar kapatıldı.';
+    });
+    kok.querySelectorAll<HTMLElement>('[data-denetim]').forEach((d) => { d.hidden = false; });
+
+    sec(agaclar[0]!.dataset.agac!);
+    if (!location.hash.startsWith('#tur-') || !git(location.hash.slice(1))) anlat();
+  });
+</script>

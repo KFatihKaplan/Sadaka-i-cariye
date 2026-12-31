@@ -1,0 +1,156 @@
+---
+// OGunBugun: aynı soruyu "o gün" ve "bugün" için yan yana cevaplayan kartlar; sağlık uyarısı hep görünür.
+// JS kapalıyken bütün cevaplar alt alta okunur; JS açıkken görünüm düğmelerle süzülür, kart tek tek çevrilir.
+interface Kaynak { ad: string; url: string }
+interface Yuz { metin: string; kaynaklar: Kaynak[] }
+interface Veri {
+  baslik: string;
+  aciklama: string;
+  uyari: { baslik: string; metin: string; kaynak: Kaynak };
+  kartlar: { konu: string; oGun: Yuz; bugun: Yuz }[];
+}
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+const GORUNUMLER = [
+  { id: 'ikisi', ad: 'Yan yana' },
+  { id: 'ogun', ad: 'O gün' },
+  { id: 'bugun', ad: 'Bugün' },
+];
+---
+
+<figure class="gorsel" data-ogun-bugun>
+  <figcaption>
+    <strong>{veri.baslik}</strong>
+    <span>{veri.aciklama}</span>
+  </figcaption>
+
+  <div class="uyari" role="note">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 29 27H3Z" /><path d="M16 12v8M16 23.5v.5" /></svg>
+    <div>
+      <strong>{veri.uyari.baslik}</strong>
+      <p>{veri.uyari.metin}</p>
+      <a href={veri.uyari.kaynak.url} rel="noopener external">{veri.uyari.kaynak.ad}</a>
+    </div>
+  </div>
+
+  <div class="dugmeler" role="group" aria-label="Kartlarda gösterilecek zaman" hidden>
+    {GORUNUMLER.map((g, i) => <button type="button" data-gorunum={g.id} aria-pressed={i === 0 ? 'true' : 'false'}>{g.ad}</button>)}
+  </div>
+  <p class="durum" aria-live="polite" data-durum></p>
+
+  <ul class="kartlar">
+    {veri.kartlar.map((k) => (
+      <li class="kart" data-kart>
+        <h3>{k.konu}</h3>
+        <div class="yuzler">
+          {([['ogun', 'O gün', k.oGun], ['bugun', 'Bugün', k.bugun]] as const).map(([id, ad, yuz]) => (
+            <div class="yuz" data-yuz={id}>
+              <span class="zaman">
+                <svg viewBox="0 0 16 16" aria-hidden="true">
+                  {id === 'ogun' ? <circle cx="8" cy="8" r="5.5" /> : <rect x="2.5" y="2.5" width="11" height="11" rx="2" />}
+                </svg>
+                {ad}
+              </span>
+              <p>{yuz.metin}</p>
+              <span class="kaynak">Kaynak: {yuz.kaynaklar.map((a, i) => <>{i > 0 && ' · '}<a href={a.url} rel="noopener external">{a.ad}</a></>)}</span>
+            </div>
+          ))}
+        </div>
+        <button type="button" class="cevir" data-cevir hidden></button>
+      </li>
+    ))}
+  </ul>
+</figure>
+
+<style>
+  .gorsel {
+    margin: 0; padding: var(--b5); display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--b4);
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+  }
+  figcaption { display: grid; gap: var(--b1); }
+  figcaption strong { font-family: var(--yazi-baslik); font-size: 1.15rem; }
+  figcaption span { font-size: .92rem; color: var(--metin-soluk); }
+
+  .uyari {
+    display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: var(--b3); padding: var(--b4);
+    background: color-mix(in srgb, var(--d-kiyas) 10%, var(--yuzey));
+    border: 2px solid var(--d-kiyas); border-radius: var(--yaricap);
+  }
+  .uyari svg { width: 32px; height: 32px; fill: none; stroke: var(--d-kiyas); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+  .uyari strong { font-family: var(--yazi-baslik); font-size: 1.15rem; }
+  .uyari p { margin: var(--b1) 0; }
+  .uyari a { font-size: .88rem; color: var(--metin); text-underline-offset: 3px; }
+
+  .dugmeler { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  .dugmeler[hidden], .cevir[hidden], .yuz[hidden] { display: none; }
+  button {
+    min-height: var(--dokunma); padding: var(--b2) var(--b4); cursor: pointer;
+    font: 600 .92rem var(--yazi-arayuz); color: var(--metin);
+    background: var(--yuzey-2); border: 1.5px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+    transition: background var(--gecis), color var(--gecis);
+  }
+  button[aria-pressed="true"] { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  button:focus-visible, a:focus-visible { outline: 3px solid var(--ikincil); outline-offset: 2px; }
+  .durum { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+
+  .kartlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b4); }
+  .kart { display: grid; gap: var(--b3); padding-top: var(--b4); border-top: 1px solid var(--cizgi); }
+  h3 { margin: 0; font-size: 1.05rem; }
+  .yuzler { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--b3); }
+  .yuzler.tek { grid-template-columns: minmax(0, 1fr); }
+  .yuz {
+    display: grid; align-content: start; gap: var(--b2); padding: var(--b4);
+    background: var(--yuzey-2); border: 1.5px dashed var(--cizgi); border-radius: var(--yaricap);
+  }
+  .yuz[data-yuz="bugun"] { background: var(--vurgu-yumusak); border: 1.5px solid var(--vurgu); }
+  .yuz p { margin: 0; line-height: 1.55; }
+  .zaman { display: flex; align-items: center; gap: var(--b2); font: 700 .8rem var(--yazi-arayuz); color: var(--ikincil); }
+  .yuz[data-yuz="bugun"] .zaman { color: var(--vurgu); }
+  .zaman svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
+  .yuz[data-yuz="bugun"] .zaman svg { fill: currentColor; }
+  .kaynak { font-size: .82rem; line-height: 1.6; color: var(--metin-soluk); overflow-wrap: anywhere; }
+  .kaynak a { color: inherit; text-underline-offset: 3px; }
+  .cevir { justify-self: start; }
+
+  @media (max-width: 620px) {
+    .gorsel { padding: var(--b4); }
+    .yuzler { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (prefers-reduced-motion: reduce) { button { transition: none; } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-ogun-bugun]').forEach((kok) => {
+    const dugmeler = [...kok.querySelectorAll<HTMLButtonElement>('button[data-gorunum]')];
+    const kartlar = [...kok.querySelectorAll<HTMLElement>('[data-kart]')];
+    const durum = kok.querySelector<HTMLElement>('[data-durum]')!;
+    const AD: Record<string, string> = { ogun: 'O gün', bugun: 'Bugün' };
+
+    const kartiGoster = (kart: HTMLElement, gorunum: string) => {
+      kart.dataset.kart = gorunum;
+      kart.querySelectorAll<HTMLElement>('[data-yuz]').forEach((y) => (y.hidden = gorunum !== 'ikisi' && y.dataset.yuz !== gorunum));
+      kart.querySelector('.yuzler')!.classList.toggle('tek', gorunum !== 'ikisi');
+      const cevir = kart.querySelector<HTMLButtonElement>('[data-cevir]')!;
+      cevir.hidden = gorunum === 'ikisi';
+      cevir.textContent = gorunum === 'ogun' ? 'Kartı çevir: bugün' : 'Kartı çevir: o gün';
+    };
+    const sec = (gorunum: string) => {
+      dugmeler.forEach((d) => d.setAttribute('aria-pressed', String(d.dataset.gorunum === gorunum)));
+      kartlar.forEach((k) => kartiGoster(k, gorunum));
+    };
+
+    dugmeler.forEach((d) => d.addEventListener('click', () => {
+      sec(d.dataset.gorunum!);
+      durum.textContent = `Gösterilen: ${d.textContent}`;
+    }));
+    kartlar.forEach((k) => k.querySelector('[data-cevir]')!.addEventListener('click', () => {
+      const yeni = k.dataset.kart === 'ogun' ? 'bugun' : 'ogun';
+      kartiGoster(k, yeni);
+      dugmeler.forEach((d) => d.setAttribute('aria-pressed', 'false'));
+      const yuz = k.querySelector<HTMLElement>(`[data-yuz="${yeni}"] p`)!;
+      durum.textContent = `${AD[yeni]}: ${yuz.textContent}`;
+    }));
+    kok.querySelector<HTMLElement>('.dugmeler')!.hidden = false;
+    sec('ikisi');
+  });
+</script>

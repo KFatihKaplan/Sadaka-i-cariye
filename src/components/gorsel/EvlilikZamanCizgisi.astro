@@ -1,0 +1,144 @@
+---
+// EvlilikZamanCizgisi: evlilikleri 25-63 yaş ekseninde orantılı çubuklarla gösterir.
+// Adlar, tarihler, ihtilaf notları ve kaynaklar konu dosyasındaki gorsel.veri içinden gelir.
+interface Es {
+  ad: string; bas: number; bit: number; tarih: string; pYas: string; eYas: string;
+  onceki: string; sebep: string; ihtilaf?: string; kaynaklar: { ad: string; url: string }[];
+}
+interface Veri {
+  baslik: string; aciklama: string; bas: number; son: number; baslangicYasi: number;
+  oneCikan: string; isaretler: { yas: number; ad: string }[]; esler: Es[]; not: string;
+}
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+const yuzde = (yas: number) => +(((yas - veri.bas) / (veri.son - veri.bas)) * 100).toFixed(2);
+const eksen = [veri.bas, ...veri.isaretler.map((i) => i.yas), veri.son];
+const EKSIK = '[KAYNAK GEREKLİ]';
+---
+
+<figure class="gorsel" data-gorsel data-evlilik>
+  <figcaption>{veri.baslik}</figcaption>
+  <p class="aciklama">{veri.aciklama}</p>
+
+  <div class="kumanda" data-kumanda hidden>
+    <label for="evlilik-yas">Hz. Peygamber’in yaşı: <b data-yas></b></label>
+    <input id="evlilik-yas" type="range" min={veri.bas} max={veri.son} step="0.5" value={veri.baslangicYasi} />
+    <p class="sonuc" aria-live="polite" data-sonuc></p>
+  </div>
+
+  <div class="eksen" aria-hidden="true">
+    {eksen.map((y, i) => <span class:list={{ ilk: i === 0, sonuncu: i === eksen.length - 1 }} style={`left:${yuzde(y)}%`}>{y}</span>)}
+  </div>
+  <p class="anahtar">{veri.isaretler.map((i) => <span>{i.yas} yaş: {i.ad}</span>)}</p>
+
+  <ol class="satirlar">
+    {
+      veri.esler.map((e) => (
+        <li data-ad={e.ad} data-bas={e.bas} data-bit={e.bit}>
+          <details>
+            <summary>
+              <span class="ust">
+                <span class="ad">{e.ad}</span>
+                {e.ihtilaf && <span class="etiket">İhtilaflı</span>}
+                <span class="simdi" data-simdi hidden>o yaşta evli</span>
+                <span class="ok" aria-hidden="true"></span>
+              </span>
+              <span class="iz" aria-hidden="true">
+                {veri.isaretler.map((i) => <span class="cizik" style={`left:${yuzde(i.yas)}%`} />)}
+                <span class="cubuk" style={`left:${yuzde(e.bas)}%;width:${+(yuzde(e.bit) - yuzde(e.bas)).toFixed(2)}%`} />
+                <span class="imlec" data-imlec hidden />
+              </span>
+            </summary>
+            <div class="ayrinti">
+              <dl>
+                <div><dt>Tarih</dt><dd>{e.tarih}</dd></div>
+                <div><dt>Hz. Peygamber’in yaşı</dt><dd>{e.pYas}</dd></div>
+                <div><dt>Hanımının yaşı</dt><dd>{e.eYas === EKSIK ? <mark class="eksik">{e.eYas}</mark> : e.eYas}</dd></div>
+                <div><dt>Önceki durumu</dt><dd>{e.onceki}</dd></div>
+              </dl>
+              <p>{e.sebep}</p>
+              {e.ihtilaf && <p class="ihtilaf"><b>İhtilaf:</b> {e.ihtilaf}</p>}
+              <p class="kaynak">Kaynak: {e.kaynaklar.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener">{k.ad}</a></>)}</p>
+            </div>
+          </details>
+        </li>
+      ))
+    }
+  </ol>
+
+  <p class="one-cikan">{veri.oneCikan}</p>
+  <p class="not">{veri.not}</p>
+</figure>
+
+<style>
+  .gorsel { margin: 0; padding: var(--b5); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); font-family: var(--yazi-arayuz); color: var(--metin); }
+  figcaption { font-family: var(--yazi-baslik); font-size: var(--d-l, 1.25rem); font-weight: 600; }
+  p { margin: var(--b3) 0 0; }
+  .aciklama, .not, .kaynak, .anahtar { color: var(--metin-soluk); font-size: var(--d-s, .875rem); }
+  .kumanda { margin-top: var(--b4); padding: var(--b4); background: var(--yuzey-2); border-radius: var(--yaricap); }
+  .kumanda input { display: block; width: 100%; min-height: var(--dokunma); margin: var(--b1) 0 0; accent-color: var(--vurgu); }
+  .sonuc { margin-top: var(--b1); min-height: 3em; }
+  .eksen { position: relative; height: 1.5em; margin-top: var(--b5); border-bottom: 1px solid var(--cizgi); font-size: var(--d-s, .875rem); font-variant-numeric: tabular-nums; }
+  .eksen span { position: absolute; transform: translateX(-50%); }
+  .eksen .ilk { transform: none; }
+  .eksen .sonuncu { transform: translateX(-100%); }
+  .anahtar { display: flex; flex-wrap: wrap; gap: var(--b1) var(--b4); margin-top: var(--b2); }
+  .satirlar { list-style: none; margin: var(--b2) 0 0; padding: 0; }
+  .satirlar li { border-bottom: 1px solid var(--cizgi); }
+  summary { display: block; min-height: var(--dokunma); padding: var(--b2) 0; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  .ust { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b1) var(--b2); }
+  .ad { font-weight: 600; }
+  .etiket, .simdi { font-size: var(--d-xs, .75rem); padding: 0 var(--b2); border-radius: var(--yaricap); }
+  .etiket { border: 1px dashed var(--metin-soluk); color: var(--metin-soluk); }
+  .simdi { background: var(--vurgu-yumusak); color: var(--metin); }
+  .ok { margin: 0 var(--b1) 0 auto; width: .5em; height: .5em; border: solid var(--metin-soluk); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .2s; }
+  details[open] .ok { transform: rotate(225deg); }
+  .iz { position: relative; display: block; height: 14px; margin-top: var(--b2); background: var(--yuzey-2); border-radius: 7px; }
+  .cizik { position: absolute; inset-block: 0; width: 1px; background: var(--cizgi); }
+  .cubuk { position: absolute; inset-block: 0; min-width: 6px; background: var(--vurgu); border-radius: 7px; transition: opacity .2s; }
+  .hazir li:not(.acik) .cubuk { opacity: .4; }
+  .imlec { position: absolute; inset-block: -4px; width: 2px; margin-left: -1px; background: var(--metin); }
+  .ayrinti { padding: 0 0 var(--b4); }
+  dl { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: var(--b2) var(--b4); }
+  dt { font-size: var(--d-xs, .75rem); color: var(--metin-soluk); }
+  dd { margin: 0; }
+  .eksik { background: transparent; color: var(--metin); font-style: normal; border: 1px dashed var(--metin-soluk); padding: 0 var(--b1); }
+  .ihtilaf { padding-left: var(--b3); border-left: 3px solid var(--ikincil); }
+  .kaynak a { color: var(--vurgu); display: inline-block; padding-block: var(--b1); }
+  .one-cikan { margin-top: var(--b4); padding: var(--b3) var(--b4); background: var(--vurgu-yumusak); border-radius: var(--yaricap); }
+  [hidden] { display: none !important; }
+  @media (max-width: 480px) { .gorsel { padding: var(--b4); } }
+  @media (prefers-reduced-motion: reduce) { .ok, .cubuk { transition: none; } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-evlilik]').forEach((kok) => {
+    const kaydirac = kok.querySelector<HTMLInputElement>('input[type=range]')!;
+    const yasYazi = kok.querySelector<HTMLElement>('[data-yas]')!;
+    const sonuc = kok.querySelector<HTMLElement>('[data-sonuc]')!;
+    const satirlar = [...kok.querySelectorAll<HTMLElement>('li[data-ad]')];
+    const enAz = Number(kaydirac.min);
+    const enCok = Number(kaydirac.max);
+    const guncelle = () => {
+      const yas = Number(kaydirac.value);
+      const metin = String(yas).replace('.', ',');
+      const evli = satirlar.filter((li) => {
+        const acik = Number(li.dataset.bas) <= yas && (yas < Number(li.dataset.bit) || (yas === enCok && Number(li.dataset.bit) === enCok));
+        li.classList.toggle('acik', acik);
+        li.querySelector<HTMLElement>('[data-simdi]')!.hidden = !acik;
+        const imlec = li.querySelector<HTMLElement>('[data-imlec]')!;
+        imlec.hidden = false;
+        imlec.style.left = `${((yas - enAz) / (enCok - enAz)) * 100}%`;
+        return acik;
+      });
+      yasYazi.textContent = metin;
+      kaydirac.setAttribute('aria-valuetext', `${metin} yaş`);
+      sonuc.textContent = `Yaklaşık ${metin} yaşında ${evli.length} eş: ${evli.map((li) => li.dataset.ad).join(', ')}.`;
+    };
+    kok.querySelector<HTMLElement>('[data-kumanda]')!.hidden = false;
+    kok.classList.add('hazir');
+    kaydirac.addEventListener('input', guncelle);
+    guncelle();
+  });
+</script>

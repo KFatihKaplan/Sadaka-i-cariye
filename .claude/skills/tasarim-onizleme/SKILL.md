@@ -34,3 +34,5 @@ Kural: kullanıcı önizlemeyi görüp onaylamadan tasarım siteye işlenmez.
 - Betik Edge'i `C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe` altında arar; farklıysa `EDGE_YOLU` ortam değişkeni.
 - Çalışan sitede tasarım ve tema `localStorage` ile seçilir: işe `"onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')"` ekle. Sayfa yüklendikten sonra bir şey yapmak (kaydırmak, menüyü açmak) için `"sonBetik"`.
 - Tam sayfa görüntü 16.000 pikseli aşarsa alt kısım tekrarlanır; uzun sayfayı bölüm bölüm çek.
+- `[hidden]` verilen bir öğeye bileşen stilinde `display` yazarsan gizlenmez; `.ad[hidden] { display: none; }` ekle (ana sayfadaki boş arama kutusu böyle görünmüştü).
+- SVG içinde hareket eden bir işaretin (ör. güneş) geçtiği yola sabit yazı koyma; yazıyı işaretin yarıçapı kadar içeri al.

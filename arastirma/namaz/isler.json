@@ -1,0 +1,170 @@
+[
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/a-acik-390-gorsel.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "olcek": 1.5,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('[data-gun]').scrollIntoView();document.querySelectorAll('[data-vakit] button')[2].click();document.querySelectorAll('[data-ayet]')[0].click();document.querySelectorAll('[data-ayet]')[1].click();new Promise(r=>setTimeout(r,900))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/a-acik-1280-gorsel.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": false,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('[data-gun]').scrollIntoView();document.querySelectorAll('[data-vakit] button')[2].click();document.querySelectorAll('[data-ayet]')[0].click();document.querySelectorAll('[data-ayet]')[1].click();new Promise(r=>setTimeout(r,900))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/a-koyu-390-gorsel.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "olcek": 1.5,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('[data-gun]').scrollIntoView();document.querySelectorAll('[data-vakit] button')[4].click();document.querySelectorAll('[data-ayet]')[2].click();document.querySelectorAll('[data-ayet]')[1].click();new Promise(r=>setTimeout(r,900))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/a-koyu-1280-gorsel.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": false,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('[data-gun]').scrollIntoView();document.querySelectorAll('[data-vakit] button')[4].click();document.querySelectorAll('[data-ayet]')[2].click();document.querySelectorAll('[data-ayet]')[1].click();new Promise(r=>setTimeout(r,900))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/b-acik-390-gorsel.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "olcek": 1.5,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('[data-gun]').scrollIntoView();document.querySelectorAll('[data-vakit] button')[2].click();document.querySelectorAll('[data-ayet]')[0].click();document.querySelectorAll('[data-ayet]')[1].click();new Promise(r=>setTimeout(r,900))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/b-acik-1280-gorsel.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": false,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('[data-gun]').scrollIntoView();document.querySelectorAll('[data-vakit] button')[2].click();document.querySelectorAll('[data-ayet]')[0].click();document.querySelectorAll('[data-ayet]')[1].click();new Promise(r=>setTimeout(r,900))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/b-koyu-390-gorsel.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "olcek": 1.5,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('[data-gun]').scrollIntoView();document.querySelectorAll('[data-vakit] button')[4].click();document.querySelectorAll('[data-ayet]')[2].click();document.querySelectorAll('[data-ayet]')[1].click();new Promise(r=>setTimeout(r,900))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/b-koyu-1280-gorsel.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": false,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('[data-gun]').scrollIntoView();document.querySelectorAll('[data-vakit] button')[4].click();document.querySelectorAll('[data-ayet]')[2].click();document.querySelectorAll('[data-ayet]')[1].click();new Promise(r=>setTimeout(r,900))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/sayfa-390-0.png",
+  "genislik": 390,
+  "yukseklik": 3500,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "window.scrollTo(0,0);new Promise(r=>setTimeout(r,300))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/sayfa-390-1.png",
+  "genislik": 390,
+  "yukseklik": 3500,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "window.scrollTo(0,3000);new Promise(r=>setTimeout(r,300))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/sayfa-390-2.png",
+  "genislik": 390,
+  "yukseklik": 3500,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "window.scrollTo(0,6500);new Promise(r=>setTimeout(r,300))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/sayfa-390-3.png",
+  "genislik": 390,
+  "yukseklik": 3500,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "window.scrollTo(0,10000);new Promise(r=>setTimeout(r,300))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/sayfa-390-4.png",
+  "genislik": 390,
+  "yukseklik": 3500,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "window.scrollTo(0,13500);new Promise(r=>setTimeout(r,300))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/sayfa-390-5.png",
+  "genislik": 390,
+  "yukseklik": 3500,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "window.scrollTo(0,17000);new Promise(r=>setTimeout(r,300))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/sayfa-390-6.png",
+  "genislik": 390,
+  "yukseklik": 3500,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "window.scrollTo(0,20500);new Promise(r=>setTimeout(r,300))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/b-koyu-1280-derin.png",
+  "genislik": 1280,
+  "yukseklik": 3000,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#hikmet').scrollIntoView();new Promise(r=>setTimeout(r,300))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/namaz/",
+  "cikti": "arastirma/namaz/goruntuler/olcum-360.png",
+  "genislik": 360,
+  "yukseklik": 700,
+  "olcek": 1,
+  "mobil": true,
+  "sonBetik": "document.title;document.querySelector('h1').textContent='taşma: '+(document.documentElement.scrollWidth-innerWidth)+' boy '+document.documentElement.scrollHeight"
+ }
+]

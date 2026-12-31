@@ -1,0 +1,130 @@
+---
+// MucizeKartlari: mucize anlatılarını kaynağının gücüne göre gruplar; düğmelerle süzülür.
+// JS kapalıyken bütün kartlar, grup etiketleriyle birlikte düz liste olarak okunur.
+interface Grup { id: string; ad: string; aciklama: string }
+interface KartVerisi {
+  baslik: string; gruplar: string[]; ozet: string; yer: string; hukum: string; hukmuVeren: string;
+  ihtilaf?: string; kaynak: { ad: string; url: string };
+}
+interface Veri { baslik: string; aciklama: string; gruplar: Grup[]; kartlar: KartVerisi[] }
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+// Grubun simgesi: içi dolu daireden boş daireye; kaynak zayıfladıkça iç daire küçülür (anlam yalnız renge dayanmasın).
+const DOLULUK = [1, 0.66, 0.33, 0];
+const sira = (id: string) => veri.gruplar.findIndex((g) => g.id === id);
+const say = (id: string) => veri.kartlar.filter((k) => k.gruplar.includes(id)).length;
+---
+
+<figure class="gorsel" data-gorsel data-mucize-kartlari>
+  <figcaption>{veri.baslik}</figcaption>
+  <p class="giris">{veri.aciklama}</p>
+
+  <div class="secim" role="group" aria-label="Kartları süz" hidden data-yalniz-js>
+    <button type="button" data-grup="hepsi" aria-pressed="true">Hepsi <span class="sayi">{veri.kartlar.length}</span></button>
+    {veri.gruplar.map((g) => (
+      <button type="button" data-grup={g.id} aria-pressed="false">{g.ad} <span class="sayi">{say(g.id)}</span></button>
+    ))}
+  </div>
+  <p class="duyuru" aria-live="polite" data-duyuru></p>
+
+  <dl class="anahtar">
+    {veri.gruplar.map((g, i) => (
+      <div data-anahtar={g.id} data-sira={i}>
+        <dt>
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+            <circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="8" cy="8" r={5.2 * DOLULUK[i]} fill="currentColor" />
+          </svg>
+          {g.ad}
+        </dt>
+        <dd>{g.aciklama}</dd>
+      </div>
+    ))}
+  </dl>
+
+  <ul class="kartlar">
+    {veri.kartlar.map((k) => (
+      <li data-gruplar={k.gruplar.join(' ')} data-sira={sira(k.gruplar[0])}>
+        <p class="etiketler">{k.gruplar.map((id) => <span data-sira={sira(id)}>{veri.gruplar[sira(id)].ad}</span>)}</p>
+        <h3>{k.baslik}</h3>
+        <p class="ozet">{k.ozet}</p>
+        <dl>
+          <div><dt>Nerede geçer?</dt><dd>{k.yer}</dd></div>
+          <div><dt>Hüküm</dt><dd><strong>{k.hukum}</strong> · {k.hukmuVeren}</dd></div>
+          {k.ihtilaf && <div><dt>Farklı görüş</dt><dd>{k.ihtilaf}</dd></div>}
+        </dl>
+        <a href={k.kaynak.url} rel="noopener external">{k.kaynak.ad}</a>
+      </li>
+    ))}
+  </ul>
+</figure>
+
+<style>
+  .gorsel {
+    position: relative; display: grid; gap: var(--b4); margin: 0; padding: var(--b4); min-width: 0;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk);
+    font-family: var(--yazi-arayuz);
+  }
+  @media (min-width: 640px) { .gorsel { padding: var(--b5); } }
+  [hidden] { display: none !important; }
+  p, h3, dl, dd, ul { margin: 0; }
+  ul { padding: 0; list-style: none; }
+  figcaption { font-family: var(--yazi-baslik); font-weight: 700; font-size: 1.1rem; }
+  .giris { font-size: .95rem; line-height: 1.55; color: var(--metin-soluk); }
+
+  .secim { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  button {
+    min-height: var(--dokunma); padding: var(--b2) var(--b4); font: 600 .92rem var(--yazi-arayuz); cursor: pointer;
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+  }
+  .sayi { margin-left: var(--b1); font-weight: 500; font-variant-numeric: tabular-nums; }
+  button[aria-pressed="true"] { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  button:focus-visible { outline: 3px solid var(--vurgu); outline-offset: 2px; }
+
+  /* Grup rengi: her yerde yanında grup adı da yazar */
+  [data-sira="0"] { --grup: var(--d-ayet); }
+  [data-sira="1"] { --grup: var(--d-hadis); }
+  [data-sira="2"] { --grup: var(--d-kiyas); }
+  [data-sira="3"] { --grup: var(--d-veri); }
+
+  .anahtar { display: grid; gap: var(--b2); }
+  @media (min-width: 640px) { .anahtar { grid-template-columns: 1fr 1fr; gap: var(--b3) var(--b5); } }
+  .anahtar dt { display: flex; align-items: center; gap: var(--b2); font-weight: 600; font-size: .9rem; color: var(--grup); }
+  .anahtar dd { font-size: .85rem; line-height: 1.5; color: var(--metin-soluk); }
+  .anahtar svg { flex: none; }
+
+  .kartlar { display: grid; gap: var(--b3); }
+  @media (min-width: 640px) { .kartlar { grid-template-columns: 1fr 1fr; } }
+  .kartlar > li {
+    display: grid; align-content: start; gap: var(--b2); min-width: 0; padding: var(--b4);
+    background: var(--yuzey-2); border-radius: var(--yaricap); border-top: 3px solid var(--grup);
+  }
+  .kartlar > li[data-sira="3"] { border-top-style: dashed; }
+  .etiketler { display: flex; flex-wrap: wrap; gap: var(--b1) var(--b3); }
+  .etiketler span { font-size: .78rem; font-weight: 700; color: var(--grup); }
+  h3 { font-family: var(--yazi-baslik); font-size: 1.05rem; line-height: 1.35; }
+  .ozet { font-size: .95rem; line-height: 1.5; }
+  .kartlar dl { display: grid; gap: var(--b2); padding-top: var(--b2); border-top: 1px solid var(--cizgi); }
+  .kartlar dt { font-size: .78rem; color: var(--metin-soluk); }
+  .kartlar dd { font-size: .9rem; line-height: 1.5; overflow-wrap: anywhere; }
+  a { justify-self: start; padding: var(--b2) 0; font-size: .85rem; color: var(--metin-soluk); text-underline-offset: 3px; }
+
+  .duyuru { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+</style>
+
+<script>
+  for (const kok of document.querySelectorAll<HTMLElement>('[data-mucize-kartlari]')) {
+    const dugmeler = [...kok.querySelectorAll<HTMLButtonElement>('[data-grup]')];
+    const kartlar = [...kok.querySelectorAll<HTMLElement>('[data-gruplar]')];
+    const anahtar = [...kok.querySelectorAll<HTMLElement>('[data-anahtar]')];
+    const duyuru = kok.querySelector<HTMLElement>('[data-duyuru]')!;
+    const suz = (grup: string) => {
+      dugmeler.forEach((d) => d.setAttribute('aria-pressed', String(d.dataset.grup === grup)));
+      kartlar.forEach((k) => (k.hidden = grup !== 'hepsi' && !k.dataset.gruplar!.split(' ').includes(grup)));
+      anahtar.forEach((x) => (x.hidden = grup !== 'hepsi' && x.dataset.anahtar !== grup));
+      duyuru.textContent = `${kartlar.filter((k) => !k.hidden).length} kart gösteriliyor.`;
+    };
+    dugmeler.forEach((d) => d.addEventListener('click', () => suz(d.dataset.grup!)));
+    kok.querySelectorAll<HTMLElement>('[data-yalniz-js]').forEach((x) => (x.hidden = false));
+  }
+</script>

@@ -1,0 +1,178 @@
+---
+// Domino: her taşın öncekini beklediği zinciri, ilk taş yokken ve varken gösterir.
+// Bütün anlatım, ileti, not ve kaynak metinleri konu dosyasındaki gorsel.veri içinden gelir.
+interface Veri {
+  baslik: string;
+  aciklama: string;
+  /** Çizilen taş sayısı. */
+  tas: number;
+  etiketler: { ilk: string; son: string; onceki: string };
+  /** {n}: geri gidilen taş sayısı ya da devrilen taşın sırası. */
+  iletiler: { yok: string; geri: string; eklendi: string; adim: string; suruyor: string; bitti: string };
+  karsilastirma: { baslik: string; metin: string }[];
+  notlar: string[];
+  kaynaklar: { ad: string; url: string }[];
+}
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+
+// Ölçüler (SVG birimi). Devrilen taş yanındakine yaslanır: cos(açı) = kalınlık / aralık.
+const EN = 12, BOY = 72, ARALIK = 34, SOL = 62, TABAN = 104;
+const yaslanma = (Math.acos(EN / ARALIK) * 180) / Math.PI;
+const taslar = Array.from({ length: veri.tas }, (_, i) => ({ x: SOL + i * ARALIK, aci: i === veri.tas - 1 ? 90 : yaslanma }));
+const genislik = SOL + (veri.tas - 1) * ARALIK + EN + BOY + 6;
+---
+
+<figure class="gorsel" data-gorsel data-domino data-iletiler={JSON.stringify(veri.iletiler)}>
+  <figcaption>{veri.baslik}</figcaption>
+  <p class="aciklama">{veri.aciklama}</p>
+
+  <div class="canli" data-canli hidden>
+    <svg viewBox={`0 0 ${genislik} 130`} role="img" aria-label="Yan yana dizili domino taşları. Durumları aşağıda yazıyla da verilir." data-sahne>
+      <line class="zemin" x1="0" x2={genislik} y1={TABAN} y2={TABAN}></line>
+      <g class="oncesi">
+        {[0, 1].map((i) => <rect x={SOL - ARALIK * (i + 1) + (i ? 10 : 0)} y={TABAN - BOY} width={EN} height={BOY} rx="2" style={`opacity:${i ? 0.35 : 0.7}`}></rect>)}
+        <text x="2" y={TABAN + 20}>{veri.etiketler.onceki}</text>
+      </g>
+      {
+        taslar.map((t, i) => (
+          <g class:list={['tas', i === 0 && 'bas']} data-tas style={`--aci:${t.aci.toFixed(1)}deg; transform-origin:${t.x + EN}px ${TABAN}px`}>
+            <rect x={t.x} y={TABAN - BOY} width={EN} height={BOY} rx="2"></rect>
+            {i === 0 && <circle cx={t.x + EN / 2} cy={TABAN - BOY + 13} r="3.5"></circle>}
+          </g>
+        ))
+      }
+      <text class="ilk-ad" x={SOL + EN / 2} y={TABAN + 20} text-anchor="middle">{veri.etiketler.ilk}</text>
+      <text x={taslar.at(-1)!.x + EN / 2} y={TABAN + 20} text-anchor="middle">{veri.etiketler.son}</text>
+    </svg>
+
+    <div class="dugmeler">
+      <button type="button" class="ana" data-ilk>İlk taşı ekle</button>
+      <button type="button" data-geri>Bir taş geri git</button>
+      <button type="button" data-adim hidden>Sıradaki taş</button>
+    </div>
+    <p class="ileti" aria-live="polite" data-ileti>{veri.iletiler.yok}</p>
+    <p class="sayac">Devrilen taş: <strong data-sayac>0</strong> / {veri.tas}</p>
+  </div>
+
+  <div class="kartlar">
+    {veri.karsilastirma.map((k) => <div><strong>{k.baslik}</strong><p>{k.metin}</p></div>)}
+  </div>
+
+  <div class="notlar">
+    {veri.notlar.map((n) => <p>{n}</p>)}
+    <p>Kaynak: {veri.kaynaklar.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener external">{k.ad}</a></>)}</p>
+  </div>
+</figure>
+
+<style>
+  .gorsel {
+    margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--b4); padding: var(--b5); min-width: 0;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+    font-family: var(--yazi-arayuz);
+  }
+  [hidden] { display: none !important; }
+  figcaption { font: var(--baslik-agirlik) 1.2rem/1.3 var(--yazi-baslik); }
+  .aciklama { font-size: .95rem; line-height: 1.55; }
+  .canli { display: grid; gap: var(--b3); min-width: 0; }
+
+  svg { display: block; width: 100%; max-width: 680px; margin-inline: auto; background: var(--yuzey-2); border-radius: var(--yaricap); }
+  .zemin { stroke: var(--metin-soluk); stroke-width: 1.5; }
+  svg text { font: 600 13px var(--yazi-arayuz); fill: var(--metin); }
+  .tas rect, .oncesi rect { fill: var(--yuzey); stroke: var(--metin-soluk); stroke-width: 1.5; }
+  .oncesi rect { stroke-dasharray: 4 3; }
+  .tas { transition: transform .32s ease-in; }
+  .tas.devrik { transform: rotate(var(--aci)); }
+  .tas.devrik rect { stroke: var(--vurgu); fill: var(--vurgu-yumusak); }
+  .bas circle, .ilk-ad { visibility: hidden; }
+  .bas circle { fill: var(--vurgu-metin); }
+  /* İlk taş eklenince: soldaki "öncesi" kalkar, baştaki taş dolu renk, nokta ve etiketle ayrılır. */
+  .ilk-var .oncesi { visibility: hidden; }
+  .ilk-var .bas circle, .ilk-var .ilk-ad { visibility: visible; }
+  .ilk-var .bas rect { fill: var(--vurgu); stroke: var(--vurgu); }
+  .kay { animation: kay .3s ease-out; }
+  @keyframes kay { from { transform: translateX(-34px); } }
+
+  .dugmeler { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  button {
+    min-height: var(--dokunma); padding: var(--b2) var(--b4); cursor: pointer;
+    font: 600 .92rem/1.25 var(--yazi-arayuz); color: var(--metin); background: transparent;
+    border: 1.5px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+  }
+  button.ana { min-width: 10em; background: var(--vurgu); border-color: var(--vurgu); color: var(--vurgu-metin); }
+  button:disabled { opacity: .5; cursor: default; }
+  .ileti { padding: var(--b3) var(--b4); min-height: 4.6em; font-weight: 600; font-size: .95rem; line-height: 1.5; background: var(--vurgu-yumusak); border-radius: var(--yaricap); }
+  .sayac { font-size: .88rem; color: var(--metin-soluk); font-variant-numeric: tabular-nums; }
+  .sayac strong { color: var(--metin); }
+
+  .kartlar { display: grid; gap: var(--b3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+  .kartlar > div { display: grid; gap: var(--b1); align-content: start; padding: var(--b4); border: 1px solid var(--cizgi); border-radius: var(--yaricap); }
+  .kartlar strong { font-family: var(--yazi-baslik); font-size: 1.05rem; }
+  .kartlar p { font-size: .92rem; line-height: 1.55; }
+
+  .notlar { display: grid; gap: var(--b2); font-size: .82rem; line-height: 1.55; color: var(--metin-soluk); padding-top: var(--b3); border-top: 1px solid var(--cizgi); }
+  a { color: var(--vurgu); text-underline-offset: 3px; }
+  button:focus-visible, a:focus-visible { outline: 3px solid var(--vurgu); outline-offset: 2px; }
+
+  @media (max-width: 420px) { .gorsel { padding: var(--b4); } svg text { font-size: 15px; } }
+  @media (prefers-reduced-motion: reduce) { .tas { transition: none; } .kay { animation: none; } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-domino]').forEach((kok) => {
+    const al = <T extends Element = HTMLElement>(secici: string) => kok.querySelector<T>(secici)!;
+    const metin = JSON.parse(kok.dataset.iletiler!) as Record<'yok' | 'geri' | 'eklendi' | 'adim' | 'suruyor' | 'bitti', string>;
+    const sahne = al<SVGSVGElement>('[data-sahne]');
+    const taslar = [...kok.querySelectorAll<SVGGElement>('[data-tas]')];
+    const [ilk, geri, adim] = ['[data-ilk]', '[data-geri]', '[data-adim]'].map((s) => al<HTMLButtonElement>(s)) as [HTMLButtonElement, HTMLButtonElement, HTMLButtonElement];
+    const azHareket = matchMedia('(prefers-reduced-motion: reduce)');
+    let ilkVar = false;
+    let devrilen = 0;
+    let geriSayisi = 0;
+    let zamanlayici = 0;
+
+    const de = (m: string) => { al('[data-ileti]').textContent = m; };
+    const adimBitti = () => { adim.disabled = devrilen >= taslar.length; };
+    function devir() {
+      taslar[devrilen++]?.classList.add('devrik');
+      al('[data-sayac]').textContent = String(devrilen);
+      if (devrilen === taslar.length) de(metin.bitti);
+    }
+    function sirayla() {
+      devir();
+      if (devrilen < taslar.length) zamanlayici = window.setTimeout(sirayla, 240);
+    }
+
+    ilk.addEventListener('click', () => {
+      clearTimeout(zamanlayici);
+      ilkVar = !ilkVar;
+      devrilen = geriSayisi = 0;
+      taslar.forEach((t) => t.classList.remove('devrik'));
+      al('[data-sayac]').textContent = '0';
+      sahne.classList.toggle('ilk-var', ilkVar);
+      ilk.textContent = ilkVar ? 'İlk taşı kaldır' : 'İlk taşı ekle';
+      geri.hidden = ilkVar;
+      // Hareket azaltma açıkken taşlar kendiliğinden değil, düğmeyle tek tek devrilir.
+      adim.hidden = !(ilkVar && azHareket.matches);
+      adimBitti();
+      if (!ilkVar) de(metin.yok);
+      else if (azHareket.matches) de(metin.adim);
+      else { de(metin.eklendi); zamanlayici = window.setTimeout(sirayla, 700); }
+    });
+    geri.addEventListener('click', () => {
+      geriSayisi++;
+      de(metin.geri.replace('{n}', String(geriSayisi)));
+      sahne.querySelectorAll('.oncesi rect, .tas rect').forEach((r) => {
+        r.classList.remove('kay');
+        r.getBoundingClientRect(); // animasyonu yeniden başlatmak için
+        r.classList.add('kay');
+      });
+    });
+    adim.addEventListener('click', () => {
+      devir();
+      if (devrilen < taslar.length) de(metin.suruyor.replace('{n}', String(devrilen)));
+      adimBitti();
+    });
+    al('[data-canli]').hidden = false;
+  });
+</script>

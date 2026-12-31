@@ -1,0 +1,253 @@
+---
+// GunDairesi: beş vakit namazın 24 saati nasıl böldüğünü şematik bir dairede gösterir.
+// Vakit adları, sınırlar, ayet yorumları ve uyarı metni konu dosyasındaki gorsel.veri içinden gelir.
+interface Vakit { id: string; ad: string; basla: number; bitir: number; baslar: string; biter: string }
+interface AyetGorusu { ref: string; ad: string; hedef: string; vakitler: string[]; gorusle: string[]; not: string }
+interface Veri {
+  baslik: string;
+  uyari: string;
+  /** Kaydıracın ilk konumu; dakika cinsinden (0-1439). */
+  baslangic: number;
+  vakitler: Vakit[];
+  bosluk: string;
+  isaretler: { ust: string; alt: string; sol: string; sag: string };
+  ayetler: AyetGorusu[];
+  kaynaklar: { ad: string; url: string }[];
+}
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+
+const GUN = 1440;
+const M = 200; // merkez
+/** Dakikayı daire üzerindeki noktaya çevirir: 12.00 üstte, 18.00 sağda, 00.00 altta. */
+const nokta = (dk: number, r: number) => {
+  const aci = ((dk - 720) / GUN) * 2 * Math.PI;
+  return { x: +(M + r * Math.sin(aci)).toFixed(2), y: +(M - r * Math.cos(aci)).toFixed(2) };
+};
+const sure = (v: { basla: number; bitir: number }) => (v.bitir - v.basla + GUN) % GUN;
+const yay = (basla: number, uzunluk: number, r: number) => {
+  const a = nokta(basla, r);
+  const b = nokta(basla + uzunluk, r);
+  return `M${a.x} ${a.y} A${r} ${r} 0 ${uzunluk > 720 ? 1 : 0} 1 ${b.x} ${b.y}`;
+};
+const PAY = 5; // dilimler arasında görünen küçük boşluk (dakika)
+const dilimler = veri.vakitler.map((v, sira) => {
+  const orta = v.basla + sure(v) / 2;
+  return { ...v, no: sira + 1, yol: yay(v.basla + PAY, sure(v) - 2 * PAY, 150), dis: yay(v.basla + PAY, sure(v) - 2 * PAY, 184), noktasi: nokta(orta, 150) };
+});
+---
+
+<figure class="gorsel" data-gorsel data-gun data-baslangic={veri.baslangic} data-bosluk={veri.bosluk}>
+  <figcaption>{veri.baslik}</figcaption>
+  <p class="uyari">{veri.uyari}</p>
+
+  <div class="duzen">
+    <div class="daire">
+      <svg viewBox="0 0 400 400" role="img" aria-label={`${veri.baslik} Beş vaktin sırası ve sınırları yandaki listede yazılıdır.`}>
+        <circle class="iz" cx={M} cy={M} r="150" />
+        <path class="gece" d={`M${M - 124} ${M} A124 124 0 0 0 ${M + 124} ${M} Z`} />
+        <line class="ufuk" x1={M - 124} x2={M + 124} y1={M} y2={M} />
+        <text class="isaret" x={M} y="114">{veri.isaretler.ust}</text>
+        <text class="isaret" x={M} y="282">{veri.isaretler.alt}</text>
+        <text class="isaret bas" x={M - 116} y={M - 10}>{veri.isaretler.sol}</text>
+        <text class="isaret son" x={M + 116} y={M - 10}>{veri.isaretler.sag}</text>
+        {
+          dilimler.map((d) => (
+            <g data-dilim={d.id}>
+              <path class="dilim" d={d.yol} />
+              <path class="ayet-yayi" d={d.dis} />
+              <text class="no" x={d.noktasi.x} y={d.noktasi.y}>{d.no}</text>
+            </g>
+          ))
+        }
+        <g class="gunes" data-gunes style="display:none">
+          <circle cx={M} cy="73" r="12" />
+        </g>
+      </svg>
+    </div>
+
+    <ol class="vakitler">
+      {
+        dilimler.map((d) => (
+          <li data-vakit={d.id} data-ad={d.ad} data-basla={d.basla} data-bitir={d.bitir}>
+            <button type="button" aria-pressed="false" disabled>
+              <span class="rozet" aria-hidden="true">{d.no}</span>
+              <span class="ic">
+                <span class="ad">{d.ad} <span class="ayet-etiketi" data-ayet-etiketi></span></span>
+                <span class="sinir"><b>Başlar:</b> {d.baslar}</span>
+                <span class="sinir"><b>Biter:</b> {d.biter}</span>
+              </span>
+            </button>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+
+  <div class="kaydirac" data-kaydirac hidden>
+    <label for="gun-saati">Günün içinde gez (örnek saat)</label>
+    <input id="gun-saati" type="range" min="0" max="1430" step="10" value={veri.baslangic} />
+    <output for="gun-saati" data-saat></output>
+    <p class="durum" aria-live="polite" data-durum></p>
+  </div>
+
+  <div class="ayetler">
+    <p class="alt-baslik" id="gun-ayet-baslik">Ayetler hangi vakitlere işaret ediyor?</p>
+    <div class="secenekler" role="group" aria-labelledby="gun-ayet-baslik" data-secenekler hidden>
+      {veri.ayetler.map((a) => <button type="button" aria-pressed="false" data-ayet={a.ref} data-kesin={a.vakitler.join(' ')} data-gorusle={a.gorusle.join(' ')}>{a.ad}</button>)}
+    </div>
+    <div aria-live="polite">
+      {veri.ayetler.map((a) => <p class="ayet-notu" data-not={a.ref}><strong><a href={a.hedef}>{a.ad}</a>:</strong> {a.not}</p>)}
+    </div>
+    <p class="aciklama" data-lejant hidden>
+      <span><i class="cizgi"></i>vakte işaret eder</span>
+      <span><i class="cizgi kesik"></i>bir görüşe göre işaret eder</span>
+    </p>
+  </div>
+
+  <p class="kaynak">Kaynak: {veri.kaynaklar.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener external">{k.ad}</a></>)}</p>
+</figure>
+
+<style>
+  .gorsel {
+    margin: 0; display: grid; gap: var(--b4); padding: var(--b5); min-width: 0;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+    font-family: var(--yazi-arayuz);
+  }
+  [hidden] { display: none !important; }
+  figcaption { font: var(--baslik-agirlik) 1.2rem/1.3 var(--yazi-baslik); }
+  .uyari { font-size: .88rem; line-height: 1.5; padding: var(--b3) var(--b4); border-left: 3px solid var(--ikincil); background: var(--yuzey-2); border-radius: var(--yaricap); }
+
+  .duzen { display: grid; gap: var(--b4); align-items: center; }
+  .daire { max-width: 400px; width: 100%; margin-inline: auto; }
+  svg { display: block; width: 100%; height: auto; }
+  .iz { fill: none; stroke: var(--cizgi); stroke-width: 2; stroke-dasharray: 2 7; }
+  .gece { fill: var(--yuzey-2); }
+  .ufuk { stroke: var(--cizgi); stroke-width: 2; }
+  .dilim { fill: none; stroke: color-mix(in srgb, var(--vurgu) 24%, var(--yuzey)); stroke-width: 42; transition: stroke var(--gecis); cursor: pointer; }
+  .no { font: 700 18px var(--yazi-arayuz); fill: var(--metin); text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+  .isaret { font: 500 15px var(--yazi-arayuz); fill: var(--metin-soluk); text-anchor: middle; }
+  .isaret.bas { text-anchor: start; }
+  .isaret.son { text-anchor: end; }
+  [data-dilim].secili .dilim { stroke: var(--vurgu); }
+  [data-dilim].secili .no { fill: var(--vurgu-metin); }
+  .ayet-yayi { fill: none; stroke: none; stroke-width: 8; }
+  [data-dilim].kesin .ayet-yayi { stroke: var(--d-ayet); }
+  [data-dilim].gorusle .ayet-yayi { stroke: var(--d-ayet); stroke-dasharray: 8 6; }
+  .gunes { transform-origin: 200px 200px; transition: transform .25s ease; }
+  .gunes circle { fill: var(--ikincil); stroke: var(--yuzey); stroke-width: 3; }
+
+  .vakitler { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b2); min-width: 0; }
+  .vakitler button {
+    display: grid; grid-template-columns: auto 1fr; gap: var(--b3); width: 100%; min-height: var(--dokunma); padding: var(--b2) var(--b3);
+    text-align: left; font: inherit; color: var(--metin); background: transparent;
+    border: 1px solid var(--cizgi); border-radius: var(--yaricap); cursor: pointer; transition: background var(--gecis), border-color var(--gecis);
+  }
+  .vakitler button:disabled { cursor: default; opacity: 1; }
+  .vakitler button[aria-pressed="true"] { background: var(--vurgu-yumusak); border-color: var(--vurgu); box-shadow: inset 3px 0 0 var(--vurgu); }
+  .rozet { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--vurgu); color: var(--vurgu); font-weight: 700; font-size: .85rem; }
+  .ic { display: grid; gap: 1px; min-width: 0; }
+  .ad { font-weight: 700; }
+  .ayet-etiketi { font-size: .75rem; font-weight: 600; color: var(--d-ayet); }
+  .sinir { font-size: .83rem; line-height: 1.4; color: var(--metin-soluk); }
+  .sinir b { font-weight: 600; }
+
+  .kaydirac { display: grid; grid-template-columns: 1fr auto; gap: var(--b1) var(--b3); align-items: center; }
+  label, .alt-baslik { font-weight: 650; font-size: .95rem; }
+  label, .durum { grid-column: 1 / -1; }
+  input { width: 100%; min-width: 0; min-height: var(--dokunma); accent-color: var(--vurgu); margin: 0; }
+  output { font-weight: 700; font-variant-numeric: tabular-nums; min-width: 3.2em; text-align: right; }
+  .durum { font-size: .95rem; }
+
+  .ayetler { display: grid; gap: var(--b3); padding-top: var(--b4); border-top: 1px solid var(--cizgi); }
+  .secenekler { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  .secenekler button {
+    min-height: var(--dokunma); padding: 0 var(--b4); font: 600 .92rem var(--yazi-arayuz); color: var(--metin);
+    background: transparent; border: 1.5px solid var(--cizgi); border-radius: var(--yaricap-dugme); cursor: pointer;
+  }
+  .secenekler button[aria-pressed="true"] { border-color: var(--d-ayet); color: var(--d-ayet); background: color-mix(in srgb, var(--d-ayet) 10%, var(--yuzey)); }
+  button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid var(--vurgu); outline-offset: 2px; }
+  .ayet-notu { font-size: .95rem; line-height: 1.55; }
+  .ayet-notu + .ayet-notu { margin-top: var(--b2); }
+  .aciklama { display: flex; flex-wrap: wrap; gap: var(--b2) var(--b4); font-size: .83rem; color: var(--metin-soluk); }
+  .aciklama span { display: inline-flex; align-items: center; gap: var(--b2); }
+  .cizgi { width: 28px; border-top: 5px solid var(--d-ayet); }
+  .cizgi.kesik { border-top-style: dashed; }
+  a { color: var(--vurgu); text-underline-offset: 3px; }
+  .kaynak { font-size: .8rem; line-height: 1.6; color: var(--metin-soluk); }
+
+  @media (max-width: 420px) { .gorsel { padding: var(--b4); } }
+  @media (min-width: 760px) { .duzen { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--b5); } }
+  @media (prefers-reduced-motion: reduce) { .gunes, .dilim, .vakitler button { transition: none; } }
+</style>
+
+<script>
+  const GUN = 1440;
+  const icinde = (dk: number, basla: number, bitir: number) => (basla < bitir ? dk >= basla && dk < bitir : dk >= basla || dk < bitir);
+  const saatYaz = (dk: number) => `${String(Math.floor(dk / 60)).padStart(2, '0')}.${String(dk % 60).padStart(2, '0')}`;
+
+  document.querySelectorAll<HTMLElement>('[data-gun]').forEach((kok) => {
+    const kaydirac = kok.querySelector<HTMLInputElement>('input[type="range"]')!;
+    const saat = kok.querySelector<HTMLElement>('[data-saat]')!;
+    const durum = kok.querySelector<HTMLElement>('[data-durum]')!;
+    const gunes = kok.querySelector<SVGGElement>('[data-gunes]')!;
+    const vakitler = [...kok.querySelectorAll<HTMLElement>('[data-vakit]')].map((oge) => ({
+      oge,
+      id: oge.dataset.vakit!,
+      ad: oge.dataset.ad!,
+      basla: Number(oge.dataset.basla),
+      bitir: Number(oge.dataset.bitir),
+      dugme: oge.querySelector<HTMLButtonElement>('button')!,
+      etiket: oge.querySelector<HTMLElement>('[data-ayet-etiketi]')!,
+      dilim: kok.querySelector<SVGGElement>(`[data-dilim="${oge.dataset.vakit}"]`)!,
+    }));
+    const ayetDugmeleri = [...kok.querySelectorAll<HTMLButtonElement>('[data-ayet]')];
+    const notlar = [...kok.querySelectorAll<HTMLElement>('[data-not]')];
+
+    let aci = 0;
+    function goster(dk: number) {
+      const secili = vakitler.find((v) => icinde(dk, v.basla, v.bitir));
+      // Güneş işareti gece yarısını geçerken geri sarmasın diye en kısa yönden döner.
+      const hedef = ((dk - 720) / GUN) * 360;
+      aci += ((((hedef - aci) % 360) + 540) % 360) - 180;
+      gunes.style.transform = `rotate(${aci}deg)`;
+      saat.textContent = saatYaz(dk);
+      const metin = secili ? `${secili.ad} vakti` : kok.dataset.bosluk!;
+      if (durum.textContent !== metin) durum.textContent = metin;
+      kaydirac.setAttribute('aria-valuetext', `${saatYaz(dk)}, ${metin}`);
+      for (const v of vakitler) {
+        v.dugme.setAttribute('aria-pressed', String(v === secili));
+        v.dilim.classList.toggle('secili', v === secili);
+      }
+    }
+    function vakteGit(v: (typeof vakitler)[number]) {
+      const sure = (v.bitir - v.basla + GUN) % GUN;
+      const orta = Math.round((v.basla + sure / 2) / 10) * 10 % GUN;
+      kaydirac.value = String(orta);
+      goster(orta);
+    }
+    function ayetSec(dugme: HTMLButtonElement | null) {
+      const kesin = dugme?.dataset.kesin?.split(' ') ?? [];
+      const gorusle = dugme?.dataset.gorusle?.split(' ') ?? [];
+      for (const d of ayetDugmeleri) d.setAttribute('aria-pressed', String(d === dugme));
+      for (const n of notlar) n.hidden = n.dataset.not !== dugme?.dataset.ayet;
+      for (const v of vakitler) {
+        v.dilim.classList.toggle('kesin', kesin.includes(v.id));
+        v.dilim.classList.toggle('gorusle', gorusle.includes(v.id));
+        v.etiket.textContent = kesin.includes(v.id) ? '· ayette' : gorusle.includes(v.id) ? '· bir görüşe göre' : '';
+      }
+    }
+
+    for (const v of vakitler) {
+      v.dugme.disabled = false;
+      v.dugme.addEventListener('click', () => vakteGit(v));
+      v.dilim.addEventListener('click', () => vakteGit(v));
+    }
+    for (const d of ayetDugmeleri) d.addEventListener('click', () => ayetSec(d.getAttribute('aria-pressed') === 'true' ? null : d));
+    kaydirac.addEventListener('input', () => goster(Number(kaydirac.value)));
+    kok.querySelectorAll('[data-kaydirac], [data-secenekler], [data-lejant]').forEach((o) => o.removeAttribute('hidden'));
+    gunes.style.display = '';
+    goster(Number(kaydirac.value));
+    ayetSec(ayetDugmeleri[0] ?? null);
+  });
+</script>

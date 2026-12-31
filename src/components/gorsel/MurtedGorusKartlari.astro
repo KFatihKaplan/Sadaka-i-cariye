@@ -1,0 +1,128 @@
+---
+// MurtedGorusKartlari: aynı soruya dört görüşün verdiği cevapları yan yana gösterir.
+// Düğmeyle soru seçilir; JS kapalıyken her kartta bütün cevaplar okunur.
+interface Kaynak { ad: string; url: string }
+interface Cevap { kisa: string; metin: string; kaynak: Kaynak }
+interface Soru { id: string; etiket: string }
+interface Kart { sahip: string; donem: string; cevaplar: Record<string, Cevap> }
+interface Veri {
+  baslik: string;
+  aciklama: string;
+  sorular: Soru[];
+  kartlar: Kart[];
+  disinda: { baslik: string; maddeler: { ad: string; metin: string; kaynak: Kaynak }[] };
+}
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+---
+
+<figure class="gorsel" data-gorsel data-gorus-kartlari>
+  <figcaption>{veri.baslik}</figcaption>
+  <p class="giris">{veri.aciklama}</p>
+
+  <div class="secim" role="group" aria-label="Karşılaştırılacak soru" hidden data-yalniz-js>
+    {veri.sorular.map((s, i) => (
+      <button type="button" data-soru={s.id} aria-pressed={i === 0 ? 'true' : 'false'}>{s.etiket}</button>
+    ))}
+    <button type="button" data-soru="hepsi" aria-pressed="false">Hepsini göster</button>
+  </div>
+  <p class="duyuru" aria-live="polite" data-duyuru></p>
+
+  <ul class="kartlar">
+    {veri.kartlar.map((k) => (
+      <li>
+        <p class="donem">{k.donem}</p>
+        <h3>{k.sahip}</h3>
+        <dl>
+          {veri.sorular.map((s) => (
+            <div data-cevap={s.id}>
+              <dt>{s.etiket}</dt>
+              <dd>
+                <strong>{k.cevaplar[s.id].kisa}</strong>
+                <span>{k.cevaplar[s.id].metin}</span>
+                <a href={k.cevaplar[s.id].kaynak.url} rel="noopener external">{k.cevaplar[s.id].kaynak.ad}</a>
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </li>
+    ))}
+  </ul>
+
+  <section class="disinda">
+    <h3>{veri.disinda.baslik}</h3>
+    <ul>
+      {veri.disinda.maddeler.map((m) => (
+        <li><strong>{m.ad}</strong><span>{m.metin}</span><a href={m.kaynak.url} rel="noopener external">{m.kaynak.ad}</a></li>
+      ))}
+    </ul>
+  </section>
+</figure>
+
+<style>
+  .gorsel {
+    display: grid; gap: var(--b4); margin: 0; padding: var(--b4); min-width: 0;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk);
+    font-family: var(--yazi-arayuz);
+  }
+  @media (min-width: 640px) { .gorsel { padding: var(--b5); } }
+  [hidden] { display: none !important; }
+  p, h3, dl, dd, ul { margin: 0; }
+  ul { padding: 0; list-style: none; }
+  figcaption { font-family: var(--yazi-baslik); font-weight: 700; font-size: 1.1rem; }
+  .giris { font-size: .95rem; line-height: 1.55; color: var(--metin-soluk); }
+
+  .secim { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  button {
+    min-height: var(--dokunma); padding: var(--b2) var(--b4); font: 600 .92rem var(--yazi-arayuz); cursor: pointer;
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+  }
+  button[aria-pressed="true"] { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  button:focus-visible { outline: 3px solid var(--vurgu); outline-offset: 2px; }
+
+  .kartlar { display: grid; gap: var(--b3); }
+  @media (min-width: 640px) { .kartlar { grid-template-columns: 1fr 1fr; } }
+  .kartlar > li {
+    display: grid; align-content: start; gap: var(--b2); min-width: 0; padding: var(--b4);
+    background: var(--yuzey-2); border-radius: var(--yaricap);
+  }
+  .donem { font-size: .8rem; font-weight: 600; color: var(--ikincil); }
+  h3 { font-family: var(--yazi-baslik); font-size: 1.05rem; line-height: 1.35; }
+  dl { display: grid; gap: var(--b3); }
+  dl > div { padding-top: var(--b2); border-top: 1px solid var(--cizgi); }
+  dt { font-size: .8rem; color: var(--metin-soluk); }
+  dd, .disinda li { display: grid; gap: var(--b1); line-height: 1.5; font-size: .95rem; }
+  dd strong { font-size: 1.05rem; color: var(--vurgu); }
+  a { justify-self: start; padding: var(--b1) 0; font-size: .85rem; color: var(--metin-soluk); text-underline-offset: 3px; }
+
+  .disinda { display: grid; gap: var(--b3); padding-top: var(--b4); border-top: 1px dashed var(--metin-soluk); }
+  .disinda ul { display: grid; gap: var(--b4); }
+  .disinda li { align-content: start; }
+  @media (min-width: 640px) { .disinda ul { grid-template-columns: repeat(3, 1fr); } }
+
+  .duyuru { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .canli { position: relative; }
+  .canli:not([data-secili="hepsi"]) [data-cevap]:not(.secili) { display: none; }
+</style>
+
+<script>
+  for (const kok of document.querySelectorAll<HTMLElement>('[data-gorus-kartlari]')) {
+    const dugmeler = [...kok.querySelectorAll<HTMLButtonElement>('[data-soru]')];
+    const duyuru = kok.querySelector<HTMLElement>('[data-duyuru]')!;
+    const sec = (soru: string, duyur: boolean) => {
+      kok.dataset.secili = soru;
+      dugmeler.forEach((d) => d.setAttribute('aria-pressed', String(d.dataset.soru === soru)));
+      kok.querySelectorAll<HTMLElement>('[data-cevap]').forEach((c) => c.classList.toggle('secili', c.dataset.cevap === soru));
+      if (!duyur) return;
+      duyuru.textContent = soru === 'hepsi'
+        ? 'Bütün cevaplar gösteriliyor.'
+        : [...kok.querySelectorAll('.kartlar > li')]
+            .map((k) => `${k.querySelector('h3')?.textContent}: ${k.querySelector('.secili strong')?.textContent}.`)
+            .join(' ');
+    };
+    dugmeler.forEach((d) => d.addEventListener('click', () => sec(d.dataset.soru!, true)));
+    kok.classList.add('canli');
+    kok.querySelectorAll<HTMLElement>('[data-yalniz-js]').forEach((x) => (x.hidden = false));
+    sec(dugmeler[0].dataset.soru!, false);
+  }
+</script>

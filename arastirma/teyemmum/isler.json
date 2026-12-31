@@ -1,0 +1,200 @@
+[
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelectorAll('[data-durak]')[5].click();document.querySelector('[data-teyemmum]').scrollIntoView();window.scrollBy(0,-70);new Promise(r=>setTimeout(r,400))",
+  "cikti": "arastirma/teyemmum/goruntuler/a-acik-390-uzunluk.png",
+  "genislik": 390,
+  "yukseklik": 1250,
+  "olcek": 1,
+  "mobil": true
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelectorAll('[data-durak]')[1].click();document.querySelector('[data-teyemmum]').scrollIntoView();window.scrollBy(0,-70);new Promise(r=>setTimeout(r,400))",
+  "cikti": "arastirma/teyemmum/goruntuler/a-acik-1280-zemin.png",
+  "genislik": 1280,
+  "yukseklik": 800
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelectorAll('[data-durak]')[5].click();document.querySelector('[data-teyemmum]').scrollIntoView();window.scrollBy(0,-70);new Promise(r=>setTimeout(r,400))",
+  "cikti": "arastirma/teyemmum/goruntuler/a-koyu-390-uzunluk.png",
+  "genislik": 390,
+  "yukseklik": 1250,
+  "olcek": 1,
+  "mobil": true
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelectorAll('[data-durak]')[1].click();document.querySelector('[data-teyemmum]').scrollIntoView();window.scrollBy(0,-70);new Promise(r=>setTimeout(r,400))",
+  "cikti": "arastirma/teyemmum/goruntuler/a-koyu-1280-zemin.png",
+  "genislik": 1280,
+  "yukseklik": 800
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelectorAll('[data-durak]')[5].click();document.querySelector('[data-teyemmum]').scrollIntoView();window.scrollBy(0,-70);new Promise(r=>setTimeout(r,400))",
+  "cikti": "arastirma/teyemmum/goruntuler/b-acik-390-uzunluk.png",
+  "genislik": 390,
+  "yukseklik": 1250,
+  "olcek": 1,
+  "mobil": true
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelectorAll('[data-durak]')[1].click();document.querySelector('[data-teyemmum]').scrollIntoView();window.scrollBy(0,-70);new Promise(r=>setTimeout(r,400))",
+  "cikti": "arastirma/teyemmum/goruntuler/b-acik-1280-zemin.png",
+  "genislik": 1280,
+  "yukseklik": 800
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelectorAll('[data-durak]')[5].click();document.querySelector('[data-teyemmum]').scrollIntoView();window.scrollBy(0,-70);new Promise(r=>setTimeout(r,400))",
+  "cikti": "arastirma/teyemmum/goruntuler/b-koyu-390-uzunluk.png",
+  "genislik": 390,
+  "yukseklik": 1250,
+  "olcek": 1,
+  "mobil": true
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelectorAll('[data-durak]')[1].click();document.querySelector('[data-teyemmum]').scrollIntoView();window.scrollBy(0,-70);new Promise(r=>setTimeout(r,400))",
+  "cikti": "arastirma/teyemmum/goruntuler/b-koyu-1280-zemin.png",
+  "genislik": 1280,
+  "yukseklik": 800
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelectorAll('[data-durak]')[4].click();document.querySelector('[data-mezhep-sec=\"hanbeli\"]').click();document.querySelector('[data-teyemmum]').scrollIntoView();window.scrollBy(0,-70);new Promise(r=>setTimeout(r,400))",
+  "cikti": "arastirma/teyemmum/goruntuler/a-acik-360-hanbeli.png",
+  "genislik": 360,
+  "yukseklik": 800,
+  "mobil": true
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('h1').scrollIntoView();new Promise(r=>setTimeout(r,300))",
+  "cikti": "arastirma/teyemmum/goruntuler/bolum-ust-a-acik-390.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "mobil": true
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('h1').scrollIntoView();new Promise(r=>setTimeout(r,300))",
+  "cikti": "arastirma/teyemmum/goruntuler/bolum-ust-b-koyu-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1500,
+  "mobil": false
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('#ayet-5-6').scrollIntoView();new Promise(r=>setTimeout(r,300))",
+  "cikti": "arastirma/teyemmum/goruntuler/bolum-ayet-a-acik-390.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "mobil": true
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#ayet-5-6').scrollIntoView();new Promise(r=>setTimeout(r,300))",
+  "cikti": "arastirma/teyemmum/goruntuler/bolum-ayet-b-koyu-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1500,
+  "mobil": false
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('#delil').scrollIntoView();new Promise(r=>setTimeout(r,300))",
+  "cikti": "arastirma/teyemmum/goruntuler/bolum-delil-a-acik-390.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "mobil": true
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#delil').scrollIntoView();new Promise(r=>setTimeout(r,300))",
+  "cikti": "arastirma/teyemmum/goruntuler/bolum-delil-b-koyu-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1500,
+  "mobil": false
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('#hikmet').scrollIntoView();new Promise(r=>setTimeout(r,300))",
+  "cikti": "arastirma/teyemmum/goruntuler/bolum-hikmet-a-acik-390.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "mobil": true
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#hikmet').scrollIntoView();new Promise(r=>setTimeout(r,300))",
+  "cikti": "arastirma/teyemmum/goruntuler/bolum-hikmet-b-koyu-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1500,
+  "mobil": false
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('#itiraz').scrollIntoView();new Promise(r=>setTimeout(r,300))",
+  "cikti": "arastirma/teyemmum/goruntuler/bolum-itiraz-a-acik-390.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "mobil": true
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#itiraz').scrollIntoView();new Promise(r=>setTimeout(r,300))",
+  "cikti": "arastirma/teyemmum/goruntuler/bolum-itiraz-b-koyu-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1500,
+  "mobil": false
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('#derin').scrollIntoView();new Promise(r=>setTimeout(r,300))",
+  "cikti": "arastirma/teyemmum/goruntuler/bolum-derin-a-acik-390.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "mobil": true
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#derin').scrollIntoView();new Promise(r=>setTimeout(r,300))",
+  "cikti": "arastirma/teyemmum/goruntuler/bolum-derin-b-koyu-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1500,
+  "mobil": false
+ },
+ {
+  "url": "http://localhost:4321/sorular/teyemmum/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.body.innerHTML='<pre style=\"font-size:20px\">'+[innerWidth,document.documentElement.scrollWidth].join(' / ')+'</pre>'",
+  "cikti": "arastirma/teyemmum/goruntuler/tasma-360.png",
+  "genislik": 360,
+  "yukseklik": 100,
+  "mobil": true
+ }
+]

@@ -105,8 +105,11 @@ async function cek(is) {
     await yuklendi;
     await sayfa.gonder('Runtime.evaluate', { expression: cizimiBekle, awaitPromise: true });
     // sonBetik: sayfa yüklendikten sonra çalışır (ör. menüyü açmak, bir düğmeye basmak).
+    // "olc": true ise sonBetik'in döndürdüğü değer yazdırılır (ör. taşma ölçümü); "cikti" yoksa görüntü alınmaz.
     if (is.sonBetik) {
-      await sayfa.gonder('Runtime.evaluate', { expression: is.sonBetik, awaitPromise: true });
+      const yanit = await sayfa.gonder('Runtime.evaluate', { expression: is.sonBetik, awaitPromise: true, returnByValue: true });
+      if (yanit.exceptionDetails) console.log('BETİK HATASI', adres, yanit.exceptionDetails.exception?.description ?? yanit.exceptionDetails.text);
+      else if (is.olc) console.log('ÖLÇÜM', adres, JSON.stringify(yanit.result?.value));
       await sayfa.gonder('Runtime.evaluate', { expression: cizimiBekle, awaitPromise: true });
     }
     if (is.tamSayfa) {
@@ -115,6 +118,7 @@ async function cek(is) {
       await sayfa.gonder('Emulation.setDeviceMetricsOverride', { ...olcu, height: Math.ceil(cssContentSize.height) });
       await sayfa.gonder('Runtime.evaluate', { expression: cizimiBekle, awaitPromise: true });
     }
+    if (!is.cikti) return;
     const { data } = await sayfa.gonder('Page.captureScreenshot', { format: 'png' });
     mkdirSync(dirname(resolve(is.cikti)), { recursive: true });
     writeFileSync(resolve(is.cikti), Buffer.from(data, 'base64'));

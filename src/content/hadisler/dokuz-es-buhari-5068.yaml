@@ -1,0 +1,19 @@
+# İNCELEMEDE: Kaynaklarıyla karşılaştırılıp onaylanmadan "durum: onayli" yapılmamalıdır.
+durum: "incelemede"
+kaynak: "buhari"
+numara: "5068"
+numaralandirma: "sunnah.com ana numarası; kitap içi: Kitap 67, Hadis 6"
+bolum: "كتاب النكاح — باب كَثْرَةِ النِّسَاءِ"
+ravi: "Enes b. Mâlik"
+sihhat: "sahih"
+hukmuVeren: "Buhârî’nin Sahîh’inde yer alır"
+not: >-
+  Buhârî 268’de Katâde’nin rivayeti “on bir” sayısını da verir; oradaki Saîd rivayeti yine “dokuz”dur.
+digerKaynaklar: ["Buhârî 268, 284", "Müslim 1462"]
+url: "https://sunnah.com/bukhari:5068"
+ceviriTuru: "editor-meali"
+ceviri: >-
+  Enes’ten (r.a.) rivayete göre Peygamber (s.a.v.) bir gecede hanımlarını dolaşırdı; o sırada dokuz
+  hanımı vardı.
+arapca: >-
+  حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ ـ رضى الله عنه ـ أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَطُوفُ عَلَى نِسَائِهِ فِي لَيْلَةٍ وَاحِدَةٍ، وَلَهُ تِسْعُ نِسْوَةٍ

@@ -1,0 +1,12 @@
+# deve-idrari konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
+terim: "Tıbb-ı nebevî"
+kisaAciklama: >-
+  Hz. Peygamber'den aktarılan sağlık ve tedavi tavsiyeleri. Bunların vahye mi, dönemin tecrübesine mi
+  dayandığı tartışılmıştır.
+durum: "incelemede"
+atiflar:
+  - kaynak: "mukaddime-ibn-haldun"
+    yer: "c. 1, s. 651"
+    url: "https://shamela.ws/book/12320/649"
+  - kaynak: "zadul-mead"
+    yer: "c. 4, s. 33 (karşı görüş)"

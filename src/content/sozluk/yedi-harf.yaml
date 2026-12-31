@@ -1,0 +1,10 @@
+# kuranin-korunmasi konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
+terim: "Yedi harf"
+kisaAciklama: >-
+  Kur'an'ın sözleri ve okunuşuyla ilgili yedi vecih veya lehçe. Tam olarak neyi anlattığı
+  tartışmalıdır.
+durum: "incelemede"
+atiflar:
+  - kaynak: "tdv-islam-ansiklopedisi"
+    yer: "“Yedi Harf”"
+    url: "https://islamansiklopedisi.org.tr/yedi-harf"

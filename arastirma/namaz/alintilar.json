@@ -1,0 +1,578 @@
+{
+  "kayitlar": [
+    {
+      "id": "mugni-icma",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 267",
+      "url": "https://shamela.ws/book/8463/265",
+      "ozgun_metin": "وَأَمَّا الْإِجْمَاعُ فَقَدْ أَجْمَعَتْ الْأُمَّةُ عَلَى وُجُوبِ خَمْسِ صَلَوَاتٍ فِي الْيَوْمِ وَاللَّيْلَةِ",
+      "turkce_aktarim": "Ümmet, bir gün ve gecede beş vakit namazın farz olduğunda icmâ etmiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-kitap-sunnet",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 267",
+      "url": "https://shamela.ws/book/8463/265",
+      "ozgun_metin": "وَهِيَ وَاجِبَةٌ بِالْكِتَابِ وَالسُّنَّةِ وَالْإِجْمَاعِ",
+      "turkce_aktarim": "Namaz Kitap, sünnet ve icmâ ile farzdır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-4-103",
+      "eser": "taberi",
+      "yer": "c. 7, s. 452",
+      "url": "https://shamela.ws/book/7798/5017",
+      "ozgun_metin": "إنما هو كانت على المؤمنين فرضًا، وقَّت لهم وقتَ وُجوبِ أدائه، فبيَّن ذلك لهم",
+      "turkce_aktarim": "Namaz müminlere farzdır; Allah onun eda vaktini belirlemiş ve bunu onlara açıklamıştır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-4-103-zeyd",
+      "eser": "taberi",
+      "yer": "c. 7, s. 451",
+      "url": "https://shamela.ws/book/7798/5016",
+      "ozgun_metin": "كلما مضَى وقتٌ جاء وقتٌ آخرُ",
+      "turkce_aktarim": "Zeyd b. Eslem: Bir vakit geçtikçe başka bir vakit gelir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-17-78",
+      "eser": "ibn-kesir",
+      "yer": "c. 5, s. 102",
+      "url": "https://shamela.ws/book/8473/2513",
+      "ozgun_metin": "فعلى هذا تكون هذه الآية دخل فيها أوقات الصلاة الخمسة فمن قوله: (لِدُلُوكِ الشَّمْسِ إِلَى غَسَقِ اللَّيْلِ) وهو: ظلامه، وقيل: غروب الشمس، أخذ منه الظهر والعصر والمغرب والعشاء، وقوله [تعالى] (١) : (وَقُرْآنَ الْفَجْرِ) يعني: صلاة الفجر",
+      "turkce_aktarim": "Buna göre ayet beş vakti kapsar: öğle, ikindi, akşam, yatsı ve sabah.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-sunnet-tevatur",
+      "eser": "ibn-kesir",
+      "yer": "c. 5, s. 102",
+      "url": "https://shamela.ws/book/8473/2513",
+      "ozgun_metin": "وقد ثبتت السنة عن رسول الله ﷺ تواترًا من أفعاله وأقواله (٢) بتفاصيل هذه الأوقات، على ما عليه عمل أهل الإسلام (٣) اليوم، مما تلقوه خلفًا عن سلف، وقرنًا بعد قرن",
+      "turkce_aktarim": "Vakitlerin ayrıntısı, Resûlullah'ın söz ve fiillerinden tevatürle sabittir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-17-78-farz",
+      "eser": "kurtubi",
+      "yer": "c. 10, s. 303",
+      "url": "https://shamela.ws/book/20855/4020",
+      "ozgun_metin": "بِإِجْمَاعٍ مِنَ الْمُفَسِّرِينَ إِشَارَةٌ إِلَى الصَّلَوَاتِ الْمَفْرُوضَةِ",
+      "turkce_aktarim": "Müfessirlerin icmâıyla bu ayet farz namazlara işarettir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-17-78-duluk",
+      "eser": "kurtubi",
+      "yer": "c. 10, s. 303",
+      "url": "https://shamela.ws/book/20855/4020",
+      "ozgun_metin": "وَاخْتَلَفَ الْعُلَمَاءُ فِي الدُّلُوكِ عَلَى قَوْلَيْنِ: أَحَدُهُمَا- أَنَّهُ زَوَالُ الشَّمْسِ عَنْ كَبِدِ السَّمَاءِ، قَالَهُ عُمَرُ وَابْنُهُ وَأَبُو هُرَيْرَةَ وَابْنُ عَبَّاسٍ وَطَائِفَةٌ سِوَاهُمْ مِنْ عُلَمَاءِ التَّابِعِينَ وَغَيْرِهِمْ. الثَّانِي- أن الدلوك هو المغرب",
+      "turkce_aktarim": "Dulûk hakkında iki görüş: güneşin tepe noktasından kayması veya batması.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-17-78",
+      "eser": "razi",
+      "yer": "c. 21, s. 383",
+      "url": "https://shamela.ws/book/23635/3625",
+      "ozgun_metin": "فَإِذَا حَمَلْنَا الدُّلُوكَ عَلَى الزَّوَالِ دَخَلَتِ الصَّلَوَاتُ الْخَمْسُ فِي هَذِهِ الْآيَةِ، وَإِنْ حَمَلْنَاهُ عَلَى الْغُرُوبِ لَمْ يَدْخُلْ فِيهِ إِلَّا ثَلَاثُ صَلَوَاتٍ وَهِيَ الْمَغْرِبُ وَالْعِشَاءُ وَالْفَجْرُ",
+      "turkce_aktarim": "Dulûk zevâl sayılırsa ayete beş namaz girer; batış sayılırsa yalnız üç namaz girer.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-17-78-cem",
+      "eser": "razi",
+      "yer": "c. 21, s. 384",
+      "url": "https://shamela.ws/book/23635/3626",
+      "ozgun_metin": "إِلَّا أَنَّهُ دَلَّ الدَّلِيلُ عَلَى أَنَّ الْجَمْعَ في الحضر من غير عذر ولا يَجُوزُ فَوَجَبَ أَنْ يَكُونَ الْجَمْعُ جَائِزًا بِعُذْرِ السَّفَرِ وَعُذْرِ الْمَطَرِ",
+      "turkce_aktarim": "Mazeretsiz birleştirmenin caiz olmadığına delil vardır; yolculuk ve yağmur özründe caizdir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-30-17",
+      "eser": "kurtubi",
+      "yer": "c. 14, s. 14",
+      "url": "https://shamela.ws/book/20855/5193",
+      "ozgun_metin": "قَالَ ابْنُ عَبَّاسٍ: الصَّلَوَاتُ الْخَمْسُ فِي الْقُرْآنِ، قِيلَ لَهُ: أَيْنَ؟ فَقَالَ: قَالَ اللَّهُ تَعَالَى \" فَسُبْحانَ اللَّهِ حِينَ تُمْسُونَ\" صَلَاةُ الْمَغْرِبِ وَالْعِشَاءِ \" وَحِينَ تُصْبِحُونَ\" صَلَاةُ الْفَجْرِ \" وَعَشِيًّا\" الْعَصْرُ \" وَحِينَ تُظْهِرُونَ\" الظُّهْرُ",
+      "turkce_aktarim": "İbn Abbas: Beş vakit Kur'an'dadır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-30-17-dort",
+      "eser": "kurtubi",
+      "yer": "c. 14, s. 14",
+      "url": "https://shamela.ws/book/20855/5193",
+      "ozgun_metin": "وَعَنِ ابْنِ عَبَّاسٍ أَيْضًا وَقَتَادَةُ: أَنَّ الْآيَةَ تَنْبِيهٌ عَلَى أَرْبَعِ صَلَوَاتٍ: الْمَغْرِبُ وَالصُّبْحُ وَالْعَصْرُ وَالظُّهْرُ",
+      "turkce_aktarim": "İbn Abbas'tan diğer rivayet ve Katâde: ayet dört namaza işaret eder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-30-17",
+      "eser": "ibn-kesir",
+      "yer": "c. 6, s. 307",
+      "url": "https://shamela.ws/book/8473/3212",
+      "ozgun_metin": "هذا تسبيح منه تعالى لنفسه المقدسة، وإرشاد لعباده إلى تسبيحه وتحميده، في هذه الأوقات المتعاقبة الدالة على كمال قدرته وعظيم سلطانه",
+      "turkce_aktarim": "Birbirini izleyen bu vakitler Allah'ın kudretine işaret eder; kullar tesbihe yönlendirilir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-11-114-farz",
+      "eser": "kurtubi",
+      "yer": "c. 9, s. 109",
+      "url": "https://shamela.ws/book/20855/3440",
+      "ozgun_metin": "لَمْ يَخْتَلِفْ أَحَدٌ مِنْ أَهْلِ التَّأْوِيلِ فِي أَنَّ الصَّلَاةَ فِي هَذِهِ الْآيَةِ يُرَادُ بِهَا الصَّلَوَاتُ الْمَفْرُوضَةُ",
+      "turkce_aktarim": "Ayetteki namazla farz namazların kastedildiğinde ihtilaf yoktur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-11-114-taraf",
+      "eser": "kurtubi",
+      "yer": "c. 9, s. 109",
+      "url": "https://shamela.ws/book/20855/3440",
+      "ozgun_metin": "قَالَ مُجَاهِدٌ: الطَّرَفُ الْأَوَّلُ، صَلَاةُ الصُّبْحِ، وَالطَّرَفُ الثَّانِي صَلَاةُ الظُّهْرِ وَالْعَصْرِ، وَاخْتَارَهُ ابْنُ عَطِيَّةَ. وَقِيلَ: الطَّرَفَانِ الصبح والمغرب، قال ابْنُ عَبَّاسٍ وَالْحَسَنُ",
+      "turkce_aktarim": "Mücâhid: ilk uç sabah, ikinci uç öğle ve ikindi. Başka görüş: sabah ve akşam.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-11-114-zulef",
+      "eser": "ibn-kesir",
+      "yer": "c. 4, s. 355",
+      "url": "https://shamela.ws/book/8473/2154",
+      "ozgun_metin": "وكذا قال مجاهد، ومحمد بن كعب، وقتادة، والضحاك: إنها صلاة المغرب والعشاء",
+      "turkce_aktarim": "Gecenin yakın saatleri: akşam ve yatsı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-11-114-once",
+      "eser": "ibn-kesir",
+      "yer": "c. 4, s. 355",
+      "url": "https://shamela.ws/book/8473/2154",
+      "ozgun_metin": "وقد يحتمل أن تكون هذه الآية نزلت قبل فرض الصلوات الخمس ليلة الإسراء؛ فإنه إنما كان يجب من الصلاة صلاتان: صلاة قبل طلوع الشمس، وصلاة قبل غروبها",
+      "turkce_aktarim": "Ayet, beş vaktin farz kılınmasından önce inmiş olabilir; o zaman yalnız iki namaz vardı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-20-14",
+      "eser": "kurtubi",
+      "yer": "c. 11, s. 177",
+      "url": "https://shamela.ws/book/20855/4316",
+      "ozgun_metin": "وَهَذَا تَنْبِيهٌ عَلَى عِظَمِ قَدْرِ الصَّلَاةِ إِذْ هِيَ تَضَرُّعٌ إِلَى اللَّهِ تَعَالَى، وَقِيَامٌ بَيْنَ يَدَيْهِ، وَعَلَى هَذَا فَالصَّلَاةُ هِيَ الذِّكْرُ",
+      "turkce_aktarim": "Bu, namazın değerinin büyüklüğüne dikkat çeker; namaz Allah'a yakarış ve huzurunda duruştur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-20-14-manalar",
+      "eser": "kurtubi",
+      "yer": "c. 11, s. 177",
+      "url": "https://shamela.ws/book/20855/4316",
+      "ozgun_metin": "فَقِيلَ: يَحْتَمِلُ أَنْ يُرِيدَ لِتَذْكُرَنِي فِيهَا، أَوْ يُرِيدَ لِأَذْكُرَكَ بِالْمَدْحِ فِي عِلِّيِّينَ بِهَا",
+      "turkce_aktarim": "“Zikrim için”: beni onda anman için, ya da seni anmam için.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-20-14-unutan",
+      "eser": "kurtubi",
+      "yer": "c. 11, s. 177",
+      "url": "https://shamela.ws/book/20855/4316",
+      "ozgun_metin": "مَنْ نَامَ عَنْ صَلَاةٍ أَوْ نَسِيَهَا فَلْيُصَلِّهَا إِذَا ذَكَرَهَا",
+      "turkce_aktarim": "Uyuyup kaçıran veya unutan, hatırlayınca kılsın.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-29-45",
+      "eser": "taberi",
+      "yer": "c. 18, s. 410",
+      "url": "https://shamela.ws/book/7798/12508",
+      "ozgun_metin": "تنهى من كان فيها، فتَحُولُ بينَه وبينَ إتيانِ الفواحشِ؛ لأن شُغْلَه بها يقطَعُه عن الشغلِ بالمنكرِ",
+      "turkce_aktarim": "Namaz içindekini alıkoyar; onunla meşgul oluşu kötülükle meşgul olmasını keser.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-29-45-itaat",
+      "eser": "taberi",
+      "yer": "c. 18, s. 410",
+      "url": "https://shamela.ws/book/7798/12508",
+      "ozgun_metin": "وذلك أن طاعتَه لها إقامتُه إيَّاها بحدودِها، وفي طاعتِه لها مُزْدَجَرٌ عن الفحشاءِ والمنكرِ",
+      "turkce_aktarim": "Namaza itaat, onu hakkıyla kılmaktır; bu itaatte kötülükten alıkoyan bir güç vardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-29-45",
+      "eser": "ibn-kesir",
+      "yer": "c. 6, s. 280",
+      "url": "https://shamela.ws/book/8473/3185",
+      "ozgun_metin": "أن الصلاة تشتمل على شيئين: على ترك الفواحش والمنكرات، أي: إن مواظبتها تحمل على ترك ذلك",
+      "turkce_aktarim": "Namaza devam etmek, çirkin işleri bırakmaya götürür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-29-45-hirsiz",
+      "eser": "ibn-kesir",
+      "yer": "c. 6, s. 282",
+      "url": "https://shamela.ws/book/8473/3187",
+      "ozgun_metin": "جاء رجل إلى النبي ﷺ فقال: إن فلانا يصلي بالليل فإذا أصبح سرق؟ فقال: \"إنه سينهاه ما يقول",
+      "turkce_aktarim": "Gece namaz kılıp sabah hırsızlık yapan kişi için: “Söylediği şey onu alıkoyacaktır.”",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-29-45-mevkuf",
+      "eser": "ibn-kesir",
+      "yer": "c. 6, s. 281",
+      "url": "https://shamela.ws/book/8473/3186",
+      "ozgun_metin": "والأصح في هذا كله الموقوفات عن ابن مسعود، وابن عباس، والحسن وقتادة، والأعمش وغيرهم",
+      "turkce_aktarim": "Bu konuda en doğrusu, sözün Hz. Peygamber'e değil sahâbe ve tâbiîne ait olmasıdır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-29-45-golge",
+      "eser": "kurtubi",
+      "yer": "c. 13, s. 348",
+      "url": "https://shamela.ws/book/20855/5162",
+      "ozgun_metin": "فَإِذَا دَخَلَ الْمُصَلِّي فِي مِحْرَابِهِ وَخَشَعَ وأخبت لربه وادكر أَنَّهُ وَاقِفٌ بَيْنَ يَدَيْهِ، وَأَنَّهُ مُطَّلِعٌ عَلَيْهِ وَيَرَاهُ، صَلُحَتْ لِذَلِكَ نَفْسُهُ وَتَذَلَّلَتْ، وَخَامَرَهَا ارْتِقَابُ اللَّهِ تَعَالَى، وَظَهَرَتْ عَلَى جَوَارِحِهِ هَيْبَتُهَا، وَلَمْ يَكَدْ يَفْتُرُ مِنْ ذَلِكَ حَتَّى تُظِلَّهُ صَلَاةٌ أُخْرَى يَرْجِعُ بِهَا إِلَى أَفْضَلِ حَالَةٍ",
+      "turkce_aktarim": "Namazın etkisi sönmeye yüz tutmadan yeni bir namaz üzerine gölge salar ve onu en iyi hâline döndürür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-29-45-uzaklik",
+      "eser": "kurtubi",
+      "yer": "c. 13, s. 348",
+      "url": "https://shamela.ws/book/20855/5162",
+      "ozgun_metin": "فَغَيْرُ جَائِزٍ أَنْ يَقُولَ إِنَّ نَفْسَ صَلَاةِ الْعَاصِي تُبْعِدُهُ مِنَ اللَّهِ حَتَّى كَأَنَّهَا مَعْصِيَةٌ",
+      "turkce_aktarim": "Günahkârın namazının kendisi onu Allah'tan uzaklaştırır demek doğru değildir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-107",
+      "eser": "ibn-kesir",
+      "yer": "c. 8, s. 493",
+      "url": "https://shamela.ws/book/8473/4539",
+      "ozgun_metin": "إما عن فعلها بالكلية، كما قاله ابن عباس، وإما عن فعلها في الوقت المقدر لها شرعا، فيخرجها عن وقتها بالكلية، كما قاله مسروق، وأبو الضحى. وقال عطاء بن دينار: والحمد لله الذي قال: (عَنْ صَلاتِهِمْ سَاهُونَ) ولم يقل: في صلاتهم ساهون. وإما عن وقتها الأول فيؤخرونها إلى آخره دائما أو غالبا. وإما عن أدائها بأركانها وشروطها على الوجه المأمور به. وإما عن الخشوع فيها والتدبر لمعانيها، فاللفظ يشمل هذا كله",
+      "turkce_aktarim": "Gaflet: hiç kılmamak, vaktinden çıkarmak, hakkını vermemek, huşûsuz kılmak; lafız hepsini kapsar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-51-56",
+      "eser": "ibn-kesir",
+      "yer": "c. 7, s. 425",
+      "url": "https://shamela.ws/book/8473/3923",
+      "ozgun_metin": "إنما خلقتهم لآمرهم بعبادتي، لا لاحتياجي إليهم",
+      "turkce_aktarim": "Onları kendilerine ibadeti emredeyim diye yarattım; onlara ihtiyacım olduğu için değil.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-51-56-fakir",
+      "eser": "ibn-kesir",
+      "yer": "c. 7, s. 425",
+      "url": "https://shamela.ws/book/8473/3923",
+      "ozgun_metin": "وأخبر أنه غير محتاج إليهم، بل هم الفقراء إليه في جميع أحوالهم",
+      "turkce_aktarim": "Allah onlara muhtaç değildir; her hâllerinde onlar O'na muhtaçtır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-4-103-hikmet",
+      "eser": "razi",
+      "yer": "c. 11, s. 210",
+      "url": "https://shamela.ws/book/23635/1875",
+      "ozgun_metin": "فَأَوْجَبَ عِنْدَ قُرْبِ الشَّمْسِ مِنَ الطُّلُوعِ صَلَاةَ الْفَجْرِ شُكْرًا لِلنِّعْمَةِ الْعَظِيمَةِ الْحَاصِلَةِ بِسَبَبِ زَوَالِ تِلْكَ الظُّلْمَةِ وَحُصُولِ النُّورِ، وَبِسَبَبِ زَوَالِ النَّوْمِ الَّذِي هُوَ كَالْمَوْتِ وَحُصُولِ الْيَقَظَةِ الَّتِي هِيَ كَالْحَيَاةِ",
+      "turkce_aktarim": "Fecirde namaz, karanlığın gidip ışığın gelmesine ve uykudan uyanmaya şükür olarak gerekli kılındı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-4-103-hikmet-son",
+      "eser": "razi",
+      "yer": "c. 11, s. 210",
+      "url": "https://shamela.ws/book/23635/1875",
+      "ozgun_metin": "ثُمَّ إِذَا غَرَبَتِ الشَّمْسُ أَشْبَهَتْ هَذِهِ الْحَالَةُ مَا إِذَا مَاتَ الْإِنْسَانُ، فَلَا جَرَمَ أَوْجَبَ اللَّه تَعَالَى عِنْدَ هَذِهِ الْحَالَةِ صَلَاةَ الْمَغْرِبِ، ثُمَّ لَمَّا غَرَبَ الشَّفَقُ فَكَأَنَّهُ انْمَحَتْ آثَارُ الشَّمْسِ وَلَمْ يَبْقَ مِنْهَا فِي الدُّنْيَا خَبَرٌ وَلَا أَثَرٌ، فَلَا جَرَمَ أَوْجَبَ اللَّه تَعَالَى صَلَاةَ الْعِشَاءِ",
+      "turkce_aktarim": "Güneşin batması insanın ölümüne, şafağın kaybolması izinin silinmesine benzer.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-4-103-sir",
+      "eser": "razi",
+      "yer": "c. 11, s. 210",
+      "url": "https://shamela.ws/book/23635/1875",
+      "ozgun_metin": "واللَّه أعلم بأسرار أفعاله",
+      "turkce_aktarim": "Fiillerinin sırlarını en iyi Allah bilir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-hasta",
+      "eser": "el-mugni",
+      "yer": "c. 2, s. 329",
+      "url": "https://shamela.ws/book/8463/777",
+      "ozgun_metin": "وَإِنْ تَرَكَهَا لِمَرَضٍ، أَوْ عَجْزٍ عَنْ أَرْكَانِهَا وَشُرُوطِهَا، قِيلَ لَهُ: إنَّ ذَلِكَ لَا يُسْقِطُ الصَّلَاةَ، وَإِنَّهُ يَجِبُ عَلَيْهِ أَنْ يُصَلِّيَ عَلَى حَسَبِ طَاقَتِهِ",
+      "turkce_aktarim": "Hastalık veya güçsüzlük namazı düşürmez; kişi gücü yettiği ölçüde kılar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-katl",
+      "eser": "el-mugni",
+      "yer": "c. 2, s. 329",
+      "url": "https://shamela.ws/book/8463/777",
+      "ozgun_metin": "وَإِنْ تَرَكَهَا تَهَاوُنًا أَوْ كَسَلًا، دُعِيَ إلَى فِعْلِهَا، وَقِيلَ لَهُ: إنْ صَلَّيْت، وَإِلَّا قَتَلْنَاكَ. فَإِنْ صَلَّى، وَإِلَّا وَجَبَ قَتْلُهُ",
+      "turkce_aktarim": "Tembellikle terk eden çağrılır; kılmazsa öldürülür (Hırakî metni ve İbn Kudâme).",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-imamlar",
+      "eser": "el-mugni",
+      "yer": "c. 2, s. 329",
+      "url": "https://shamela.ws/book/8463/777",
+      "ozgun_metin": "وَبِهَذَا قَالَ مَالِكٌ، وَحَمَّادُ بْنُ زَيْدٍ، وَوَكِيعٌ وَالشَّافِعِيُّ. وَقَالَ الزُّهْرِيُّ: يُضْرَبُ وَيُسْجَنُ. وَبِهِ قَالَ أَبُو حَنِيفَةَ، قَالَ: وَلَا يُقْتَلُ",
+      "turkce_aktarim": "Mâlik ve Şâfiî de böyle der; Ebû Hanîfe: dövülür ve hapsedilir, öldürülmez.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-inkar",
+      "eser": "el-mugni",
+      "yer": "c. 2, s. 329",
+      "url": "https://shamela.ws/book/8463/777",
+      "ozgun_metin": "فَلَا يَجْحَدُهَا إلَّا تَكْذِيبًا لِلَّهِ تَعَالَى وَلِرَسُولِهِ وَإِجْمَاعِ الْأُمَّةِ، وَهَذَا يَصِيرُ مُرْتَدًّا عَنْ الْإِسْلَامِ، وَحُكْمُهُ حُكْمُ سَائِرِ الْمُرْتَدِّينَ، فِي الِاسْتِتَابَةِ وَالْقَتْلِ، وَلَا أَعْلَمُ فِي هَذَا خِلَافًا",
+      "turkce_aktarim": "Farz oluşunu bilerek inkâr eden dinden çıkar; bunda ihtilaf bilmiyorum.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-ikinci-rivayet",
+      "eser": "el-mugni",
+      "yer": "c. 2, s. 331",
+      "url": "https://shamela.ws/book/8463/779",
+      "ozgun_metin": "وَالرِّوَايَةُ الثَّانِيَةُ، يُقْتَلُ حَدًّا، مَعَ الْحُكْمِ بِإِسْلَامِهِ، كَالزَّانِي الْمُحْصَنِ، وَهَذَا اخْتِيَارُ أَبِي عَبْدِ اللَّهِ بْنِ بَطَّةَ، وَأَنْكَرَ قَوْلَ مَنْ قَالَ: إنَّهُ يَكْفُر. وَذَكَرَ أَنَّ الْمَذْهَبَ عَلَى هَذَا، لَمْ يَجِدْ فِي الْمَذْهَبِ خِلَافًا فِيهِ. وَهَذَا قَوْلُ أَكْثَرِ الْفُقَهَاءِ، وَقَوْلُ أَبِي حَنِيفَةَ، وَمَالِكٍ، وَالشَّافِعِيِّ",
+      "turkce_aktarim": "İkinci rivayet: Müslüman sayılır. Fakihlerin çoğunun, Ebû Hanîfe, Mâlik ve Şâfiî'nin görüşü budur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-dogru-gorus",
+      "eser": "el-mugni",
+      "yer": "c. 2, s. 332",
+      "url": "https://shamela.ws/book/8463/780",
+      "ozgun_metin": "وَأَمَّا الْأَحَادِيثُ الْمُتَقَدِّمَةُ فَهِيَ عَلَى سَبِيلِ التَّغْلِيظِ، وَالتَّشْبِيهِ لَهُ بِالْكُفَّارِ، لَا عَلَى الْحَقِيقَةِ",
+      "turkce_aktarim": "“Küfür” diyen hadisler ağır uyarı içindir, hakiki anlamda değildir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-abidin-hanefi",
+      "eser": "reddul-muhtar",
+      "yer": "c. 1, s. 352",
+      "url": "https://shamela.ws/book/21613/347",
+      "ozgun_metin": "وَيَكْفُرُ جَاحِدُهَا) لِثُبُوتِهَا بِدَلِيلٍ قَطْعِيٍّ (وَتَارِكُهَا عَمْدًا مَجَانَةً) أَيْ تَكَاسُلًا فَاسِقٌ (يُحْبَسُ حَتَّى يُصَلِّيَ",
+      "turkce_aktarim": "İnkâr eden kâfir olur; tembellikle terk eden fâsıktır, kılıncaya kadar hapsedilir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-abidin-hanbeli",
+      "eser": "reddul-muhtar",
+      "yer": "c. 1, s. 353",
+      "url": "https://shamela.ws/book/21613/348",
+      "ozgun_metin": "وَفِي رِوَايَةٍ عَنْ أَحْمَدَ، وَهِيَ الْمُخْتَارَةُ عِنْدَ جُمْهُورِ أَصْحَابِهِ أَنَّهُ يُقْتَلُ كُفْرًا",
+      "turkce_aktarim": "Ahmed'den bir rivayete göre —mezhep âlimlerinin çoğunun seçtiği budur— küfür sebebiyle öldürülür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-abidin-isra",
+      "eser": "reddul-muhtar",
+      "yer": "c. 1, s. 352",
+      "url": "https://shamela.ws/book/21613/347",
+      "ozgun_metin": "أَنَّهُمْ اخْتَلَفُوا فِي أَيِّ سَنَةٍ كَانَ الْإِسْرَاءُ بَعْدَ اتِّفَاقِهِمْ عَلَى أَنَّهُ كَانَ بَعْدَ الْبَعْثَةِ. فَجَزَمَ جَمْعٌ بِأَنَّهُ كَانَ قَبْلَ الْهِجْرَةِ بِسَنَةٍ، وَنَقَلَ ابْنُ حَزْمٍ الْإِجْمَاعَ عَلَيْهِ، وَقِيلَ بِخَمْسِ سِنِينَ",
+      "turkce_aktarim": "İsrâ'nın yılında ihtilaf edildi: hicretten bir yıl önce, beş yıl önce…",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-abidin-iki-namaz",
+      "eser": "reddul-muhtar",
+      "yer": "c. 1, s. 352",
+      "url": "https://shamela.ws/book/21613/347",
+      "ozgun_metin": "فُرِضَتْ فِي الْإِسْرَاءِ لَيْلَةَ السَّبْتِ سَابِعَ عَشَرَ رَمَضَانَ قَبْلَ الْهِجْرَةِ بِسَنَةٍ وَنِصْفٍ، وَكَانَتْ قَبْلَهُ صَلَاتَيْنِ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ غُرُوبِهَا",
+      "turkce_aktarim": "Beş vakit İsrâ gecesi, hicretten bir buçuk yıl önce farz kılındı; öncesinde iki namaz vardı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-terk",
+      "eser": "minhacut-talibin",
+      "yer": "s. 55",
+      "url": "https://shamela.ws/book/12096/64",
+      "ozgun_metin": "إن ترك الصلاة جاحدا وجوبها كفر أو كسلا قتل حدا",
+      "turkce_aktarim": "İnkârla terk eden kâfir olur; tembellikle terk eden had olarak öldürülür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-cenaze",
+      "eser": "minhacut-talibin",
+      "yer": "s. 55",
+      "url": "https://shamela.ws/book/12096/64",
+      "ozgun_metin": "ويغسل ويصلى عليه ويدفن مع المسلمين",
+      "turkce_aktarim": "Yıkanır, cenaze namazı kılınır, Müslümanlarla birlikte gömülür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-rusd-kufur",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 98",
+      "url": "https://shamela.ws/book/21739/90",
+      "ozgun_metin": "وَعَلَى الْجُمْلَةِ فَاسْمُ الْكُفْرِ إِنَّمَا يُطْلَقُ بِالْحَقِيقَةِ عَلَى التَّكْذِيبِ، وَتَارِكُ الصَّلَاةِ مَعْلُومٌ أَنَّهُ لَيْسَ بِمُكَذِّبٍ",
+      "turkce_aktarim": "Küfür adı gerçekte yalanlamaya verilir; namazı terk edenin yalanlamadığı bilinir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-rusd-had",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 98",
+      "url": "https://shamela.ws/book/21739/90",
+      "ozgun_metin": "وَأَمَّا مَنْ قَالَ يُقْتَلُ حَدًّا فَضَعِيفٌ، وَلَا مُسْتَنَدَ لَهُ إِلَّا قِيَاسٌ شِبْهُ ضَعِيفٍ",
+      "turkce_aktarim": "“Had olarak öldürülür” görüşü zayıftır; zayıf bir kıyastan başka dayanağı yoktur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-rusd-vitir",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 96",
+      "url": "https://shamela.ws/book/21739/88",
+      "ozgun_metin": "قَوْلُ مَالِكٍ وَالشَّافِعِيِّ وَالْأَكْثَرِ، وَهُوَ أَنَّ الْوَاجِبَ هِيَ الْخَمْسُ صَلَوَاتٍ فَقَطْ لَا غَيْرُ. وَالثَّانِي: قَوْلُ أَبِي حَنِيفَةَ وَأَصْحَابِهِ، وَهُوَ أَنَّ الْوِتْرَ وَاجِبٌ مَعَ الْخَمْسِ",
+      "turkce_aktarim": "Mâlik, Şâfiî ve çoğunluk: yalnız beş vakit; Ebû Hanîfe ve ashabı: vitir de vâcip.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-rusd-cem",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 181",
+      "url": "https://shamela.ws/book/21739/173",
+      "ozgun_metin": "وَاخْتَلَفُوا فِي الْجَمْعِ فِي غَيْرِ هَذَيْنِ الْمَكَانَيْنِ، فَأَجَازَهُ الْجُمْهُورُ عَلَى اخْتِلَافٍ بَيْنَهُمْ فِي الْمَوَاضِعِ الَّتِي يَجُوزُ فِيهَا مِنَ الَّتِي لَا يَجُوزُ، وَمَنَعَهُ أَبُو حَنِيفَةَ، وَأَصْحَابُهُ بِإِطْلَاقٍ",
+      "turkce_aktarim": "Arafat ve Müzdelife dışında birleştirmeyi çoğunluk, yerlerinde ayrılarak caiz görür; Ebû Hanîfe ve ashabı bütünüyle yasaklar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-ikindi",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 40",
+      "url": "https://shamela.ws/book/11820/46",
+      "ozgun_metin": "وآخر وقتها عند أبي حنيفة ﵀ إذا صار ظل كل شيء مثليه سوى فيء الزوال وقالا إذا صار الظل مثله",
+      "turkce_aktarim": "Öğlenin sonu: Ebû Hanîfe'ye göre gölge iki misli, iki öğrencisine göre bir misli olunca.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-fecr",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 40",
+      "url": "https://shamela.ws/book/11820/46",
+      "ozgun_metin": "أول وقت الفجر إذا طلع الفجر الثاني وهو البياض المعترض في الأفق وآخر وقتها ما لم تطلع الشمس",
+      "turkce_aktarim": "Sabahın vakti ikinci fecrin doğuşuyla başlar, güneş doğuncaya kadar sürer.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-safak",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 40",
+      "url": "https://shamela.ws/book/11820/46",
+      "ozgun_metin": "ثم الشفق هو البياض الذي في الأفق بعد الحمرة عند أبي حنيفة رحمه الله تعالى وعندهما هو الحمرة",
+      "turkce_aktarim": "Şafak Ebû Hanîfe'ye göre kızıllıktan sonraki beyazlık, iki öğrencisine göre kızıllıktır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-yatsi",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 41",
+      "url": "https://shamela.ws/book/11820/47",
+      "ozgun_metin": "وأول وقت العشاء إذا غاب الشفق وآخر وقتها مالم يطلع الفجر الثاني",
+      "turkce_aktarim": "Yatsı şafak kaybolunca başlar, ikinci fecre kadar sürer.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-vakit",
+      "eser": "minhacut-talibin",
+      "yer": "s. 21",
+      "url": "https://shamela.ws/book/12096/21",
+      "ozgun_metin": "الظهر وأول وقته زوال الشمس وآخره مصير ظل الشيء مثله سوى ظل استواء الشمس وهو أول وقت العصر ويبقى حتى تغرب",
+      "turkce_aktarim": "Öğle zevâlle başlar; gölge bir misli olunca ikindi girer, güneş batıncaya kadar sürer.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-yatsi",
+      "eser": "minhacut-talibin",
+      "yer": "s. 21",
+      "url": "https://shamela.ws/book/12096/21",
+      "ozgun_metin": "والعشاء بمغيب الشفق ويبقى إلى الفجر والاختيار أن لا تؤخر عن ثلث الليل وفي قول نصفه",
+      "turkce_aktarim": "Yatsı fecre kadar sürer; tercih edileni gecenin üçte birini, bir görüşe göre yarısını geçirmemektir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-fecr",
+      "eser": "minhacut-talibin",
+      "yer": "s. 21",
+      "url": "https://shamela.ws/book/12096/21",
+      "ozgun_metin": "والصبح بالفجر الصادق وهو المنتشر ضوؤه معترضا بالأفق ويبقى حتى تطلع الشمس",
+      "turkce_aktarim": "Sabah, ışığı ufukta enlemesine yayılan fecr-i sâdıkla başlar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "konu": "TDV İslâm Ansiklopedisi “Namaz” ve “Vakit” maddeleri",
+      "neden": "Site otomatik isteği 403 ile reddetti; kullanılmadı."
+    },
+    {
+      "konu": "Buhârî 597, 1117; Müslim 2577",
+      "neden": "sunnah.com bot doğrulaması istedi; kart yapılmadı, yerine tefsir ve fıkıh kitaplarındaki ifadeler kullanıldı."
+    },
+    {
+      "konu": "Mâlikî mezhebinin kendi temel metninde namazı terk bahsi",
+      "neden": "el-Kâfî taramasında bulunamadı; Mâlikî görüş İbn Kudâme'nin aktarımıyla, İbn Rüşd'ün değerlendirmesiyle verildi."
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "kayitlar": [
+    {
+      "id": "razi-ilim",
+      "eser": "razi",
+      "yer": "c. 30, s. 582",
+      "url": "https://shamela.ws/book/23635/5657",
+      "dil": "ar",
+      "ozgun_metin": "اعْلَمْ أَنَّ وَجْهَ الِاسْتِدْلَالِ بِهَذَا عَلَى كَمَالِ عِلْمِ اللَّهِ تَعَالَى هُوَ أَنَّ الحس دل أن هذه السموات السَّبْعَ، أَجْسَامٌ مَخْلُوقَةٌ عَلَى وَجْهِ الْإِحْكَامِ وَالْإِتْقَانِ، وَكُلُّ فَاعِلٍ كَانَ فِعْلُهُ مُحْكَمًا مُتْقَنًا فَإِنَّهُ لَا بُدَّ وَأَنْ يَكُونَ عَالِمًا، فَدَلَّ هَذِهِ الدَّلَالَةُ عَلَى كَوْنِهِ تَعَالَى عَالِمًا بِالْمَعْلُومَاتِ فَقَوْلُهُ: مَا تَرى فِي خَلْقِ الرَّحْمنِ مِنْ تَفاوُتٍ إِشَارَةٌ إِلَى كَوْنِهَا مُحْكَمَةً مُتْقَنَةً",
+      "turkce_aktarim": "Göklerin muhkem ve düzenli yaratıldığını duyular gösterir; işi böyle olan her fail bilendir; öyleyse Allah her şeyi bilir.",
+      "dogrulama": "indirilen/sh-23635-5657.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "razi-kaffal",
+      "eser": "razi",
+      "yer": "c. 30, s. 582",
+      "url": "https://shamela.ws/book/23635/5657",
+      "dil": "ar",
+      "ozgun_metin": "قَالَ الْقَفَّالُ: وَيُحْتَمَلُ أَنْ يَكُونَ الْمَعْنَى: مَا تَرَى فِي خَلْقِ الرَّحْمَنِ مِنْ تَفَاوُتٍ فِي الدَّلَالَةِ عَلَى حِكْمَةِ صَانِعِهَا وَأَنَّهُ لَمْ يَخْلُقْهَا عَبَثًا",
+      "turkce_aktarim": "Kaffâl: Mana, yaratılışın Yapan'ın hikmetine delaletinde bir uyumsuzluk görmezsin de olabilir; O bunu boşuna yaratmadı.",
+      "dogrulama": "indirilen/sh-23635-5657.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "razi-tefavut",
+      "eser": "razi",
+      "yer": "c. 30, s. 581",
+      "url": "https://shamela.ws/book/23635/5656",
+      "dil": "ar",
+      "ozgun_metin": "حَقِيقَةُ التَّفَاوُتِ عَدَمُ التَّنَاسُبِ كَأَنَّ بَعْضَ الشَّيْءِ يَفُوتُ بَعْضَهُ «١» وَلَا يُلَائِمُهُ",
+      "turkce_aktarim": "Tefâvüt, parçalar arasında uyum bulunmamasıdır.",
+      "dogrulama": "indirilen/sh-23635-5656.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-tefavut",
+      "eser": "kurtubi",
+      "yer": "c. 18, s. 208",
+      "url": "https://shamela.ws/book/20855/6784",
+      "dil": "ar",
+      "ozgun_metin": "وَالْمَعْنَى: مَا تَرَى فِي خَلْقِ الرَّحْمَنِ مِنَ اعْوِجَاجٍ وَلَا تَنَاقُضٍ وَلَا تَبَايُنٍ- بَلْ هِيَ مُسْتَقِيمَةٌ مُسْتَوِيَةٌ دَالَّةٌ عَلَى خَالِقِهَا- وَإِنِ اخْتَلَفَتْ صُوَرُهُ وَصِفَاتُهُ. وَقِيلَ: الْمُرَادُ بِذَلِكَ السَّمَوَاتُ خَاصَّةً، أَيْ مَا تَرَى فِي خَلْقِ السَّمَوَاتِ مِنْ عَيْبٍ",
+      "turkce_aktarim": "Eğrilik, çelişki, uyumsuzluk göremezsin; yaratılış, şekilleri ve nitelikleri farklı olsa da düzgündür ve yaratanını gösterir.",
+      "dogrulama": "indirilen/sh-20855-6784.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-yasin",
+      "eser": "kurtubi",
+      "yer": "c. 15, s. 32",
+      "url": "https://shamela.ws/book/20855/5573",
+      "dil": "ar",
+      "ozgun_metin": "أَيْ لِكُلٍ وَاحِدٍ مِنْهُمَا سُلْطَانٌ عَلَى حِيَالِهِ، فَلَا يَدْخُلُ أَحَدُهُمَا عَلَى الْآخَرِ فَيُذْهِبُ سُلْطَانَهُ، إِلَى أَنْ يُبْطِلَ اللَّهُ مَا دَبَّرَ مِنْ ذَلِكَ",
+      "turkce_aktarim": "Güneşle ayın her birinin kendi alanı vardır; Allah bu düzeni bozuncaya kadar biri diğerine girmez.",
+      "dogrulama": "indirilen/sh-20855-5573.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-maslahat",
+      "eser": "kurtubi",
+      "yer": "c. 15, s. 33",
+      "url": "https://shamela.ws/book/20855/5574",
+      "dil": "ar",
+      "ozgun_metin": "وَإِنَّمَا هَذَا التَّعَاقُبُ الْآنَ لِتَتِمَّ مَصَالِحُ الْعِبَادِ \" لِتَعْلَمُوا عَدَدَ السِّنِينَ وَالْحِسابَ\" [يونس: ٥] وَيَكُونَ اللَّيْلُ لِلْإِجْمَامِ وَالِاسْتِرَاحَةِ، وَالنَّهَارُ لِلتَّصَرُّفِ",
+      "turkce_aktarim": "Gece ile gündüzün ardışması kulların yararları içindir: yılların sayısını bilmek, gece dinlenmek, gündüz çalışmak.",
+      "dogrulama": "indirilen/sh-20855-5574.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "ibnkesir-tefekkur",
+      "eser": "ibn-kesir",
+      "yer": "c. 2, s. 184",
+      "url": "https://shamela.ws/book/8473/967",
+      "dil": "ar",
+      "ozgun_metin": "أي: يفهمون ما فيهما من الحكَم الدالة على عظمة الخالق وقدرته، وعلمه وحكمته، واختياره ورحمته",
+      "turkce_aktarim": "Göklerde ve yerde Yaratan'ın büyüklüğünü, kudretini, ilmini, hikmetini gösteren hikmetleri anlarlar.",
+      "dogrulama": "indirilen/sh-8473-967.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "gazali-kudret",
+      "eser": "el-iktisad",
+      "yer": "s. 51",
+      "url": "https://shamela.ws/book/9217/43",
+      "dil": "ar",
+      "ozgun_metin": "ندعي أن محدث العالم قادر، لأن العالم فعل محكم مرتب متقن منظوم مشتمل على أنواع من العجائب والآيات، وذلك يدل على القدرة. ونرتب القياس فنقول: كل فعل محكم فهو صادر من فاعل قادر، والعالم فعل محكم فهو إذاً صادر من فاعل قادر، ففي أي الأصلين النزاع؟ فإن قيل فلم قلتم أن العالم فعل محكم، قلنا: عنينا بكونه محكماً ترتبه ونظامه وتناسبه، فمن نظر في أعضاء نفسه الظاهرة والباطنة ظهر له من عجائب الاتقان ما يطول حصره، فهذا أصل تدرك معرفته بالحس والمشاهدة فلا يسع جحده",
+      "turkce_aktarim": "Âlem muhkem, düzenli bir fiildir; her muhkem fiil kudretli bir failden çıkar.",
+      "dogrulama": "indirilen/iq-43.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "gazali-yazi",
+      "eser": "el-iktisad",
+      "yer": "s. 60",
+      "url": "https://shamela.ws/book/9217/52",
+      "dil": "ar",
+      "ozgun_metin": "فإن من رأى خطوطاً منظومة تصدر على الاتساق من كاتب ثم استراب في كونه عالماً بصنعة الكتابة كان سفيهاً في استرابته",
+      "turkce_aktarim": "Düzgün yazılar gören, yazanın yazı bildiğinden şüphe ederse bu şüphesi akılsızlık olur.",
+      "dogrulama": "indirilen/iq-52.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "gazali-sebep",
+      "eser": "tehafutul-felasife",
+      "yer": "s. 237 (17. mesele)",
+      "url": "https://shamela.ws/book/11055/145",
+      "dil": "ar",
+      "ozgun_metin": "الاقتران بين ما يعتقد في العادة سبباً وما يعتقد مسبباً ليس ضرورياً عندنا",
+      "turkce_aktarim": "Âdette sebep ve sonuç sanılanların birlikteliği bize göre zorunlu değildir.",
+      "dogrulama": "indirilen/tah-145.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "gazali-takdir",
+      "eser": "tehafutul-felasife",
+      "yer": "s. 237 (17. mesele)",
+      "url": "https://shamela.ws/book/11055/145",
+      "dil": "ar",
+      "ozgun_metin": "وإن اقترانها لما سبق من تقدير الله سبحانه يخلقها على التساوق لا لكونه ضرورياً في نفسه غير قابل للفرق",
+      "turkce_aktarim": "Birliktelik, Allah'ın önceden takdiriyle onları ardışık yaratmasındandır; kendiliğinden zorunlu olduğundan değil.",
+      "dogrulama": "indirilen/tah-145.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "gazali-fail",
+      "eser": "tehafutul-felasife",
+      "yer": "s. 238 (17. mesele)",
+      "url": "https://shamela.ws/book/11055/146",
+      "dil": "ar",
+      "ozgun_metin": "فاعل الاحتراق بخلق السواد في القطن والتفرق في أجزائه وجعله حراقاً أو رماداً هو الله إما بواسطة الملائكة أو بغير واسطة، فأما النار وهي جماد فلا فعل لها",
+      "turkce_aktarim": "Yanmayı yapan Allah'tır (melekler aracılığıyla ya da aracısız); ateş cansızdır, fiili yoktur.",
+      "dogrulama": "indirilen/tah-146.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "ibnrusd-sebep",
+      "eser": "tehafutut-tehafut",
+      "yer": "s. 521-522",
+      "url": "https://github.com/OpenITI/0600AH/blob/master/data/0595IbnRushdHafid/0595IbnRushdHafid.TahafudTahafud/0595IbnRushdHafid.TahafudTahafud.DARE00025-ara1",
+      "dil": "ar",
+      "ozgun_metin": "مثل ما يقولون ان الاتقان فى الموجود يدل على كون الفاعل عاقلا وكون الموجود مقصودا به غاية ما يدل على ان الفاعل له عالم به والعقل ليس هو شىء أكثر من ادراكه الموجودات باسبابها وبه يفترق من سائر القوى المدركة فمن رفع الاسباب فقد رفع العقل",
+      "turkce_aktarim": "Akıl, varlıkları sebepleriyle kavramaktır; sebepleri kaldıran aklı kaldırır.",
+      "dogrulama": "indirilen/tt.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "ibnrusd-inayet",
+      "eser": "der-u-tearuz",
+      "yer": "İbn Rüşd'ün el-Keşf'inden nakil (Vikikaynak, bölüm 49)",
+      "url": "https://ar.wikisource.org/wiki/%D8%AF%D8%B1%D8%A1_%D8%AA%D8%B9%D8%A7%D8%B1%D8%B6_%D8%A7%D9%84%D8%B9%D9%82%D9%84_%D9%88%D8%A7%D9%84%D9%86%D9%82%D9%84/49",
+      "dil": "ar",
+      "ozgun_metin": "أما الطريق الأولى فتبنى على أصلين: أحدهما: أن جميع الموجودات التي ها هنا موافقة لوجود الإنسان والأصل الثاني: أن هذه الموافقة هي ضرورة من قبل فاعل قاصد لذك مريد إذ ليس يمكن أن تكون هذه الموافقة بالاتفاق",
+      "turkce_aktarim": "İnâyet delili iki esasa dayanır: varlıklar insanın varlığına uygundur; bu uygunluk, bunu kasteden ve dileyen bir failden olmak zorundadır, tesadüfle olamaz.",
+      "dogrulama": "indirilen/dar49.txt sayfasından betikle kopyalandı",
+      "notlar": "İkinci elden: el-Keşf'in kendisi değil, İbn Teymiyye'nin aktardığı metin açıldı."
+    },
+    {
+      "id": "ibnrusd-iki-yol",
+      "eser": "der-u-tearuz",
+      "yer": "İbn Rüşd'ün el-Keşf'inden nakil (Vikikaynak, bölüm 49)",
+      "url": "https://ar.wikisource.org/wiki/%D8%AF%D8%B1%D8%A1_%D8%AA%D8%B9%D8%A7%D8%B1%D8%B6_%D8%A7%D9%84%D8%B9%D9%82%D9%84_%D9%88%D8%A7%D9%84%D9%86%D9%82%D9%84/49",
+      "dil": "ar",
+      "ozgun_metin": "الطرق الشرعية التي نبه الكتاب عليها ودعا الكل من بابها إذا استقرئ الكتاب وجدت تنحصر في جنسين: أحدهما طرق الوقوف على العناية بالإنسان وخلق جميع الموجودات من أجله وتسمى هذه دليل العناية والطريق الثانية: ما يظهر من اختراع جواهر الأشياء الموجودات مثل اختراع الحياة في الجماد والإدراكات الخمسة والعقل ولنسم هذا دليل الاختراع",
+      "turkce_aktarim": "Kitab'ın gösterdiği yollar iki türdür: inâyet delili ve ihtirâ delili.",
+      "dogrulama": "indirilen/dar49.txt sayfasından betikle kopyalandı",
+      "notlar": "İkinci elden: el-Keşf'in kendisi değil, İbn Teymiyye'nin aktardığı metin açıldı."
+    },
+    {
+      "id": "kaos-determinizm",
+      "eser": "bishop-chaos",
+      "yer": "§1.1.1",
+      "url": "https://plato.stanford.edu/entries/chaos/",
+      "dil": "en",
+      "ozgun_metin": "Although some popularized discussions of chaos claim it invalidates determinism, chaotic behavior is always deterministic. Much of the confusion over chaos and determinism derives from equating determinism with predictability.",
+      "turkce_aktarim": "Kaotik davranış her zaman belirlenimcidir; karışıklık belirlenimciliği öngörülebilirlikle bir tutmaktan doğar.",
+      "dogrulama": "indirilen/sep-chaos.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "kaos-lorenz",
+      "eser": "bishop-chaos",
+      "yer": "§1.2",
+      "url": "https://plato.stanford.edu/entries/chaos/",
+      "dil": "en",
+      "ozgun_metin": "His pioneering work demonstrated that a meteorological model could exhibit exquisite sensitive dependence on small changes in initial conditions.",
+      "turkce_aktarim": "Lorenz, bir hava modelinin başlangıçtaki küçük değişikliklere aşırı duyarlı olabildiğini gösterdi.",
+      "dogrulama": "indirilen/sep-chaos.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sarkac",
+      "eser": "shinbrot-1992",
+      "yer": "s. 491-499, özet",
+      "url": "https://doi.org/10.1119/1.16860",
+      "dil": "en",
+      "ozgun_metin": "For typical initial conditions, the proposed experiment exhibits a growth of uncertainties which is exponential with exponent λ=7.5±1.5 s−1. Numerical simulations performed on an idealized model give good agreement, with the value λ=7.9±0.4 s−1. The exponents are positive, as expected for a chaotic system.",
+      "turkce_aktarim": "Belirsizlik üstel büyür; üs 7,5±1,5 (1/s), benzetimde 7,9±0,4.",
+      "dogrulama": "indirilen/dp-ozet.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "laskar-ongoru",
+      "eser": "laskar-2013",
+      "yer": "özet",
+      "url": "https://arxiv.org/abs/1209.5996",
+      "dil": "en",
+      "ozgun_metin": "we know now that the motion of the planets in the Solar System is chaotic, which prohibits any accurate prediction of their trajectories beyond a few tens of millions of years.",
+      "turkce_aktarim": "Gezegenlerin hareketi kaotiktir; birkaç on milyon yıldan ötesi kesin öngörülemez.",
+      "dogrulama": "indirilen/laskar.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "laskar-yuzde",
+      "eser": "laskar-gastineau-2009",
+      "yer": "s. 817-819, özet",
+      "url": "https://www.nature.com/articles/nature08096",
+      "dil": "en",
+      "ozgun_metin": "In a set of 2,501 orbits with initial conditions that are in agreement with our present knowledge of the parameters of the Solar System, we found, as in previous studies 2 , that one per cent of the solutions lead to a large increase in Mercury’s eccentricity—an increase large enough to allow collisions with Venus or the Sun.",
+      "turkce_aktarim": "5 milyar yıllık 2.501 benzetimin %1'inde Merkür'ün yörüngesi çarpışmaya izin verecek kadar basıklaşıyor.",
+      "dogrulama": "indirilen/las.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "alfa-oklo",
+      "eser": "davis-hamdan-2015",
+      "yer": "özet",
+      "url": "https://arxiv.org/abs/1510.00856",
+      "dil": "en",
+      "ozgun_metin": "we conclude that the relative change in $α$ since the Oklo reactors were last active (redshift $z\\simeq 0.14$) is less than $\\sim 10$ parts per billion.",
+      "turkce_aktarim": "Oklo'dan bu yana α'daki göreli değişim milyarda ~10'dan küçük.",
+      "dogrulama": "indirilen/laskar.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "alfa-subaru",
+      "eser": "murphy-cooksey-2017",
+      "yer": "özet",
+      "url": "https://arxiv.org/abs/1708.00014",
+      "dil": "en",
+      "ozgun_metin": "Previous, large samples of quasar absorption spectra have indicated some evidence for relative variations in the fine-structure constant ($Δα/α$) across the sky. However, they were likely affected by long-range distortions of the wavelength calibration, so it is important to establish a statistical sample of more reliable results, from multiple telescopes.",
+      "turkce_aktarim": "Eski örneklemler büyük olasılıkla dalga boyu ayarındaki bozulmadan etkilenmişti.",
+      "dogrulama": "indirilen/webb.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "alfa-subaru-sonuc",
+      "eser": "murphy-cooksey-2017",
+      "yer": "özet",
+      "url": "https://arxiv.org/abs/1708.00014",
+      "dil": "en",
+      "ozgun_metin": "A blinded analysis of the metallic ions in 6 intervening absorption systems in two Subaru quasar spectra provides no evidence for $α$ variation, with a weighted mean of $Δα/α=3.0\\pm2.8_{\\rm stat}\\pm2.0_{\\rm sys}$ parts per million",
+      "turkce_aktarim": "Altı soğurma sisteminde değişim kanıtı yok.",
+      "dogrulama": "indirilen/webb.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "alfa-webb",
+      "eser": "webb-2011",
+      "yer": "özet",
+      "url": "https://arxiv.org/abs/1008.3907",
+      "dil": "en",
+      "ozgun_metin": "Although the pattern could be due to as yet undetected systematic effects, with the systematics as presently understood the combined dataset fits a spatial dipole, significant at the 4.2-sigma level",
+      "turkce_aktarim": "Veriler 4,2 sigma düzeyinde uzaysal bir çift kutba uyuyor; ama fark edilmemiş bir hatadan da kaynaklanabilir.",
+      "dogrulama": "indirilen/laskar.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "alfa-2020",
+      "eser": "wilczynska-2020",
+      "yer": "özet",
+      "url": "https://arxiv.org/abs/2003.07627",
+      "dil": "en",
+      "ozgun_metin": "we find no evidence for a temporal change from the 4 new very high redshift measurements. When the 4 new measurements are combined with a large existing sample of lower redshift measurements, a new limit on possible spatial variation of da/a is marginally preferred over a no-variation model at the 3.7 sigma level.",
+      "turkce_aktarim": "Zamanla değişim kanıtı yok; uzaysal değişim modeli 3,7 sigma ile sınırda tercih ediliyor.",
+      "dogrulama": "indirilen/laskar.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hume-benzerlik",
+      "eser": "hume-diyaloglar",
+      "yer": "V. bölüm",
+      "url": "https://www.gutenberg.org/ebooks/4583",
+      "dil": "en",
+      "ozgun_metin": "Many worlds might have been botched and bungled, throughout an eternity, ere this system was struck out; much labour lost, many fruitless trials made; and a slow, but continued improvement carried on during infinite ages in the art of world-making.",
+      "turkce_aktarim": "Bu düzen bulunana kadar nice dünya acemice denenmiş olabilir.",
+      "dogrulama": "indirilen/hume.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hume-birlik",
+      "eser": "hume-diyaloglar",
+      "yer": "V. bölüm",
+      "url": "https://www.gutenberg.org/ebooks/4583",
+      "dil": "en",
+      "ozgun_metin": "why may not several deities combine in contriving and framing a world?",
+      "turkce_aktarim": "Neden bir dünyayı birkaç ilah birlikte yapmış olmasın?",
+      "dogrulama": "indirilen/hume.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hume-kusur",
+      "eser": "hume-diyaloglar",
+      "yer": "XI. bölüm",
+      "url": "https://www.gutenberg.org/ebooks/4583",
+      "dil": "en",
+      "ozgun_metin": "the inaccurate workmanship of all the springs and principles of the great machine of nature.",
+      "turkce_aktarim": "Doğa makinesinin parçalarının işçiliği kusurludur.",
+      "dogrulama": "indirilen/hume.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hume-duzen",
+      "eser": "hume-diyaloglar",
+      "yer": "II. bölüm",
+      "url": "https://www.gutenberg.org/ebooks/4583",
+      "dil": "en",
+      "ozgun_metin": "matter may contain the source or spring of order originally within itself, as well as mind does;",
+      "turkce_aktarim": "Madde de düzenin kaynağını kendi içinde taşıyor olabilir.",
+      "dogrulama": "indirilen/hume.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-evrim",
+      "eser": "sep-teleolojik",
+      "yer": "§3",
+      "url": "https://plato.stanford.edu/entries/teleological-arguments/",
+      "dil": "en",
+      "ozgun_metin": "design arguments depending upon specific biological gaps would be weakened—perhaps fatally.",
+      "turkce_aktarim": "Biyolojideki boşluklara dayanan tasarım delilleri evrimle zayıflamıştır.",
+      "dogrulama": "indirilen/sep-teleo.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-yasa",
+      "eser": "sep-teleolojik",
+      "yer": "§4.2",
+      "url": "https://plato.stanford.edu/entries/teleological-arguments/",
+      "dil": "en",
+      "ozgun_metin": "If laws are primitive, nothing about them favors regularity. A primitive law is a priori much more likely to make the world less regular than more.",
+      "turkce_aktarim": "Yasalar “öyledir” denip bırakılırsa düzenliliğin neden var olduğu açıklanmış olmaz (Hildebrand ve Metcalf).",
+      "dogrulama": "indirilen/sep-teleo.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-ince-ayar",
+      "eser": "sep-ince-ayar",
+      "yer": "§2",
+      "url": "https://plato.stanford.edu/entries/fine-tuning/",
+      "dil": "en",
+      "ozgun_metin": "It is controversial, however, whether this idea can coherently be fleshed out in terms of any philosophical account of probability.",
+      "turkce_aktarim": "Bu olasılık fikrinin tutarlı biçimde kurulup kurulamayacağı tartışmalıdır.",
+      "dogrulama": "indirilen/sep-fine.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "sep-kumar",
+      "eser": "sep-ince-ayar",
+      "yer": "§4.3",
+      "url": "https://plato.stanford.edu/entries/fine-tuning/",
+      "dil": "en",
+      "ozgun_metin": "The inverse gambler's fallacy, identified by Ian Hacking (1987), consists in inferring from an event with a remarkable outcome that there have likely been many more events of the same type in the past, most with less remarkable outcomes.",
+      "turkce_aktarim": "Ters kumarbaz yanılgısı: çarpıcı bir sonuçtan çok sayıda deneme yapıldığını çıkarmak.",
+      "dogrulama": "indirilen/sep-fine.txt sayfasından betikle kopyalandı",
+      "notlar": ""
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "ne": "TDV İslâm Ansiklopedisi nizam/isbât-ı vâcib/âdetullah maddeleri",
+      "neden": "Site 403 döndürdü; içeriği görülmediği için kullanılmadı."
+    },
+    {
+      "ne": "İbn Rüşd'ün el-Keşf an menâhici'l-edille metni (kendi baskısı)",
+      "neden": "Açık bir nüsha bulunamadı; İbn Teymiyye'nin alıntısı kullanıldı."
+    },
+    {
+      "ne": "Lorenz 1963 makalesinin yayıncı sayfası",
+      "neden": "403; makaleye Stanford Felsefe Ansiklopedisi üzerinden değinildi."
+    }
+  ]
+}

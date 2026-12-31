@@ -1,0 +1,160 @@
+---
+// ARAMA KUTUSU + "BENİ ŞAŞIRT"
+// Arama tarayıcıda çalışır: derlemede üretilen küçük dizini (arama-dizini.json) ilk kullanımda indirir.
+// Türkçe harfler katlanır: "icki" de "İÇKİ" de "içki"yi bulur. Ek kütüphane yoktur.
+import Ikon from '../ortak/Ikon.astro';
+import { yol } from '../../lib/yollar';
+
+interface Props {
+  /** "Beni şaşırt" için konu adresleri. */
+  adresler: string[];
+}
+const { adresler } = Astro.props;
+---
+
+<div class="arama" data-arama data-dizin={yol('/arama-dizini.json')}>
+  <form role="search" class="kutu" action={yol('/sorular/')}>
+    <label class="gorunmez" for="arama-girdisi">Sorularda ara</label>
+    <Ikon ad="arama" />
+    <input id="arama-girdisi" type="search" name="q" placeholder="Bir soru veya konu yaz: faiz, oruç, mezhep…" autocomplete="off" enterkeyhint="search" />
+  </form>
+  {
+    adresler.length > 0 && (
+      <a class="sasirt" href={adresler[0]} data-sasirt={JSON.stringify(adresler)}>
+        <Ikon ad="sasirt" />Beni şaşırt
+      </a>
+    )
+  }
+  <p class="durum gorunmez" aria-live="polite" data-arama-durum></p>
+  <ul class="sonuclar" data-arama-sonuclar hidden></ul>
+</div>
+
+<style>
+  .arama { display: grid; grid-template-columns: 1fr auto; gap: var(--b3); align-items: center; margin: var(--b5) 0 var(--b6); }
+  .kutu {
+    display: flex; align-items: center; gap: var(--b3); min-height: 52px; padding: 0 var(--b4);
+    background: var(--yuzey); border: 1.5px solid var(--cizgi); border-radius: var(--yaricap-buyuk); color: var(--metin-soluk);
+  }
+  .kutu:focus-within { border-color: var(--vurgu); outline: 2px solid var(--vurgu); outline-offset: 2px; }
+  input {
+    flex: 1; min-width: 0; min-height: 48px; border: 0; outline: 0; background: transparent;
+    font: 1rem var(--yazi-arayuz); color: var(--metin);
+  }
+  input::placeholder { color: var(--metin-soluk); opacity: 1; }
+  .sasirt {
+    display: inline-flex; align-items: center; justify-content: center; gap: var(--b2); min-height: 52px; padding: 0 var(--b5);
+    border: 1.5px solid var(--vurgu); border-radius: var(--yaricap-dugme); color: var(--vurgu);
+    font: 600 1rem var(--yazi-arayuz); text-decoration: none; white-space: nowrap;
+  }
+  .sasirt:hover { background: var(--vurgu-yumusak); }
+  .sonuclar {
+    grid-column: 1 / -1; list-style: none; margin: 0; padding: var(--b2); display: grid; gap: var(--b1);
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+  }
+  .sonuclar[hidden] { display: none; }
+  .sonuclar :global(a) { display: grid; gap: 2px; padding: var(--b3) var(--b4); border-radius: var(--yaricap); text-decoration: none; }
+  .sonuclar :global(a:hover), .sonuclar :global(a:focus-visible) { background: var(--vurgu-yumusak); }
+  .sonuclar :global(strong) { font: 600 1rem var(--yazi-arayuz); color: var(--metin); }
+  .sonuclar :global(span) { font-size: .85rem; color: var(--metin-soluk); }
+  .sonuclar :global(.bos) { padding: var(--b3) var(--b4); color: var(--metin-soluk); font-size: .95rem; }
+  @media (max-width: 560px) { .arama { grid-template-columns: 1fr; } }
+</style>
+
+<script>
+  interface Kayit { baslik: string; soru: string; ozet: string; etiketler: string[]; bolum: string; adres: string }
+
+  /** Türkçe harfleri katlar: büyük/küçük, noktalı/noktasız i, şapkalı ve çengelli harfler aynı sayılır. */
+  const HARFLER: Record<string, string> = { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i', û: 'u' };
+  const katla = (metin: string) =>
+    metin
+      .toLocaleLowerCase('tr')
+      .replace(/[çğıöşüâîû]/g, (h) => HARFLER[h]!)
+      .replace(/['’`]/g, '')
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim();
+
+  for (const kok of document.querySelectorAll<HTMLElement>('[data-arama]')) {
+    const girdi = kok.querySelector<HTMLInputElement>('input')!;
+    const liste = kok.querySelector<HTMLUListElement>('[data-arama-sonuclar]')!;
+    const durum = kok.querySelector<HTMLElement>('[data-arama-durum]')!;
+    let dizin: (Kayit & { alanlar: string[] })[] | undefined;
+
+    async function yukle() {
+      if (dizin) return dizin;
+      const yanit = await fetch(kok.dataset.dizin!);
+      const kayitlar = (await yanit.json()) as Kayit[];
+      // Alan sırası puanı belirler: başlık, etiketler, soru, özet.
+      dizin = kayitlar.map((k) => ({ ...k, alanlar: [katla(k.baslik), katla(k.etiketler.join(' ')), katla(k.soru), katla(k.ozet)] }));
+      return dizin;
+    }
+
+    async function ara() {
+      const kelimeler = katla(girdi.value).split(' ').filter(Boolean);
+      if (kelimeler.length === 0) {
+        liste.hidden = true;
+        liste.replaceChildren();
+        durum.textContent = '';
+        return;
+      }
+      const kayitlar = await yukle();
+      const AGIRLIK = [8, 5, 3, 1];
+      const bulunan = kayitlar
+        .map((kayit) => {
+          let puan = 0;
+          for (const kelime of kelimeler) {
+            const yer = kayit.alanlar.findIndex((alan) => alan.includes(kelime));
+            if (yer < 0) return { kayit, puan: 0 }; // bütün kelimeler geçmeli
+            puan += AGIRLIK[yer]!;
+          }
+          return { kayit, puan };
+        })
+        .filter((s) => s.puan > 0)
+        .sort((a, b) => b.puan - a.puan)
+        .slice(0, 8);
+
+      liste.replaceChildren(
+        ...(bulunan.length > 0
+          ? bulunan.map(({ kayit }) => {
+              const oge = document.createElement('li');
+              const bag = document.createElement('a');
+              bag.href = kayit.adres;
+              const baslik = document.createElement('strong');
+              baslik.textContent = kayit.baslik;
+              const alt = document.createElement('span');
+              alt.textContent = `${kayit.bolum} · ${kayit.soru}`;
+              bag.append(baslik, alt);
+              oge.append(bag);
+              return oge;
+            })
+          : [Object.assign(document.createElement('li'), { className: 'bos', textContent: 'Bu aramaya uyan bir soru bulunamadı.' })])
+      );
+      liste.hidden = false;
+      durum.textContent = bulunan.length > 0 ? `${bulunan.length} sonuç bulundu.` : 'Sonuç bulunamadı.';
+    }
+
+    girdi.addEventListener('focus', () => void yukle().catch(() => {}), { once: true });
+    girdi.addEventListener('input', () => void ara());
+    kok.querySelector('form')!.addEventListener('submit', (olay) => {
+      // Enter: ilk sonuca git; sonuç yoksa sayfada kal.
+      olay.preventDefault();
+      liste.querySelector<HTMLAnchorElement>('a')?.click();
+    });
+    girdi.addEventListener('keydown', (olay) => {
+      if (olay.key === 'Escape') {
+        girdi.value = '';
+        void ara();
+      }
+    });
+  }
+
+  // "Beni şaşırt": rastgele bir konuya götürür. JS yoksa bağlantı ilk konuya gider.
+  for (const bag of document.querySelectorAll<HTMLAnchorElement>('[data-sasirt]')) {
+    bag.addEventListener('click', (olay) => {
+      const adresler = JSON.parse(bag.dataset.sasirt!) as string[];
+      const digerleri = adresler.filter((a) => a !== location.pathname);
+      if (digerleri.length === 0) return;
+      olay.preventDefault();
+      location.href = digerleri[Math.floor(Math.random() * digerleri.length)]!;
+    });
+  }
+</script>

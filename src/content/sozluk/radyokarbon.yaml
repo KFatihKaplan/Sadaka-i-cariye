@@ -1,0 +1,11 @@
+# kuranin-korunmasi konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
+terim: "Radyokarbon (karbon-14) testi"
+kisaAciklama: >-
+  Canlı kökenli malzemenin yaşını ölçen yöntem. Parşömende hayvanın ölüm tarihi için aralık verir;
+  yazının tarihini göstermez.
+durum: "incelemede"
+atiflar:
+  - kaynak: "birmingham-kuran-parsomeni"
+    yer: "terimin geçtiği bölüm"
+    url: >-
+      https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/faqs

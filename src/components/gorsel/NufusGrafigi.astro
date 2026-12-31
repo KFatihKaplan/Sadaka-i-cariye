@@ -1,0 +1,222 @@
+---
+// NufusGrafigi: Müslüman ve Hristiyan nüfusunu üç yönden gösterir: sayılar, sebepler, farklı varsayımlar.
+// Bütün sayı ve açıklamalar konu dosyasındaki gorsel.veri içinden gelir. JS kapalıyken üç bölüm de açık durur.
+interface Nokta { yil: number; tur: string; degerler: [number, number]; cumle: string }
+interface Olcum { ad: string; satirlar: { ad: string; deger: number; yazi: string }[] }
+interface Satir { ad: string; yil?: number; yazi: string; aciklama: string }
+interface Veri {
+  baslik: string;
+  gruplar: [string, string];
+  sayi: { sekme: string; giris: string; birim: string; noktalar: Nokta[]; not: string };
+  neden: { sekme: string; giris: string; olcumler: Olcum[]; not: string };
+  senaryo: { sekme: string; giris: string; ilkYil: number; sonYil: number; satirlar: Satir[]; not: string };
+  kaynaklar: { ad: string; url: string }[];
+}
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+const { sayi, neden, senaryo, gruplar } = veri;
+
+const tr = (s: number) => s.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const yillar = sayi.noktalar.map((n) => n.yil);
+const [ilk, son] = [yillar[0], yillar[yillar.length - 1]];
+const TAVAN = Math.ceil(Math.max(...sayi.noktalar.flatMap((n) => n.degerler)));
+const x = (yil: number) => ((yil - ilk) / (son - ilk)) * 100;
+const y = (d: number) => 100 - (d / TAVAN) * 100;
+const yol = (g: 0 | 1) => sayi.noktalar.map((n, i) => `${i ? 'L' : 'M'}${x(n.yil)} ${y(n.degerler[g])}`).join(' ');
+const kilavuz = Array.from({ length: TAVAN + 1 }, (_, i) => i);
+
+// Aynı birimdeki ölçümler aynı ölçekle çizilir: nüfus değişimi kutuları ortak tavanı paylaşır.
+const degisim = (o: Olcum) => /[+−]/.test(o.satirlar[0].yazi);
+const ortakTavan = Math.max(...neden.olcumler.filter(degisim).flatMap((o) => o.satirlar.map((s) => s.deger)));
+const en = (o: Olcum, d: number) => (d / (degisim(o) ? ortakTavan : Math.max(...o.satirlar.map((s) => s.deger)))) * 100;
+const yer = (yil: number) => ((yil - senaryo.ilkYil) / (senaryo.sonYil - senaryo.ilkYil)) * 100;
+const bolumler = [sayi.sekme, neden.sekme, senaryo.sekme];
+---
+
+<figure class="gorsel" data-gorsel data-nufus>
+  <figcaption>{veri.baslik}</figcaption>
+  <div class="sekmeler" role="group" aria-label="Görünüm seç" data-canli hidden>
+    {bolumler.map((ad, i) => <button type="button" data-sekme={i} aria-pressed={i === 0 ? 'true' : 'false'}>{ad}</button>)}
+  </div>
+
+  <section data-bolum aria-label={sayi.sekme}>
+    <h4>{sayi.sekme}</h4>
+    <p>{sayi.giris}</p>
+    <div class="yillar" role="group" aria-label="Yıl seç" data-canli hidden>
+      {sayi.noktalar.map((n, i) => <button type="button" data-yil={i} aria-pressed="false">{n.yil}</button>)}
+    </div>
+    <p class="lejant" aria-hidden="true">
+      <span><i class="cizgi g0"></i>{gruplar[0]}</span>
+      <span><i class="cizgi g1"></i>{gruplar[1]}</span>
+    </p>
+    <div class="grafik" aria-hidden="true">
+      <div class="cizim">
+        {kilavuz.map((k) => <span class="olcek" style={`top:${y(k)}%`}>{k}</span>)}
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+          {kilavuz.map((k) => <line class="kilavuz" x1="0" x2="100" y1={y(k)} y2={y(k)} />)}
+          <path class="yol g1" d={yol(1)} />
+          <path class="yol g0" d={yol(0)} />
+        </svg>
+        <span class="imlec" data-imlec hidden></span>
+        {sayi.noktalar.map((n, i) => n.degerler.map((d, g) => (
+          <span class={`nokta g${g}`} data-nokta={i} style={`left:${x(n.yil)}%;top:${y(d)}%`}></span>
+        )))}
+        {sayi.noktalar.map((n) => <span class="yil-etiketi" style={`left:${x(n.yil)}%`}>{n.yil}</span>)}
+      </div>
+    </div>
+    <ul class="degerler" aria-live="polite">
+      {sayi.noktalar.map((n) => (
+        <li data-deger data-x={x(n.yil)}>
+          <strong>{n.yil} <small>({n.tur})</small></strong>
+          <span class="ikili">
+            {n.degerler.map((d, g) => <span><i class={`cizgi g${g}`} aria-hidden="true"></i>{gruplar[g]}: <b>{tr(d)} {sayi.birim}</b></span>)}
+          </span>
+          <span>{n.cumle}</span>
+        </li>
+      ))}
+    </ul>
+    <p class="not">{sayi.not}</p>
+  </section>
+
+  <section data-bolum aria-label={neden.sekme}>
+    <h4>{neden.sekme}</h4>
+    <p>{neden.giris}</p>
+    <div class="olcumler">
+      {neden.olcumler.map((o) => (
+        <div class="olcum">
+          <strong>{o.ad}</strong>
+          <dl>
+            {o.satirlar.map((s, i) => (
+              <div>
+                <dt>{s.ad}</dt><dd>{s.yazi}</dd>
+                <span class="oluk" aria-hidden="true">
+                  <span class:list={['cubuk', degisim(o) ? (o.ad.startsWith(gruplar[0]) ? 'g0' : 'g1') : `g${i}`, { eksi: s.yazi.startsWith('−') }]} style={`width:${en(o, s.deger)}%`}></span>
+                </span>
+              </div>
+            ))}
+          </dl>
+        </div>
+      ))}
+    </div>
+    <p class="not">{neden.not}</p>
+  </section>
+
+  <section data-bolum aria-label={senaryo.sekme}>
+    <h4>{senaryo.sekme}</h4>
+    <p>{senaryo.giris}</p>
+    <ul class="senaryolar">
+      {senaryo.satirlar.map((s) => (
+        <li>
+          <span class="senaryo-ust"><strong>{s.ad}</strong><b>{s.yazi}</b></span>
+          {s.yil && (
+            <span class="ray" aria-hidden="true">
+              <span class="dolu" style={`width:${yer(s.yil)}%`}></span>
+              <span class="nokta g0" style={`left:${yer(s.yil)}%;top:50%`}></span>
+            </span>
+          )}
+          <span class="aciklama">{s.aciklama}</span>
+        </li>
+      ))}
+    </ul>
+    <p class="uclar" aria-hidden="true"><span>{senaryo.ilkYil}</span><span>{senaryo.sonYil}</span></p>
+    <p class="not">{senaryo.not}</p>
+  </section>
+
+  <p class="not">Kaynak: {veri.kaynaklar.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener external">{k.ad}</a></>)}</p>
+</figure>
+
+<style>
+  .gorsel {
+    margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--b4); padding: var(--b5); min-width: 0;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+    font: .95rem/1.55 var(--yazi-arayuz);
+    /* Renk tek başına anlam taşımaz: Müslümanlar düz, Hristiyanlar kesik çizgi; her değerin yazılı adı da var. */
+    --g0: var(--d-hadis); --g1: var(--d-kiyas);
+  }
+  [hidden] { display: none !important; }
+  .g0 { --renk: var(--g0); }
+  .g1 { --renk: var(--g1); }
+  figcaption { font: var(--baslik-agirlik) 1.2rem/1.3 var(--yazi-baslik); }
+  h4 { font: 700 1rem/1.3 var(--yazi-arayuz); letter-spacing: 0; }
+  section { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--b3); }
+  .not { font-size: .85rem; color: var(--metin-soluk); }
+  .not a { color: var(--vurgu); text-underline-offset: 3px; }
+
+  .sekmeler, .yillar { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  button {
+    min-height: var(--dokunma); min-width: var(--dokunma); padding: var(--b2) var(--b4); cursor: pointer;
+    font: 600 .9rem/1.25 var(--yazi-arayuz); color: var(--metin);
+    background: transparent; border: 1.5px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+    transition: background var(--gecis), border-color var(--gecis);
+  }
+  button[aria-pressed="true"] { border-color: var(--vurgu); background: var(--vurgu-yumusak); }
+
+  .lejant { display: flex; flex-wrap: wrap; gap: var(--b1) var(--b4); font-size: .88rem; }
+  .cizgi { display: inline-block; width: 24px; margin-right: var(--b2); vertical-align: 4px; border-top: 3px solid var(--renk); }
+  .cizgi.g1 { border-top-style: dashed; }
+
+  .grafik { padding: var(--b2) var(--b5) var(--b6); }
+  .cizim { position: relative; height: 240px; }
+  .cizim svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .kilavuz { stroke: var(--cizgi); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .yol { fill: none; stroke: var(--renk); stroke-width: 3; vector-effect: non-scaling-stroke; }
+  .yol.g1 { stroke-dasharray: 8 5; }
+  .olcek { position: absolute; right: 100%; padding-right: var(--b3); transform: translateY(-50%); font-size: .78rem; color: var(--metin-soluk); }
+  .yil-etiketi { position: absolute; top: 100%; padding-top: var(--b2); transform: translateX(-50%); font-size: .82rem; color: var(--metin-soluk); }
+  .nokta { position: absolute; width: 10px; height: 10px; border-radius: 50%; transform: translate(-50%, -50%); background: var(--yuzey); border: 2.5px solid var(--renk); }
+  .nokta.secili { background: var(--renk); }
+  .imlec { position: absolute; top: 0; bottom: 0; border-left: 1.5px dotted var(--metin-soluk); }
+
+  .degerler, .senaryolar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b3); }
+  .degerler li { display: grid; gap: var(--b1); padding: var(--b3) var(--b4); background: var(--yuzey-2); border-radius: var(--yaricap); }
+  .degerler small { font-weight: 400; color: var(--metin-soluk); }
+  .ikili { display: flex; flex-wrap: wrap; gap: var(--b1) var(--b5); }
+
+  .olcumler { display: grid; gap: var(--b3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+  .olcum { display: grid; gap: var(--b3); align-content: start; padding: var(--b4); border: 1px solid var(--cizgi); border-radius: var(--yaricap); }
+  dl { margin: 0; display: grid; gap: var(--b3); }
+  dl > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--b1) var(--b3); }
+  dd { margin: 0; font-weight: 700; }
+  .oluk { grid-column: 1 / -1; height: 12px; background: var(--yuzey-2); border-radius: 0 4px 4px 0; }
+  .cubuk { display: block; height: 100%; min-width: 2px; background: var(--renk); border-radius: 0 4px 4px 0; }
+  .cubuk.eksi { background: repeating-linear-gradient(135deg, var(--renk) 0 3px, transparent 3px 6px); border: 1px solid var(--renk); }
+
+  .senaryolar li { display: grid; gap: var(--b2); padding-bottom: var(--b3); border-bottom: 1px solid var(--cizgi); }
+  .senaryo-ust { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--b1) var(--b4); }
+  .senaryo-ust b { color: var(--g0); }
+  .aciklama { font-size: .88rem; color: var(--metin-soluk); }
+  .ray { position: relative; height: 6px; margin: var(--b1) 5px; background: var(--yuzey-2); border-radius: 3px; }
+  .ray .dolu { display: block; height: 100%; background: var(--g0); border-radius: 3px; }
+  .uclar { display: flex; justify-content: space-between; font-size: .82rem; color: var(--metin-soluk); }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-nufus]').forEach((kok) => {
+    const hepsi = (secici: string) => [...kok.querySelectorAll<HTMLElement>(secici)];
+    const basili = (dugmeler: HTMLElement[], n: number) => dugmeler.forEach((d, i) => d.setAttribute('aria-pressed', String(i === n)));
+    const sekmeler = hepsi('[data-sekme]');
+    const bolumler = hepsi('[data-bolum]');
+    const yillar = hepsi('[data-yil]');
+    const degerler = hepsi('[data-deger]');
+    const imlec = kok.querySelector<HTMLElement>('[data-imlec]')!;
+
+    const sekmeSec = (n: number) => {
+      basili(sekmeler, n);
+      bolumler.forEach((b, i) => (b.hidden = i !== n));
+    };
+    const yilSec = (n: number) => {
+      basili(yillar, n);
+      degerler.forEach((d, i) => (d.hidden = i !== n));
+      hepsi('[data-nokta]').forEach((p) => p.classList.toggle('secili', p.dataset.nokta === String(n)));
+      imlec.hidden = false;
+      imlec.style.left = `${degerler[n].dataset.x}%`;
+    };
+    sekmeler.forEach((d, i) => d.addEventListener('click', () => sekmeSec(i)));
+    yillar.forEach((d, i) => d.addEventListener('click', () => yilSec(i)));
+
+    hepsi('[data-canli]').forEach((e) => (e.hidden = false));
+    hepsi('section > h4').forEach((e) => (e.hidden = true));
+    sekmeSec(0);
+    yilSec(Math.min(1, yillar.length - 1));
+  });
+</script>

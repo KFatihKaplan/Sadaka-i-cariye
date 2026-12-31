@@ -1,0 +1,166 @@
+---
+// YaklasmaSemasi: bir bakıştan sınıra giden adımları, her adımdaki dönüş yolunu ve
+// "yaklaşmayın" uyarısının hangi adımları kapsadığını gösterir. Soyuttur: yalnız daire, çizgi, kutu.
+interface Kaynak { ad: string; url: string }
+interface Adim { ad: string; ne: string; donus: string; kaynak: Kaynak; sinirOtesi?: boolean }
+interface Kapsam { etiket: string; aciklama: string }
+interface Veri {
+  baslik: string;
+  sinir: string;
+  adimlar: Adim[];
+  karsilastirma: { yapma: Kapsam; yaklasma: Kapsam };
+  not: string;
+  kaynaklar: Kaynak[];
+}
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+const { yapma, yaklasma } = veri.karsilastirma;
+---
+
+<figure class="gorsel" data-gorsel data-yaklasma data-kapsam="yaklasma">
+  <figcaption>{veri.baslik}</figcaption>
+
+  <div class="secim" role="group" aria-label="Uyarının kapsamı" hidden data-yalniz-js>
+    <button type="button" data-kapsam-sec="yapma" aria-pressed="false">{yapma.etiket}</button>
+    <button type="button" data-kapsam-sec="yaklasma" aria-pressed="true">{yaklasma.etiket}</button>
+  </div>
+
+  <div class="yol" aria-hidden="true">
+    {veri.adimlar.map((a, i) => (
+      <span class:list={['durak', a.sinirOtesi && 'otesi']}><i>{i + 1}</i></span>
+    ))}
+  </div>
+  <p class="olcek" aria-hidden="true"><span>Uzak</span><span><b class="isaret"></b>Uyarının kapsadığı adımlar</span><span>{veri.sinir}</span></p>
+
+  <p class="kapsam-aciklama" data-metin="yapma">{yapma.etiket}: {yapma.aciklama}</p>
+  <p class="kapsam-aciklama" data-metin="yaklasma">{yaklasma.etiket}: {yaklasma.aciklama}</p>
+
+  <ol class="adimlar">
+    {veri.adimlar.map((a, i) => (
+      <li data-adim>
+        <strong>{i + 1}. {a.ad}{a.sinirOtesi && <em> · {veri.sinir} aşıldı</em>}</strong>
+        <p>{a.ne}</p>
+        <p class="donus"><b>↩ Dönüş yolu</b> {a.donus}</p>
+        <a href={a.kaynak.url} rel="noopener external">{a.kaynak.ad}</a>
+      </li>
+    ))}
+  </ol>
+  <p class="duyuru" aria-live="polite" data-duyuru></p>
+
+  <div class="denetim" hidden data-yalniz-js>
+    <button type="button" data-geri>↩ Geri dön</button>
+    <button type="button" data-ileri>Sonraki adımı gör</button>
+  </div>
+
+  <p class="not">{veri.not}</p>
+  <p class="not">Kaynak: {veri.kaynaklar.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener external">{k.ad}</a></>)}</p>
+</figure>
+
+<style>
+  .gorsel {
+    display: grid; gap: var(--b4); margin: 0; padding: var(--b4); min-width: 0;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk);
+    font-family: var(--yazi-arayuz);
+  }
+  @media (min-width: 640px) { .gorsel { padding: var(--b5); } }
+  [hidden] { display: none !important; }
+  p { margin: 0; }
+  figcaption { font-family: var(--yazi-baslik); font-weight: 700; font-size: 1.1rem; }
+
+  .secim { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  button {
+    min-height: var(--dokunma); padding: var(--b2) var(--b4); font: 600 .92rem var(--yazi-arayuz); cursor: pointer;
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+  }
+  button[aria-pressed="true"] { color: var(--vurgu); background: var(--vurgu-yumusak); border-color: var(--vurgu); }
+  button:disabled { color: var(--metin-soluk); cursor: default; border-style: dashed; }
+  button:focus-visible { outline: 3px solid var(--vurgu); outline-offset: 2px; }
+
+  .yol { display: grid; grid-template-columns: repeat(7, 1fr); padding-top: var(--b1); }
+  .durak { position: relative; display: grid; justify-items: center; padding-bottom: var(--b3); border-bottom: 4px solid var(--cizgi); }
+  .durak::before { content: ""; position: absolute; top: 15px; left: 0; right: 0; border-top: 2px dotted var(--metin-soluk); }
+  .durak i {
+    position: relative; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%;
+    font: 700 .9rem var(--yazi-arayuz); color: var(--metin); background: var(--yuzey); border: 2px solid var(--metin-soluk);
+    transition: background var(--gecis), color var(--gecis);
+  }
+  .otesi { border-left: 6px double var(--d-kiyas); }
+  .otesi i { border-radius: var(--b1); border-color: var(--d-kiyas); color: var(--d-kiyas); }
+  .gecildi i { background: var(--vurgu-yumusak); border-color: var(--vurgu); }
+  .etkin i { background: var(--vurgu); border-color: var(--vurgu); color: var(--vurgu-metin); }
+  .otesi.etkin i { background: var(--d-kiyas); border-color: var(--d-kiyas); color: var(--yuzey); }
+  [data-kapsam="yaklasma"] .durak, [data-kapsam="yapma"] .otesi { border-bottom-color: var(--ikincil); }
+
+  .olcek { display: flex; justify-content: space-between; gap: var(--b2); font-size: .8rem; color: var(--metin-soluk); }
+  .isaret { display: inline-block; width: 18px; height: 4px; margin-right: var(--b1); vertical-align: middle; background: var(--ikincil); }
+  .olcek span:last-child { color: var(--d-kiyas); font-weight: 700; }
+  .kapsam-aciklama { font-size: .95rem; line-height: 1.55; }
+
+  .adimlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b3); }
+  .adimlar > li { display: grid; gap: var(--b2); padding: var(--b4); background: var(--yuzey-2); border-radius: var(--yaricap); line-height: 1.55; }
+  .adimlar strong { font-family: var(--yazi-baslik); font-size: 1.1rem; }
+  .adimlar em { font-style: normal; color: var(--d-kiyas); }
+  .donus b { color: var(--vurgu); }
+  .adimlar a { justify-self: start; }
+  a { font-size: .85rem; color: var(--metin-soluk); text-underline-offset: 3px; }
+
+  .duyuru { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .denetim { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  .denetim button { flex: 1 1 130px; }
+  [data-ileri]:not(:disabled) { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  .not { font-size: .85rem; line-height: 1.5; color: var(--metin-soluk); }
+
+  /* JS çalışınca: tek adım ve tek kapsam açıklaması görünür. */
+  .canli { position: relative; }
+  /* Adım değişince düğmeler yerinden oynamasın */
+  .canli .adimlar { min-height: 176px; }
+  @media (max-width: 639px) { .canli .adimlar { min-height: 232px; } }
+  .canli .adimlar > li { display: none; align-content: start; }
+  .canli .adimlar > li.secili { display: grid; }
+  .canli .kapsam-aciklama { display: none; }
+  .canli[data-kapsam="yapma"] [data-metin="yapma"], .canli[data-kapsam="yaklasma"] [data-metin="yaklasma"] { display: block; }
+  @media (prefers-reduced-motion: reduce) { .durak i { transition: none; } }
+</style>
+
+<script>
+  for (const kok of document.querySelectorAll<HTMLElement>('[data-yaklasma]')) {
+    const adimlar = [...kok.querySelectorAll<HTMLElement>('[data-adim]')];
+    const duraklar = [...kok.querySelectorAll<HTMLElement>('.durak')];
+    const geri = kok.querySelector<HTMLButtonElement>('[data-geri]')!;
+    const ileri = kok.querySelector<HTMLButtonElement>('[data-ileri]')!;
+    const duyuru = kok.querySelector<HTMLElement>('[data-duyuru]')!;
+    const secenekler = [...kok.querySelectorAll<HTMLButtonElement>('[data-kapsam-sec]')];
+    let sira = 0;
+
+    const goster = (duyur: boolean) => {
+      adimlar.forEach((a, i) => a.classList.toggle('secili', i === sira));
+      duraklar.forEach((d, i) => {
+        d.classList.toggle('etkin', i === sira);
+        d.classList.toggle('gecildi', i < sira);
+      });
+      geri.disabled = sira === 0;
+      ileri.disabled = sira === adimlar.length - 1;
+      if (duyur) duyuru.textContent = [...adimlar[sira].querySelectorAll('strong, p')].map((x) => x.textContent?.trim()).join('. ');
+    };
+    const git = (fark: number) => {
+      sira = Math.min(adimlar.length - 1, Math.max(0, sira + fark));
+      goster(true);
+      // Uçta düğme kapanınca klavye odağı kaybolmasın.
+      if (geri.disabled && fark < 0) ileri.focus();
+      if (ileri.disabled && fark > 0) geri.focus();
+    };
+    geri.addEventListener('click', () => git(-1));
+    ileri.addEventListener('click', () => git(1));
+
+    for (const dugme of secenekler)
+      dugme.addEventListener('click', () => {
+        kok.dataset.kapsam = dugme.dataset.kapsamSec;
+        for (const d of secenekler) d.setAttribute('aria-pressed', String(d === dugme));
+        duyuru.textContent = kok.querySelector(`[data-metin="${dugme.dataset.kapsamSec}"]`)?.textContent ?? '';
+      });
+
+    kok.classList.add('canli');
+    kok.querySelectorAll<HTMLElement>('[data-yalniz-js]').forEach((x) => (x.hidden = false));
+    goster(false);
+  }
+</script>

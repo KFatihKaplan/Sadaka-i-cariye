@@ -3,7 +3,9 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; scroll-padding-top: var(--b7); }
+/* Bağlantıyla bir bölüme atlanınca başlık, telefondaki sabit üst çubuğun (yaklaşık 64 px) altında kalmasın. */
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: var(--b8); }
+@media (min-width: 900px) { html { scroll-padding-top: var(--b5); } }
 
 body {
   margin: 0;

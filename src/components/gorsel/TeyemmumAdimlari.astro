@@ -1,0 +1,209 @@
+---
+// TeyemmumAdimlari: teyemmümün yapılışını adım adım gösterir; mezheplerin ayrıldığı adımları işaretler
+// ve karşılaştırır. Soyuttur: daire, çizgi ve ölçek çubuğu; insan ya da uzuv çizimi yoktur.
+interface Kaynak { ad: string; url: string }
+interface Satir {
+  mezhep: string;
+  metin: string;
+  kaynak: Kaynak;
+  deger?: string;
+  /** zemin: her yüzey için uygun mu? */
+  uygun?: boolean[];
+  /** vurus: kaç kez vurulur */
+  vurus?: number;
+  /** uzunluk: ölçekte kesin olarak kaçıncı durağa kadar (1: bilek, 2: dirsek) */
+  kesin?: number;
+  ihtilafli?: boolean;
+}
+interface Adim {
+  ad: string;
+  sema: 'yok' | 'yazi' | 'zemin' | 'vurus' | 'uzunluk';
+  ortak: string;
+  kaynak: Kaynak;
+  farkli?: boolean;
+  zeminler?: string[];
+  olcek?: string[];
+  satirlar: Satir[];
+}
+interface Veri { baslik: string; mezhepler: { id: string; ad: string }[]; adimlar: Adim[]; not: string }
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+const mezhepAdi = (id: string) => veri.mezhepler.find((m) => m.id === id)?.ad ?? id;
+---
+
+<figure class="gorsel" data-gorsel data-teyemmum>
+  <figcaption>{veri.baslik}</figcaption>
+
+  <div class="secim" role="group" aria-label="Mezhep seç" hidden data-yalniz-js>
+    <button type="button" data-mezhep-sec="hepsi" aria-pressed="true">Hepsi</button>
+    {veri.mezhepler.map((m) => <button type="button" data-mezhep-sec={m.id} aria-pressed="false">{m.ad}</button>)}
+  </div>
+
+  <div class="yol" role="group" aria-label="Adımlar" hidden data-yalniz-js>
+    {veri.adimlar.map((a, i) => (
+      <button type="button" class:list={['durak', a.farkli && 'farkli']} data-durak aria-label={`${i + 1}. adım: ${a.ad}${a.farkli ? ' (mezheplere göre değişir)' : ''}`}>
+        <i>{i + 1}</i>{a.farkli && <b aria-hidden="true">≠</b>}
+      </button>
+    ))}
+  </div>
+  <p class="aciklama"><b class="isaret">≠</b> Mezheplere göre değişen adım</p>
+
+  <ol class="adimlar">
+    {veri.adimlar.map((a, i) => (
+      <li data-adim>
+        <strong class="ad" tabindex="-1">{i + 1}. {a.ad}{a.farkli && <em>≠ mezhepler ayrılır</em>}</strong>
+        <p>{a.ortak} <a href={a.kaynak.url} rel="noopener external">{a.kaynak.ad}</a></p>
+        {a.satirlar.length > 0 && (
+          <ul class="satirlar">
+            {a.satirlar.map((s) => (
+              <li data-mezhep={s.mezhep}>
+                <span class="mezhep">{mezhepAdi(s.mezhep)}</span>
+                <div class="sema">
+                  {a.sema === 'yazi' && <span class="deger">{s.deger}</span>}
+                  {a.sema === 'zemin' && a.zeminler?.map((z, n) => (
+                    <span class:list={['zemin', s.uygun?.[n] ? 'olur' : 'olmaz']}><b aria-hidden="true">{s.uygun?.[n] ? '✓' : '✕'}</b> {z}<span class="gizli">{s.uygun?.[n] ? ': yeterli' : ': yeterli değil'}</span></span>
+                  ))}
+                  {a.sema === 'vurus' && (
+                    <>
+                      <span class="vuruslar" aria-hidden="true"><i class="dolu"></i><i class:list={[(s.vurus ?? 0) > 1 && 'dolu']}></i></span>
+                      <span class="deger">{s.vurus} vuruş</span>
+                    </>
+                  )}
+                  {a.sema === 'uzunluk' && a.olcek && (
+                    <div class="olcek">
+                      <div class="cubuk" aria-hidden="true">
+                        <span class="dolu"></span>
+                        <span class:list={[(s.kesin ?? 0) > 1 ? 'dolu' : s.ihtilafli && 'cizgili']}></span>
+                      </div>
+                      <div class="etiketler" aria-hidden="true">{a.olcek.map((o) => <span>{o}</span>)}</div>
+                      <span class="gizli">{s.deger}</span>
+                    </div>
+                  )}
+                </div>
+                <p>{s.metin} <a href={s.kaynak.url} rel="noopener external">{s.kaynak.ad}</a></p>
+              </li>
+            ))}
+          </ul>
+        )}
+        {a.sema === 'uzunluk' && a.satirlar.some((s) => s.ihtilafli) && <p class="not"><b class="ornek cizgili" aria-hidden="true"></b> Çizgili: mezhep içinde gerekli olup olmadığı tartışılan bölüm</p>}
+      </li>
+    ))}
+  </ol>
+  <p class="duyuru" aria-live="polite" data-duyuru></p>
+
+  <div class="denetim" hidden data-yalniz-js>
+    <button type="button" data-geri>← Önceki adım</button>
+    <button type="button" data-ileri>Sonraki adım →</button>
+  </div>
+  <p class="not">{veri.not}</p>
+</figure>
+
+<style>
+  .gorsel {
+    display: grid; gap: var(--b4); margin: 0; padding: var(--b4); min-width: 0;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk);
+    font-family: var(--yazi-arayuz);
+  }
+  @media (min-width: 640px) { .gorsel { padding: var(--b5); } }
+  [hidden] { display: none !important; }
+  p { margin: 0; }
+  figcaption { font-family: var(--yazi-baslik); font-weight: 700; font-size: 1.1rem; }
+  .gizli, .duyuru { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  .secim { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  button {
+    min-height: var(--dokunma); padding: var(--b2) var(--b3); font: 600 .9rem var(--yazi-arayuz); cursor: pointer;
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+  }
+  button[aria-pressed="true"] { color: var(--vurgu); background: var(--vurgu-yumusak); border-color: var(--vurgu); }
+  button:disabled { color: var(--metin-soluk); cursor: default; border-style: dashed; }
+  button:focus-visible, a:focus-visible { outline: 3px solid var(--vurgu); outline-offset: 2px; }
+
+  .yol { position: relative; display: grid; grid-template-columns: repeat(7, 1fr); }
+  .yol::before { content: ""; position: absolute; top: calc(var(--dokunma) / 2); left: 7%; right: 7%; border-top: 2px dotted var(--metin-soluk); }
+  .durak { position: relative; display: grid; justify-items: center; align-content: start; min-width: 0; padding: var(--b1) 0; background: none; border: 0; }
+  .durak i {
+    position: relative; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;
+    font: 700 .95rem var(--yazi-arayuz); color: var(--metin); background: var(--yuzey); border: 2px solid var(--metin-soluk);
+    transition: background var(--gecis), color var(--gecis);
+  }
+  .durak b, .isaret { color: var(--ikincil); font: 500 1.1rem/1.2 var(--yazi-arayuz); }
+  .durak.farkli i { border-color: var(--ikincil); }
+  .durak[aria-current="step"] i { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  .aciklama { font-size: .82rem; color: var(--metin-soluk); }
+
+  .adimlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b3); }
+  .adimlar > li { display: grid; gap: var(--b3); min-width: 0; padding: var(--b4); background: var(--yuzey-2); border-radius: var(--yaricap); line-height: 1.55; }
+  .ad { font-family: var(--yazi-baslik); font-size: 1.12rem; outline: none; }
+  .ad em { display: inline-block; margin-left: var(--b2); font: 700 .8rem var(--yazi-arayuz); color: var(--ikincil); }
+  a { font-size: .8rem; color: var(--metin-soluk); text-underline-offset: 3px; }
+
+  .satirlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b2); grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+  .satirlar > li { display: grid; gap: var(--b2); align-content: start; min-width: 0; padding: var(--b3); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap); font-size: .93rem; }
+  .mezhep { font-weight: 700; color: var(--vurgu); }
+  .sema { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b2); }
+  .deger { font-weight: 700; }
+  .zemin { padding: var(--b1) var(--b2); font-size: .84rem; border: 1px solid var(--cizgi); border-radius: var(--b1); }
+  .zemin.olur { border-color: var(--vurgu); background: var(--vurgu-yumusak); }
+  .zemin.olmaz { border-style: dashed; color: var(--metin-soluk); }
+  .zemin.olur b { color: var(--vurgu); }
+  .vuruslar { display: flex; gap: var(--b1); }
+  .vuruslar i { width: 20px; height: 20px; border-radius: 50%; border: 2px dashed var(--metin-soluk); }
+  .vuruslar .dolu { background: var(--vurgu); border: 2px solid var(--vurgu); }
+
+  .olcek { flex: 1; min-width: 0; }
+  .cubuk { display: grid; grid-template-columns: 2fr 3fr; height: 16px; border: 1px solid var(--metin-soluk); border-radius: var(--b1); overflow: hidden; }
+  .cubuk span + span { border-left: 2px solid var(--metin); }
+  .cubuk .dolu { background: var(--vurgu); }
+  .cizgili { background: repeating-linear-gradient(45deg, var(--vurgu) 0 4px, var(--yuzey) 4px 9px); }
+  .etiketler { position: relative; display: grid; grid-template-columns: 2fr 3fr; margin-top: var(--b1); font-size: .75rem; color: var(--metin-soluk); }
+  .etiketler span:nth-child(2) { transform: translateX(-50%); justify-self: start; }
+  .etiketler span:nth-child(3) { position: absolute; right: 0; }
+  .ornek { display: inline-block; width: 24px; height: 12px; vertical-align: middle; border: 1px solid var(--metin-soluk); }
+
+  .denetim { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  .denetim button { flex: 1 1 130px; }
+  [data-ileri]:not(:disabled) { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  .not { font-size: .85rem; line-height: 1.5; color: var(--metin-soluk); }
+
+  /* JS çalışınca tek adım görünür; mezhep seçilirse yalnız onun satırı kalır. */
+  .canli .adimlar > li:not(.secili), .canli .satirlar > li.sakli { display: none; }
+  @media (prefers-reduced-motion: reduce) { .durak i { transition: none; } }
+</style>
+
+<script>
+  for (const kok of document.querySelectorAll<HTMLElement>('[data-teyemmum]')) {
+    const adimlar = [...kok.querySelectorAll<HTMLElement>('[data-adim]')];
+    const duraklar = [...kok.querySelectorAll<HTMLButtonElement>('[data-durak]')];
+    const secenekler = [...kok.querySelectorAll<HTMLButtonElement>('[data-mezhep-sec]')];
+    const satirlar = [...kok.querySelectorAll<HTMLElement>('[data-mezhep]')];
+    const geri = kok.querySelector<HTMLButtonElement>('[data-geri]')!;
+    const ileri = kok.querySelector<HTMLButtonElement>('[data-ileri]')!;
+    const duyuru = kok.querySelector<HTMLElement>('[data-duyuru]')!;
+    let sira = 0;
+
+    const goster = (yeni: number, duyur = true) => {
+      sira = Math.min(adimlar.length - 1, Math.max(0, yeni));
+      adimlar.forEach((a, i) => a.classList.toggle('secili', i === sira));
+      duraklar.forEach((d, i) => (i === sira ? d.setAttribute('aria-current', 'step') : d.removeAttribute('aria-current')));
+      geri.disabled = sira === 0;
+      ileri.disabled = sira === adimlar.length - 1;
+      if (duyur) duyuru.textContent = `${sira + 1} / ${adimlar.length}. ${adimlar[sira].querySelector('.ad')?.textContent?.trim()}. ${adimlar[sira].querySelector('p')?.textContent?.trim()}`;
+    };
+    geri.addEventListener('click', () => { goster(sira - 1); if (geri.disabled) ileri.focus(); });
+    ileri.addEventListener('click', () => { goster(sira + 1); if (ileri.disabled) geri.focus(); });
+    duraklar.forEach((d, i) => d.addEventListener('click', () => goster(i)));
+
+    for (const dugme of secenekler)
+      dugme.addEventListener('click', () => {
+        const secim = dugme.dataset.mezhepSec!;
+        for (const d of secenekler) d.setAttribute('aria-pressed', String(d === dugme));
+        for (const s of satirlar) s.classList.toggle('sakli', secim !== 'hepsi' && s.dataset.mezhep !== secim);
+        duyuru.textContent = secim === 'hepsi' ? 'Dört mezhep birlikte gösteriliyor.' : `Yalnız ${dugme.textContent} görüşü gösteriliyor.`;
+      });
+
+    kok.classList.add('canli');
+    kok.querySelectorAll<HTMLElement>('[data-yalniz-js]').forEach((x) => (x.hidden = false));
+    goster(0, false);
+  }
+</script>

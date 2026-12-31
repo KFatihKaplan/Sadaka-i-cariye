@@ -1,0 +1,353 @@
+---
+// BorcSimulasyonu: aynı anaparanın faizli ve faizsiz hâlini yıl yıl karşılaştırır.
+// Bütün açıklama, senaryo, varsayım ve kaynak metinleri konu dosyasındaki gorsel.veri içinden gelir.
+// Hesap: her yıl sonunda borç = borç + fazlalık - ödeme (ödenmeyen fazlalık borca katılır).
+type Sinir = [enAz: number, enCok: number, adim: number];
+interface Senaryo { ad: string; anapara: number; oran: number; sure: number; odeme: number; not: string }
+interface Veri {
+  baslik: string;
+  aciklama: string;
+  birim: string;
+  faizliAd: string;
+  faizsizAd: string;
+  sinirlar: { anapara: Sinir; oran: Sinir; sure: Sinir; odeme: Sinir };
+  /** İlk senaryo sayfanın açılış hâlidir. */
+  senaryolar: Senaryo[];
+  notlar: string[];
+  kaynaklar: { ad: string; url: string }[];
+}
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+const ilk = veri.senaryolar[0];
+
+const alanlar = [
+  { ad: 'anapara', etiket: 'Alınan borç (anapara)' },
+  { ad: 'oran', etiket: 'Yıllık faiz oranı' },
+  { ad: 'sure', etiket: 'Süre' },
+  { ad: 'odeme', etiket: 'Her yıl ödenen (anaparanın yüzdesi)' },
+] as const;
+
+// Betik çalışmasa da tablo okunabilsin diye açılış hâli derlemede hesaplanır.
+const yaz = (s: number) => Math.round(s).toLocaleString('tr-TR');
+const satirlar = [{ yil: 0, faizli: ilk.anapara, faizsiz: ilk.anapara, odenen: 0 }];
+for (let yil = 1; yil <= ilk.sure; yil++) {
+  const once = satirlar[yil - 1];
+  const odeme = (ilk.anapara * ilk.odeme) / 100;
+  const borc = once.faizli * (1 + ilk.oran / 100);
+  const verilen = Math.min(odeme, borc);
+  satirlar.push({ yil, faizli: borc - verilen, faizsiz: Math.max(0, once.faizsiz - odeme), odenen: once.odenen + verilen });
+}
+---
+
+<figure class="gorsel" data-gorsel data-borc data-birim={veri.birim}>
+  <figcaption>{veri.baslik}</figcaption>
+  <p class="aciklama">{veri.aciklama}</p>
+
+  <div class="senaryolar" role="group" aria-label="Hazır örnekler" data-canli hidden>
+    {
+      veri.senaryolar.map((s, i) => (
+        <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-senaryo data-anapara={s.anapara} data-oran={s.oran} data-sure={s.sure} data-odeme={s.odeme} data-not={s.not}>{s.ad}</button>
+      ))
+    }
+  </div>
+  <p class="senaryo-notu" data-senaryo-notu>{ilk.not}</p>
+
+  <div class="duzen" data-canli hidden>
+    <div class="ayarlar">
+      {
+        alanlar.map((a) => {
+          const [enAz, enCok, adim] = veri.sinirlar[a.ad];
+          return (
+            <div class="alan">
+              <label for={`borc-${a.ad}`}>{a.etiket}</label>
+              <output for={`borc-${a.ad}`} data-cikti={a.ad} />
+              <input id={`borc-${a.ad}`} type="range" min={enAz} max={enCok} step={adim} value={ilk[a.ad]} data-alan={a.ad} />
+            </div>
+          );
+        })
+      }
+    </div>
+
+    <div class="grafik-alani">
+      <p class="lejant">
+        <span data-lejant-faizli><i class="cizgi faizli"></i>{veri.faizliAd}</span>
+        <span><i class="cizgi faizsiz"></i>{veri.faizsizAd}</span>
+      </p>
+      <div class="grafik" aria-hidden="true">
+        <div class="y-ekseni" data-y></div>
+        <div class="cizim" data-cizim>
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+            <g data-kilavuz></g>
+            <path class="yol faizsiz" data-yol-faizsiz></path>
+            <path class="yol faizli" data-yol-faizli></path>
+          </svg>
+          <span class="uc faizsiz" data-uc-faizsiz></span>
+          <span class="uc faizli" data-uc-faizli></span>
+          <span class="imlec" data-imlec hidden></span>
+          <p class="ipucu" data-ipucu hidden></p>
+        </div>
+        <div class="etiketler">
+          <span data-etiket-faizli>Faizli</span>
+          <span data-etiket-faizsiz>Faizsiz</span>
+        </div>
+        <div class="x-ekseni" data-x></div>
+      </div>
+    </div>
+  </div>
+
+  <dl class="sonuclar" data-canli hidden>
+    <div><dt>Kalan borç</dt><dd data-kalan></dd></div>
+    <div><dt>Toplam ödenen</dt><dd data-odenen></dd></div>
+    <div><dt>Anaparanın üstüne binen</dt><dd data-fazla></dd></div>
+  </dl>
+  <p class="cumle" aria-live="polite" data-cumle></p>
+
+  <details>
+    <summary>Yıl yıl tablo</summary>
+    <div class="tablo-kabi" tabindex="0" role="region" aria-label="Yıl yıl borç tablosu">
+      <table>
+        <thead>
+          <tr><th scope="col">Yıl</th><th scope="col">{veri.faizliAd}</th><th scope="col">{veri.faizsizAd}</th><th scope="col">Faizlide o güne dek ödenen</th></tr>
+        </thead>
+        <tbody data-tablo>
+          {satirlar.map((s) => <tr><th scope="row">{s.yil}</th><td>{yaz(s.faizli)}</td><td>{yaz(s.faizsiz)}</td><td>{yaz(s.odenen)}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <div class="notlar">
+    {veri.notlar.map((n) => <p>{n}</p>)}
+    <p>Kaynak: {veri.kaynaklar.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener external">{k.ad}</a></>)}</p>
+  </div>
+</figure>
+
+<style>
+  .gorsel {
+    margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--b4); padding: var(--b5); min-width: 0;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+    font-family: var(--yazi-arayuz);
+    /* Bu iki çizgi rengi dört görünümde de birbirinden ayırt edilir; ayrıca biri düz, biri kesiktir. */
+    --renk-faizli: var(--d-kiyas); --renk-faizsiz: var(--d-hadis);
+  }
+  [hidden] { display: none !important; }
+  figcaption { font: var(--baslik-agirlik) 1.2rem/1.3 var(--yazi-baslik); }
+  .aciklama, .cumle { font-size: .95rem; line-height: 1.55; }
+  .cumle { font-weight: 600; }
+  .cumle:empty { display: none; }
+
+  .senaryolar { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  .senaryolar button {
+    min-height: var(--dokunma); padding: var(--b2) var(--b4); font: 600 .9rem/1.25 var(--yazi-arayuz); color: var(--metin);
+    background: transparent; border: 1.5px solid var(--cizgi); border-radius: var(--yaricap-dugme); cursor: pointer;
+    transition: background var(--gecis), border-color var(--gecis);
+  }
+  .senaryolar button[aria-pressed="true"] { border-color: var(--vurgu); background: var(--vurgu-yumusak); }
+  .senaryo-notu { font-size: .9rem; line-height: 1.5; color: var(--metin-soluk); }
+  .senaryo-notu:empty { display: none; }
+
+  .duzen { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--b5); }
+  .ayarlar { display: grid; gap: var(--b2); align-content: start; }
+  .alan { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 var(--b3); align-items: baseline; }
+  label { font-weight: 600; font-size: .9rem; }
+  output { font-weight: 700; font-size: .95rem; font-variant-numeric: tabular-nums; }
+  input { grid-column: 1 / -1; width: 100%; min-width: 0; min-height: var(--dokunma); margin: 0; accent-color: var(--vurgu); }
+
+  .grafik-alani { min-width: 0; display: grid; gap: var(--b3); align-content: start; }
+  .lejant { display: flex; flex-wrap: wrap; gap: var(--b1) var(--b4); font-size: .85rem; }
+  .lejant span { display: inline-flex; align-items: center; gap: var(--b2); }
+  .cizgi { width: 28px; border-top: 3px solid var(--renk-faizli); }
+  .cizgi.faizsiz { border-top: 3px dashed var(--renk-faizsiz); }
+  .grafik { display: grid; grid-template: 240px auto / auto minmax(0, 1fr) 54px; gap: var(--b2); font-size: .78rem; color: var(--metin-soluk); font-variant-numeric: tabular-nums; }
+  .y-ekseni { position: relative; }
+  .y-ekseni :global(span) { display: block; text-align: right; white-space: nowrap; line-height: 1; height: 0; position: relative; }
+  .y-ekseni :global(i) { font-style: normal; position: absolute; right: 0; transform: translateY(-50%); }
+  .y-ekseni :global(b) { font-weight: inherit; visibility: hidden; }
+  .cizim { position: relative; touch-action: pan-y; }
+  .cizim svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .cizim :global(line) { stroke: var(--cizgi); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .yol { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  .yol.faizli { stroke: var(--renk-faizli); }
+  .yol.faizsiz { stroke: var(--renk-faizsiz); stroke-dasharray: 7 6; }
+  .uc { position: absolute; width: 10px; height: 10px; border-radius: 50%; right: -5px; transform: translateY(-50%); box-shadow: 0 0 0 2px var(--yuzey); }
+  .uc.faizli { background: var(--renk-faizli); }
+  .uc.faizsiz { background: var(--renk-faizsiz); }
+  .etiketler { position: relative; }
+  .etiketler span { position: absolute; left: var(--b1); transform: translateY(-50%); font-weight: 650; color: var(--metin); line-height: 1; }
+  .x-ekseni { grid-column: 2; position: relative; height: 1.4em; }
+  .x-ekseni :global(span) { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+  .imlec { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--metin-soluk); pointer-events: none; }
+  .ipucu {
+    position: absolute; top: 0; z-index: 1; pointer-events: none; white-space: pre-line; padding: var(--b2) var(--b3); font-size: .8rem; line-height: 1.5;
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap);
+  }
+
+  .sonuclar { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: var(--b2); }
+  .sonuclar div { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 var(--b3); padding: var(--b3) var(--b4); background: var(--yuzey-2); border-radius: var(--yaricap); }
+  dt { font-size: .85rem; color: var(--metin-soluk); }
+  dd { margin: 0; font-weight: 700; font-size: 1.1rem; }
+
+  summary { min-height: var(--dokunma); display: flex; align-items: center; font-weight: 600; font-size: .92rem; cursor: pointer; }
+  summary::before { content: "+"; width: 1.2em; font-weight: 700; color: var(--vurgu); }
+  details[open] summary::before { content: "−"; }
+  .tablo-kabi { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: .85rem; font-variant-numeric: tabular-nums; }
+  table :global(th), table :global(td) { padding: var(--b2); text-align: right; border-bottom: 1px solid var(--cizgi); font-weight: 400; }
+  table :global(td) { white-space: nowrap; }
+  thead th { font-weight: 650; vertical-align: bottom; }
+  table :global(th:first-child) { text-align: left; }
+
+  .notlar { display: grid; gap: var(--b2); font-size: .82rem; line-height: 1.55; color: var(--metin-soluk); padding-top: var(--b3); border-top: 1px solid var(--cizgi); }
+  a { color: var(--vurgu); text-underline-offset: 3px; }
+  button:focus-visible, input:focus-visible, a:focus-visible, summary:focus-visible, .tablo-kabi:focus-visible { outline: 3px solid var(--vurgu); outline-offset: 2px; }
+
+  @media (max-width: 420px) { .gorsel { padding: var(--b4); } }
+  @media (min-width: 820px) { .duzen { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } .sonuclar div { display: block; } }
+  @media (prefers-reduced-motion: reduce) { .senaryolar button { transition: none; } }
+</style>
+
+<script>
+  interface Satir { yil: number; faizli: number; faizsiz: number; odenen: number }
+  type Alan = 'anapara' | 'oran' | 'sure' | 'odeme';
+  const ALANLAR: Alan[] = ['anapara', 'oran', 'sure', 'odeme'];
+
+  const tam = (s: number) => Math.round(s).toLocaleString('tr-TR');
+  const ondalik = (s: number) => s.toLocaleString('tr-TR', { maximumFractionDigits: 1 });
+  /** Bir milyon ve üstünü okunur biçimde kısaltır. */
+  const yaz = (s: number) => (s >= 1e9 ? `${ondalik(s / 1e9)} milyar` : s >= 1e6 ? `${ondalik(s / 1e6)} milyon` : tam(s));
+  const eksenYaz = (s: number) => (s >= 1e9 ? `${ondalik(s / 1e9)} mr` : s >= 1e6 ? `${ondalik(s / 1e6)} mn` : s >= 1e4 ? `${ondalik(s / 1e3)} bin` : tam(s));
+
+  function hesapla(g: Record<Alan, number>): Satir[] {
+    const odeme = (g.anapara * g.odeme) / 100;
+    const satirlar: Satir[] = [{ yil: 0, faizli: g.anapara, faizsiz: g.anapara, odenen: 0 }];
+    for (let yil = 1; yil <= g.sure; yil++) {
+      const once = satirlar[yil - 1]!;
+      const borc = once.faizli * (1 + g.oran / 100);
+      const verilen = Math.min(odeme, borc);
+      satirlar.push({ yil, faizli: borc - verilen, faizsiz: Math.max(0, once.faizsiz - odeme), odenen: once.odenen + verilen });
+    }
+    return satirlar;
+  }
+  /** Eksen için 1, 2, 2,5 veya 5'in katı olan yuvarlak aralık. */
+  function aralikBul(enCok: number) {
+    const ham = enCok / 4;
+    const us = 10 ** Math.floor(Math.log10(ham));
+    return ([1, 2, 2.5, 5, 10].find((k) => k * us >= ham) ?? 10) * us;
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-borc]').forEach((kok) => {
+    const al = <T extends Element = HTMLElement>(secici: string) => kok.querySelector<T>(secici)!;
+    const birim = kok.dataset.birim!;
+    const girdiler = Object.fromEntries(ALANLAR.map((a) => [a, al<HTMLInputElement>(`[data-alan="${a}"]`)])) as Record<Alan, HTMLInputElement>;
+    const senaryolar = [...kok.querySelectorAll<HTMLButtonElement>('[data-senaryo]')];
+    const cizim = al('[data-cizim]');
+    const imlec = al('[data-imlec]');
+    const ipucu = al('[data-ipucu]');
+    const cumle = al('[data-cumle]');
+    let satirlar: Satir[] = [];
+    let duyuru = 0;
+
+    const oku = () => Object.fromEntries(ALANLAR.map((a) => [a, Number(girdiler[a].value)])) as Record<Alan, number>;
+    const deger: Record<Alan, (s: number) => string> = {
+      anapara: (s) => `${tam(s)} ${birim}`,
+      oran: (s) => `%${s}`,
+      sure: (s) => `${s} yıl`,
+      odeme: (s) => (s === 0 ? 'Ödeme yok' : `%${s} · ${tam((Number(girdiler.anapara.value) * s) / 100)} ${birim}`),
+    };
+
+    function cumleKur(g: Record<Alan, number>, son: Satir) {
+      const bas = `${tam(g.anapara)} ${birim} borç`;
+      if (g.oran === 0) {
+        return son.faizli < 0.5 ? `Fazlalık olmayınca ${bas}, ${g.sure} yıl içinde yalnız anapara ödenerek kapanır.` : `Fazlalık olmayınca ${bas} büyümez; ${g.sure} yılın sonunda ${yaz(son.faizli)} ${birim} kalır.`;
+      }
+      const biten = satirlar.find((s) => s.faizli < 0.5);
+      if (biten) return `${bas} ${biten.yil}. yılda kapanır; borçlu toplam ${yaz(son.odenen)} ${birim} öder.`;
+      const odenen = son.odenen > 0 ? `toplam ${yaz(son.odenen)} ${birim} ödendiği hâlde ` : '';
+      return `${bas}, ${g.sure} yılın sonunda ${odenen}${yaz(son.faizli)} ${birim} olarak durur.`;
+    }
+
+    function ciz() {
+      const g = oku();
+      satirlar = hesapla(g);
+      const son = satirlar.at(-1)!;
+      const ayni = g.oran === 0;
+      for (const a of ALANLAR) {
+        const metin = deger[a](g[a]);
+        al(`[data-cikti="${a}"]`).textContent = metin;
+        girdiler[a].setAttribute('aria-valuetext', metin);
+      }
+
+      const enCok = Math.max(...satirlar.map((s) => Math.max(s.faizli, s.faizsiz)));
+      const aralik = aralikBul(enCok);
+      const tavan = Math.ceil(enCok / aralik - 1e-9) * aralik;
+      const y = (s: number) => 100 - (s / tavan) * 100;
+      const x = (yil: number) => (yil / g.sure) * 100;
+      const yol = (alan: 'faizli' | 'faizsiz') => satirlar.map((s, i) => `${i ? 'L' : 'M'}${x(s.yil).toFixed(2)} ${y(s[alan]).toFixed(2)}`).join('');
+      const ciz1 = al('[data-yol-faizli]');
+      ciz1.setAttribute('d', ayni ? '' : yol('faizli'));
+      al('[data-yol-faizsiz]').setAttribute('d', yol('faizsiz'));
+      al('[data-lejant-faizli]').hidden = ayni;
+
+      const isaretler = Array.from({ length: Math.round(tavan / aralik) + 1 }, (_, i) => i * aralik);
+      al('[data-kilavuz]').innerHTML = isaretler.map((s) => `<line x1="0" x2="100" y1="${y(s)}" y2="${y(s)}"/>`).join('');
+      // Gizli <b> eksen sütununun genişliğini en uzun yazıya göre açar; görünen yazı <i> içindedir.
+      al('[data-y]').innerHTML = isaretler.map((s) => `<span><b>${eksenYaz(s)}</b><i style="top:${(y(s) / 100) * 240}px">${eksenYaz(s)}</i></span>`).join('');
+      const adim = g.sure <= 5 ? 1 : g.sure <= 10 ? 2 : 5;
+      const yillar = [...new Set([...satirlar.map((s) => s.yil).filter((s) => s % adim === 0 && g.sure - s >= adim), g.sure])];
+      al('[data-x]').innerHTML = yillar.map((s) => `<span style="left:${x(s)}%">${s === g.sure ? `${s}. yıl` : s}</span>`).join('');
+
+      const f = y(son.faizli);
+      const z = y(son.faizsiz);
+      al('[data-uc-faizli]').style.top = `${f}%`;
+      al('[data-uc-faizli]').hidden = ayni;
+      al('[data-uc-faizsiz]').style.top = `${z}%`;
+      // Uçlar yakınsa etiketler üst üste binmesin diye aralanır.
+      const orta = (f + z) / 2;
+      const yakin = Math.abs(f - z) < 8;
+      const kay = Math.min(orta, 96);
+      al('[data-etiket-faizli]').style.top = `${yakin ? kay - 4 : f}%`;
+      al('[data-etiket-faizli]').hidden = ayni;
+      al('[data-etiket-faizsiz]').style.top = `${yakin && !ayni ? kay + 4 : z}%`;
+
+      al('[data-kalan]').textContent = `${yaz(son.faizli)} ${birim}`;
+      al('[data-odenen]').textContent = `${yaz(son.odenen)} ${birim}`;
+      al('[data-fazla]').textContent = `${yaz(Math.max(0, son.faizli + son.odenen - g.anapara))} ${birim}`;
+      al('[data-tablo]').innerHTML = satirlar.map((s) => `<tr><th scope="row">${s.yil}</th><td>${yaz(s.faizli)}</td><td>${yaz(s.faizsiz)}</td><td>${yaz(s.odenen)}</td></tr>`).join('');
+
+      const secili = senaryolar.find((d) => ALANLAR.every((a) => Number(d.dataset[a]) === g[a]));
+      for (const d of senaryolar) d.setAttribute('aria-pressed', String(d === secili));
+      al('[data-senaryo-notu]').textContent = secili?.dataset.not ?? '';
+      // Kaydıraç sürüklenirken ekran okuyucu her adımı okumasın.
+      clearTimeout(duyuru);
+      duyuru = window.setTimeout(() => { cumle.textContent = cumleKur(g, son); }, 250);
+      gizle();
+    }
+
+    function gizle() { imlec.hidden = true; ipucu.hidden = true; }
+    function goster(olay: PointerEvent) {
+      const kutu = cizim.getBoundingClientRect();
+      const oran = Math.min(1, Math.max(0, (olay.clientX - kutu.left) / kutu.width));
+      const s = satirlar[Math.round(oran * (satirlar.length - 1))]!;
+      const yer = (s.yil / (satirlar.length - 1)) * 100;
+      imlec.style.left = `${yer}%`;
+      ipucu.textContent = `${s.yil}. yıl\nFaizli: ${yaz(s.faizli)}\nFaizsiz: ${yaz(s.faizsiz)}`;
+      ipucu.style.left = yer < 50 ? `calc(${yer}% + 8px)` : 'auto';
+      ipucu.style.right = yer < 50 ? 'auto' : `calc(${100 - yer}% + 8px)`;
+      imlec.hidden = false;
+      ipucu.hidden = false;
+    }
+
+    for (const d of senaryolar) {
+      d.addEventListener('click', () => {
+        for (const a of ALANLAR) girdiler[a].value = d.dataset[a]!;
+        ciz();
+      });
+    }
+    for (const a of ALANLAR) girdiler[a].addEventListener('input', ciz);
+    cizim.addEventListener('pointermove', goster);
+    cizim.addEventListener('pointerdown', goster);
+    cizim.addEventListener('pointerleave', gizle);
+    kok.querySelectorAll('[data-canli]').forEach((o) => o.removeAttribute('hidden'));
+    ciz();
+  });
+</script>

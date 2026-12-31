@@ -1,0 +1,166 @@
+[
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/a-acik-390.png",
+  "genislik": 390,
+  "yukseklik": 2600,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/a-acik-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1900,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/a-koyu-390.png",
+  "genislik": 390,
+  "yukseklik": 2600,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/a-koyu-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1900,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/b-acik-390.png",
+  "genislik": 390,
+  "yukseklik": 2600,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/b-acik-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1900,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/b-koyu-390.png",
+  "genislik": 390,
+  "yukseklik": 2600,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/b-koyu-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1900,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/a-acik-390-bugun.png",
+  "genislik": 390,
+  "yukseklik": 1700,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('[data-gorunum=ogun]').click();document.querySelectorAll('[data-cevir]')[1].click();document.querySelector('[data-ogun-bugun]').scrollIntoView({behavior:'instant'})"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/b-koyu-1280-bugun.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('[data-gorunum=bugun]').click();document.querySelector('[data-ogun-bugun]').scrollIntoView({behavior:'instant'})"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/a-acik-360-ust.png",
+  "genislik": 360,
+  "yukseklik": 2600,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.title='tasma:'+(document.documentElement.scrollWidth-innerWidth);document.querySelector('h1').textContent+=' tasma='+(document.documentElement.scrollWidth-innerWidth)"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/b-acik-390-aciklama.png",
+  "genislik": 390,
+  "yukseklik": 3600,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('#aciklama').scrollIntoView({behavior:'instant'})"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/a-koyu-1280-aciklama.png",
+  "genislik": 1280,
+  "yukseklik": 2600,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#aciklama').scrollIntoView({behavior:'instant'})"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/b-acik-390-hikmet.png",
+  "genislik": 390,
+  "yukseklik": 3600,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('#hikmet').scrollIntoView({behavior:'instant'})"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/a-koyu-1280-hikmet.png",
+  "genislik": 1280,
+  "yukseklik": 2600,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#hikmet').scrollIntoView({behavior:'instant'})"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/b-acik-390-derin.png",
+  "genislik": 390,
+  "yukseklik": 3600,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('#derin').scrollIntoView({behavior:'instant'})"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/a-koyu-1280-derin.png",
+  "genislik": 1280,
+  "yukseklik": 2600,
+  "olcek": 1,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#derin').scrollIntoView({behavior:'instant'})"
+ },
+ {
+  "url": "http://localhost:4321/sorular/deve-idrari/",
+  "cikti": "arastirma/deve-idrari/goruntuler/b-acik-390-son.png",
+  "genislik": 390,
+  "yukseklik": 3000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "scrollTo(0,1e7)"
+ }
+]

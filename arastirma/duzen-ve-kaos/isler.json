@@ -1,0 +1,168 @@
+[
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/a-acik-390-gorsel.png",
+  "genislik": 390,
+  "yukseklik": 1750,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "(async()=>{for(let i=0;i<15;i++)document.querySelector('[data-adim]').click();document.querySelector('[data-sarkac]').scrollIntoView();scrollBy(0,-10);await new Promise(r=>setTimeout(r,300))})()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/a-acik-1280-gorsel.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "(async()=>{for(let i=0;i<15;i++)document.querySelector('[data-adim]').click();document.querySelector('[data-sarkac]').scrollIntoView();scrollBy(0,-10);await new Promise(r=>setTimeout(r,300))})()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/a-koyu-390-gorsel.png",
+  "genislik": 390,
+  "yukseklik": 1750,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "(async()=>{for(let i=0;i<15;i++)document.querySelector('[data-adim]').click();document.querySelector('[data-sarkac]').scrollIntoView();scrollBy(0,-10);await new Promise(r=>setTimeout(r,300))})()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/a-koyu-1280-gorsel.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "(async()=>{for(let i=0;i<15;i++)document.querySelector('[data-adim]').click();document.querySelector('[data-sarkac]').scrollIntoView();scrollBy(0,-10);await new Promise(r=>setTimeout(r,300))})()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/b-acik-390-gorsel.png",
+  "genislik": 390,
+  "yukseklik": 1750,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "(async()=>{for(let i=0;i<15;i++)document.querySelector('[data-adim]').click();document.querySelector('[data-sarkac]').scrollIntoView();scrollBy(0,-10);await new Promise(r=>setTimeout(r,300))})()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/b-acik-1280-gorsel.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "(async()=>{for(let i=0;i<15;i++)document.querySelector('[data-adim]').click();document.querySelector('[data-sarkac]').scrollIntoView();scrollBy(0,-10);await new Promise(r=>setTimeout(r,300))})()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/b-koyu-390-gorsel.png",
+  "genislik": 390,
+  "yukseklik": 1750,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "(async()=>{for(let i=0;i<15;i++)document.querySelector('[data-adim]').click();document.querySelector('[data-sarkac]').scrollIntoView();scrollBy(0,-10);await new Promise(r=>setTimeout(r,300))})()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/b-koyu-1280-gorsel.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "(async()=>{for(let i=0;i<15;i++)document.querySelector('[data-adim]').click();document.querySelector('[data-sarkac]').scrollIntoView();scrollBy(0,-10);await new Promise(r=>setTimeout(r,300))})()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/a-acik-390-ust.png",
+  "genislik": 390,
+  "yukseklik": 2400,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('h1').scrollIntoView()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/b-koyu-1280-ust.png",
+  "genislik": 1280,
+  "yukseklik": 1500,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('h1').scrollIntoView()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/a-acik-390-aciklama.png",
+  "genislik": 390,
+  "yukseklik": 2400,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('#aciklama').scrollIntoView()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/b-koyu-1280-aciklama.png",
+  "genislik": 1280,
+  "yukseklik": 1500,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#aciklama').scrollIntoView()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/a-acik-390-delil.png",
+  "genislik": 390,
+  "yukseklik": 2400,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('#delil').scrollIntoView()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/b-koyu-1280-delil.png",
+  "genislik": 1280,
+  "yukseklik": 1500,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#delil').scrollIntoView()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/a-acik-390-itiraz.png",
+  "genislik": 390,
+  "yukseklik": 2400,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('#itiraz').scrollIntoView()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/b-koyu-1280-itiraz.png",
+  "genislik": 1280,
+  "yukseklik": 1500,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#itiraz').scrollIntoView()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/a-acik-390-derin.png",
+  "genislik": 390,
+  "yukseklik": 2400,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('#derin').scrollIntoView()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/b-koyu-1280-derin.png",
+  "genislik": 1280,
+  "yukseklik": 1500,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('#derin').scrollIntoView()"
+ },
+ {
+  "url": "http://localhost:4321/kelam/duzen-ve-kaos/",
+  "cikti": "arastirma/duzen-ve-kaos/goruntuler/olcum-360.png",
+  "genislik": 360,
+  "yukseklik": 900,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "(async()=>{const q=(s)=>document.querySelector(s);const w=document.documentElement.scrollWidth;q('[data-baslat]').click();await new Promise(r=>setTimeout(r,2500));const z=q('[data-zaman]').textContent,b=q('[data-baslat]').textContent;q('[data-baslat]').click();const z1=q('[data-zaman]').textContent;await new Promise(r=>setTimeout(r,400));const durdu=z1===q('[data-zaman]').textContent;const b2=q('[data-baslat]').textContent;q('[data-secim=\"fark\"][value=\"0\"]').click();for(let i=0;i<40;i++)q('[data-adim]').click();const il=q('[data-ileti]').textContent;const u=q('[data-uzaklik]').textContent;q('[data-secim=\"aci\"][value=\"15\"]').click();q('[data-secim=\"fark\"][value=\"1\"]').click();for(let i=0;i<40;i++)q('[data-adim]').click();const il2=q('[data-ileti]').textContent;const b3=q('[data-baslat]').textContent;q('[data-sifirla]').click();document.body.innerHTML='<pre style=\"white-space:pre-wrap;font-size:16px\">'+[w,z,b,'durdu '+durdu,b2,il,u,il2,b3,q&&'bitti'].join('\\n')+'</pre>'})()"
+ }
+]

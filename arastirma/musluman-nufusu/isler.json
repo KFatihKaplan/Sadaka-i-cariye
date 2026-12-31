@@ -1,0 +1,231 @@
+[
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/a-acik-390-s0.png",
+  "genislik": 390,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[0].click();document.querySelectorAll('[data-yil]')[0].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/a-acik-390-s1.png",
+  "genislik": 390,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[1].click();document.querySelectorAll('[data-yil]')[0].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/a-acik-390-s2.png",
+  "genislik": 390,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[2].click();document.querySelectorAll('[data-yil]')[0].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/a-acik-1280-s0.png",
+  "genislik": 1280,
+  "yukseklik": 850,
+  "olcek": 1,
+  "mobil": false,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[0].click();document.querySelectorAll('[data-yil]')[1].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/a-koyu-390-s0.png",
+  "genislik": 390,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[0].click();document.querySelectorAll('[data-yil]')[1].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/a-koyu-390-s1.png",
+  "genislik": 390,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[1].click();document.querySelectorAll('[data-yil]')[1].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/a-koyu-390-s2.png",
+  "genislik": 390,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[2].click();document.querySelectorAll('[data-yil]')[1].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/a-koyu-1280-s1.png",
+  "genislik": 1280,
+  "yukseklik": 850,
+  "olcek": 1,
+  "mobil": false,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[1].click();document.querySelectorAll('[data-yil]')[2].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/b-acik-390-s0.png",
+  "genislik": 390,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[0].click();document.querySelectorAll('[data-yil]')[2].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/b-acik-390-s1.png",
+  "genislik": 390,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[1].click();document.querySelectorAll('[data-yil]')[2].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/b-acik-390-s2.png",
+  "genislik": 390,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[2].click();document.querySelectorAll('[data-yil]')[2].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/b-acik-1280-s2.png",
+  "genislik": 1280,
+  "yukseklik": 850,
+  "olcek": 1,
+  "mobil": false,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[2].click();document.querySelectorAll('[data-yil]')[0].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/b-koyu-390-s0.png",
+  "genislik": 390,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[0].click();document.querySelectorAll('[data-yil]')[0].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/b-koyu-390-s1.png",
+  "genislik": 390,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[1].click();document.querySelectorAll('[data-yil]')[0].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/b-koyu-390-s2.png",
+  "genislik": 390,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[2].click();document.querySelectorAll('[data-yil]')[0].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/b-koyu-1280-s0.png",
+  "genislik": 1280,
+  "yukseklik": 850,
+  "olcek": 1,
+  "mobil": false,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('[data-sekme]')[0].click();document.querySelectorAll('[data-yil]')[1].click();document.querySelector('[data-nufus]').scrollIntoView();scrollBy(0,-65);new Promise(r=>setTimeout(r,400))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/sayfa-0.png",
+  "genislik": 390,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';scrollTo(0,0)"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/sayfa-1.png",
+  "genislik": 390,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';scrollTo(0,2300)"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/sayfa-2.png",
+  "genislik": 390,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';scrollTo(0,4600)"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/sayfa-3.png",
+  "genislik": 390,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';scrollTo(0,6900)"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/sayfa-4.png",
+  "genislik": 390,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';scrollTo(0,9200)"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/sayfa-5.png",
+  "genislik": 390,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';scrollTo(0,11500)"
+ },
+ {
+  "url": "http://localhost:4321/sorular/musluman-nufusu/",
+  "cikti": "arastirma/musluman-nufusu/goruntuler/olcum-360.png",
+  "genislik": 360,
+  "yukseklik": 500,
+  "olcek": 1,
+  "mobil": true,
+  "sonBetik": "(()=>{const o=[];document.querySelectorAll('[data-sekme]').forEach(b=>{b.click();o.push(document.documentElement.scrollWidth-innerWidth)});document.querySelector('h1').textContent='taşma '+o+' boy '+document.documentElement.scrollHeight+' min düğme '+Math.min(...[...document.querySelectorAll('[data-sekme]')].map(b=>b.offsetHeight));scrollTo(0,0)})()"
+ }
+]

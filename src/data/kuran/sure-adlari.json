@@ -1,0 +1,462 @@
+{
+ "kaynak": "https://www.kuranmeali.com/AyetKarsilastirma.php?sure=1&ayet=1",
+ "alinmaTarihi": "2026-12-31",
+ "sureler": {
+  "1": {
+   "ad": "Fâtiha",
+   "ayetSayisi": 7
+  },
+  "2": {
+   "ad": "Bakara",
+   "ayetSayisi": 286
+  },
+  "3": {
+   "ad": "Âl-i İmrân",
+   "ayetSayisi": 200
+  },
+  "4": {
+   "ad": "Nisâ",
+   "ayetSayisi": 176
+  },
+  "5": {
+   "ad": "Mâide",
+   "ayetSayisi": 120
+  },
+  "6": {
+   "ad": "En'âm",
+   "ayetSayisi": 165
+  },
+  "7": {
+   "ad": "A'râf",
+   "ayetSayisi": 206
+  },
+  "8": {
+   "ad": "Enfâl",
+   "ayetSayisi": 75
+  },
+  "9": {
+   "ad": "Tevbe",
+   "ayetSayisi": 129
+  },
+  "10": {
+   "ad": "Yûnus",
+   "ayetSayisi": 109
+  },
+  "11": {
+   "ad": "Hûd",
+   "ayetSayisi": 123
+  },
+  "12": {
+   "ad": "Yûsuf",
+   "ayetSayisi": 111
+  },
+  "13": {
+   "ad": "Ra'd",
+   "ayetSayisi": 43
+  },
+  "14": {
+   "ad": "İbrahim",
+   "ayetSayisi": 52
+  },
+  "15": {
+   "ad": "Hicr",
+   "ayetSayisi": 99
+  },
+  "16": {
+   "ad": "Nahl",
+   "ayetSayisi": 128
+  },
+  "17": {
+   "ad": "İsrâ",
+   "ayetSayisi": 111
+  },
+  "18": {
+   "ad": "Kehf",
+   "ayetSayisi": 110
+  },
+  "19": {
+   "ad": "Meryem",
+   "ayetSayisi": 98
+  },
+  "20": {
+   "ad": "Tâ-Hâ",
+   "ayetSayisi": 135
+  },
+  "21": {
+   "ad": "Enbiyâ",
+   "ayetSayisi": 112
+  },
+  "22": {
+   "ad": "Hac",
+   "ayetSayisi": 78
+  },
+  "23": {
+   "ad": "Mü'minûn",
+   "ayetSayisi": 118
+  },
+  "24": {
+   "ad": "Nûr",
+   "ayetSayisi": 64
+  },
+  "25": {
+   "ad": "Furkân",
+   "ayetSayisi": 77
+  },
+  "26": {
+   "ad": "Şu'arâ",
+   "ayetSayisi": 227
+  },
+  "27": {
+   "ad": "Neml",
+   "ayetSayisi": 93
+  },
+  "28": {
+   "ad": "Kasas",
+   "ayetSayisi": 88
+  },
+  "29": {
+   "ad": "Ankebût",
+   "ayetSayisi": 69
+  },
+  "30": {
+   "ad": "Rûm",
+   "ayetSayisi": 60
+  },
+  "31": {
+   "ad": "Lokman",
+   "ayetSayisi": 34
+  },
+  "32": {
+   "ad": "Secde",
+   "ayetSayisi": 30
+  },
+  "33": {
+   "ad": "Ahzâb",
+   "ayetSayisi": 73
+  },
+  "34": {
+   "ad": "Sebe'",
+   "ayetSayisi": 54
+  },
+  "35": {
+   "ad": "Fâtır",
+   "ayetSayisi": 45
+  },
+  "36": {
+   "ad": "Yâsîn",
+   "ayetSayisi": 83
+  },
+  "37": {
+   "ad": "Sâffât",
+   "ayetSayisi": 182
+  },
+  "38": {
+   "ad": "Sâd",
+   "ayetSayisi": 88
+  },
+  "39": {
+   "ad": "Zümer",
+   "ayetSayisi": 75
+  },
+  "40": {
+   "ad": "Mü'min",
+   "ayetSayisi": 85
+  },
+  "41": {
+   "ad": "Fussilet",
+   "ayetSayisi": 54
+  },
+  "42": {
+   "ad": "Şûrâ",
+   "ayetSayisi": 53
+  },
+  "43": {
+   "ad": "Zuhruf",
+   "ayetSayisi": 89
+  },
+  "44": {
+   "ad": "Duhân",
+   "ayetSayisi": 59
+  },
+  "45": {
+   "ad": "Câsiye",
+   "ayetSayisi": 37
+  },
+  "46": {
+   "ad": "Ahkâf",
+   "ayetSayisi": 35
+  },
+  "47": {
+   "ad": "Muhammed",
+   "ayetSayisi": 38
+  },
+  "48": {
+   "ad": "Fetih",
+   "ayetSayisi": 29
+  },
+  "49": {
+   "ad": "Hucurât",
+   "ayetSayisi": 18
+  },
+  "50": {
+   "ad": "Kâf",
+   "ayetSayisi": 45
+  },
+  "51": {
+   "ad": "Zâriyât",
+   "ayetSayisi": 60
+  },
+  "52": {
+   "ad": "Tûr",
+   "ayetSayisi": 49
+  },
+  "53": {
+   "ad": "Necm",
+   "ayetSayisi": 62
+  },
+  "54": {
+   "ad": "Kamer",
+   "ayetSayisi": 55
+  },
+  "55": {
+   "ad": "Rahmân",
+   "ayetSayisi": 78
+  },
+  "56": {
+   "ad": "Vâkı'a",
+   "ayetSayisi": 96
+  },
+  "57": {
+   "ad": "Hadîd",
+   "ayetSayisi": 29
+  },
+  "58": {
+   "ad": "Mücâdele",
+   "ayetSayisi": 22
+  },
+  "59": {
+   "ad": "Haşr",
+   "ayetSayisi": 24
+  },
+  "60": {
+   "ad": "Mümtehine",
+   "ayetSayisi": 13
+  },
+  "61": {
+   "ad": "Saff",
+   "ayetSayisi": 14
+  },
+  "62": {
+   "ad": "Cum'a",
+   "ayetSayisi": 11
+  },
+  "63": {
+   "ad": "Münâfikûn",
+   "ayetSayisi": 11
+  },
+  "64": {
+   "ad": "Teğâbun",
+   "ayetSayisi": 18
+  },
+  "65": {
+   "ad": "Talâk",
+   "ayetSayisi": 12
+  },
+  "66": {
+   "ad": "Tahrîm",
+   "ayetSayisi": 12
+  },
+  "67": {
+   "ad": "Mülk",
+   "ayetSayisi": 30
+  },
+  "68": {
+   "ad": "Kalem",
+   "ayetSayisi": 52
+  },
+  "69": {
+   "ad": "Hâkka",
+   "ayetSayisi": 52
+  },
+  "70": {
+   "ad": "Me'âric",
+   "ayetSayisi": 44
+  },
+  "71": {
+   "ad": "Nûh",
+   "ayetSayisi": 28
+  },
+  "72": {
+   "ad": "Cin",
+   "ayetSayisi": 28
+  },
+  "73": {
+   "ad": "Müzzemmil",
+   "ayetSayisi": 20
+  },
+  "74": {
+   "ad": "Müddessir",
+   "ayetSayisi": 56
+  },
+  "75": {
+   "ad": "Kıyâme",
+   "ayetSayisi": 40
+  },
+  "76": {
+   "ad": "İnsan",
+   "ayetSayisi": 31
+  },
+  "77": {
+   "ad": "Mürselât",
+   "ayetSayisi": 50
+  },
+  "78": {
+   "ad": "Nebe'",
+   "ayetSayisi": 40
+  },
+  "79": {
+   "ad": "Nâzi'ât",
+   "ayetSayisi": 46
+  },
+  "80": {
+   "ad": "Abese",
+   "ayetSayisi": 42
+  },
+  "81": {
+   "ad": "Tekvîr",
+   "ayetSayisi": 29
+  },
+  "82": {
+   "ad": "İnfitâr",
+   "ayetSayisi": 19
+  },
+  "83": {
+   "ad": "Mutaffifîn",
+   "ayetSayisi": 36
+  },
+  "84": {
+   "ad": "İnşikâk",
+   "ayetSayisi": 25
+  },
+  "85": {
+   "ad": "Bürûc",
+   "ayetSayisi": 22
+  },
+  "86": {
+   "ad": "Târık",
+   "ayetSayisi": 17
+  },
+  "87": {
+   "ad": "A'lâ",
+   "ayetSayisi": 19
+  },
+  "88": {
+   "ad": "Gâşiye",
+   "ayetSayisi": 26
+  },
+  "89": {
+   "ad": "Fecr",
+   "ayetSayisi": 30
+  },
+  "90": {
+   "ad": "Beled",
+   "ayetSayisi": 20
+  },
+  "91": {
+   "ad": "Şems",
+   "ayetSayisi": 15
+  },
+  "92": {
+   "ad": "Leyl",
+   "ayetSayisi": 21
+  },
+  "93": {
+   "ad": "Duhâ",
+   "ayetSayisi": 11
+  },
+  "94": {
+   "ad": "İnşirâh",
+   "ayetSayisi": 8
+  },
+  "95": {
+   "ad": "Tîn",
+   "ayetSayisi": 8
+  },
+  "96": {
+   "ad": "Alak",
+   "ayetSayisi": 19
+  },
+  "97": {
+   "ad": "Kadr",
+   "ayetSayisi": 5
+  },
+  "98": {
+   "ad": "Beyyine",
+   "ayetSayisi": 8
+  },
+  "99": {
+   "ad": "Zilzâl",
+   "ayetSayisi": 8
+  },
+  "100": {
+   "ad": "Âdiyât",
+   "ayetSayisi": 11
+  },
+  "101": {
+   "ad": "Kâri'a",
+   "ayetSayisi": 11
+  },
+  "102": {
+   "ad": "Tekâsür",
+   "ayetSayisi": 8
+  },
+  "103": {
+   "ad": "Asr",
+   "ayetSayisi": 3
+  },
+  "104": {
+   "ad": "Hümeze",
+   "ayetSayisi": 9
+  },
+  "105": {
+   "ad": "Fil",
+   "ayetSayisi": 5
+  },
+  "106": {
+   "ad": "Kureyş",
+   "ayetSayisi": 4
+  },
+  "107": {
+   "ad": "Mâ'ûn",
+   "ayetSayisi": 7
+  },
+  "108": {
+   "ad": "Kevser",
+   "ayetSayisi": 3
+  },
+  "109": {
+   "ad": "Kâfirûn",
+   "ayetSayisi": 6
+  },
+  "110": {
+   "ad": "Nasr",
+   "ayetSayisi": 3
+  },
+  "111": {
+   "ad": "Tebbet",
+   "ayetSayisi": 5
+  },
+  "112": {
+   "ad": "İhlâs",
+   "ayetSayisi": 4
+  },
+  "113": {
+   "ad": "Felâk",
+   "ayetSayisi": 5
+  },
+  "114": {
+   "ad": "Nâs",
+   "ayetSayisi": 6
+  }
+ }
+}

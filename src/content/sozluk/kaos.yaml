@@ -1,0 +1,10 @@
+# duzen-ve-kaos konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
+terim: "Kaos (bilimde)"
+kisaAciklama: >-
+  Yasaya uyduğu hâlde başlangıçtaki çok küçük farkları hızla büyüten, bu yüzden uzun vadede
+  öngörülemeyen davranış.
+durum: "incelemede"
+atiflar:
+  - kaynak: "bishop-chaos"
+    yer: "terimin geçtiği bölüm"
+    url: "https://plato.stanford.edu/entries/chaos/"

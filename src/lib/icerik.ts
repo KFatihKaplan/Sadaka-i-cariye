@@ -8,6 +8,7 @@ import type { BolumKimligi } from '../site';
 export type Konu = CollectionEntry<'konular'>;
 export type Hadis = CollectionEntry<'hadisler'>;
 export type Kaynak = CollectionEntry<'kaynaklar'>;
+export type Terim = CollectionEntry<'sozluk'>;
 
 /** Doldurulmamış yerleri işaretleyen kalıplar. Onaylı içerikte bulunamazlar. */
 const YER_TUTUCU = /\[(KAYNAK GEREKLİ|YER TUTUCU)\]/;
@@ -52,10 +53,17 @@ export async function kaynakGetir(ref: { collection: 'kaynaklar'; id: string }, 
   return kaynak;
 }
 
+/** Ortak sözlük: görünür terimler, alfabe sırasıyla. */
+export async function sozluguGetir(): Promise<Terim[]> {
+  const hepsi = await getCollection('sozluk');
+  for (const terim of hepsi) onayliDenetimi('sozluk', terim.id, terim.data);
+  return hepsi.filter((terim) => gorunur(terim.data.durum)).sort((a, b) => a.data.terim.localeCompare(b.data.terim, 'tr'));
+}
+
 /** Sayfa sonundaki "ilgili üç soru": önce elle seçilenler, sonra ortak etiketliler, sonra aynı bölüm. */
 export function ilgiliSorular(konu: Konu, hepsi: Konu[], adet = 3): Konu[] {
   const digerleri = hepsi.filter((k) => k.id !== konu.id);
-  const secilen = konu.data.ilgili.map((r) => digerleri.find((k) => k.id === r.id)).filter((k): k is Konu => Boolean(k));
+  const secilen = konu.data.ilgili.map((kimlik) => digerleri.find((k) => k.id === kimlik)).filter((k): k is Konu => Boolean(k));
   const ortakEtiket = (k: Konu) => k.data.etiketler.filter((e) => konu.data.etiketler.includes(e)).length;
   const kalan = digerleri
     .filter((k) => !secilen.includes(k))

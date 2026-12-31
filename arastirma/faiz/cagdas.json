@@ -1,0 +1,108 @@
+{
+  "kayitlar": [
+    {
+      "id": "iifa-10",
+      "eser": "iifa",
+      "cilt_sayfa": "Karar no. 10 (10/2), Cidde, 1985",
+      "url": "https://iifa-aifi.org/en/32234.html",
+      "dil": "en",
+      "ozgun_metin": "the increase (or interest) on loan at the inception of its agreement are both forms of usury, which are therefore prohibited in Shariah.",
+      "turkce_aktarim": "Vadesi gelmiş borca süre karşılığı eklenen fazlalık da, baştan şart koşulan faiz de ribadır ve haramdır.",
+      "dogrulama": "sayfadan-kopyalandi"
+    },
+    {
+      "id": "iifa-115-misli",
+      "eser": "iifa",
+      "cilt_sayfa": "Karar no. 115 (9/12), Riyad, 2000 (42 (4/5) sayılı kararı teyit eder)",
+      "url": "https://iifa-aifi.org/en/32605.html",
+      "dil": "en",
+      "ozgun_metin": "debts must be settled in an identical resource, and fixed debts, whatever their origin, are not permissible to be tied to the level of prices.",
+      "turkce_aktarim": "Borç aynı para birimiyle misliyle ödenir; fiyat endeksine bağlanamaz.",
+      "dogrulama": "sayfadan-kopyalandi"
+    },
+    {
+      "id": "iifa-115-onlem",
+      "eser": "iifa",
+      "cilt_sayfa": "Karar no. 115 (9/12), Riyad, 2000",
+      "url": "https://iifa-aifi.org/en/32605.html",
+      "dil": "en",
+      "ozgun_metin": "It is permissible for both parties, and as a precautionary measure against an expected inflation, to make the debt in terms of a medium other than the currency that will decline in value.",
+      "turkce_aktarim": "Enflasyona önlem olarak borç baştan altın, gümüş, mal veya daha istikrarlı bir para cinsinden kurulabilir.",
+      "dogrulama": "sayfadan-kopyalandi"
+    },
+    {
+      "id": "nber-saving-glut",
+      "eser": "mian-straub-sufi-saving-glut",
+      "cilt_sayfa": "özet",
+      "url": "https://www.nber.org/papers/w26941",
+      "dil": "en",
+      "ozgun_metin": "this glut financed much of the rise in middle-class borrowing before 2008 and the expansion of federal debt thereafter.",
+      "turkce_aktarim": "ABD’de 1980’lerden beri en zengin %1’in tasarrufu hızla arttı; bu birikim, 2008 öncesinde orta sınıfın artan borçlanmasının büyük bölümünü finanse etti.",
+      "dogrulama": "sayfadan-kopyalandi"
+    },
+    {
+      "id": "qje-indebted-demand",
+      "eser": "mian-straub-sufi-indebted-demand",
+      "cilt_sayfa": "s. 2243 (özet)",
+      "url": "https://econpapers.repec.org/RePEc:oup:qjecon:v:136:y:2021:i:4:p:2243-2307.",
+      "dil": "en",
+      "ozgun_metin": "large debt burdens lower aggregate demand",
+      "turkce_aktarim": "Büyük borç yükleri toplam talebi düşürür.",
+      "dogrulama": "sayfadan-kopyalandi"
+    },
+    {
+      "id": "gamal-fetva",
+      "eser": "el-gamal-islamic-finance",
+      "cilt_sayfa": "s. 9",
+      "url": "https://assets.cambridge.org/97805218/64145/excerpt/9780521864145_excerpt.pdf",
+      "dil": "en",
+      "ozgun_metin": "most jurists, including all those involved in the area of Islamic finance, vehemently opposed the fatwa.",
+      "turkce_aktarim": "Ezher’e bağlı enstitünün Aralık 2002 fetvası, getirisi önceden belirlenen banka mevduatını yatırım vekâleti sayıp caiz gördü; fakihlerin çoğu şiddetle karşı çıktı.",
+      "dogrulama": "sayfadan-kopyalandi"
+    },
+    {
+      "id": "gamal-fakir-toplum",
+      "eser": "el-gamal-islamic-finance",
+      "cilt_sayfa": "s. 10",
+      "url": "https://assets.cambridge.org/97805218/64145/excerpt/9780521864145_excerpt.pdf",
+      "dil": "en",
+      "ozgun_metin": "In societies with pervasive poverty, the cooperative charitable lending rule provides transfers from fortunate individuals born with wealth to those less fortunate.",
+      "turkce_aktarim": "Glaeser ve Scheinkman eski faiz yasaklarını bir tür önceden yapılmış sosyal sigorta diye açıklar: yoksulluğun yaygın olduğu toplumda karşılıksız borç kuralı imkânı olandan olmayana aktarım sağlar.",
+      "dogrulama": "sayfadan-kopyalandi"
+    },
+    {
+      "id": "tantavi-1992",
+      "eser": "darul-ifta-misir",
+      "cilt_sayfa": "fetva no. 6472, 16 Ocak 1992 (Muhammed Seyyid Tantâvî)",
+      "url": "https://www.dar-alifta.org/ar/Fatwa/Details/17085/",
+      "dil": "ar",
+      "ozgun_metin": "وهو راضٍ كل الرضا بما تعطيه له هذه الجهة من أرباح، فإننا لا نرى بأسًا في ذلك، والأرباح حلال إن شاء الله تعالى",
+      "turkce_aktarim": "Kişi bankayı, parasını meşru yollarla işletmesi için vekil kılma niyetiyle hareket ediyor ve verilen kâra razı oluyorsa bunda sakınca görmeyiz.",
+      "dogrulama": "sayfadan-kopyalandi"
+    },
+    {
+      "id": "varelci-enflasyon",
+      "eser": "varelci-enflasyon-farki",
+      "cilt_sayfa": "öz",
+      "url": "https://dergipark.org.tr/tr/pub/ihad/article/1271031",
+      "dil": "tr",
+      "ozgun_metin": "enflasyon farkını ödemeyi kabul etmeyen temel görüşün yanı sıra enflasyon farkının ödenmesini kabul eden bazı görüşler yer almıştır.",
+      "turkce_aktarim": "Mezheplerde temel görüş enflasyon farkını kabul etmemektir; ancak akitten sonra ortaya çıkan enflasyon için farkı kabul eden görüşler de vardır.",
+      "dogrulama": "sayfadan-kopyalandi"
+    },
+    {
+      "id": "gamal-iktisat-itirazi",
+      "eser": "el-gamal-islamic-finance",
+      "cilt_sayfa": "s. 9",
+      "url": "https://assets.cambridge.org/97805218/64145/excerpt/9780521864145_excerpt.pdf",
+      "dil": "en",
+      "ozgun_metin": "economists and economically oriented lawyers often view these laws as inefficient and anomalous.",
+      "turkce_aktarim": "İktisatçılar ve iktisadi yaklaşımı benimseyen hukukçular faiz sınırlamalarını çoğu kez verimsiz ve tuhaf bulur.",
+      "dogrulama": "sayfadan-kopyalandi"
+    }
+  ],
+  "bulunamayanlar": [
+    "UNCTAD, TDV İslâm Ansiklopedisi, Fordham makalesinin tam metni ve sunnah.com otomatik erişime kapalıydı; bunlara dayanan iddia yazılmadı.",
+    "Din İşleri Yüksek Kurulu’nun faiz/enflasyon farkı kararının birincil metnine ulaşılamadı."
+  ]
+}

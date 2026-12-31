@@ -1,0 +1,1862 @@
+{
+  "namaz": {
+    "konu": "namaz",
+    "tamamlandi": true,
+    "dosyalar": [
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/konular/namaz.md",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/components/gorsel/GunDairesi.astro",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/bes-vakit-elli-sevap-buhari-349.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/bir-gunde-bes-namaz-buhari-46.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/nehir-benzetmesi-buhari-528.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/namaz-vakitleri-muslim-612.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/namazi-terk-muslim-82.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/ilk-hesap-namaz-tirmizi-413.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/bes-namaz-ahid-ebu-davud-1420.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/dinin-diregi-namaz-tirmizi-2616.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/bes-esas-buhari-8.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/arastirma/namaz/ (alintilar.json, hadisler.json, topla.mjs, uret.mjs, shamela.mjs, ayikla.mjs, goruntu.mjs, isler.json, isler2.json, goruntuler/, indirilen/)"
+    ],
+    "ozet": "Sayfa, namazın önemini Kur'an'da vakti belirlenmiş bir farz oluşuna (Nisâ 103), Allah'ı anmaya (Tâhâ 14) ve kötülükten alıkoymaya (Ankebût 45), hadislerde de İslam'ın esaslarından biri ve dinin direği sayılmasına dayandırıyor. Delil bölümü beş adımlı: ayet, ayet, hadis, hadis, icmâ. \"Beş\" sayısını ayetin değil hadisin açıkça söylediği yazılı. Hikmet ayrı başlıkta. Üç itiraz cevaplanıyor: namaz kılıp kötülük yapanlar, Allah'ın ihtiyacı ve Kur'an'da \"beş vakit\" ifadesinin geçmemesi. Derin katmanda dört tefsir, namazı terk edenin hükmü (dört mezhep), farz kılınma tarihi, vakit sınırları ve vitir var. Sonuç: beş vaktin farz oluşunda birlik, terk edenin hükmünde ayrılık var; çoğunluk, farz oluşunu inkâr etmeyeni Müslüman sayıyor. Görsel: kaydıraçlı 24 saatlik daire; ayrıca seçilen ayetin hangi vakitlere kesin, hangilerine bir görüşe göre işaret ettiğini gösteriyor.",
+    "aciFarklari": [
+      "Vakit ayetleri (İsrâ 78, Hûd 114, Rûm 17-18) beş vakti tartışmasız biçimde saymıyor; kelimelerin hangi vakti gösterdiğinde ihtilaf var. Metin ve görsel bunu açıkça gösteriyor.",
+      "Yaygın kullanılan \"namazı kendisini kötülükten alıkoymayan Allah'tan ancak uzaklaşır\" sözü için İbn Kesîr, Hz. Peygamber'e değil ilk nesillere aidiyetin daha doğru olduğunu söylüyor; hadis kartı yapılmadı, böyle yazıldı."
+    ],
+    "kaynakGerekli": [],
+    "ilahiyatciDikkat": [
+      "Namazı tembellikle terk edenin hükmü: klasik kaynaklardaki ölüm ve hapis cezaları gizlenmeden aktarıldı. \"Bunlar bir çağrı değildir ve kimseye başkasını yargılama yetkisi vermez\" cümlesi editör ifadesidir, kaynağı yoktur; üslup onaylanmalı.",
+      "Mâlikî görüş mezhebin kendi temel metninden değil, İbn Kudâme'nin aktarımından alındı; yanında Mâlikî İbn Rüşd'ün eleştirisi var. el-Kâfî'de baktığım sayfalarda konu bulunamadı.",
+      "Hanbelî mezhebinde hangi rivayetin esas olduğu: İbn Kudâme küfür olmadığını doğru bulur; İbn Âbidîn ise mezhep âlimlerinin çoğunun küfür görüşünü seçtiğini aktarır. İkisi de yazıldı.",
+      "Ankebût 45 cevabında anılan \"gece namaz kılıp sabah hırsızlık yapan kişi\" rivayetinin sıhhat hükmü bulunamadı; metinde belirtildi.",
+      "Tirmizî 413'e \"hasen\" yazıldı (Tirmizî'nin hükmü \"hasen garîb\"). Dârüsselâm'ın \"sahih\" hükmü ve Elbânî'nin benzer rivayet için hükmü kartta ayrıca duruyor.",
+      "Aksatan ve zorlanan okura yönelik bölümün tonu ile umut/ciddiyet dengesi. Kasten bırakılan namazların kazası konusuna girilmedi.",
+      "Buhârî 349 kartı uzun hadisin yalnız namaz bölümüdür; oradaki \"şatr\" kelimesi \"bir kısmı\" diye çevrildi.",
+      "Çadır direği örneği editörün açıklamasıdır, hadisin devamı değildir."
+    ],
+    "terimler": [
+      {
+        "kimlik": "fecr-i-sadik",
+        "terim": "Fecr-i sâdık",
+        "kisaAciklama": "Işığı ufukta enlemesine yayılan gerçek tan ağarması. Sabah namazının vakti onunla başlar.",
+        "kaynakAdi": "Nevevî, Minhâcü't-tâlibîn, s. 21; Merginânî, el-Hidâye, c. 1, s. 40",
+        "kaynakUrl": "https://shamela.ws/book/12096/21"
+      },
+      {
+        "kimlik": "zeval",
+        "terim": "Zevâl",
+        "kisaAciklama": "Güneşin gökyüzündeki tepe noktasından batıya doğru kayması. Öğle namazının vakti bununla başlar.",
+        "kaynakAdi": "Merginânî, el-Hidâye, c. 1, s. 40",
+        "kaynakUrl": "https://shamela.ws/book/11820/46"
+      },
+      {
+        "kimlik": "safak",
+        "terim": "Şafak",
+        "kisaAciklama": "Fıkıhta güneş battıktan sonra ufukta kalan aydınlık. Ebû Hanîfe'ye göre kızıllıktan sonraki beyazlık, iki öğrencisine göre kızıllıktır. Kaybolunca yatsı girer.",
+        "kaynakAdi": "Merginânî, el-Hidâye, c. 1, s. 40-41",
+        "kaynakUrl": "https://shamela.ws/book/11820/46"
+      },
+      {
+        "kimlik": "vitir",
+        "terim": "Vitir",
+        "kisaAciklama": "Yatsıdan sonra, tan yeri ağarıncaya kadar kılınan namaz. Ebû Hanîfe'ye göre vâciptir; çoğunluk yalnız beş vakti gerekli görür.",
+        "kaynakAdi": "İbn Rüşd, Bidâyetü'l-müctehid, c. 1, s. 96; el-Hidâye, c. 1, s. 41",
+        "kaynakUrl": "https://shamela.ws/book/21739/88"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe dört terim eklenmeli: fecr-i-sadik, zeval, safak, vitir (denetim şimdi \"sözlükte yok\" uyarısı veriyor).",
+      "İlgili sorular teyemmum, oruc ve mezhepler dosyaları oluşunca uyarılar kalkar; bağlantılar o zaman yeniden denetlenmeli.",
+      "Meal toplu alınırken şu ayetler gerekli: 20:14, 4:103, 17:78, 11:114, 30:17-18, 29:45.",
+      "İsteğe bağlı: gorusAyriligi alanına hadisler desteği. Terk hadisi bu yüzden ayrı bir Derin bölümünde duruyor.",
+      "İsteğe bağlı: arastirma/namaz/shamela.mjs (basılı cilt/sayfadan site sayfasını bulur) ve topla.mjs içindeki harekesiz arama yardımcısı ortak araca taşınabilir."
+    ],
+    "dogrulama": "npm run kontrol: 0 hata, 0 uyarı. npm run denetle: namaz \\\"incelemede\\\", eksik yer 0; yalnız henüz yazılmamış ilgili konu ve sözlük uyarıları var. Özet 59 kelime. Arapça alıntılar indirilen sayfalardan betikle kesildi; hepsini çıktıda okudum. Ekran görüntüleri a/b × açık/koyu × 390/1280 olarak alındı. Görselde açıp baktıklarım: a-açık-390, a-koyu-390, b-açık-1280, b-koyu-1280 (bu sonuncuya yalnız gösterge düzeltilmeden önce) ve b-koyu-390'ın kaydıraç hâli. a-açık-1280, a-koyu-1280 ve b-açık-390'ın görsel çekimleri alındı ama tek tek açılmadı. Sayfa gövdesinde Derin (a-açık-1280), Hikmet/İtiraz (b-koyu-1280), Delil (b-açık-390) ve ayetler bölümünün bir parçası (a-açık-390) görüldü. İlk hâlde saat çizgisi \\\"Gece yarısı\\\" yazısının üstünden geçiyordu; düzeltildi. 360 px'te yatay taşma 0 ölçüldü; bu ölçüm son küçük düzeltmelerden önceydi. Son eklenen \\\"Tartışmanın kaynağındaki hadis\\\" bölümünün sayfada bulunduğu doğrulandı, görüntüsüne bakılmadı. Yapılmayanlar: gerçek klavye/ekran okuyucu denemesi, JS kapalı deneme, prefers-reduced-motion denemesi, sayısal kontrast ölçümü, Lighthouse, npm run build. Kaynaklar dijital metinden alındı, basılı nüshayla karşılaştırılmadı.",
+    "telifNotlari": [
+      "Tefsir ve fıkıh alıntıları (Taberî, Râzî, Kurtubî, İbn Kesîr, İbn Kudâme, İbn Rüşd, Merginânî, Nevevî, İbn Âbidîn) klasik eserlerden kısa Arapça parçalardır; shamela.ws'ten alındı. Tahkikli baskıların dipnotları alınmadı. Sitenin dijital metninin lisansı ayrıca incelenmedi.",
+      "Hadislerin Arapçası ve sıhhat kayıtları sunnah.com'dan; İngilizce çeviriler kullanılmadı, Türkçe ifadeler editöre ait anlam aktarımıdır. sunnah.com'un kullanım koşulları ayrıca incelenmedi.",
+      "TDV İslâm Ansiklopedisi kullanılmadı: site isteği 403 ile reddetti. sunnah.com da bir süre sonra bot doğrulaması istedi; Buhârî 597 ve 1117 ile Müslim 2577 bu yüzden karta alınmadı, engel aşılmaya çalışılmadı.",
+      "Görsel tamamen özgün SVG/CSS; dış veri, görsel ya da kütüphane yok. Dairedeki saatler editörün seçtiği örnek değerlerdir ve sayfada böyle belirtilir."
+    ]
+  },
+  "peygamberin-evlilikleri": {
+    "konu": "peygamberin-evlilikleri",
+    "tamamlandi": true,
+    "dosyalar": [
+      "C:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\konular\\peygamberin-evlilikleri.md",
+      "C:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\components\\gorsel\\EvlilikZamanCizgisi.astro",
+      "C:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\ (6 yeni: ibn-hisam, ibn-sad, fethul-bari, tdv-islam-ansiklopedisi, toguslu-sabuncu-2024, keles-evlilik-yasi-2018 .yaml)",
+      "C:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\ (16 yeni: hatice-tek-es-muslim-2436, hatice-anilmasi-buhari-3818, dokuz-es-buhari-5068, nisa-3-yetim-kizlar-buhari-4574, sekiz-es-dordunu-sec-ebu-davud-2241, tahyir-buhari-4785, kiskanclik-ahzab-51-buhari-4788, kadinlar-helal-kilindi-tirmizi-3216, aise-yas-buhari-5134, hafsa-teklif-buhari-5122, ummu-seleme-muslim-918, cuveyriye-ebu-davud-3931, zeyneb-saklasaydi-buhari-7420, ummu-habibe-ebu-davud-2107, safiyye-buhari-371, ay-boyu-ates-yanmazdi-buhari-6458 .yaml)",
+      "C:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\peygamberin-evlilikleri\\ (uret.mjs, alinti-cikar.mjs, kaynaklar.json, hadisler.json, indirilen/, goruntuler/)"
+    ],
+    "ozet": "Hz. Peygamber 25 yaşından yaklaşık 54 yaşına kadar aynı anda tek hanımla yaşadı (25 yıl Hz. Hatice, sonra yaklaşık 3 yıl Hz. Sevde). Çok eşli dönem son 9-10 yıldır ve vefatında dokuz hanımı vardı. Âlimlerin ittifakına göre dörtten fazlası, Ahzâb 50'ye dayanarak yalnız ona özeldir; Ahzâb 52 yeni evliliği kapatır. Sayfa evlilikleri tek bir sosyal sebebe indirgemez: himaye, akrabalık, öğretim ve şahsî sevgi birlikte anlatılır. Dört itiraz (kendine istisna, neden dördünü seçmedi, Hz. Âişe'nin yaşı, esirlerin rızası) cevaplanır; üçünde \"cevabın sınırı\" da yazılıdır. Özet 80 kelime sınırının altındadır.",
+    "aciFarklari": [
+      "\"9 eş\" vefat anındaki sayıdır. Kaynaklarda toplam için 11 (birlikte yaşanan), 13 (nikâhlanılan), 14 ve 15 de geçer; Hz. Reyhâne'nin eş mi câriye mi olduğu ihtilaflıdır. Sayfa bunu Derin katmanında açıklar.",
+      "Ahzâb 50 \"dokuz\" veya \"dörtten fazla\" demez; bu anlam tefsir ve âlimlerin ittifakıyla kurulur. Metin böyle yazıldı.",
+      "Ahzâb 52'nin yasağının sonradan kaldırılıp kaldırılmadığı ihtilaflıdır (Hz. Âişe: helal kılındı). Ayet câriyeleri yasağın dışında tutar; bu da belirtildi.",
+      "\"Hepsi dul, hepsi sosyal veya siyasî amaçlı\" kalıbını kaynaklar tam desteklemiyor: Hz. Âişe'nin ilk evliliğiydi, Hz. Zeyneb bint Cahş boşanmıştı, Hz. Cüveyriye rivayetinde güzellik de geçer.",
+      "\"Dört sınırı bütün evliliklerden sonra indi\" açıklaması kesin değil. Yalnız bir makaledeki \"Nisâ 8. yılda indi\" kaydına dayanıyor; şartlı yazıldı.",
+      "Muhammed Hamidullah'ın \"ona sayı ayrıcalığı tanınmadı\" görüşü çoğunluktan ayrılır; eleştirisiyle birlikte verildi."
+    ],
+    "kaynakGerekli": [
+      "Sayfada işaretli: Hz. Meymûne'nin evlenirkenki yaşı. Açılan İbn Sa'd ve İbn Hişâm sayfalarında yok; TDV maddesi robot doğrulaması istediği için açılmadı.",
+      "Sayfada işaretli: Nisâ 3'ün iniş yılı için klasik kaynak bulunamadı.",
+      "Sayfada işaretli DEĞİL, atıfsız cümle: \"Yedinci yüzyıl Arabistan'ında evlilik bugünkü gibi yaşla düzenlenmiyordu\" (Hz. Âişe itirazının cevabı). Kaynak eklenmeli veya cümle çıkarılmalı.",
+      "Hz. Ümmü Seleme'nin yaşı için rakam bulunamadı; görselde yalnız kendi \"yaşlı bir kadınım\" sözü var.",
+      "TDV'nin Safiyye, Cüveyriye, Meymûne, Mâriye, Ümmehâtü'l-mü'minîn ve Tahyîr maddeleri robot doğrulaması yüzünden okunamadı."
+    ],
+    "ilahiyatciDikkat": [
+      "Hz. Âişe'nin yaşı bölümü en hassas yer: hadisteki 6/9 yaş açıkça yazıldı, 14-18 görüşünün dayandığı rivayetleri TDV'nin sağlam bulmadığı belirtildi. Ton ve \"cevabın sınırı\" paragrafı okunmalı. Bugün için Ekrem Keleş'in 2018 açıklamasına (kız 17, erkek 18) dayanılıyor; kaynak kurumun kendi metni değil, CNN Türk haberi.",
+      "\"Neden dördünü seçmedi?\" cevabındaki ilk gerekçe (boşansalar yeniden evlenemezlerdi) ayetlerden çıkarılan bir yorumdur; sayfada böyle belirtildi.",
+      "Hz. Safiyye'ye seçenek sunulduğunu anlatan rivayet Vâkıdî yoluyla geliyor; Buhârî 371'de bu konuşma yok. Sayfada yazıldı.",
+      "Tarih ve yaşların çoğu İbn Sa'd'ın Vâkıdî'den aktardıklarına dayanıyor. Hz. Peygamber'in yaşları ve Hz. Hafsa'nın yaklaşık 20 yaşı bizim hesabımızdır; görselde belirtildi.",
+      "Hz. Zeyneb bint Cahş kıssası (Ahzâb 37) ve \"içinde sakladığı şey\" açıklaması İbn Kesîr'e göre yazıldı.",
+      "Hadislerin Türkçeleri editör mealidir ve uzun hadisler kısaltıldı (Müslim 918, Buhârî 371, 4574); Arapçayla karşılaştırılmalı.",
+      "Ebû Dâvûd hadislerinin hükmü (el-Elbânî) sunnah.com'daki kayıttan alındı."
+    ],
+    "terimler": [
+      {
+        "kimlik": "ummehatul-muminin",
+        "terim": "Ümmehâtü'l-mü'minîn",
+        "kisaAciklama": "\"Müminlerin anneleri\": Hz. Peygamber'in hanımlarına verilen ad. Ondan sonra başkalarının onlarla evlenmesi yasaktır.",
+        "kaynakAdi": "TDV İslâm Ansiklopedisi, \"Âişe\" (Ahzâb 6 ve 53'e atıfla)",
+        "kaynakUrl": "https://islamansiklopedisi.org.tr/aise"
+      },
+      {
+        "kimlik": "hasais",
+        "terim": "Hasâis",
+        "kisaAciklama": "Yalnız Hz. Peygamber'e özgü olan, ümmeti kapsamayan hükümler. Hem ona özel izinleri hem ona özel yük ve yasakları içerir.",
+        "kaynakAdi": "Kurtubî, el-Câmi' li-ahkâmi'l-Kur'ân, c. 14, s. 211-212",
+        "kaynakUrl": "https://shamela.ws/book/20855/5390"
+      },
+      {
+        "kimlik": "tahyir",
+        "terim": "Tahyîr",
+        "kisaAciklama": "Seçimde serbest bırakma. Burada, Hz. Peygamber'in hanımlarına ayrılma ile kalma arasında seçim hakkı verilmesi.",
+        "kaynakAdi": "Buhârî 4785",
+        "kaynakUrl": "https://sunnah.com/bukhari:4785"
+      },
+      {
+        "kimlik": "mukatebe",
+        "terim": "Mükâtebe",
+        "kisaAciklama": "Kölenin, belirlenen bedeli ödeyince özgür kalmak üzere sahibiyle yaptığı sözleşme.",
+        "kaynakAdi": "Ebû Dâvûd 3931 (Hz. Cüveyriye'nin sözleşmesi)",
+        "kaynakUrl": "https://sunnah.com/abudawud:3931"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe dört terim eklenmeli: ummehatul-muminin, hasais, tahyir, mukatebe.",
+      "İlgili sorular cok-eslilik, peygamberligin-delilleri ve miras kimlikleriyle bağlandı. Bu konular oluşunca kimlikler tutuyor mu bakılmalı; denetle şimdilik üç \"bulunamadı\" uyarısı veriyor.",
+      "Yeni ortak kaynak dosyaları (ibn-hisam, ibn-sad, fethul-bari, tdv-islam-ansiklopedisi) diğer konularda da kullanılabilir; aynı eser ikinci bir kimlikle açılmasın."
+    ],
+    "dogrulama": "npm run denetle: bu konu için hata yok; yalnız 3 ilgili soru ve 4 sözlük terimi uyarısı var, 2 [KAYNAK GEREKLİ] sayılıyor. npm run kontrol: 0 hata, 0 uyarı. Ekran görüntüleri: a-koyu mobil, b-açık mobil, b-koyu geniş, a-açık geniş, tam sayfa ve itiraz bölümü açılıp incelendi. 360 px'te yatay taşma yok (360/360). Kaydıraç 59,5 yaşta 8 eşi doğru sayıyor. Görüntülere bakarak kaynak bağlantısı rengi, ok hizası ve koyu temadaki [KAYNAK GEREKLİ] işareti düzeltildi. Yapılmayanlar: npm run build, ekran okuyucu, gerçek klavye ve JavaScript kapalı denemesi; yazılan ek hadis numaralarının (digerKaynaklar) tek tek yeniden okunması. a-açık mobil görüntüsü alındı ama açılıp bakılmadı.",
+    "telifNotlari": [
+      "Arapça alıntılar shamela.ws ve sunnah.com sayfalarından kısa parçalar hâlinde betikle kesildi; Türkçe hadis metinleri kendi ifademizdir.",
+      "TDV İslâm Ansiklopedisi, Toğuşlu-Sabuncu makalesi (2024) ve CNN Türk haberi telifli olabilir; yalnız birer iki cümlelik, kaynaklı kısa alıntı var, metin özetlendi.",
+      "arastirma/peygamberin-evlilikleri/indirilen/ klasöründe telifli sayfaların ve makalenin (PDF) tam kopyaları duruyor. Depo herkese açık olacağı için bu klasör yayına ve git'e girmemeli.",
+      "Görselde dış varlık, kütüphane veya resim yok."
+    ]
+  },
+  "zina": {
+    "konu": "zina",
+    "tamamlandi": true,
+    "dosyalar": [
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/konular/zina.md",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/components/gorsel/YaklasmaSemasi.astro",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/zinanin-payi-muslim-2657.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/genc-izin-ahmed-22211.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/en-buyuk-gunah-buhari-4761.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/gencler-evlilik-buhari-5066.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/bas-basa-buhari-5233.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/maiz-don-tevbe-et-muslim-1695.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/icinden-gecen-buhari-5269.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/ed-da-ved-deva.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/dso-cybe-bilgi-notu.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/whisman-2016.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/smith-wolfinger-2024.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/zina/ (kaydet.mjs, getir.mjs, ara.mjs, uret.mjs, isler.json, tefsirler.json, fikih.json, hadisler.json, veri.json, indirilen/, goruntuler/)"
+    ],
+    "ozet": "Sayfa, zinanın İsrâ 32, Furkān 68, hadisler ve görüş birliğiyle haram olduğunu delil bölümünde kurar. Kurtubî, Râzî (Kaffâl'den) ve İbn Kesîr'e dayanarak \"yaklaşmayın\" sözünün \"yapmayın\"dan güçlü olduğunu ve zinaya götüren sebepleri de kapsadığını anlatır. Hikmet ayrı başlıktadır: nesep ve çocuk, sorumluluk, güven, beden sağlığı, kararı kolay yerde verme. İki itiraz cevaplanır: karşılıklı rıza ile korunma, ve ceza ile merhamet. Cevapların sınırı da yazılır. Zina için izin isteyen gence verilen yumuşak cevap ve tövbe kapısı öne çıkarılır. Derin katmanında dört tefsir, dört mezhebin sürgün cezası görüşü, \"içinden geçen de günah mı?\", zorlanan kişinin suçsuzluğu, ispat şartı ve recm tartışması vardır. Görsel, İbn Kayyim'in bakıştan fiile yedi halkasını adım adım gösterir; her adımda bir dönüş yolu ve kaynağı vardır. Bir düğme \"yapmayın\" ile \"yaklaşmayın\"ın hangi adımları kapsadığını karşılaştırır.",
+    "aciFarklari": [
+      "\"Kaçınmak bizi korur\" açısı: hüküm faydaya değil delile dayanır; sayfa bunu açıkça söyler. Boşanma ve depresyon araştırmaları yalnız ilişki (korelasyon) gösterdiği için sebep-sonuç iddiası yazılmadı.",
+      "Adım adım yaklaşma: Müslim 2657 organları sayar ama bir sıra bildirmez. Şemadaki sıra İbn Kayyim'in anlatımından alındı; bu, görselin altında ve hadis kartında yazılı.",
+      "Dünya Sağlık Örgütü'nün günde bir milyon enfeksiyon sayısı bütün cinsel ilişkileri kapsar, yalnız zinayı değil; metinde belirtildi.",
+      "Cezanın şahitle ispatının zorluğu anlatılırken Mâiz hadisinin devamında cezanın uygulandığı da yazıldı."
+    ],
+    "kaynakGerekli": [
+      "Konu metninde elle bırakılmış [KAYNAK GEREKLİ] yok. Ayetlerin altındaki işaretler toplu alınacak meal içindir (17:32, 24:30-31, 25:68-70).",
+      "İsrâ 32 için iniş olayı bulunamadı: Vâhidî'nin İsrâ bölümü tarandı, kayıt yok; sayfada böyle yazıldı.",
+      "Elmalılı'nın İsrâ 32 için ayrı açıklaması archive.org kopyasında bulunamadı (yalnız meal satırı); tefsir özetlerine alınmadı."
+    ],
+    "ilahiyatciDikkat": [
+      "Şemadaki dönüş yollarını (Nûr 30, Buhârî 5269, 5066, 5233, Müslim 2657, 1695) adımlarla eşleştirmek bizim düzenlememizdir; bir âlimden alınmadı. Görselin altında belirtildi.",
+      "\"Kurma\" adımında Buhârî 5269 (içten geçenin bağışlanması) ile Nevevî'nin kalbin düşünmesini mecazî zina sayması yan yana geliyor; dengenin doğru kurulup kurulmadığına bakılmalı.",
+      "Recm bölümü: İbn Rüşd'ün icmâ aktarımı, dayanağın hadis olduğu ve karşı görüşü Hâricîlerin savunduğu (İbn Kudâme) yazıldı. Çağdaş görüşler araştırılmadı ve sayfada yok.",
+      "Cezayı uygulama yetkisinin yönetime ait olduğu cümlesi el-Muğnî 9/52'ye dayanıyor. Oradaki bağlam efendinin köleye had uygulamasıdır; söz genel kural olarak geçiyor. \"Namus adına şiddetin yeri yoktur\" sonucu bizim çıkarımımızdır.",
+      "İbn Rüşd'ün zina tanımındaki mülk-i yemin (cariyelik) kaydı gizlenmeden yazıldı; bu istisna okurda soru doğurabilir.",
+      "Hanefî, Mâlikî ve Şâfiî görüşleri mezheplerin kendi kitaplarından değil, İbn Rüşd'ün aktarımından alındı.",
+      "Râzî'nin zarar listesindeki kadınlara dair bazı maddeler çağının anlayışını yansıttığı için alınmadı; bu, sayfada söylendi.",
+      "Hadis çevirileri editör ifadesidir; özellikle \"vicâ\" (kalkan) ve Müslim 2657'deki \"kütibe\" (yazılmıştır) kelimelerine bakılmalı. Müsned 22211'in çevirisinde tekrarlanan sorular kısaltıldı."
+    ],
+    "terimler": [
+      {
+        "kimlik": "zina",
+        "terim": "Zina",
+        "kisaAciklama": "Aralarında nikâh bağı bulunmayan kişilerin cinsel ilişkisi. Klasik tanımda nikâh şüphesi ve cariyelik (mülk-i yemin) ayrıca istisna edilir.",
+        "arapca": "الزنى",
+        "kaynakAdi": "İbn Rüşd, Bidâyetü'l-müctehid, c. 4, s. 215",
+        "kaynakUrl": "https://shamela.ws/book/21739/903"
+      },
+      {
+        "kimlik": "hatra",
+        "terim": "Hatra",
+        "kisaAciklama": "Akla gelen düşünce. İbn Kayyim'e göre iyiliğin de kötülüğün de başlangıcıdır; istek ve kararlar ondan doğar.",
+        "arapca": "الخطرة",
+        "kaynakAdi": "İbn Kayyim, ed-Dâ' ve'd-devâ', s. 154",
+        "kaynakUrl": "https://shamela.ws/book/158/148"
+      },
+      {
+        "kimlik": "mahrem",
+        "terim": "Mahrem",
+        "kisaAciklama": "Kişinin, aralarındaki meşru bir bağ sebebiyle kendisiyle evlenmesi ebediyen haram olan yakını.",
+        "arapca": "المحرم",
+        "kaynakAdi": "Nevevî, Şerhu Sahîhi Müslim, c. 9, s. 105",
+        "kaynakUrl": "https://shamela.ws/book/1711/1984"
+      },
+      {
+        "kimlik": "nesep",
+        "terim": "Nesep",
+        "kisaAciklama": "Soy bağı; çocuğun kimin çocuğu olduğunun bilinmesi. (Râzî'nin kullanımından çıkarıldı; hazır bir tanım değildir.)",
+        "arapca": "النسب",
+        "kaynakAdi": "Râzî, Mefâtîhu'l-gayb, c. 20, s. 332",
+        "kaynakUrl": "https://shamela.ws/book/23635/3576"
+      },
+      {
+        "kimlik": "had",
+        "terim": "Had",
+        "kisaAciklama": "Allah hakkı olarak miktarı belirlenmiş ceza. Kısas kul hakkı olduğu için, ta'zîr ise miktarı belirlenmediği için had sayılmaz.",
+        "arapca": "الحد",
+        "kaynakAdi": "Mergīnânî, el-Hidâye, c. 2, s. 339",
+        "kaynakUrl": "https://shamela.ws/book/11820/458"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe beş terim eklenmeli: zina, hatra, mahrem, nesep, had. Eklenene kadar denetim uyarı veriyor.",
+      "İlgili sorular cok-eslilik, icki-yasagi ve oruc. Son denetimde yalnız oruc bulunamadı uyarısı kaldı; o konu yazılınca kalkmalı.",
+      "Meal toplu alınırken 17:32, 24:30-31 ve 25:68-70 eklenmeli.",
+      "LISANSLAR.md'ye dış kaynak notu gerekebilir: Dünya Sağlık Örgütü bilgi notu ve iki makale özetinden birer cümlelik alıntı."
+    ],
+    "dogrulama": "npm run denetle: hata yok; uyarılar yalnız sözlükte olmayan 5 terim ve henüz yazılmamış oruc konusu. npm run kontrol: 0 hata, 0 uyarı. Sayfa 200 dönüyor. Görselin ekran görüntüleri iki tasarım × açık/koyu × 390 ve 1280 px alındı; sekizinden altısını (düğmeler çalıştırılmış hâlde) açıp baktım. Açmadıklarım: A açık 1280'in etkileşimli çekimi (başlangıç hâlini sayfa görüntüsünde gördüm) ve B açık 1280. 360 px'te yatay taşma ölçülmedi değil, ölçüldü: sayfa genişliği 360, taşma yok. Sayfanın geri kalanı yalnız A açık 1280'de bölüm bölüm çekildi; dokuz görüntüden beşini açtım. Derin katmanının son kısmı (zorlanan kişi, ceza bölümü, kaynak listesi, ilgili sorular) gözle kontrol edilmedi. JS kapalı hâl tarayıcıda denenmedi; yalnız yedi adımın da HTML'de bulunduğu doğrulandı. Klavye ve ekran okuyucu denemesi, Lighthouse ve canlı derleme yapılmadı. Arapça alıntılar Shamela sayfalarından betikle kopyalandı. sunnah.com ve TDV İslâm Ansiklopedisi robot engeli verdiği için kullanılmadı. Whisman 2016 ve Smith–Wolfinger 2024'ün tam metinleri okunamadı; yalnız özetlerine dayanıldı.",
+    "telifNotlari": [
+      "Klasik Arapça metinler (Taberî, Kurtubî, Râzî, İbn Kesîr, İbn Rüşd, İbn Kudâme, Nevevî, İbn Kayyim, Vâhidî, Buhârî, Müslim, Müsned) telifsiz eserlerdir; Shamela'daki tahkikli baskılardan kısa alıntı yapıldı. Tahkik dipnotları kopyalanmadı; Arnaût'un sıhhat hükmü özetlendi.",
+      "Dünya Sağlık Örgütü bilgi notundan iki cümle alıntılandı, gerisi özetlendi. Lisans koşulu ayrıca doğrulanmadı.",
+      "Smith–Wolfinger 2024 Europe PMC kaydında CC BY görünüyor; bir cümle alıntılandı.",
+      "Whisman 2016 için lisans bilgisi bulunamadı; özetten yarım cümlelik alıntı yapıldı.",
+      "Görsel tamamen özgün HTML/CSS'tir; dış görsel veya kütüphane yok.",
+      "arastirma/zina/indirilen/ yaklaşık 100 MB'tır; .gitignore kapsamında olduğu için depoya girmez."
+    ]
+  },
+  "cok-eslilik": {
+    "konu": "cok-eslilik",
+    "tamamlandi": true,
+    "dosyalar": [
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\konular\\cok-eslilik.md",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\components\\gorsel\\OncesiSonrasi.astro",
+      "src/content/hadisler/cahiliye-nikahlari-buhari-5127.yaml",
+      "src/content/hadisler/fatima-uzerine-evlilik-buhari-5230.yaml",
+      "src/content/hadisler/iki-es-bir-yana-egilen-ebu-davud-2133.yaml",
+      "src/content/hadisler/kalp-bolusumu-ebu-davud-2134.yaml",
+      "src/content/kaynaklar/meratibul-icma.yaml",
+      "src/content/kaynaklar/bedaius-sanai.yaml",
+      "src/content/kaynaklar/kessaful-kina.yaml",
+      "src/content/kaynaklar/tefsirul-menar.yaml",
+      "src/content/kaynaklar/pew-cok-eslilik-2020.yaml",
+      "src/content/kaynaklar/henrich-tek-eslilik-2012.yaml",
+      "src/content/kaynaklar/starkweather-hames-2012.yaml",
+      "src/content/kaynaklar/fikih-akademisi-karar-194.yaml",
+      "src/content/kaynaklar/islamonline-dna-karari.yaml",
+      "src/content/kaynaklar/turk-medeni-kanunu.yaml",
+      "src/content/kaynaklar/turk-ceza-kanunu.yaml",
+      "src/content/kaynaklar/diyk-nikah-sartlari.yaml",
+      "arastirma/cok-eslilik/ (betikler, kaynaklar.json, indirilen/, goruntuler/)"
+    ],
+    "ozet": "Sayfa \"incelemede\" durumunda yerelde açılıyor. Özet 62 kelime. Ayetler Nisâ 3, 129 ve 24. Delil (5 adım) ile hikmet (3 madde) ayrı başlıklarda. Üç itiraz cevaplandı: DNA testi, eşitsizlik ve kıskançlık, Nisâ 129 yasak mı. Cevapların sınırı da yazıldı. Derin bölümünde 5 tefsir, 4 mezhep, çok kocalılık, sosyal bilim ve cariye ifadeleri var. Görsel üç durumlu: Öncesi / Nisâ 3 sonrası / Adaletsizlik korkusu varsa. İnsan tasviri yok; halka, kareler ve karşılaştırma tablosu kullanıldı. İlgili sorular: peygamberin-evlilikleri, miras, zina.",
+    "aciFarklari": [
+      "Nisâ 3'ün rivayet edilen iniş sebebi doğrudan 'çok eşliliği sınırlamak' değil, yetim kızların hakkıdır (Buhârî 4574). Dört sınırı bu bağlamda gelir; metin böyle yazıldı.",
+      "'Öncesinde sınır yoktu' ifadesini Kurtubî ve Menâr destekliyor. Katâde rivayeti ise 'on ya da daha az' diyor. Görseldeki 10 karenin yalnız örnek olduğu yazıldı.",
+      "Açılan klasik metinler hikmet olarak nesebi anıyor, mirası anmıyor. Miras bağlantısını Nisâ 11 ve 23 üzerinden biz kurduk; sayfada açıkça söylendi.",
+      "'Tavsiye değil, izin' açısını Nevevî, Buhûtî ve Menâr destekliyor. Elmalılı ise bazı hâllerde mendup, hatta vacip olabileceğini söylüyor; bu kayıt da yazıldı.",
+      "Nesep hükmün delili değil hikmetidir. Delil Nisâ 24 ve icmâdır. DNA cevabı bu ayrıma dayanıyor.",
+      "'Hiçbir toplumda çok kocalılık olmamıştır' iddiası doğru değil: 2012 tarihli bir tarama 53 toplum sayıyor, Buhârî 5127 de câhiliye örneklerini anlatıyor."
+    ],
+    "kaynakGerekli": [
+      "Metinde açık [KAYNAK GEREKLİ] yok. Yalnız 4:3, 4:129 ve 4:24 ayetlerinin meali eksik; şablon bu uyarıyı kendisi gösteriyor."
+    ],
+    "ilahiyatciDikkat": [
+      "Ayetlerdeki cariye ve savaş esiri ifadelerini anlatan kısa bölüm (Nisâ 3 ve 24).",
+      "Dörtten fazla eşi olana 'dördünü seç' rivayetleri: Buhârî, Gaylân rivayetinin senedini 'mahfuz değil' diye eleştiriyor. İbn Abdülber bu konudaki bütün rivayetleri senetçe kusurlu buluyor. İkisi de metinde yazılı.",
+      "Ebû Dâvûd 2241 kartı başka ajanın dosyası ve 'sahih (el-Elbânî)' diyor. Baktığım kaynaklarda Arnaût ve İbn Kesîr 'hasen' diyor; derece karara bağlanmalı.",
+      "Ebû Dâvûd 2134: mevsûl mü mürsel mi olduğu tartışmalı. Kartta 'sahih' yazıyor, tartışma notta belirtildi.",
+      "Fâtıma hadisinin (Buhârî 5230) genel yasak sayılmaması ve kırgınlığa delil gösterilmesi.",
+      "İbn Kayyim'in 'kadının soğuk mizacı' açıklamasının bugün savunulamayacağı, çağının anlayışı olduğu yorumu.",
+      "Muhammed Abduh'un, adaletsizlik korkusu varken çok eşliliği kesin haram sayan görüşünün aktarımı.",
+      "Buhârî 5127 çevirisinde mahrem ayrıntılar kısaltıldı.",
+      "'Üzerime evlenmeyeceksin' şartında Hanefî ve Şâfiî görüşü el-Muğnî'den, Mâlikî görüşü yalnız İbn Rüşd'den alındı; bu mezheplerin kendi kitaplarından ayrıca doğrulanmadı.",
+      "DNA ile soy reddi hakkındaki Mekke fıkıh meclisi kararı yalnız İngilizce aktarımdan okundu."
+    ],
+    "terimler": [
+      {
+        "kimlik": "nesep",
+        "terim": "Nesep",
+        "arapca": "نسب",
+        "kisaAciklama": "Kişinin anne ve babasına uzanan soy bağı.",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, c. 8, s. 124",
+        "kaynakUrl": "https://shamela.ws/book/8463/3500"
+      },
+      {
+        "kimlik": "iddet",
+        "terim": "İddet",
+        "arapca": "عدة",
+        "kisaAciklama": "Evliliği sona eren kadının yeniden evlenmeden önce beklediği süre.",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, c. 8, s. 124",
+        "kaynakUrl": "https://shamela.ws/book/8463/3500"
+      },
+      {
+        "kimlik": "cahiliye",
+        "terim": "Câhiliye",
+        "arapca": "جاهلية",
+        "kisaAciklama": "Araplarda İslam'dan önceki dönem.",
+        "kaynakAdi": "Buhârî, Sahîh, no: 5127",
+        "kaynakUrl": "https://shamela.ws/book/1681/7639"
+      },
+      {
+        "kimlik": "icma",
+        "terim": "İcmâ",
+        "arapca": "إجماع",
+        "kisaAciklama": "Âlimlerin dinî bir hükümde görüş birliğine varması.",
+        "kaynakAdi": "İbn Hazm, Merâtibü'l-icmâ'",
+        "kaynakUrl": "https://shamela.ws/book/12446/61"
+      },
+      {
+        "kimlik": "mehir",
+        "terim": "Mehir",
+        "arapca": "مهر",
+        "kisaAciklama": "Nikâhta erkeğin kadına verdiği, kadının hakkı olan mal.",
+        "kaynakAdi": "Buhârî, Sahîh, no: 4574",
+        "kaynakUrl": "https://shamela.ws/book/1681/6688"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe beş terim eklenmeli: nesep, iddet, cahiliye, icma, mehir. Denetim bunlar için uyarı veriyor. Kısa açıklamalar benim ifadem; bağlantılar terimin geçtiği yerlerdir, sözlük tanımı değildir.",
+      "4:3, 4:129 ve 4:24 için meal alınmalı.",
+      "'miras' konu dosyası henüz yok. O gelene kadar üçüncü ilgili kartta başka bir soru (içki) görünüyor.",
+      "sekiz-es-dordunu-sec-ebu-davud-2241.yaml dosyasının derece bilgisi gözden geçirilmeli; dosya bana ait olmadığı için dokunmadım.",
+      "Sayfa telefonda çok uzun: 360 px genişlikte yaklaşık 32.800 px. Şablonda kaynak satırlarını toplamak düşünülebilir."
+    ],
+    "dogrulama": "Özgün alıntılar indirilen kaynak metinlerinde betikle arandı, hepsi bulundu. npm run denetle: hata yok; bu konu için 6 uyarı var (eksik 'miras' konusu ve 5 sözlük terimi). npm run kontrol: 50 dosya, 0 hata, 0 uyarı. Sayfa yerelde açılıyor, paragraflar ayrı görünüyor. Ekran görüntüleri a/b tasarımı ile açık/koyu temada, 390 ve 1280 px'te alındı; bir kısmını açıp inceledim. İnceleme telefon genişliğindeki tam sayfayı (a tasarımı) ve görselin üç durumunu kapsıyor. Dört tasarım ve tema birleşiminin her birinde görseli en az bir kez gördüm. 360 px'te yatay taşma yok. İlk görüntülerde soluk çıkan düğmeler renk geçişi sürerken çekilmişti; geçiş bitince okunaklı. Yapılmadı: npm run build, sayısal kontrast ölçümü, ekran okuyucu ve klavye denemesi, JavaScript kapalıyken ekran görüntüsü. sunnah.com ve TDV erişim vermedi (403), kullanılmadı. mevzuat.gov.tr'ye ulaşılamadı.",
+    "telifNotlari": [
+      "Pew, Henrich ve ark., Starkweather ve Hames, Uluslararası İslam Fıkıh Akademisi, IslamOnline ve Diyanet metinlerinden yalnız kısa alıntı ve özet, bağlantıyla kullanıldı.",
+      "Klasik eserlerden kısa Arapça alıntılar Shamela'dan betikle alındı. Menâr (Reşîd Rızâ, ö. 1935) alıntıları da kısa tutuldu.",
+      "Hak Dini Kur'an Dili alıntıları archive.org'daki dijital kopyadan. Metin katmanında bozulan Türkçe harfler (ş, ğ, ı, İ) elle düzeltildi ve betikle ham metne karşı denetlendi; basılı nüshayla karşılaştırılmadı.",
+      "Hadislerin Türkçesi editör ifadesidir; hazır çeviri kopyalanmadı.",
+      "TMK 145 ve TCK 230 bir hukuk sitesinden okundu; resmî metinle karşılaştırılmalı.",
+      "IslamOnline'ın Mekke meclisi 16. dönemi için verdiği tarih başka kaynaklarla çelişiyor; bu yüzden sayfada tarih yazılmadı.",
+      "Yeni yazı tipi, resim, ses veya veri seti eklenmedi. arastirma/cok-eslilik/indirilen/ klasöründe üçüncü taraf sayfaların kopyaları ve Elmalılı PDF'i var; herkese açık depoya konmamalı."
+    ]
+  },
+  "faiz": {
+    "konu": "faiz",
+    "tamamlandi": true,
+    "dosyalar": [
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/konular/faiz.md",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/components/gorsel/BorcSimulasyonu.astro",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/riba-yiyene-lanet-muslim-1598.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/alti-mal-muslim-1587.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/bilal-hurma-muslim-1594.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/cahiliye-ribasi-kaldirildi-muslim-1218.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/iifa.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/darul-ifta-misir.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/el-gamal-islamic-finance.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/mian-straub-sufi-saving-glut.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/mian-straub-sufi-indebted-demand.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/varelci-enflasyon-farki.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/faiz/ (getir.mjs, topla.mjs, uret.mjs, ekranlar.mjs, hadisler.json, tefsirler.json, fikih.json, cagdas.json; indirilen/ ve goruntuler/ gitignore'da)"
+    ],
+    "ozet": "Faiz sayfası \"incelemede\" durumunda hazır ve yerelde açılıyor. Özet yaklaşık 60 kelime. Sayfada 3 ayet grubu (3:130, 2:275-276, 2:278-280), 7 delil adımı, 4 hadis, 4 hikmet, 4 itiraz ve cevap, 4 tefsir özeti, dört mezhebin illet görüşü ve çağdaş görüşler var. Görselde anapara, oran, süre ve yıllık ödeme kaydıraçları, 4 hazır senaryo, faizli/faizsiz çizgi grafiği ve yıl yıl tablo bulunuyor. İlgili sorular: icki-yasagi, miras, mezhepler. Açık kalan: iki cümlede [KAYNAK GEREKLİ] işareti ve bu ayetlerin meali.",
+    "aciFarklari": [
+      "'Zengini zengin, fakiri fakir eden döngü' ayetin bildirdiği gerekçe değil. Râzî (7/74) bunu ribanın haram kılınma sebeplerinden yalnız biri olarak sayar ve sonunda hükmün nasla sabit olduğunu söyler. Ayetin kendi ölçüsü zulmetmemek ve zulme uğramamaktır. Bu yüzden döngü delil değil, hikmet başlığında.",
+      "Faiz her borçluyu fakirleştirmez. Elmalılı 'kazanabilirse faizciye verir, kazanamazsa mahvolur' der. Metinde 'eğilimdir, istisnasız yasa değil' diye yazıldı.",
+      "Mian-Straub-Sufi bulguları ABD'ye ve borcun geneline dair. Faiz yasağını kanıtlamadığı metinde açıkça söylendi.",
+      "İstenen Bakara 275-279'a Âl-i İmrân 130 (ilk yasak) ve Bakara 280 (darda kalana süre) eklendi. 'Yalnız kat kat faiz yasak' itirazı ve borçlunun korunması bunlarsız anlatılamıyordu."
+    ],
+    "kaynakGerekli": [
+      "1. itirazın cevabındaki kira benzetmesi (kiralanan mal sahibinin kalır; ödünç para borçlunun mülküne ve riskine geçer): fıkıh kaynağı bulunmadı, metinde işaretli.",
+      "4. itirazın cevabı: vadeli satışta baştan konan fiyat farkının hükmü için fıkıh kaynağı aranmadı, metinde işaretli.",
+      "3:130, 2:275-276 ve 2:278-280 için meal henüz meal.json'da yok; sayfa bu yüzden [KAYNAK GEREKLİ] gösteriyor.",
+      "İniş olayının (Sakîf / Mugīre oğulları) sıhhat hükmünü veren kaynak bulunamadı; sayfada belirtildi."
+    ],
+    "ilahiyatciDikkat": [
+      "Banka faizi: Tantâvî'nin 1992 fetvası (caiz) ve Ezher'e bağlı enstitünün 2002 fetvası görüş olarak verildi; El-Gamal'e göre fakihlerin çoğu 2002 fetvasına karşı çıktı. 2002 fetvası birincil metinden değil, El-Gamal'den aktarıldı. Sunumun dengesi kontrol edilmeli.",
+      "Enflasyon farkı: IIFA 115 ve Varelci'nin yalnız özüne dayanıyor. Din İşleri Yüksek Kurulu'nun birincil metnine ulaşılamadı.",
+      "İniş olayı Taberî'de İbn Cüreyc'in sözü olarak geçer, sahabi adı yoktur.",
+      "1. itirazın cevabındaki 'rıza tek başına yetmez' ve 'kazanca ortak olan zarara da ortak olur' cümleleri editörün açıklamasıdır; ayrı atıfları yok.",
+      "Ribanın 'annesiyle zina' gibi ağır benzetmelerle anıldığı rivayetler, sıhhatleri tartışmalı olduğu için bilerek alınmadı.",
+      "Dört hadis de Müslim'den; Türkçeleri editör aktarımıdır. Metin Türkiye baskısından, numaralar Abdülbâkī'den. 1218 uzun hadisin yalnız bir bölümüdür.",
+      "Elmalılı alıntılarında dijital metinde bozulan ş/ğ/İ harfleri bağlama göre geri kondu; basılı nüshayla karşılaştırılmalı. 'alınna' yazımı kaynaktaki gibi bırakıldı.",
+      "el-İcmâ' (s. 99) alıntısının dijital nüshasında dizgi hatası var; basılı nüshadan bakılmalı."
+    ],
+    "terimler": [
+      {
+        "kimlik": "riba",
+        "terim": "Riba",
+        "kisaAciklama": "Sözlükte artma, fazlalaşma. Fıkıhta vade karşılığı alınan veya aynı cins malların takasında ortaya çıkan karşılıksız fazlalık.",
+        "kaynakAdi": "Kurtubî, el-Câmi' li-ahkâmi'l-Kur'ân, 3/348"
+      },
+      {
+        "kimlik": "nesie-ribasi",
+        "terim": "Nesîe ribası",
+        "kisaAciklama": "Vade karşılığında alınan fazlalık. Cahiliyede bilinen riba budur: süre uzadıkça borç da artardı.",
+        "kaynakAdi": "Fahreddin er-Râzî, Mefâtîhu'l-gayb, 7/72"
+      },
+      {
+        "kimlik": "fazlalik-ribasi",
+        "terim": "Fazlalık ribası",
+        "kisaAciklama": "Hadiste sayılan malların kendi cinsiyle eşit olmayan miktarda değiştirilmesi; örneğin iki ölçek hurmayı bir ölçek hurmayla takas etmek.",
+        "kaynakAdi": "İbn Rüşd, Bidâyetü'l-müctehid, 3/148"
+      },
+      {
+        "kimlik": "karz-i-hasen",
+        "terim": "Karz-ı hasen",
+        "kisaAciklama": "Fazlalık şart koşmadan, iyilik için verilen borç. İbn Kudâme borcu bir yardım ve yakınlık akdi olarak tanımlar.",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, 4/240"
+      },
+      {
+        "kimlik": "illet",
+        "terim": "İllet",
+        "kisaAciklama": "Hükmün bağlandığı ortak özellik. Kıyasta, hüküm aynı özelliği taşıyan başka durumlara bununla taşınır.",
+        "kaynakAdi": "[KAYNAK GEREKLİ] (genel tanım; bir usul kaynağıyla doğrulanmalı)"
+      },
+      {
+        "kimlik": "bilesik-faiz",
+        "terim": "Bileşik faiz",
+        "kisaAciklama": "Ödenmeyen faizin anaparaya eklenmesi ve sonraki dönemde onun üzerinden de faiz işlemesi. Elmalılı buna mürekkeb faiz der.",
+        "kaynakAdi": "Elmalılı, Hak Dini Kur'an Dili, s. 953",
+        "kaynakUrl": "https://archive.org/download/Elmalili-Tefsiri/2-Bakara.pdf"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Meal: 3:130, 2:275, 2:276, 2:278, 2:279, 2:280 meal.json'a betikle eklenmeli.",
+      "Sözlük: yukarıdaki 6 terim eklenmeli; denetim şimdilik uyarı veriyor.",
+      "İlgili sorular 'miras' ve 'mezhepler' son denetimde henüz yoktu; o sayfalar gelince uyarı kalkar.",
+      "scripts/lib/icerik-yaz.mjs içindeki yamlYaz boşlukları teke indirip paragraf aralarını siliyor. Ben bunu yalnız kendi uret.mjs dosyamda aştım (JSON dizgesi olarak yazarak); ortak betikte çözülmesi iyi olur.",
+      "Aynı esere art arda verilen atıflar (ör. Râzî 7/74, beş kez) sayfada uzun liste oluşturuyor; şablonda aynı sayfanın atıfları birleştirilebilir.",
+      "Mobilde sabit üst menü, bağlantıyla atlanan bölümün başını örtebilir; ortak stile scroll-margin eklenmesi düşünülebilir."
+    ],
+    "dogrulama": "npm run denetle: hata yok; faiz için yalnız 6 sözlük terimi ve 2 ilgili soru uyarısı var. npm run kontrol: 0 hata, 0 uyarı. Sayfa yerelde 200 dönüyor. Ekran görüntüleri a/b, açık/koyu, 1280 ve 390 px'te alındı; çoğunu açıp baktım (b-acik-390, a-koyu-390, b-koyu-1280, tam sayfa görüntüleri ve Derin'in son ekranı d-3 açılmadı). 360 px'te uç değerlerle bile yatay taşma yok. Dört senaryo düğmesinin sonuçları doğru: 137.858; 30.000 ödenip borcun 10.000 kalması; 0; 400. Çizgi renkleri açık temalarda bütün denetimlerden geçti. Koyu temalarda yalnız parlaklık bandı ölçütü sınırın biraz dışında (belirteçler ortak dosyada olduğu için değiştirmedim); renk körlüğü ayrımı ve kontrast geçti, ayrıca çizgiler düz/kesikli ve etiketli. Klavye ve ekran okuyucuyla elle deneme ile npm run build yapılmadı. Son birkaç küçük metin düzeltmesinden sonra yeni ekran görüntüsü alınmadı, denetle ve sayfa yanıtı yeniden kontrol edildi.",
+    "telifNotlari": [
+      "Klasik eserler kamu malı; shamela.ws dijital metinlerinden yalnız kısa alıntı yapıldı.",
+      "Elmalılı 1942'de vefat etti; tefsirinden kısa alıntılar archive.org kopyasından.",
+      "Çağdaş kaynaklardan (IIFA, Mısır Dârü'l-İftâ, El-Gamal, NBER, QJE, Varelci) yalnız birer cümlelik alıntı ve kendi ifademizle özet var.",
+      "Görsel tamamen kendi kodumuz; dış görsel, yazı tipi veya paket eklenmedi.",
+      "Bot engeli nedeniyle açılamayan ve aşılmayan siteler: sunnah.com, TDV İslam Ansiklopedisi, UNCTAD, Fordham ve NBER tam metinleri. NBER ve QJE çalışmaları yalnız özetlerinden okundu."
+    ]
+  },
+  "teyemmum": {
+    "konu": "teyemmum",
+    "tamamlandi": true,
+    "dosyalar": [
+      "src/content/konular/teyemmum.md",
+      "src/components/gorsel/TeyemmumAdimlari.astro",
+      "src/content/hadisler/gerdanlik-teyemmum-buhari-334.yaml",
+      "src/content/hadisler/odunc-gerdanlik-buhari-336.yaml",
+      "src/content/hadisler/teyemmum-ayeti-buhari-4608.yaml",
+      "src/content/hadisler/ammar-teyemmum-buhari-338.yaml",
+      "src/content/hadisler/yeryuzu-temizleyici-buhari-335.yaml",
+      "src/content/hadisler/topraga-yonel-buhari-348.yaml",
+      "src/content/hadisler/temiz-toprak-ebu-davud-332.yaml",
+      "src/content/hadisler/soguk-gece-ebu-davud-334.yaml",
+      "src/content/hadisler/yarali-adam-ebu-davud-337.yaml",
+      "src/content/hadisler/iki-vurus-ebu-davud-330.yaml",
+      "arastirma/teyemmum/ (alintilar.json, hadisler.json, uret.mjs, topla.mjs, al.mjs, toc.mjs, kisa.mjs, isler.mjs, isler.json, indirilen/, goruntuler/)"
+    ],
+    "ozet": "Teyemmümün dayanağı Nisâ 43 ile Mâide 6'dır. Sayfa Hz. Âişe'nin gerdanlığı olayını Buhârî rivayetleriyle anlatır; delili (ayet, Ammâr ve İmrân hadisleri, icmâ, kıyas) hikmetten ayrı verir. Sonuç: teyemmümün cevazında ve yalnız yüz ile ellerde yapıldığında icmâ var; vuruş sayısı, mesh edilecek uzunluk, kullanılacak yüzey ve bir teyemmümle kaç farz kılınacağı mezheplere göre değişiyor. Üç itiraz cevaplandı: 'toprak temizlemez, kirletir', 'ayet tam ihtiyaç anında mı üretildi?', 'mezhepler neden hâlâ ayrı?'. İlk ikisinde cevabın sınırı da yazıldı. Görsel 7 adımlıdır; mezhep seçilebilir, değişen adımlar ≠ ile işaretlidir ve insan çizimi yoktur. İlgili sorular: namaz, mezhepler, oruc.",
+    "aciFarklari": [
+      "Tarif 'Nisâ 43, Mâide 6, iniş olayı' diyordu. Olayda hangi ayetin indiği tartışmalı: İbn Hacer (Buhârî 4608'e dayanarak) Mâide 6, Kurtubî Nisâ 43 der; İbn Kesîr Nisâ 43'ün önce indiğini savunur; Ebû Bekir İbnü'l-Arabî kararsız kalır. Taraf tutulmadı; özette ve Derin'de belirtildi.",
+      "Olayın kesin yılı veya gazvesi verilmedi. 'Benî Mustalik gazvesi' görüşü, ona yöneltilen itirazlarla birlikte yazıldı.",
+      "Yaygın bilinen 'iki vuruş, dirseğe kadar' hadislerinin senedini İbn Kesîr, Ahmed ve Arnaût zayıf buluyor. Bu açıkça yazıldı; görüşün kıyas ve dil dayanakları da verildi."
+    ],
+    "kaynakGerekli": [
+      "Konu dosyasında ve hadis dosyalarında [KAYNAK GEREKLİ] yok. Sayfada yalnız iki ayetin meali eksik görünüyor; meal sonradan toplu alınacak."
+    ],
+    "ilahiyatciDikkat": [
+      "Nisâ 43 / Mâide 6 iniş sırası tartışmasının anlatımı.",
+      "Mâlikî görüş: el-Kâfî iki vuruş ve dirseği tarif eder, tek vuruşu yeterli sayar, bilekte kalmada mezhep içi ihtilaf verir. İbn Rüşd Mâlik'ten 'farz eller, dirsek müstehap' görüşünü nakleder. Görselde bilek-dirsek arası bu yüzden çizgili gösterildi. İbn Kudâme Mâlik'i tek vuruş diyenler arasında sayıyor.",
+      "Mezhep görüşleri tek birer temel metne (el-Hidâye, Minhâc, el-Kâfî, el-Muğnî) dayanıyor; bugünkü fetvaya esas görüşle karşılaştırılmalı.",
+      "Niyet adımında Hanefî için 'Farz', diğer üçü için 'Gerekli' yazıldı; terim tercihi gözden geçirilmeli.",
+      "Hadis Türkçeleri benim anlam aktarımım. 4608 ve Ebû Dâvûd 334'te geçen ayet parçaları meal yazmamak için yalnız anlamıyla anıldı. 336 ve 338'de parantez içi ekler başka rivayetlerden geliyor.",
+      "Ebû Dâvûd 337'deki sert ifade ('Allah da onların canını alsın') harfî çevrildi.",
+      "Hz. Ömer ve İbn Mes'ûd'un cünübün teyemmümünü kabul etmediği bilgisi sayfada yer alıyor.",
+      "İtiraz cevabındaki 'Mümin burada emre güvendiği için uyar' ve 'Dirseğe kadar mesh eden, elleri farz sayan görüşü de yerine getirmiş olur' cümleleri editör ifadesidir, doğrudan atfı yok.",
+      "Kurtubî'nin aktardığı Abdurrahman b. Avf iniş görüşü için baktığım sayfada sened yoktu; bu metinde belirtildi."
+    ],
+    "terimler": [
+      {
+        "kimlik": "teyemmum",
+        "terim": "Teyemmüm",
+        "kisaAciklama": "Sözlükte yönelmek, kastetmek. Fıkıhta su bulunamadığında veya kullanılamadığında yüzü ve elleri yeryüzünden temiz bir şeyle mesh etmek.",
+        "arapca": "التيمم",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, c. 1, s. 172",
+        "kaynakUrl": "https://shamela.ws/book/8463/170"
+      },
+      {
+        "kimlik": "said",
+        "terim": "Saîd",
+        "kisaAciklama": "Teyemmüm ayetlerinde geçen kelime. Arapçada bazen saf toprağa, bazen yeryüzünün görünen bütün parçalarına denir; mezhep farklarının bir sebebidir.",
+        "arapca": "الصعيد",
+        "kaynakAdi": "İbn Rüşd, Bidâyetü'l-müctehid, c. 1, s. 77",
+        "kaynakUrl": "https://shamela.ws/book/21739/69"
+      },
+      {
+        "kimlik": "hades",
+        "terim": "Hades",
+        "kisaAciklama": "Namaza engel olan hükmî (görünmeyen) temizlik eksikliği. Abdest gerektiren küçük, gusül gerektiren büyük hades diye ayrılır. (Tanım editöre ait; kaynak yalnız küçük-büyük hades ayrımını ve teyemmümle ilişkisini gösterir.)",
+        "arapca": "الحدث",
+        "kaynakAdi": "Nevevî, Şerhu Müslim, c. 4, s. 56",
+        "kaynakUrl": "https://shamela.ws/book/1711/767"
+      },
+      {
+        "kimlik": "ruhsat",
+        "terim": "Ruhsat",
+        "kisaAciklama": "Zorluk veya mazeret hâlinde tanınan dinî kolaylık; İbn Kesîr teyemmümü böyle bir genişlik sayar. (Tanım bu kullanıma dayanır; usul kitabından alınmadı.)",
+        "arapca": "الرخصة",
+        "kaynakAdi": "İbn Kesîr, Tefsîr, c. 2, s. 321",
+        "kaynakUrl": "https://shamela.ws/book/8473/1103"
+      },
+      {
+        "kimlik": "mesh",
+        "terim": "Mesh",
+        "kisaAciklama": "Eli bir uzvun üzerinde gezdirmek; teyemmümde yüz ve eller mesh edilir. (Tanım editöre ait; kaynak teyemmümdeki kullanımı gösterir.)",
+        "arapca": "المسح",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, c. 1, s. 172",
+        "kaynakUrl": "https://shamela.ws/book/8463/170"
+      },
+      {
+        "kimlik": "icma",
+        "terim": "İcmâ",
+        "kisaAciklama": "Âlimlerin dinî bir hükümde görüş birliği. Bu terim icki-yasagi konusunda da var; bu konuda ayrı bir tanım kaynağı araştırılmadı, ortak tanım kullanılmalı.",
+        "arapca": "الإجماع"
+      },
+      {
+        "kimlik": "kiyas",
+        "terim": "Kıyas",
+        "kisaAciklama": "Hükmü bilinen bir meseleye benzeterek yeni meseleye hüküm vermek. Bu terim icki-yasagi konusunda da var; bu konuda ayrı bir tanım kaynağı araştırılmadı, ortak tanım kullanılmalı.",
+        "arapca": "القياس"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe teyemmum, said, hades, ruhsat, mesh, icma, kiyas terimleri eklenmeli.",
+      "Şablonda bir bölüme bağlantıyla gidildiğinde başlık telefonda üst çubuğun altında kısmen kalıyor; başlıklara scroll-margin-top gerekebilir.",
+      "sunnah.com otomatik isteklere bot doğrulaması gösteriyor. AJAN-TARIFI / kaynak-dogrula'ya hadis için Shamela yedekleri yazılabilir: Buhârî 1681, Müslim 1727, Ebû Dâvûd (Arnaût) 117359."
+    ],
+    "dogrulama": "npm run denetle: hata yok, özet 57 kelime. Uyarılar: sözlükte olmayan terimler; çalıştırdığım sırada 'mezhepler' ve 'oruc' konuları henüz yoktu. npm run kontrol: son çalıştırmada 0 hata. Bir ara çalıştırmada 1 hata göründü; ayrıntısını yakalayamadım, yeniden çalıştırınca kayboldu, kaynağı bilinmiyor. Alıntılar Shamela sayfalarından betikle kesildi; eser, cilt ve sayfa otomatik okundu. Bakılan görüntüler (arastirma/teyemmum/goruntuler/): görselde A/B × açık/koyu, 390 ve 1280 px; 360 px'te Hanbelî seçiliyken 5. adım; sayfa bölümleri yalnız A-açık 390 px (6 bölüm) ve B-koyu 1280 px (itiraz ve derin bölümleri). 360 px'te yatay taşma ölçülmedi sayılacak kadar küçük değil, sıfır: 360/360. Bulunup düzeltilenler: okunmayan ≠ işareti, masaüstünde yalnız kalan dördüncü kart. JS'siz görünüm gerçek JS kapatılarak değil, betiğin eklediği sınıf ve düğmeler geri alınarak denendi. Yapılmadı: canlı derleme (npm run build), Lighthouse, ekran okuyucu ve elle klavye denemesi, sayfanın her bölümünün dört tema birleşiminde kontrolü, Müslim ve Tirmizî gibi 'diğer kaynak' numaralarının kendi sayfalarından tek tek açılması (çoğu tahkik dipnotlarından alındı).",
+    "telifNotlari": [
+      "Klasik eserlerden (telif süresi geçmiş müellifler) kısa Arapça alıntılar Shamela'dan alındı. Modern tahkikli baskıların dizgisi ve notları için ayrı lisans doğrulaması yapılmadı.",
+      "Şuayb el-Arnaût'un dipnotlarından yalnız sıhhat hükmü ve künye bilgisi özetlendi, metni kopyalanmadı.",
+      "Hadis Türkçeleri editör ifadesidir; telifli çeviri veya meal kullanılmadı. TDV maddesi kullanılmadı.",
+      "Görsel tamamen özgün HTML/CSS'tir; dış görsel, simge veya kütüphane yok.",
+      "arastirma/teyemmum/indirilen/ altındaki ham Shamela sayfaları herkese açık depoya konmamalı; .gitignore önerilir."
+    ]
+  },
+  "mezhepler": {
+    "konu": "mezhepler",
+    "tamamlandi": true,
+    "dosyalar": [
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/konular/mezhepler.md",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/components/gorsel/MezhepAgaci.astro",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/beni-kurayza-ikindi-buhari-946.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/ictihad-iki-ecir-buhari-7352.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/percem-meshi-muslim-274.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/ayak-durtme-buhari-382.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/el-umm.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/er-risale.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/el-insaf-dihlevi.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/el-intika.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/camiu-beyanil-ilm.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/mecmuul-fetava.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/silsile-daife.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/el-makasidul-hasene.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/mezhepler/"
+    ],
+    "ozet": "Sayfa, mezheplerin dört sebeple çıktığını anlatır: ayetlerdeki çok anlamlı kelimeler, hadislerin her âlime ulaşmaması veya farklı değerlendirilmesi, sahâbenin şehirlere dağılması ve usul farkı. Üç itiraz cevaplanır: bölünme yasağı, imamı Peygamber'in önüne geçirmek, iki zıt hükmün nasıl doğru olacağı. Görsel, üç meselede (baş meshi, eşe dokunmak, boşanma sonrası bekleme) delilden sonuca adım adım açılan ağaçtır; her mezhebin yolu ayrıca izlenebilir. Durum: incelemede.",
+    "aciFarklari": [
+      "Verilen açı (aynı delil, farklı usul) destekleniyor ama tek sebep değil. Kaynaklar hadisin ulaşmamasını veya farklı değerlendirilmesini ve şehir geleneklerini de sebep sayar; metin buna göre yazıldı.",
+      "Hanefî mezhebinin yayılmasında Dihlevî, Ebû Yûsuf'un kadılığını açıkça sebep gösterir; yayılma yalnız ilmî tercihle açıklanmadı.",
+      "Dihlevî'ye göre imamlara nispet edilen usul kurallarının çoğu sonradan çıkarılmıştır; 'imam önce usulü yazdı, sonra hüküm verdi' denmedi.",
+      "Yaygın 'Ümmetimin ihtilafı rahmettir' sözü hadis olarak sabit değil; Elbânî, Sübkî ve Sehâvî'nin değerlendirmeleriyle yazıldı."
+    ],
+    "kaynakGerekli": [
+      "Konu metninde [KAYNAK GEREKLİ] kalmadı.",
+      "Mâide 6, Bakara 228 ve Âl-i İmrân 105 için meal veri dosyasında yok; ayet kutularında şablonun '[KAYNAK GEREKLİ] Bu ayetin meali henüz eklenmedi' notu görünüyor.",
+      "TDV İslâm Ansiklopedisi otomatik erişimi engelledi, sunnah.com 403 verdi. İkisi de kullanılmadı; hadis metin ve numaraları shamela.ws'deki Sultâniyye (Buhârî) ve Abdülbâkî (Müslim) baskılarından alındı."
+    ],
+    "ilahiyatciDikkat": [
+      "Ağaçtaki sonuçlar tek cümleye indirildi. Hanbelîlerin üç meselede de birden çok rivayeti var; Mâlikîlerde başın bir kısmının meshini yeterli gören görüş var.",
+      "Eşe dokunma: Hanefîlerin aşırı yakın temasla ilgili istisnası (el-Muğnî, c. 1, s. 142) sayfada yok. el-Müdevvene'deki elbise üzerinden dokunma ayrıntısı da yazılmadı.",
+      "Hz. Peygamber'in eşini öpüp abdest almadan namaza çıktığı rivayetin sıhhati tartışmalı; sayfada İbn Rüşd'ün aktardığı ihtilafla verildi.",
+      "Benî Kurayza hadisi Buhârî'de ikindi, başka rivayette öğle olarak geçer.",
+      "Buhârî 7352 hâkim hakkındadır; ictihadın geneline Şâfiî'nin kullanımıyla bağlandı.",
+      "Mansûr'un Mâlik'e teklifi kıssası Vâkıdî yoluyla ve ikinci bir rivayetle geliyor; dayanağı kontrol edilmeli.",
+      "'Hak birdir' (Mâlik) ile 'ihtilaf genişliktir' görüşlerinin dengesi ve İbn Hazm ile Dihlevî arasındaki taklit tartışmasının sunumu gözden geçirilmeli.",
+      "Sayfanın dört Sünnî fıkıh mezhebiyle sınırlı olduğunu, Şiî ve itikadî mezhepleri kapsamadığını söyleyen cümlenin ayrı atfı yok.",
+      "Mâide 6 ve kur' meselesinde 'cinsel birleşme' ve 'âdet' ifadeleri açıkça geçiyor; dil uygunluğu değerlendirilmeli."
+    ],
+    "terimler": [
+      {
+        "kimlik": "mezhep",
+        "terim": "Mezhep",
+        "arapca": "مذهب",
+        "kisaAciklama": "Bir müctehidin ve onu izleyen âlimlerin, dinî delillerden hüküm çıkarırken oluşturduğu görüşler bütünü ve ekol.",
+        "kaynakAdi": "Dihlevî, el-İnsâf",
+        "kaynakUrl": "https://shamela.ws/book/422/28"
+      },
+      {
+        "kimlik": "usul-i-fikih",
+        "terim": "Usûl-i fıkıh",
+        "arapca": "أصول الفقه",
+        "kisaAciklama": "Ayet, hadis ve diğer delillerden hükmün hangi kurallarla çıkarılacağını inceleyen ilim.",
+        "kaynakAdi": "Dihlevî, el-İnsâf",
+        "kaynakUrl": "https://shamela.ws/book/422/29"
+      },
+      {
+        "kimlik": "ictihad",
+        "terim": "İctihad",
+        "arapca": "اجتهاد",
+        "kisaAciklama": "Ehil bir âlimin, açık hüküm bulunmayan konuda delillere bakarak doğru hükme ulaşmak için bütün gücünü harcaması.",
+        "kaynakAdi": "Şâfiî, er-Risâle",
+        "kaynakUrl": "https://shamela.ws/book/8180/579"
+      },
+      {
+        "kimlik": "mucmel",
+        "terim": "Mücmel",
+        "arapca": "مجمل",
+        "kisaAciklama": "Ne kastedildiği tek başına anlaşılmayan, başka bir delilin açıklamasına ihtiyaç duyan söz.",
+        "kaynakAdi": "İbn Rüşd, Bidâyetü'l-müctehid",
+        "kaynakUrl": "https://shamela.ws/book/21739/2"
+      },
+      {
+        "kimlik": "musterek-lafiz",
+        "terim": "Müşterek lafız",
+        "arapca": "لفظ مشترك",
+        "kisaAciklama": "Birden çok ayrı anlam için kullanılan kelime. Örnek: hem âdet hem temizlik dönemi anlamına gelen “kur”.",
+        "kaynakAdi": "İbn Rüşd, Bidâyetü'l-müctehid",
+        "kaynakUrl": "https://shamela.ws/book/21739/4"
+      },
+      {
+        "kimlik": "mursel",
+        "terim": "Mürsel",
+        "arapca": "مرسل",
+        "kisaAciklama": "Tâbiînden birinin, aradaki râviyi anmadan doğrudan Hz. Peygamber'den aktardığı hadis.",
+        "kaynakAdi": "Dihlevî, el-İnsâf",
+        "kaynakUrl": "https://shamela.ws/book/422/29"
+      },
+      {
+        "kimlik": "kiyas",
+        "terim": "Kıyas",
+        "arapca": "قياس",
+        "kisaAciklama": "Hükmü bilinmeyen bir meseleye, ortak sebep veya benzerlik yüzünden hükmü bilinen meselenin hükmünü vermek.",
+        "kaynakAdi": "İbn Rüşd, Bidâyetü'l-müctehid",
+        "kaynakUrl": "https://shamela.ws/book/21739/3"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe 7 terim eklenmeli: mezhep, usul-i-fikih, ictihad, mucmel, musterek-lafiz, mursel, kiyas (kiyas teyemmum konusunda da isteniyor). Tanımlar benim ifadem; bağlantılar terimin geçtiği yerlerdir, tanımın birebir kaynağı olduğu varsayılmasın.",
+      "Mâide 6, Bakara 228 ve Âl-i İmrân 105 mealleri eklenmeli.",
+      "İlgili soru 'hadis-cesitleri' henüz yok; o konu yazılınca bağlantı çalışacak.",
+      "Şema veya şablon değişikliği gerekmedi."
+    ],
+    "dogrulama": "Son düzenlemelerden sonra: npm run denetle hatasız bitti (bu konu için yalnız eksik ilgili soru ve 7 sözlük terimi uyarısı); npm run kontrol 0 hata, 0 uyarı; sayfa HTTP 200; 360 px genişlikte taşma 0. Son görüntülerden görsel A koyu mobil ve B koyu masaüstünde, sayfa bölümlerinin de bir kısmında (1280'de 0, 3, 5; 390'da 1) incelendi, bozukluk görülmedi. Tam doğrulanmayanlar: A açık masaüstünün son görüntüsü yinelenen parçalar hâlinde bozuk çıktı. Büyük olasılıkla ekran görüntüsü aracından; ilk turdaki aynı görüntü ve sayfa-1280-0 düzgündü, yeniden çekilmedi. B açık masaüstüne yalnız son düzeltmelerden önce bakıldı; B mobil de öyle. Ekran okuyucu, klavye ve gerçek telefon denenmedi. npm run build çalıştırılmadı.",
+    "telifNotlari": [
+      "Klasik Arapça eserlerden kısa alıntılar shamela.ws dijital nüshalarından betikle alındı. Eserler kamu malı; shamela'nın site lisansı ayrıca doğrulanmadı.",
+      "Elbânî'nin Silsiletü'd-daîfe'si telifli; yalnız çok kısa alıntı ve özet var.",
+      "Modern tahkik notları kopyalanmadı; Müslim baskısındaki bir dipnot Buhârî 7352 kartında kendi ifademizle özetlendi.",
+      "Hadislerin Türkçesi editörün kendi ifadesi. Dış görsel, yazı tipi veya paket eklenmedi."
+    ]
+  },
+  "oruc": {
+    "konu": "oruc",
+    "tamamlandi": true,
+    "dosyalar": [
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/konular/oruc.md",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/components/gorsel/OrucGelisimi.astro",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/asure-ramazan-oncesi-buhari-2002.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/fidye-serbestligi-buhari-4507.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/fidye-yasli-buhari-4505.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/iftarda-uyuyan-buhari-1915.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/ramazan-geceleri-buhari-4508.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/beyaz-iplik-buhari-1917.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/yalani-birakmayan-buhari-1903.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/oruc-kalkandir-buhari-1904.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/yolculukta-oruc-buhari-1946.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/hayiz-oruc-kazasi-muslim-335.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/orucun-halleri-ebu-davud-507.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/fernando-oruc-kilo-2019.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/epidiar-2004.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/idf-dar-diyabet-ramazan-2021.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/arastirma/oruc/ (topla.mjs, uret.mjs, oku.mjs, shamela.mjs, goruntu.mjs, isler.json, isler2.json, alintilar.json, hadisler.json, arastirmalar.json, indirilen/, goruntuler/)"
+    ],
+    "ozet": "Sayfa orucun farz oluşunu Bakara 183 ve 185, “beş esas” hadisi ve icmâ ile temellendirir. Hikmetler (takva, gizli ibadet, dilin orucu, hafiften ağıra) ayrı başlıktadır. Görsel, dört durumu (sağlıklı kişi, hasta/yolcu, gücü yetmeyen yaşlı, geceler) dört aşamada izletir: Önce, Seçenek (183-184), Kesinlik (185), Kolaylık (187). Değişen kural “Değişti” etiketiyle işaretlenir. En güçlü itiraz (“Bakara 184 fidye seçeneği veriyor, demek ki zorunlu değil”) metnin içinden cevaplanır, cevabın sınırı da söylenir. Diğer itirazlar: Allah neden aç kalmamızı istesin, sağlık zararı, orucun önceki toplumlardan alındığı iddiası. Sonuç: ramazan orucu farzdır ve bunda görüş birliği vardır; ihtilaf fidye cümlesinin neshi ile gebe, emziren ve yaşlıya fidye konusundadır.",
+    "aciFarklari": [
+      "“Hükmün gelişimi” çoğunluğun anlatımıdır, tek görüş değildir. İbn Abbas (Buhârî 4505) fidye cümlesinin neshedilmediğini, yaşlılar hakkında olduğunu söyler. Hem görselin altında hem Derin'de yazıldı.",
+      "“Önce ayda üç gün oruç farzdı, sonra ramazan geldi” anlatısı yaygındır, ama Taberî bunu destekleyen kesin bir haber bulunmadığını söyler. Metinde “tartışmalı” diye geçer.",
+      "Bakara 186 hüküm getirmez (dua ayeti); görselde ayrı aşama yapılmadı, Açıklama'da “araya giren yakınlık” olarak anlatıldı.",
+      "Sağlık faydası hikmet olarak sunulmadı: Araştırma kilo ve yağ azalmasının geçici olduğunu, diyabetlilerde ise ağır kan şekeri düşmesinin ramazanda arttığını gösteriyor."
+    ],
+    "kaynakGerekli": [
+      "Konu metninde [KAYNAK GEREKLİ] bırakılmadı. Yalnız beş ayetin meali eksik (2:183-187); toplu alınacak.",
+      "Aşamalar arasında ne kadar süre geçtiği ve ramazandan önce hasta/yaşlı için hüküm olup olmadığı bulunamadı; metinde ve görselde “bulamadık” diye açıkça yazıldı.",
+      "TDV İslâm Ansiklopedisi 403 döndürdü, kullanılmadı. Farz kılınma tarihi (hicretten bir buçuk yıl sonra, şâban) yalnız ed-Dürrü'l-muhtâr/İbn Âbidîn'e dayanıyor."
+    ],
+    "ilahiyatciDikkat": [
+      "Bakara 184'te nesih mi tahsis mi: Taberî, İbn Abbas ve Kurtubî'nin uzlaştırması doğru aktarıldı mı?",
+      "Ebû Dâvûd 507 (Muâz rivayeti): Arnaût senedi zayıf, hadisi benzer rivayetle sahih sayıyor. Kartta “sahih” derecesi bu notla verildi; derece yerinde mi?",
+      "Birinci itirazda Râzî'nin, el-Esamm'ın görüşünü “zayıf değil” saydığı yazıldı (c. 5, s. 249). Râzî çoğunluğun başka görüşte olduğunu da belirtir.",
+      "Kurtubî'nin hasta hakkındaki sözü (“zararla tutabilenin tutmaması daha iyidir”) ile diğer mezheplerin ölçüleri aynı değildir; sayfada ayrıntıya girilmedi.",
+      "Gebe ve emziren için dört mezhep görüşü ile İbn Ömer/İbn Abbas'ın “yalnız fidye” görüşü. Mâlikî görüş İbn Abdülber ve İbn Rüşd'den verildi.",
+      "Buhârî 1946 çevirisindeki “(bu hâliyle)” ayracı bizim eklememizdir.",
+      "Buhârî 4508'deki “kendilerine yenik düşme” ifadesi yumuşatılmış anlam aktarımıdır. Hz. Ömer'in adının geçtiği rivayetler sayfaya alınmadı.",
+      "Kays b. Sırma'nın adı rivayetlerde farklı geçiyor; not olarak yazıldı."
+    ],
+    "terimler": [
+      {
+        "kimlik": "takva",
+        "terim": "Takva",
+        "kisaAciklama": "Allah'a karşı sorumluluk bilinciyle günahlardan ve yanlışlardan sakınmak. Bakara 183 orucun amacını bu kelimeyle bildirir.",
+        "kaynakAdi": "Kurtubî, el-Câmi' li-ahkâmi'l-Kur'ân, c. 2, s. 276",
+        "kaynakUrl": "https://shamela.ws/book/20855/748"
+      },
+      {
+        "kimlik": "fidye",
+        "terim": "Fidye",
+        "kisaAciklama": "Bir şeyin yerine verilen karşılık. Oruçta: tutulmayan her gün için bir yoksulu doyurmak.",
+        "kaynakAdi": "Taberî, Câmiu'l-beyân, c. 3, s. 180",
+        "kaynakUrl": "https://shamela.ws/book/7798/1831"
+      },
+      {
+        "kimlik": "kaza",
+        "terim": "Kaza",
+        "kisaAciklama": "Vaktinde yapılamayan ibadeti sonradan yerine getirmek. Oruçta: tutulmayan gün sayısınca başka günlerde oruç tutmak.",
+        "kaynakAdi": "Taberî, Câmiu'l-beyân, c. 3, s. 160",
+        "kaynakUrl": "https://shamela.ws/book/7798/1811"
+      },
+      {
+        "kimlik": "nesih",
+        "terim": "Nesih",
+        "kisaAciklama": "Bir hükmün sonraki bir hükümle kaldırılması. Eski âlimler kelimeyi çoğu kez hükmün kapsamını daraltma anlamında da kullanmıştır.",
+        "kaynakAdi": "Kurtubî, el-Câmi' li-ahkâmi'l-Kur'ân, c. 2, s. 289",
+        "kaynakUrl": "https://shamela.ws/book/20855/761"
+      },
+      {
+        "kimlik": "asure",
+        "terim": "Âşûrâ",
+        "kisaAciklama": "Muharrem ayının onuncu günü. Ramazan farz kılınmadan önce de oruç tutulan gündü.",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, c. 3, s. 177",
+        "kaynakUrl": "https://shamela.ws/book/8463/1136"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe takva, fidye, kaza, nesih, asure eklenmeli. “nesih” icki-yasagi konusunda da kullanılıyor; tek tanımda birleştirilmeli.",
+      "2:183-187 için meal alınmalı (scripts/meal-al.mjs).",
+      "sunnah.com artık tarayıcı doğrulaması istiyor; aşılmadı. kaynak-dogrula becerisine Buhârî için shamela 1681, Müslim için 1727, Ebû Dâvûd (Arnaût) için 117359 eklenmesi yararlı olur.",
+      "Şema, simge veya belirteç değişikliği gerekmiyor."
+    ],
+    "dogrulama": "npm run denetle: hata yok; oruç için yalnız “terim sözlükte yok” uyarıları (5 terim). npm run kontrol: 0 hata, 0 uyarı. Bundan sonra bir cümle düzeltildi (araştırma ölçümleri “eski hâline dönmüş ya da yaklaşmıştır”); ardından denetle hatasız geçti, sayfa 200 döndü, kontrol yeniden çalıştırılmadı. Özet 62 kelime. Görselin a/b × açık/koyu × 390/1280 için 8 görüntüsü alındı; bunların 4'ü açılıp bakıldı (a-açık-390, a-koyu-1280, b-koyu-390, b-açık-1280). Ayrıca sayfanın üstü, delil, itiraz, derin ve son bölümlerine bakıldı. Taşma ya da okunmayan renk görülmedi. 360 px'de yatay taşma 0; son aşamada ileri düğmesi kapanıyor, odak kaybolmuyor. Hikmet bölümüne ve Derin'in son bölümlerine görüntüyle bakılmadı; ekran okuyucu, JS kapalı hâl ve hareket azaltma denenmedi. Arapça alıntılar ve hadisler shamela.ws'den betikle kopyalandı, basılı nüshayla karşılaştırılmadı. Üç tıp çalışmasının yalnız PubMed özetleri okundu, tam metinleri okunmadı. Canlı derleme (build) çalıştırılmadı.",
+    "telifNotlari": [
+      "Klasik eserler (Taberî, Kurtubî, Râzî, İbn Kesîr, İbn Kudâme vb.) telifsiz; shamela.ws'deki çağdaş tahkikli baskılardan kısa alıntılar yapıldı. Tahkik dipnotları kopyalanmadı, yalnız Arnaût'un Ebû Dâvûd 507 hükmü özetlendi.",
+      "Hadis Türkçeleri özgün anlam aktarımıdır (editor-meali).",
+      "Fernando 2019, EPIDIAR 2004 ve IDF-DAR 2021: yalnız PubMed özetlerinden bir iki cümlelik İngilizce alıntı ve kendi özetimiz. EPIDIAR ve IDF-DAR telifli yayınlardır.",
+      "Görsel tamamen özgün HTML/CSS'tir; dış görsel, ses veya yazı tipi eklenmedi."
+    ]
+  },
+  "deve-idrari": {
+    "konu": "deve-idrari",
+    "tamamlandi": true,
+    "dosyalar": [
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/konular/deve-idrari.md",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/components/gorsel/OGunBugun.astro",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/ureyneliler-buhari-233.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/ureyneliler-sut-istedi-buhari-3018.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/ureyneliler-yalniz-sut-buhari-5685.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/ureyneliler-goz-kisas-muslim-1671.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/zerebe-ahmed-2677.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/el-mecmu.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/zadul-mead.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/mukaddime-ibn-haldun.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/dso-mers-bilgi-notu.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/dso-mers-salgin-haberi-2025.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/emhj-deve-idrari-2023.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/farag-mers-idrar-2019.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/deve-idrari/ (shamela.mjs, ara.mjs, ayikla.mjs, uret.mjs, isler.mjs, isler.json, hadisler.json, fikih.json, saglik.json, ara çıktı metinleri, indirilen/, goruntuler/)"
+    ],
+    "ozet": "Sayfa Ureyneliler olayını Buhârî ve Müslim rivayetleriyle anlatır. Hastalanan küçük bir göçebe gruba develerin sütünden ve idrarından içmeleri söylenmiştir; bir tarikte yalnız süt geçer, idrarın geçtiği tarikler de sahihtir. Deve idrarının eski tıptaki yeri Zührî, İbnü'l-Münzir ve İbn Kayyim'in İbn Sînâ'dan nakliyle gösterilir. Mezheplerin temizlik ve tedavi görüşleri ayrı ayrı verilir. Sonuç: hadis herkese verilmiş bir reçete değildir ve bugün içilmemelidir. Bu uyarı özette, görselin her zaman görünen kutusunda ve ayrı bir bölümde yer alır. Dayanağı Dünya Sağlık Örgütü'nün \"people should avoid drinking raw camel milk or camel urine\" ifadesi ve yarar görülmeyen 20 hastalık klinik gözlemdir.",
+    "aciFarklari": [
+      "Dünya Sağlık Örgütü'nün uyarısı iki farklı kapsamda geçiyor. Aralık 2025 salgın duyurusu genel olarak 'people should avoid' der; Aralık 2026 bilgi notu aynı uyarıyı ağır hastalık riski yüksek olanlar için yapar. İkisi de ayrı ayrı yazıldı.",
+      "MERS'in idrarla bulaştığı kanıtlanmış değil. Örgüt 'possibly indirectly' der; 2019 tarihli bir araştırma mektubu enfekte develerin idrarında virüs RNA'sı bulamadığını bildirir. Sayfa uyarının ihtiyata dayandığını açıkça söyler.",
+      "'Yalnız süt içtiler' savunması kaynaklarla uyuşmuyor. Kâsânî, Katâde'nin yalnız sütü zikrettiğini söyler; oysa Buhârî 5686'daki Katâde rivayetinde süt ve idrar birlikte geçer. Bu çelişki Hanefî görüşünde belirtildi."
+    ],
+    "kaynakGerekli": [
+      "Benim yazdığım metinde [KAYNAK GEREKLİ] yok. Yalnız Mâide 33'ün altında şablonun 'meal henüz eklenmedi' işareti görünüyor; meal toplu alınınca kalkmalı.",
+      "Bulunamadı, metne yazılmadı: Diyanet / Din İşleri Yüksek Kurulu'nun bu konudaki bir kararı.",
+      "İbn Sînâ'nın el-Kānûn metni açılamadı; sözü İbn Kayyim'in nakliyle verildi ve bu metinde belirtildi.",
+      "Farag ve ark. 2019 mektubunun tam metni açılamadı; yalnız başlık ve künye sayfasına dayanıldı."
+    ],
+    "ilahiyatciDikkat": [
+      "Peygamberimizin tıp tavsiyelerinin vahiy olup olmadığı: İbn Haldûn (vahiy değil, âdet) ile İbn Kayyim (vahiyden) karşı karşıya verildi. Birinci itirazın cevabı İbn Haldûn'un görüşüyle başlıyor; denge kontrol edilmeli.",
+      "Hanefî görüşü: Ebû Hanîfe tedavide izin vermez, Ebû Yûsuf tedavi için verir, Muhammed mutlak caiz görür. Reddü'l-muhtâr'da fetvanın ilk ikisinin necislik görüşüne göre olduğu da yazar; sayfaya alınmadı, eklenmesi değerlendirilebilir.",
+      "Ahmed 2677 ('deve idrarında şifa vardır') tartışmalı: Arnaût bu isnadı zayıf, rivayeti hasen li-gayrihî sayar; Elbânî zayıf sayar. Elbânî'nin hükmü Arnaût'un naklinden alındı, kendi eserinden doğrulanmadı.",
+      "Olayın sonundaki ağır ceza (kısas mı, neshedilmiş mi) Derin katmanında kısaca anlatıldı; hassas bir bölüm. Susuz bırakılma tartışmasına ayrıca girilmedi, yalnız hadis metninde geçiyor.",
+      "'Temiz sayılması sağlığa zararsız olduğunu göstermez', 'hadis bugünün hastasına reçete olmaz' ve 'bu ölçü bizi hekime götürür' cümleleri sitenin çıkarımıdır. Yalnız sonuncusu metinde sitenin yorumu olarak işaretlendi."
+    ],
+    "terimler": [
+      {
+        "kimlik": "necis",
+        "terim": "Necis",
+        "kisaAciklama": "Dinen kirli sayılan şey. Bedene, elbiseye veya namaz yerine bulaşınca temizlenmesi gerekir.",
+        "kaynakAdi": "Kâsânî, Bedâi'u's-sanâi', c. 1, s. 61 (kullanımdan çıkarıldı; sözlük tanımı değil)",
+        "kaynakUrl": "https://shamela.ws/book/8183/60"
+      },
+      {
+        "kimlik": "tibb-i-nebevi",
+        "terim": "Tıbb-ı nebevî",
+        "kisaAciklama": "Hz. Peygamber'den aktarılan sağlık ve tedavi tavsiyeleri. Bunların vahye mi, dönemin tecrübesine mi dayandığı tartışılmıştır.",
+        "kaynakAdi": "İbn Haldûn, Mukaddime, c. 1, s. 651 (karşı görüş: İbn Kayyim, Zâdü'l-meâd, c. 4, s. 33)",
+        "kaynakUrl": "https://shamela.ws/book/12320/649"
+      },
+      {
+        "kimlik": "musle",
+        "terim": "Müsle",
+        "kisaAciklama": "Bir insanın bedenine işkence edip organlarını kesmek. Hz. Peygamber'in bunu yasakladığı rivayet edilir.",
+        "kaynakAdi": "İbn Hacer, Fethu'l-bârî, c. 1, s. 341 (yasak için; tanım cümlesi kullanımdan çıkarıldı)",
+        "kaynakUrl": "https://shamela.ws/book/1673/827"
+      },
+      {
+        "kimlik": "kisas",
+        "terim": "Kısas",
+        "kisaAciklama": "Öldürme veya yaralama suçunda suçluya, yaptığının dengiyle karşılık verilmesi.",
+        "kaynakAdi": "Nevevî, Şerhu Sahîhi Müslim, c. 11, s. 153 (kullanımdan çıkarıldı; sözlük tanımı değil)",
+        "kaynakUrl": "https://shamela.ws/book/1711/2496"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe necis, tibb-i-nebevi, musle ve kisas eklenmeli. Tanımlar klasik metinlerdeki kullanıma dayanıyor; bir sözlük veya ıstılah kaynağıyla güçlendirilmesi iyi olur.",
+      "İlgili sorulardan murted ve hadis-cesitleri son denetimde henüz yoktu; şablon yerlerini başka konularla dolduruyor. O sayfalar yazılınca kendiliğinden düzelmeli.",
+      "Mâide 33 (5:33) meali toplu alıma eklenmeli.",
+      "LISANSLAR.md'ye WHO ve EMHJ'den yalnız kısa İngilizce alıntı kullanıldığı yazılabilir.",
+      "ahmed.yaml, buhari.yaml ve muslim.yaml künyeleri sunnah.com'a bağlı; bu sayfadaki metinler shamela.ws baskılarından alındı. Künyelere baskı bilgisi eklenmesi düşünülebilir."
+    ],
+    "dogrulama": "npm run kontrol: 0 hata, 0 uyarı. npm run denetle: bu konudan hata yok; yalnız iki ilgili sorunun henüz bulunmadığı uyarısı ve sözlükte olmayan terimler var. Özet 80 kelime sınırını betikte geçti. Arapça ve İngilizce alıntılar indirilen sayfalardan betikle kopyalandı.\n\nEkran görüntüleri: A ve B tasarımı, açık ve koyu tema, 390 ve 1280 px çekildi. Açıp baktıklarım: a-acik-390, a-koyu-390, b-acik-1280, b-koyu-1280, etkileşimli a-acik-390 ve b-koyu-1280, 360 px üst bölüm, b-acik-390 açıklama başı, hikmet/itiraz ve sayfa sonu, a-koyu-1280 hikmet, derin ve ceza bölümleri. 360 px'te yatay taşma 0 ölçüldü. Düzeltme gerektiren bir düzen sorunu görmedim.\n\nAçıp bakmadıklarım: a-acik-1280, b-acik-390 ve b-koyu-390 üst görüntüleri, a-koyu-1280-aciklama ve b-acik-390-derin. Yapılmayanlar: klavye ve ekran okuyucu denemesi, JavaScript kapalı deneme, Lighthouse, canlı derleme. Etkileşimli iki görüntü renk geçişi bitmeden çekildiği için düğme renkleri soluk; seçili düğmenin son hâli ayrıca çekilmedi. Bir kartta 'sanıyordu' ifadesi sonradan 'olduğuna inanıyordu' yapıldı; eski görüntülerin bazılarında ilk hâli görünür.",
+    "telifNotlari": [
+      "Klasik Arapça eserler (Buhârî, Müslim, Müsned, Fethu'l-bârî, Bedâi', el-Mecmû', el-Muğnî, el-Müdevvene, Bidâye, Reddü'l-muhtâr, Zâdü'l-meâd, Mukaddime) kamu malıdır; shamela.ws dijital kopyasından kısa alıntılandı, basılı nüshayla karşılaştırılmadı.",
+      "Şuayb el-Arnaût'un Müsned tahkikindeki hükmü çağdaş ve telifli olduğundan yalnız özetlendi.",
+      "Dünya Sağlık Örgütü sayfalarından kendi cümlemizle özet ve bir iki cümlelik İngilizce alıntı kullanıldı. Bu sayfaların lisans koşulu ayrıca kontrol edilmedi.",
+      "EMHJ 2023 makalesi CC BY-NC-SA 3.0 IGO lisanslı (sayfasında yazıyor); yalnız özet ve kısa alıntı kullanıldı.",
+      "Farag ve ark. 2019: yalnız başlık alıntılandı.",
+      "Yeni font, ses veya görsel eklenmedi; görsel bileşenin CSS/SVG'si bu iş için yazıldı.",
+      "arastirma/deve-idrari/indirilen/ içindeki tam web sayfaları telifli olabilir. Depo herkese açık olacağı için bu klasör yayına (commit) alınmamalı."
+    ]
+  },
+  "murted": {
+    "konu": "murted",
+    "tamamlandi": true,
+    "dosyalar": [
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\konular\\murted.md",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\components\\gorsel\\MurtedGorusKartlari.astro",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\dinini-degistiren-buhari-6922.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\uc-sey-disinda-buhari-6878.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\savasa-cikan-ebu-davud-4353.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\savasta-kadin-cocuk-buhari-3015.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\bedevi-biat-buhari-1883.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\muaz-ebu-musa-buhari-6923.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\hristiyanliga-donen-katip-buhari-3617.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\ibn-ebi-serh-ebu-davud-4358.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\el-mebsut.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\fethul-kadir.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\es-sarimul-meslul.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\musannef-abdurrezzak.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\karadavi-ridde.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\ince-irtidat-tubitak.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\irmakli-irtidat-2021.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\murted\\kaynaklar.json",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\murted\\ayikla.mjs",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\murted\\uret.mjs",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\murted\\goruntuler"
+    ],
+    "ozet": "Sayfa \"incelemede\" durumunda hazır. İçinde 61 kelimelik özet, 5 ayet grubu, 5 delil adımı, ayrı başlıkta 3 hikmet, 3 itiraz ve cevap, 2 açıklama ve 3 derin bölüm var. 4 tefsir, 4 mezhep ve 5 ayrı görüş sahiplerine atfedildi; site kendi hükmünü vermiyor. Görselde dört görüş kartı var. Beş düğme (dört soru ve \"Hepsini göster\") kartların cevabını değiştiriyor; altında \"Bu soru kimin hakkında değil?\" bölümü duruyor. Hiç Müslüman olmamış ateistin mürted sayılmadığı özette, görselde ve açıklamada; kimsenin kendi başına ceza veremeyeceği özette ve açıklamada yazıyor.",
+    "aciFarklari": [
+      "Hanefîlerin savaş gerekçesi, savaşmayan erkeğin bırakıldığı anlamına gelmiyor. Dönüşünde direnen erkek yine öldürülür (Serahsî 10/110-111). Savaşamayacak durumdakiler için mezhep içinde iki görüş var.",
+      "Kadın istisnası serbest bırakmak değil. Kâsânî (7/135), Müslüman oluncaya ya da ölünceye kadar hapsedileceğini yazar; Kerhî buna dayak ekler.",
+      "\"Hiç Müslüman olmamış ateist mürted değildir\" kaynaklarda destekleniyor (İbn Kudâme 9/3). Müslüman ailede doğup sonra inanmayanın durumu ise ayrı tartışılıyor; sayfaya eklendi.",
+      "İbn Teymiyye'nin \"yalın / saldırılı dönme\" ayrımı, tövbenin cezayı düşürüp düşürmediği hakkında. Yalın dönen de direnirse öldürülür der; ayrım çağdaş görüşe delil gibi sunulmadı.",
+      "Ebû Dâvûd 4353'teki \"savaş açarak çıkan\" ifadesini Arnaût tek râvinin alışılmadık aktarımı sayıyor. Kesin delil gibi sunulmadı.",
+      "\"Hz. Peygamber yalnız dinden döndü diye kimseyi öldürtmedi\" sözü tartışmalı. Lehte ve aleyhte rivayetler birlikte verildi.",
+      "İbn Hacer, hadisteki \"topluluğu terk eden\" ifadesini ayrı şart değil, dinden dönmenin açıklaması sayıyor (12/201).",
+      "Reşîd Rızâ, Kur'an'da öldürme hükmü bulunmadığını yazarken sahih hadisin ve çoğunluğun öldürme yönünde olduğunu kabul ediyor. İki yönü de aktarıldı.",
+      "Çağdaş görüşün \"kimseyle savaşmıyorsa ceza sebebi oluşmaz\" sonucu, Dârü'l-İftâ metninin açık cümlesi değil, açıklamasından çıkan sonuç. Kartta böyle belirtildi."
+    ],
+    "kaynakGerekli": [
+      "Hz. Ömer'in \"onları hapsederdim\" rivayetinin (Abdürrezzâk 9/344, no. 19895) sıhhat hükmü. Sayfada [KAYNAK GEREKLİ] yazıyor.",
+      "Din İşleri Yüksek Kurulu'nun resmî kararına ulaşılamadı. Yalnız üye Mustafa Irmaklı'nın kişisel makalesi kullanıldı ve sayfada bu belirtildi.",
+      "Şeltût'un kitabı doğrudan açılmadı. Sözü Mısır Dârü'l-İftâsı'nın 4435 no.lu yazısından aktarıldı ve sayfada belirtildi.",
+      "TDV İslâm Ansiklopedisi, sunnah.com ve Pew 403 verdi, kullanılmadı. Bugün bu cezayı uygulayan ülkelerin sayısı bu yüzden yazılmadı.",
+      "\"icma\" terimi için açılmış bir tanım kaynağı yok."
+    ],
+    "ilahiyatciDikkat": [
+      "Sayfanın genel dengesi ve üç itirazın cevapları. İlk itirazda \"İki tarafın da cevaplaması gereken bir soru kalır\" denerek soru açık bırakıldı.",
+      "\"Bazı eski metinler, izinsiz davranan kişiye kısas gerekmediğini söyler\" cümlesi. Hemen ardından bunun izin olmadığı ve bugün cinayet sayıldığı yazıyor; kalıp kalmayacağına ilahiyatçı karar vermeli.",
+      "Bakara 256 hakkındaki görüşler: İbn Kesîr, Taberî ve hükmünün kaldırıldığı görüşünün aktarımı.",
+      "İbn Abbas'ın mürted kadın hakkındaki görüşü iki farklı biçimde aktarılıyor (Fethu'l-kadîr 6/72, Fethu'l-Bârî 12/272).",
+      "Nehaî ve Sevrî'nin \"sürekli tövbeye çağrılır\" sözünün kapsamı. İbn Kudâme \"hiç öldürmemek\" diye anlar, İbn Hacer tekrar tekrar dönenlerle sınırlar. Nehaî'nin kadın hakkındaki görüşü de aktarımlarda farklı.",
+      "Hadis Türkçeleri sitenin kendi ifadesi; özellikle Buhârî 6922, 6878 ve Ebû Dâvûd 4353.",
+      "Ebû Dâvûd 4353'ün derecesi \"belirtilmemiş\" bırakıldı, yanına Arnaût'un notu yazıldı.",
+      "Şablondaki sabit \"Hikmeti: bu hüküm neyi gözetir?\" başlığı bu konuda cezayı savunuyor gibi okunabilir."
+    ],
+    "terimler": [
+      {
+        "kimlik": "murted",
+        "terim": "Mürted",
+        "kisaAciklama": "İslam'ı kabul ettikten sonra ondan dönen kişi. Hiç Müslüman olmamış kimse mürted sayılmaz.",
+        "arapca": "مرتد",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, 9/3",
+        "kaynakUrl": "https://shamela.ws/book/8463/3917"
+      },
+      {
+        "kimlik": "irtidat",
+        "terim": "İrtidat (ridde)",
+        "kisaAciklama": "Müslüman birinin bilerek ve isteyerek dinden dönmesi. Baskı altında söylenen söz irtidat sayılmaz.",
+        "arapca": "ردة",
+        "kaynakAdi": "Kâsânî, Bedâi'u's-sanâi', 7/134",
+        "kaynakUrl": "https://shamela.ws/book/8183/1865"
+      },
+      {
+        "kimlik": "istitabe",
+        "terim": "İstitâbe",
+        "kisaAciklama": "Dinden dönen kişiyi tövbeye ve İslam'a geri çağırmak; bunun için ona süre tanımak.",
+        "arapca": "استتابة",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, 9/4",
+        "kaynakUrl": "https://shamela.ws/book/8463/3918"
+      },
+      {
+        "kimlik": "had",
+        "terim": "Had",
+        "kisaAciklama": "Miktarı dinî metinlerle belirlenmiş sabit ceza.",
+        "arapca": "حد",
+        "kaynakAdi": "İrfan İnce, İrtidat, TÜBİTAK Ansiklopedi (Habertürk aktarımı)",
+        "kaynakUrl": "https://www.haberturk.com/tubitak-ansiklopedi/irtidat-nedir"
+      },
+      {
+        "kimlik": "tazir",
+        "terim": "Ta'zîr",
+        "kisaAciklama": "Miktarı sabit olmayan, belirlenmesi yetkili makama bırakılan ceza.",
+        "arapca": "تعزير",
+        "kaynakAdi": "İrfan İnce, İrtidat, TÜBİTAK Ansiklopedi (Habertürk aktarımı)",
+        "kaynakUrl": "https://www.haberturk.com/tubitak-ansiklopedi/irtidat-nedir"
+      },
+      {
+        "kimlik": "zindik",
+        "terim": "Zındık",
+        "kisaAciklama": "Dışarıdan Müslüman görünüp inkârını gizleyen kişi.",
+        "arapca": "زنديق",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, 9/6-7",
+        "kaynakUrl": "https://shamela.ws/book/8463/3920"
+      },
+      {
+        "kimlik": "icma",
+        "terim": "İcmâ",
+        "kisaAciklama": "[KAYNAK GEREKLİ] Bu konu için tanım kaynağı açılmadı; teyemmüm konusu da aynı terimi kullanıyor.",
+        "arapca": "إجماع",
+        "kaynakAdi": "[KAYNAK GEREKLİ]",
+        "kaynakUrl": ""
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe 7 terim eklenmeli: murted, irtidat, istitabe, had, tazir, zindik, icma. had zina ile, icma teyemmüm ile ortak.",
+      "ilgili alanındaki hadis-cesitleri ve peygamberligin-delilleri konuları henüz yok. Yazılınca kimlikleri aynı olmalı; mezhepler için uyarı çıkmadı.",
+      "Hikmet bölümünün sabit başlığı ve alt notu konuya göre değiştirilebilse iyi olur.",
+      "Ayet meallerinde \"Bu ayetin meali henüz eklenmedi\" yazıyor: 2:217, 3:86-89, 2:256, 4:89-90, 16:106. Meal betiği bu ayetler için de çalıştırılmalı.",
+      "el-umm kaynağı başka ajanın dosyası; aynı baskı olduğu için değiştirilmeden kullanıldı."
+    ],
+    "dogrulama": "ayikla.mjs: 76/76 alıntı indirilen sayfalardan betikle çıkarıldı. npm run kontrol: 0 hata, 0 uyarı. npm run denetle: bu konu için yalnız henüz yazılmamış 2 ilgili soru ve 7 sözlük terimi listelendi; diğer konulara ait satırlara dokunulmadı. Sayfa yerel sunucuda açılıyor. Görselin a/b tasarım, açık/koyu tema, 390/1280 genişlikte 8 ekran görüntüsü alındı, 4'ü açılıp incelendi. Sayfanın tamamı görüntülendi ama yalnız bir kısmı gözle incelendi; Derin bölümünün görünümüne bakılmadı, metni okundu. 360px'te taşma yok. Düğmeler en az 44px; tek soru seçilince 4, \"Hepsini göster\" ile 16 cevap görünüyor; ekran okuyucu duyurusu doluyor. Denenmedi: gerçek klavye gezinmesi, JavaScript kapalı görünüm (kod buna göre yazıldı), gerçek ekran okuyucu ve npm run build. Ekran görüntülerinden sonra iki cümle kaynağa göre yumuşatıldı; içerik yeniden üretildi, denetimler tekrarlandı.",
+    "telifNotlari": [
+      "Klasik Arapça eserlerden kısa alıntılar shamela.ws sayfalarından betikle alındı ve bağlantı verildi.",
+      "Çağdaş kaynaklar (Mısır Dârü'l-İftâsı, IslamOnline/Karadâvî, TÜBİTAK Ansiklopedi/Habertürk, Irmaklı'nın DergiPark makalesi) kendi cümlelerimizle özetlendi, yalnız kısa alıntılar gösteriliyor.",
+      "Hadis Türkçeleri sitenin kendi ifadesidir (editor-meali).",
+      "Yeni yazı tipi, ses, resim veya paket eklenmedi. Görsel yalnız metin ve CSS'ten oluşuyor.",
+      "arastirma/murted/indirilen/ içinde indirilen sayfalar ve telifli makalenin PDF'i var. Depo herkese açılmadan önce bu klasörün dışarıda kaldığı kontrol edilmeli."
+    ]
+  },
+  "miras": {
+    "konu": "miras",
+    "tamamlandi": true,
+    "dosyalar": [
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\konular\\miras.md",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\components\\gorsel\\MirasPaylari.astro",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\diyk-miras-fetvalari.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\diyanet-hutbe-miras.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\islamonline-miras.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\hrw-tunus-2018.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\legal-agenda-misir.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\sad-kizlari-miras-tirmizi-2092.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\cabir-miras-sorusu-buhari-4577.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\eski-miras-duzeni-buhari-4578.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\paylari-sahiplerine-buhari-6732.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\kiz-torun-kiz-kardes-buhari-6736.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\cocuklar-arasinda-adalet-buhari-2587.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\miras\\kaynaklar.json",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\miras\\ayikla.mjs",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\miras\\uret.mjs",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\miras\\goruntuler\\"
+    ],
+    "ozet": "\"Mirasta paylar neden farklı?\" sayfası hazır, her şey \"incelemede\". Özet 63 kelime. Delil (Nisâ 7, 11, 12, 176) ile hikmet ayrı başlıklarda. Üç itiraz cevaplandı: kadın bugün çalışıyor; \"30'a 4\" sayımı yanıltıcı; payların toplamı bütünü aşıyor (avl). Derin katmanda dört tefsir, dört mezhebin görüşü, koca-anne-baba meselesi, bağış ve vasiyet, savunulmayan eski gerekçeler ve Türk yasası var. Görselde seçilebilen dokuz aile örneği \"erkek fazla / eşit / kadın fazla / âlimler ayrılıyor\" diye gruplu ve hepsi kaynaklı. İlgili sorular: cok-eslilik, peygamberin-evlilikleri, mezhepler.",
+    "aciFarklari": [
+      "Ayet, farkın gerekçesi olarak nafakayı anmıyor; bu âlimlerin hikmet açıklamasıdır ve metinde açıkça böyle yazıldı.",
+      "'Kadın 30'dan çok durumda eşit ya da fazla, yalnız 4'te az alır' sayımı Salâhuddin Sultan'a ait; yalnız IslamOnline aktarımından görüldü, asıl çalışma görülmedi. Sayfa durum sayısının sıklık olmadığını, aynı derecedeki oğul-kız ve karı-kocada oranın 2:1 olduğunu söylüyor.",
+      "Kadının fazla aldığı örneklerin çoğu farklı yakınlık derecelerini karşılaştırıyor (kız ile amca gibi); bu da yazıldı.",
+      "Câbir hadisinin (Buhârî 4577) Nisâ 11'in iniş sebebi olmasına İbn Kesîr itiraz ediyor, Nisâ 176'ya daha uygun buluyor.",
+      "Avl çözümü ayette yok, sahâbe içtihadıdır; açıkça yazıldı.",
+      "Kullanıcının notu 'kadının erkekle eşit veya fazla aldığı' yerinde kesikti; o yönde tamamlandı. İstenen ayetlere Nisâ 7 eklendi."
+    ],
+    "kaynakGerekli": [
+      "Metinde elle konmuş [KAYNAK GEREKLİ] yok; yalnız 4:7, 4:11, 4:12 ve 4:176 için otomatik 'meal eksik' uyarısı çıkıyor."
+    ],
+    "ilahiyatciDikkat": [
+      "Görseldeki dokuz paylaşım ve özellikle koca-anne-baba örneği: çoğunluk ile İbn Abbas görüşü ve İbn Kudâme'nin 'icma olmasaydı delil İbn Abbas'la olurdu' anlamındaki sözü.",
+      "Avl anlatımı ve İbn Abbas'ın karşı görüşü.",
+      "Red ve müşterike (öz kardeşlerin ana bir kardeşlere ortak olması) hakkındaki dört mezhep özeti; Şâfiîlerde sonraki âlimlerin fetvası.",
+      "'Mirasçılar rızayla diledikleri gibi, dolayısıyla eşit de bölüşebilir': ilk kısım Diyanet'in 6 Aralık 2024 hutbesinden, 'eşit de' çıkarımı bize ait.",
+      "'Fıkıhta yük hâlâ erkekte' cevabı ve bu cevabın sınırının yazılış biçimi.",
+      "'Savunmayacağımız gerekçeler' bölümü: Râzî'nin kadının aklı ve malı kullanması hakkındaki sözlerine mesafe konuyor.",
+      "Bağışta eşitlik (Din İşleri Yüksek Kurulu) ile İbn Kudâme'nin 2:1 tercihi yan yana verildi.",
+      "Tirmizî 2092 yalnız İbn Akîl yoluyla geliyor; Tirmizî hasen-sahih diyor, Arnaût isnadı hasen sayılmaya elverişli buluyor. Ebû Dâvûd 2891'deki isim hatası notta belirtildi.",
+      "Hadislerin Türkçesi sitenin kendi ifadesidir; Arapçasıyla karşılaştırılmalı.",
+      "Elmalılı alıntılarında OCR bozuklukları elle düzeltildi; basılı nüshayla karşılaştırılmalı.",
+      "Ahmed 14798, Müslim 1623 ve İbn Mâce 2720 numaraları ikinci elden (Arnaût notu ve Diyanet sayfası).",
+      "Tunus 2018 tasarısı ve Türk Medenî Kanunu ile dinî payların farkı anlatılıyor; üslup kontrol edilmeli."
+    ],
+    "terimler": [
+      {
+        "kimlik": "feraiz",
+        "terim": "Ferâiz",
+        "kisaAciklama": "Mirastaki belirli paylar ve bu payları inceleyen ilim.",
+        "kaynakAdi": "İbn Âbidîn, Reddü'l-muhtâr, c. 6, s. 758",
+        "kaynakUrl": "https://shamela.ws/book/21613/4200"
+      },
+      {
+        "kimlik": "asabe",
+        "terim": "Asabe",
+        "kisaAciklama": "Belirli bir payı olmayan, pay sahiplerinden kalanı alan mirasçı.",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, c. 6, s. 269",
+        "kaynakUrl": "https://shamela.ws/book/8463/2591"
+      },
+      {
+        "kimlik": "nafaka",
+        "terim": "Nafaka",
+        "kisaAciklama": "Kişinin bakmakla yükümlü olduklarına yiyecek, giyecek gibi geçim borcu.",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, c. 8, s. 195",
+        "kaynakUrl": "https://shamela.ws/book/8463/3571"
+      },
+      {
+        "kimlik": "avl",
+        "terim": "Avl",
+        "kisaAciklama": "Payların toplamı malı aşınca herkesin payının orantılı olarak azaltılması.",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, c. 6, s. 282",
+        "kaynakUrl": "https://shamela.ws/book/8463/2604"
+      },
+      {
+        "kimlik": "red",
+        "terim": "Red",
+        "kisaAciklama": "Kalanı alacak asabe yoksa, paylardan artan malın eşler dışındaki pay sahiplerine oranla geri verilmesi.",
+        "kaynakAdi": "İbn Kudâme, el-Muğnî, c. 6, s. 295",
+        "kaynakUrl": "https://shamela.ws/book/8463/2617"
+      },
+      {
+        "kimlik": "kelale",
+        "terim": "Kelâle",
+        "kisaAciklama": "Geride çocuğu ve babası olmayan kişi; böyle birinin mirasçıları için de kullanılır.",
+        "kaynakAdi": "İbn Kesîr, Tefsîr, c. 2, s. 230",
+        "kaynakUrl": "https://shamela.ws/book/8473/1012"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe altı terim eklenmeli: feraiz, asabe, nafaka, avl, red, kelale. Arapça yazımları elle yazılmasın diye boş bırakıldı.",
+      "4:7, 4:11, 4:12 ve 4:176 için meal gerekli.",
+      "İsteğe bağlı: B tasarımının koyu temasında iki veri rengi (açık mavi ve turkuaz) birbirine yakın. Şekil ve etiket ayırt ettiriyor, ama daha ayrık bir renk belirteci iyi olur.",
+      "Şema değişikliği gerekmiyor."
+    ],
+    "dogrulama": "Yapılanlar: Üretici, görseldeki her örnekte payların toplamının bütüne eşit olduğunu denetliyor; geçti. `npm run denetle` miras için yalnız sözlükte olmayan altı terimi bildiriyor. `npm run kontrol` 0 hata, 0 uyarı. Sayfa HTTP 200. Ekran görüntüleri: görsel A tasarımında 390 (açık, koyu), B tasarımında 1280 (açık, koyu) ve 390 koyu olarak görüldü; sayfanın geri kalanının çoğu A açık 1280'de görüldü. 360 piksel genişlikte B açık temada, açılır bölümler açıkken belge genişliği 360 ölçüldü, taşma yok. Son bakışta Tirmizî 2092'nin Arapçasında yetim bir tırnak işareti bulundu (açılışı kesimin dışında kalmıştı); çıkarma betiğinde düzeltildi, dosya yeniden üretildi ve denetimler yinelendi. Bu düzeltmeden sonra yeni ekran görüntüsü alınmadı.\n\nYapılmayanlar: `npm run build`, JavaScript kapalı görünüm, klavye testi ve Lighthouse çalıştırılmadı. Görselin A tasarımı 1280 ve B açık 390 görüntüleri ile sayfa-0, 2, 4, 5 görüntüleri açılıp bakılmadı; sayfanın metin bölümleri koyu temada gözle incelenmedi. sunnah.com engellediği için hadis metinleri Şâmile baskılarından alındı. TDV maddeleri açılıp okunmadı; kaynaklar.json'daki 'erişime kapalıydı' notu benim denememe değil, başka bir ajanın 403 kaydına dayanıyor. mevzuat.gov.tr açılmadı, kanun metni bir hukuk bürosunun sitesinden okundu.",
+    "telifNotlari": [
+      "Klasik Arapça eserler telifsiz; Şâmile baskılarından kısa alıntı yapıldı.",
+      "Elmalılı (ö. 1942) alıntıları kısa; archive.org kopyasından alındı, basılı nüshayla karşılaştırılmadı.",
+      "Diyanet, Din İşleri Yüksek Kurulu, Human Rights Watch, Legal Agenda ve IslamOnline özetlendi; yalnız kısa, kaynaklı alıntı var.",
+      "Mısır'daki %95,5 oranının asıl araştırması görülmedi; sayfada da böyle yazıyor.",
+      "Türk Medenî Kanunu maddeleri kanun metnidir.",
+      "Hadis Türkçeleri editor-meali. Dışarıdan görsel, yazı tipi veya veri eklenmedi."
+    ]
+  },
+  "duzen-ve-kaos": {
+    "konu": "duzen-ve-kaos",
+    "tamamlandi": true,
+    "dosyalar": [
+      "src/content/konular/duzen-ve-kaos.md",
+      "src/components/gorsel/CiftSarkac.astro",
+      "src/content/kaynaklar/el-iktisad.yaml",
+      "src/content/kaynaklar/tehafutul-felasife.yaml",
+      "src/content/kaynaklar/tehafutut-tehafut.yaml",
+      "src/content/kaynaklar/der-u-tearuz.yaml",
+      "src/content/kaynaklar/bishop-chaos.yaml",
+      "src/content/kaynaklar/shinbrot-1992.yaml",
+      "src/content/kaynaklar/laskar-2013.yaml",
+      "src/content/kaynaklar/laskar-gastineau-2009.yaml",
+      "src/content/kaynaklar/davis-hamdan-2015.yaml",
+      "src/content/kaynaklar/murphy-cooksey-2017.yaml",
+      "src/content/kaynaklar/webb-2011.yaml",
+      "src/content/kaynaklar/wilczynska-2020.yaml",
+      "src/content/kaynaklar/hume-diyaloglar.yaml",
+      "src/content/kaynaklar/sep-teleolojik.yaml",
+      "src/content/kaynaklar/sep-ince-ayar.yaml",
+      "arastirma/duzen-ve-kaos/ (alintilar.json, ayikla.mjs, uret.mjs, benzetim.mjs, metin.mjs, ara.mjs, isler.mjs, isler.json, isler2.json, indirilen/, goruntuler/)"
+    ],
+    "ozet": "Sayfa \"ikisi bir arada\" cevabını verir. Ölçebildiğimiz kadarıyla doğa uzakta ve geçmişte de aynı yasalarla işliyor. Bilimdeki kaos yasasızlık değil, yasaya uyan ama küçük farkları hızla büyüten davranıştır (çift sarkaç, hava modeli, Güneş sistemi). Nizam delili Gazzâlî ve Râzî'nin kurduğu biçimiyle dört adımda anlatılır. Hikmet ayrı başlıktadır. Dört itiraz (Hume, evrim, çoklu evren, kusur ve felaketler) cevaplanır, cevapların sınırı da söylenir. Derin katmanda Gazzâlî ile İbn Rüşd'ün sebeplilik tartışması vardır. Sonuç: düzen güçlü bir işarettir; ama tek başına Yaratıcı'nın birliğini veya vahyi ispatlamaz, kaos teorisi de Allah'ın varlığını ya da yokluğunu göstermez.",
+    "aciFarklari": [
+      "'Her yerde aynı fizik yasaları' kesin hüküm olarak yazılmadı, 'bugüne kadar baktığımız yerlerde aynı görünüyor' dendi. Subaru ve Oklo verisi değişim göstermiyor. Webb 2011 ise 4,2 sigma düzeyinde yöne bağlı değişim işareti bildirmiş, 2017 çalışması eski verinin büyük olasılıkla ayar bozulmasından etkilendiğini söylemiş, 2020 çalışması yöne bağlı değişimi 3,7 sigma ile açık bırakmış. Üçü de sayfada var.",
+      "Göklerdeki düzen değişmez diye sunulmadı: Güneş sistemi de kaotiktir ve 2.501 benzetimin %1'inde Merkür'ün yörüngesi çarpışmaya yol açabilecek kadar basıklaşıyor.",
+      "Nizam delili 'Allah'ın varlığının kesin ispatı' diye yazılmadı. Gazzâlî ve Râzî'nin açılan metinleri düzenden kudret ve ilim sonucunu çıkarıyor; metin buna göre kuruldu.",
+      "Mülk 3-4 fizik yasalarının haberi gibi sunulmadı; tefsirlerin bunu söylemediği açıkça yazıldı."
+    ],
+    "kaynakGerekli": [
+      "Konu dosyasında [KAYNAK GEREKLİ] yok. Mülk 3-4 ve Yâsîn 40'ın mealleri henüz alınmadığı için sayfada meal yer tutucusu görünüyor.",
+      "TDV İslâm Ansiklopedisi 403 döndürdü (nizam delili, isbât-ı vâcib, inâyet, âdetullah, illiyyet, gâiyyet maddeleri); içeriği görülmediği için hiç kullanılmadı.",
+      "İbn Rüşd'ün el-Keşf'inin kendi baskısı bulunamadı. İnâyet ve ihtirâ delili, İbn Teymiyye'nin Der'u teâruz'undaki alıntıdan (Arapça Vikikaynak, baskısı belirsiz) verildi; sayfada da böyle yazıyor.",
+      "Lorenz 1963 makalesinin yayıncı sayfası 403 verdi. Bu bilgi Stanford Felsefe Ansiklopedisi üzerinden atıflandı."
+    ],
+    "ilahiyatciDikkat": [
+      "Gazzâlî (ateş fail değildir, birliktelik zorunlu değildir) ile İbn Rüşd (sebepleri kaldıran aklı kaldırır) arasındaki tartışmanın özeti dengeli mi? 'İki görüşe göre de bilimsel açıklama ile yaratma rakip olmak zorunda değildir' cümlesi editör yorumudur.",
+      "Mâtürîdî kaynaklara bakılmadı; kelam tarafı Gazzâlî, Râzî ve İbn Rüşd ile sınırlı. İstenirse Kitâbü't-Tevhîd'den bir görüş eklenebilir.",
+      "'Düzen tek başına Yaratıcı'nın birliğini ve vahyi ispatlamaz' cümlesi ve 'kelam kitapları bunlar için ayrı deliller kurar' ifadesi (ikincisi atıfsızdır).",
+      "Delilin 4. adımı (kaos delili bozmaz) ve hikmet bölümündeki 'yasayı bilmek yarını bilmek değildir' çıkarımı bize aittir; metinde 'bizim çıkarımımız' diye belirtildi.",
+      "Evrim itirazına verilen cevap: evrimin dinle ilişkisi hakkında hüküm verilmedi, ayrı konu olduğu söylendi.",
+      "Kötülük meselesine yalnız değinildi, cevabın sınırlı olduğu yazıldı."
+    ],
+    "terimler": [
+      {
+        "kimlik": "nizam-delili",
+        "terim": "Nizam delili",
+        "kisaAciklama": "Evrendeki düzen ve uyumdan, onu yapan kudret ve bilgi sahibi bir Yaratıcı'ya ulaşan aklî delil.",
+        "kaynakAdi": "Gazzâlî, el-İktisâd fi'l-i'tikâd, s. 51 ve 60 (delilin kendisi; 'nizam delili' adı bu sayfalarda geçmez)",
+        "kaynakUrl": "https://shamela.ws/book/9217/43"
+      },
+      {
+        "kimlik": "inayet-delili",
+        "terim": "İnâyet delili",
+        "arapca": "دليل العناية",
+        "kisaAciklama": "Varlıkların insanın hayatına uygun oluşundan, bunu isteyen bir Yaratıcı'ya varan delil. İbn Rüşd, Kur'an'ın gösterdiği iki yoldan biri sayar.",
+        "kaynakAdi": "İbn Teymiyye, Der'u teâruzi'l-akl ve'n-nakl (İbn Rüşd'den nakil)",
+        "kaynakUrl": "https://ar.wikisource.org/wiki/%D8%AF%D8%B1%D8%A1_%D8%AA%D8%B9%D8%A7%D8%B1%D8%B6_%D8%A7%D9%84%D8%B9%D9%82%D9%84_%D9%88%D8%A7%D9%84%D9%86%D9%82%D9%84/49"
+      },
+      {
+        "kimlik": "kaos",
+        "terim": "Kaos (bilimde)",
+        "kisaAciklama": "Yasaya uyduğu hâlde başlangıçtaki çok küçük farkları hızla büyüten, bu yüzden uzun vadede öngörülemeyen davranış.",
+        "kaynakAdi": "Robert Bishop, Chaos, Stanford Encyclopedia of Philosophy",
+        "kaynakUrl": "https://plato.stanford.edu/entries/chaos/"
+      },
+      {
+        "kimlik": "determinizm",
+        "terim": "Determinizm (belirlenimcilik)",
+        "kisaAciklama": "Aynı başlangıç durumundan, yasalar gereği hep aynı gelişmenin çıkması. Öngörülebilir olmakla aynı şey değildir.",
+        "kaynakAdi": "Robert Bishop, Chaos, §1.1.1, Stanford Encyclopedia of Philosophy",
+        "kaynakUrl": "https://plato.stanford.edu/entries/chaos/"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe dört terim eklenmeli: nizam-delili, inayet-delili, kaos, determinizm.",
+      "Konu.astro'daki 'Hikmeti: bu hüküm neyi gözetir?' başlığı fıkhî hüküm olmayan kelam konularına uymuyor. Bu yüzden hikmet, 'Hikmet: düzen ne işe yarar?' adlı bir serbest bölümde yazıldı. Şemaya adimlarBasligi gibi isteğe bağlı bir hikmetBasligi alanı eklenebilir.",
+      "Ayet kutusundaki 'Bu ayet ne getirdi?' başlığı da hüküm konularına göre yazılmış; kelam için 'Bu ayet ne söylüyor?' daha uygun olur.",
+      "Meal toplu alınırken 67:3-4 ve 36:40 eklenmeli.",
+      "Bölüme atlayınca (#aciklama, #delil) başlığın üst kısmı telefonda sabit üst çubuğun altında kalıyor; scroll-margin-top biraz artırılabilir.",
+      "Şemadaki kaynak türlerinde 'felsefe' yok; Hume ve iki Stanford maddesi 'diger' olarak girildi."
+    ],
+    "dogrulama": "npm run denetle: çıkış kodu 0. Bu konu için kalan uyarılar yalnız sözlükte olmayan 4 terim ve denetim sırasında henüz yazılmamış 3 ilgili konu (teselsul, mucizeler, peygamberligin-delilleri). npm run kontrol: 0 hata, 0 uyarı. npm run build çalıştırılmadı.\nEkran görüntüleri: görselin etkileşimli hâli a/b × açık/koyu × 390/1280 px çekildi; 8 birleşimden 6'sı açılıp bakıldı (a-açık-1280 ve b-koyu-390 açılmadı). Sayfanın kalan bölümleri yalnız a-açık-390 ve b-koyu-1280'de çekildi; bunlardan a-açık açıklama/delil/derin ile b-koyu üst/itiraz/derin açıldı. Bakılanlarda taşma ya da okunmayan renk görülmedi. Son küçük metin düzeltmelerinden sonra görüntüler yenilendi, yalnız üçü yeniden açıldı.\nTarayıcıda betikle denendi: 360 px'te yatay taşma yok; Başlat, Durdur, Devam et ve adım düğmeleri çalışıyor; fark 0 iken 20 saniyede uzaklık 0,00 cm; 15° ve 1° farkta sarkaçlar birlikte kalıyor. Hareket azaltma matchMedia taklit edilerek denendi: Başlat gizleniyor, adım adım ilerliyor. JS kapalı hâl yalnız HTML'de kontrol edildi (tablo açık geliyor, denetimler gizli).\nBenzetim iki ayrı adım boyuyla (1/1000 ve 1/2000 s) karşılaştırıldı: tablodaki 0-10 saniye aralığında sonuçlar aynı. Büyük açıda yaklaşık 12-15 saniyeden sonra ayrışıyor; görselin altında not olarak yazıyor.\nAlıntılar indirilen sayfalardan betikle kopyalandı, sayfa numaraları Şamile başlıklarından denetlendi. Konu dosyasındaki atıf adresleri 200 döndü; yalnız doi.org/10.1119/1.16860 otomatik isteğe 403 veriyor, özeti Crossref kaydından alındı. Bilim makalelerinin tam metni değil özetleri okundu. Klavye ve ekran okuyucu elle denenmedi.",
+    "telifNotlari": [
+      "Klasik Arapça eserlerden (Gazzâlî, Râzî, Kurtubî, İbn Kesîr, İbn Rüşd, İbn Teymiyye) kısa alıntılar yapıldı; yazarları telif süresi dışında, sayfalar Şamile, OpenITI ve Vikikaynak'tan açıldı. Tehâfütü't-Tehâfüt'ün DARE/OpenITI dijital metninin lisansı ayrıca doğrulanmadı; yalnız bir iki cümle alındı.",
+      "Hume metni Project Gutenberg'den alındı (yazar ö. 1776); kısa alıntılar.",
+      "Stanford Felsefe Ansiklopedisi maddeleri ve bilim makaleleri telifli olabilir; kendi cümlelerimizle özetlendi, en çok bir iki cümlelik kısa İngilizce alıntı ve atıf verildi. Makale görseli, tablo veya veri kümesi kullanılmadı.",
+      "Çift sarkaç benzetimi, çizimi ve tablo sayıları bu proje için yazıldı; dış kütüphane, görsel veya hazır kod kullanılmadı.",
+      "arastirma/duzen-ve-kaos/indirilen/ klasöründe üçüncü taraf sayfalarının ham kopyaları var. Depo herkese açık olacağı için bu klasör yayımlanmamalı (.gitignore önerilir)."
+    ]
+  },
+  "kelime-sayilari": {
+    "konu": "kelime-sayilari",
+    "tamamlandi": true,
+    "dosyalar": [
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/konular/kelime-sayilari.md",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/components/gorsel/KelimeSayilari.astro",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/tanzil.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/quranic-arabic-corpus.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/sorularla-islamiyet-sayisal.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/islam-ve-ihsan-kelime-uyumu.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/ganim-kadduri-sayi-icazi.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/islamqa-sayisal-icaz.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/islamweb-349954.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/el-itkan.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/mckay-1999.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/gelman-loken-2013.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/kelime-sayilari/say.mjs",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/kelime-sayilari/sonuc.json",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/kelime-sayilari/esitlik.json",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/kelime-sayilari/alinti-al.mjs",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/kelime-sayilari/alintilar.json",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/kelime-sayilari/sayfa.mjs",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/kelime-sayilari/isler.mjs",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/kelime-sayilari/uret.mjs"
+    ],
+    "ozet": "Sayfa on kelimeyi Tanzil metninden kodla sayıyor ve sonucu dört sayma kuralıyla yan yana gösteriyor. Tutanlar: ay (tekil) 12, erkek (tekil) 24, kadın (zamir ekli tekiller dahil) 24, dünya ve âhiret 115'er, melek ve şeytan (her biçim) 88'er. Gün bütün tekillerle 445, her biçimle 475; 70 \"yevmeizin\" ve 10 zamir ekli biçim elenince tam 365 kalıyor. Gündüz 57, gece 92: eşitlik yok. Denenen dört kuralın hiçbiri bütün iddiaları birden vermiyor: günü 365 yapan kural kadını 11'e düşürüyor. Vardığı sonuç: sayılar uydurma değil, ama kurala bağlı; ilginç bir ayrıntı olabilir, kesin mucize delili diye sunulmamalı. Görselde kelime, kural, biçim ve sure süzgeci ile ayet listesi var; ayetin tam metni gösterilmiyor.",
+    "aciFarklari": [
+      "Verilen ön sayımın hepsi doğrulandı: erkek 24, kadın 24, ay 12, gün 445, gündüz 57, gece 92.",
+      "Ön bilgide olmayan bulgu: 'kadın 24' sayısının 13'ü zamir ekli biçim ('karısı', 'karım' gibi). Günü 365 yapan kural bu ekleri dışarıda bırakır; aynı kuralla kadın 11 olur. Sayfanın ana argümanı bu tutarsızlık.",
+      "365 tamamen uydurma değil: 'zamir eki almamış tekil, yevmeizin hariç' kuralı tam 365 veriyor. İkil ve çoğullar da iddia edildiği gibi 30. Sayfada açıkça teslim edildi.",
+      "Kullanıcının listesine dört kelime eklendi: melek/şeytan ve dünya/âhiret. Bunlar iddiaların en iyi tutan örnekleri; yalnız tutmayanları göstermek adil olmazdı.",
+      "Hüküm konusu olmadığı için 'Hikmet' alanı boş bırakıldı (şablon başlığı 'bu hüküm neyi gözetir?' uymuyor). Yerine 'Neden bu kadar titiz olalım?' bölümü var; delil ayrı başlıkta."
+    ],
+    "kaynakGerekli": [
+      "Metinde [KAYNAK GEREKLİ] bırakılmadı. Sayfada yalnız meali henüz eklenmemiş ayetler (Bakara 23, Tevbe 36) için şablonun kendi uyarısı görünüyor.",
+      "İkinci elden bilgiler (sayfada belirtildi): Abdürrezzâk Nevfel'in kitabı açılamadı, görüşü Gânim Kaddûrî'nin makalesinden; Fehd er-Rûmî ve Eşref Katane'nin eleştirileri İslamQA'daki alıntıdan.",
+      "TDV İslâm Ansiklopedisi'nin i'câz maddesi açılamadı (site 403 verdi); kullanılmadı.",
+      "Diyanet'in kelime sayılarıyla ilgili resmî bir görüşü tek bir aramada bulunamadı; sayfada böyle bir iddia yok."
+    ],
+    "ilahiyatciDikkat": [
+      "Sonuç cümlesinin tonu: 'kesin bir mucize delili olarak sunulmamalı'. Sayı uyumunu delil sayanların görüşü (Nevfel, kısmen Gânim Kaddûrî) de sayfada var; denge uygun mu?",
+      "Bakara 239 ve Hac 27'deki 'ricâl', 'yaya' anlamıyla ayrıldı (Kurtubî 3/223, 12/38). Kurtubî 'râcil veya racül'ün çoğulu diyor; ayırma kararı bizim.",
+      "Enfâl 42'deki 'dünyâ' (vadinin yakın yamacı) ve Sâd 7'deki 'âhire' (son din) 115'er sayısının içinde. Anlama göre ayıklama yapılmadı, yalnız not düşüldü. Sâd 7 için Kurtubî başka yorumlar da aktarıyor.",
+      "Kurtubî'nin on i'câz yönünün onuncusu 'tenâsüb' (uyum); sayfa bunu genel bir ilke diye yorumluyor ve sayı eşitliğinden söz etmediğini söylüyor.",
+      "'365 bu takvimin yılı değildir' çıkarımı Kurtubî'nin 'Arap ayları otuzu aşmaz' sözünden bizim hesabımız (en çok 360).",
+      "Sayılar yalnız Hafs rivayetine dayanan Tanzil yazımı üzerinden; diğer kıraatler incelenmedi, sayfada bu sınır yazılı değil."
+    ],
+    "terimler": [
+      {
+        "kimlik": "icaz",
+        "terim": "İ'câz",
+        "kisaAciklama": "Kur'an'ın bir benzerinin getirilememesi, muhataplarını âciz bırakması. Kurtubî bunun on yönünü sayar: diziliş, üslup, gaybdan haber gibi.",
+        "kaynakAdi": "Kurtubî, el-Câmi' li-ahkâmi'l-Kur'ân, c. 1, s. 73",
+        "kaynakUrl": "https://shamela.ws/book/20855/79"
+      },
+      {
+        "kimlik": "tehaddi",
+        "terim": "Tehaddî",
+        "kisaAciklama": "Meydan okuma. Kur'an'ın, kendisinden şüphe edenleri bir benzerini getirmeye çağırması.",
+        "kaynakAdi": "Kurtubî, el-Câmi' li-ahkâmi'l-Kur'ân, c. 1, s. 76",
+        "kaynakUrl": "https://shamela.ws/book/20855/82"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe 'icaz' ve 'tehaddi' eklenmeli; ilgili konu 'mucizeler' dosyası son denetimde henüz yoktu.",
+      "LISANSLAR.md'ye not önerilir: Tanzil metninden kelime biçimleri ve ayet listeleri türetildi (kaynak ve bağlantı görselin altında). Quranic Arabic Corpus (GPL) yalnız karşılaştırmada kullanıldı, depoda yok.",
+      "Şablon: hüküm olmayan konular için hikmet başlığını değiştirecek isteğe bağlı bir alan (adimlarBasligi gibi) yararlı olur.",
+      "Bir atıfta depo içi yol geçiyor (arastirma/kelime-sayilari/say.mjs). Depo yayımlanınca betiğin GitHub adresine bağlanabilir."
+    ],
+    "dogrulama": "Sayım: on kelimenin toplamları ve ayet ayet dağılımı Quranic Arabic Corpus türeviyle birebir aynı çıktı. Tanzil'in harekesiz metniyle yapılan 11 toplam karşılaştırması da tuttu; bu ikinci denetim 'erkek' kelimesini ve meleğin tekil/ikilini kapsamıyor. İkisi de aynı oturumda yazılmış kurallarla yapıldı. npm run kontrol: 0 hata, 0 uyarı. npm run denetle: bu konuda hata yok; yalnız sözlükte olmayan iki terim ve henüz yazılmamış 'mucizeler' uyarısı var. Özet 80 kelime sınırının altında. Görüntüler arastirma/kelime-sayilari/goruntuler/ altında: iki tasarım × iki tema × 390/1280 px, artı 360 px ve metin bölümleri. Açıp baktıklarım: a-acik-tel, b-acik-tel, a-koyu-masa, b-koyu-masa, dar-360, tablo-360 ve üç metin bölümü. Çekilip açılmayanlar: a-acik-masa, b-acik-masa, a-koyu-tel, b-koyu-tel. Telefonda tablo kelimelerinin bölünmesi düzeltildi ve 360 px'te taşma olmadığı görüldü; bu düzeltmeden sonra yalnız 360 px çekildi, diğer görüntüler önceki hâli gösteriyor. Kelime, hazır kural ve sure süzgeci betikle denendi. Denenmeyenler: tek tek onay kutuları, 'Devamını göster' ile listenin uzaması, klavye ve ekran okuyucu, JavaScript kapalı görünüm, npm run build.",
+    "telifNotlari": [
+      "Tanzil Uthmani: CC BY 3.0, metin değiştirilmeden; depodaki kopya kullanıldı. Listedeki tek kelimelerden yalnız durak işaretleri çıkarıldı ve bu görselde yazıyor. Tek kelime ayıklamanın 'değiştirme yasağı' ile ilişkisi hukuken incelenmedi; sakınca görmedim.",
+      "Tanzil sade metin: yalnız denetim için, git'in yok saydığı arastirma/kelime-sayilari/indirilen/ altında.",
+      "Quranic Arabic Corpus: sitesinde GPL v3 metni gösteriliyor. Kullanılan dosya GitHub'daki düzeltilmiş türev (mustafa0x/quran-morphology). Depoya konmadı, yalnız geçici klasörde karşılaştırıldı.",
+      "Kurtubî ve Süyûtî'den kısa Arapça alıntılar betikle shamela.ws'ten alındı; klasik eserler, basılı nüshayla karşılaştırılmadı.",
+      "İslamQA, Islamweb, McKay ve arkadaşları, Gelman-Loken: yalnız kısa alıntı ve bağlantı. Gânim Kaddûrî makalesi, Sorularla İslamiyet ve İslam ve İhsan: yalnız özet ve bağlantı. Makalenin PDF'inden Türkçe harfler bozuk çıktığı için ondan alıntı verilmedi."
+    ]
+  },
+  "musluman-nufusu": {
+    "konu": "musluman-nufusu",
+    "tamamlandi": true,
+    "dosyalar": [
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/konular/musluman-nufusu.md",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/components/gorsel/NufusGrafigi.astro",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/pew-dinlerin-gelecegi-2026.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/pew-dinlerin-gelecegi-2015.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/peygamber-tek-basina-muslim-220.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/sel-kopugu-ebu-davud-4297.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/cok-dogurgan-ebu-davud-2050.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/musluman-nufusu/ (uret.mjs, topla.mjs, alintilar.json, hadisler.json, yardımcı betikler, indirilen/, goruntuler/)"
+    ],
+    "ozet": "Sayfa soruya, Pew'in 18 Kasım 2026 tarihli projeksiyonuna dayanarak \"evet, bekleniyor\" diye cevap veriyor: 2035'te 2,57 milyar Müslüman, 2,52 milyar Hristiyan. Bunun kehanet değil, bugünkü eğilimler sürerse çıkacak sonuç olduğu belirtiliyor. Büyümenin kaynağı din değiştirme değil, doğumlar ve genç nüfus. Kalabalık olmanın bir dinin doğruluğuna delil olmadığı En'âm 116, Tevbe 25 ve hadislerle anlatılıyor. İki itiraz cevaplanıyor: \"Bu yalnız doğum oranı\" ve \"Peygamberimiz çokluğumuzla övünecek\". Derin katmanda projeksiyonun güvenilirliği (Pew 2015'te eşitliği 2070 civarında bekliyordu), Müslümanların yaşadığı yerler ve 2070 tablosu var. Görselin üç görünümü var: \"Kaç kişi?\", \"Neden?\", \"Ya şöyle olsaydı?\".",
+    "aciFarklari": [
+      "Verilen 2,57 / 2,52 milyar rakamı doğru: Pew raporunun PDF'inde, s. 6'daki grafikte aynen yazıyor. Ancak bunlar bugünün değil, 2035'in projeksiyonu. 2020 tahmini 2,02 milyar Müslüman ve 2,27 milyar Hristiyan. Sayfa bunu açıkça ayırıyor.",
+      "\"Ana etken doğurganlık\" büyük ölçüde doğru, ama kaynak daha ayrıntılı. Pew iki etken sayıyor: genç nüfus ve yüksek doğurganlık. Aynı ülkedeki dinlerin doğurganlığı eşit olsaydı bile Müslümanlar 2040'ta, yalnız beş yıl geç, öne geçerdi. Metin buna göre yazıldı.",
+      "Rapora göre din değiştirmenin Müslüman nüfusa net etkisi 2020-2070 arasında eksi 7,7 milyon. \"İnsanlar Müslüman olduğu için birinci oluyor\" izlenimi verilmedi, tersi açıkça yazıldı.",
+      "Pew'in 2015 raporu eşitliği 2070 civarında bekliyordu. Projeksiyonun değişebildiğini göstermek için eklendi. Pew iki raporun doğrudan karşılaştırılamayacağını söylüyor; bu da yazıldı.",
+      "Konuda fıkhî hüküm olmadığı için şablonun hikmetler alanı kullanılmadı, çünkü sabit başlığı \"bu hüküm neyi gözetir?\". Delil bölümü \"Delil: bu sonuca nasıl varılıyor?\" oldu, hikmet ise \"Hikmet: bu sayıya nasıl bakmalı?\" adıyla ayrı bir bölüm."
+    ],
+    "kaynakGerekli": [
+      "Metinde benim bıraktığım [KAYNAK GEREKLİ] yok. Sayfada görünen iki işaret, En'âm 116 ve Tevbe 25'in henüz alınmamış mealleri.",
+      "2035 için dünya nüfusundaki yüzde paylar raporda verilmiyor; sayfaya yazılmadı."
+    ],
+    "ilahiyatciDikkat": [
+      "En'âm 116: Taberî ayeti, o dönemde müşriklerin kendi putları için kestiklerini yemeye çağırması bağlamında açıklar. \"Bir görüşün değeri taraftar sayısıyla değil deliliyle ölçülür\" çıkarımı sayfanın kendi yorumudur; uygunluğuna bakılmalı.",
+      "Müslim 220: \"Sayı ölçü olsaydı o peygamberin haksız olması gerekirdi\" cümlesi bizim çıkarımımızdır, bir şârihten alınmadı. Hadisin yalnız baş tarafı verildi.",
+      "Ebû Dâvûd 4297 (sel köpüğü): Arnaût \"hasen hadis, bu senedi zayıf\" diyor. Sevbân'ın kendi sözü olarak aktarıldığı rivayetler de var; notta yazıldı.",
+      "Ebû Dâvûd 2050: Arnaût yalnız \"senedi güçlü\" dediği için derece \"belirtilmemiş\" bırakıldı. Hadiste çocuğu olmayan kadınla evlenmenin uygun görülmemesi geçiyor; çocuğu olmayan okurlar için hassas, bir açıklama gerekebilir.",
+      "Huneyn: On iki bin sayısı \"rivayete göre\" diye verildi. \"Sayımız azlıktan yenilmez\" sözünün kime ait olduğu kaynaklarda ihtilaflı; sayfada bu söze yer verilmedi.",
+      "\"Çok olacağız, peki nasıl insanlar olacağız?\" cümlesi sitenin kendi vaaz tonundaki yorumudur."
+    ],
+    "terimler": [
+      {
+        "kimlik": "projeksiyon",
+        "terim": "Projeksiyon",
+        "kisaAciklama": "Bugünkü veriler ve eğilimler sürerse ileride ne olacağını gösteren hesap. Kesin bir öngörü değildir; varsayımlar değişirse sonuç da değişir.",
+        "kaynakAdi": "Pew Research Center, The Future of World Religions 2020-2070, s. 261-262",
+        "kaynakUrl": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf"
+      },
+      {
+        "kimlik": "dogurganlik-hizi",
+        "terim": "Toplam doğurganlık hızı",
+        "kisaAciklama": "Bir kadının, belirli bir dönemin doğum oranları hayatı boyunca geçerli olsa sahip olacağı ortalama çocuk sayısı.",
+        "kaynakAdi": "Pew Research Center, The Future of World Religions 2020-2070, s. 10 (dipnot 4)",
+        "kaynakUrl": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf"
+      },
+      {
+        "kimlik": "ortanca-yas",
+        "terim": "Ortanca yaş",
+        "kisaAciklama": "Bir topluluk gençten yaşlıya dizildiğinde tam ortadaki kişinin yaşı. Düşükse topluluk gençtir.",
+        "kaynakAdi": "Pew Research Center, The Future of World Religions 2020-2070, s. 23",
+        "kaynakUrl": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe üç terim eklenmeli: projeksiyon, dogurganlik-hizi, ortanca-yas.",
+      "6:116 ve 9:25 toplu meal alımına eklenmeli (bölüm içindeki ayetler alanında geçiyorlar, üst düzey ayetler listesinde değil).",
+      "İsteğe bağlı: hikmetler bölümünün sabit başlığı ve notu fıkhî olmayan konulara uymuyor. adimlarBasligi gibi bir hikmetBasligi alanı işe yarar.",
+      "İsteğe bağlı: hadis sıhhat listesine \"senedi güçlü\" (kavî) için bir seçenek. Şimdi kartta \"Derecesi belirtilmemiş\" yazıyor, yanında açıklaması var."
+    ],
+    "dogrulama": "npm run kontrol: 0 hata, 0 uyarı. npm run denetle: bu konuda yalnız üç sözlük terimi eksik uyarısı var. Özet, betiğin saymasına göre 54 kelime. Pew'in web sayfaları 403 döndü; rakamlar Pew sitesindeki rapor PDF'inden doğrulandı. Grafikteki sayılar (2,02/2,27, 2,57/2,52, 3,64/2,96) PDF'ten çıkarılan görselden gözle okundu, tabloların toplamı tutuyor. 2,57/2,52 rakamı PBS'teki AP haberi ve Lifeway özetiyle de uyuşuyor (yalnız kontrol için bakıldı). sunnah.com 403 verdi; hadisler ve tefsirler shamela.ws sayfalarından betikle kopyalandı. 23 ekran görüntüsü alındı: iki tasarım × açık/koyu, 390 px'te görselin üç görünümü, 1280 px'te her tasarım-tema için bir görünüm, sayfa bölümleri ve 360 px ölçümü. Bunların 12'sini açıp baktım; dört tasarım-tema birleşiminin her birinden en az biri var, bozuk düzen görmedim. 360 px'te üç görünümde de yatay taşma 0, sekme düğmeleri 44 px. Yapılmayanlar: sayfanın son kısmı (Derin'in sonu, kaynak listesi, ilgili sorular) gözle görülmedi; npm run build ve Lighthouse çalıştırılmadı; JS kapalı hâl ve klavye kullanımı tarayıcıda denenmedi.",
+    "telifNotlari": [
+      "Pew raporları (2026 ve 2015) telifli. Sayılar atıfla kullanıldı, metin kendi cümlelerimizle özetlendi; \"Özgün metni göster\" altında kısa İngilizce alıntılar var. Pew'in grafiği kopyalanmadı, görsel verilerden yeniden çizildi. Pew'in kullanım koşulları ayrıca incelenmedi.",
+      "Bu sayfada Pew'den alıntı sayısı fazla (yaklaşık 25 kısa parça); istenirse azaltılabilir.",
+      "İki tablo atfındaki \"World: …\" satırı birebir cümle değil, tablodaki değerlerin yan yana yazılmış hâlidir.",
+      "Arapça tefsir ve hadis metinleri klasik eserlerden kısa alıntılardır (shamela.ws). Şuayb el-Arnaût'un çağdaş tahkik notu kopyalanmadı, yalnız hükmü aktarıldı.",
+      "İndirilen Pew PDF'leri ve grafik görselleri arastirma/musluman-nufusu/indirilen/ içinde duruyor; depo herkese açık olacağı için yayına eklenmemeli."
+    ]
+  },
+  "kuranin-korunmasi": {
+    "konu": "kuranin-korunmasi",
+    "tamamlandi": true,
+    "dosyalar": [
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/konular/kuranin-korunmasi.md",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/components/gorsel/ParalelZamanCizgisi.astro",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/vahiy-mucizesi-buhari-4981.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/vahiy-yazimi-buhari-4990.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/arza-buhari-4998.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/kuran-toplanmasi-buhari-4986.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/mushaflarin-cogaltilmasi-buhari-4987.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/yedi-harf-buhari-4992.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/ehli-kitaba-sormak-buhari-7523.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/birmingham-kuran-parsomeni.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/tubingen-kuran-parcasi.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/sadeghi-bergmann-2010.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/islamic-awareness-karbon.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/van-putten-2019.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/shoemaker-karbon-2023.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/fudge-2025.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/isaya-tomari.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/kumran-iaa.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/britannica.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/nongbri-p52-2020.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/codex-sinaiticus-bl.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/kuranin-korunmasi/ (topla.mjs, uret.mjs, metin.mjs, shamela.mjs, oku.mjs, goruntu.mjs, isler.json, alintilar.json, hadisler.json, indirilen/, goruntuler/)"
+    ],
+    "ozet": "Sayfa farkı, vahiyle kitap arasındaki yol üzerinden anlatır. Kur'an, Hz. Peygamber hayattayken ezberlendi ve yazıldı; vefatından sonraki yirmi yıl içinde tek metin olarak çoğaltıldı. Bugünkü İnciller Hz. İsa'dan sonra başkalarınca yazıldı; Tevrat'ın bugünkü hâlini nasıl aldığı ise tartışmalıdır. Karbon testi yalnız derinin yaşını verir: erkenliği destekler, metnin tamamını kanıtlamaz, ilahî kaynağı ise hiç göstermez. Metnin korunduğuna dair tarihî veriler ile ilahî koruma inancı (Hicr 9) ayrı tutuldu. Dört itiraz cevaplandı: yakılan nüshalar ve San'a palimpsesti, karbon testinin güvenilirliği, “korunmuşluk ilahîlik kanıtı değildir”, Mâide 47. Görsel iki ölçekli bir zaman çizgisidir: üç kitap yan yana ve 560-700 arasına yakın bakış.",
+    "aciFarklari": [
+      "Birmingham tarihi doğrulandı: %95,4 olasılıkla 568-645. Parşömen yalnız iki yapraktır, 18-20. surelerden bölümler içerir. Üniversite, sonucun hayvanın ölüm tarihini verdiğini ve mürekkebin tarihlenmediğini ayrıca belirtiyor; sayfaya yazıldı.",
+      "“Tevrat ve İncil tamamen bozuldu, Kur'an'da tek harf fark yok” gibi bir karşıtlık kaynaklarla uyuşmuyor, kullanılmadı. İbn Hacer tahrif konusunda dört görüş sayar ve “hepsi değişti” görüşünü aşırı bulur. Kumran tomarlarının birçoğu da bin yıl sonraki İbranice metne çok yakındır.",
+      "Hz. Osman'ın mushafları arasında bazı farklar bulunduğu TDV'de geçiyor. San'a alt metni de Sadeghi-Bergmann'a göre Osmanî metin geleneğinden değil. İkisi de açıkça yazıldı.",
+      "Karbon sonuçları tartışmalı: Shoemaker aynı yaprak için birbirinden çok uzak laboratuvar sonuçları aktarıyor. Karşı açıklamayla birlikte itiraz olarak verildi.",
+      "Râzî, ekleme yapıldığını savunana karşı Hicr 9'u delil getirmeyi döngüsel ve zayıf bulur. Bu yüzden ayet tarihî delil gibi değil, inanç dayanağı olarak sunuldu."
+    ],
+    "kaynakGerekli": [
+      "Metinde bıraktığım [KAYNAK GEREKLİ] yok. Yalnız Hicr 9, Mâide 48 ve Âl-i İmrân 78 ayetlerinin meali eksik; bunlar toplu meal alımını bekliyor."
+    ],
+    "ilahiyatciDikkat": [
+      "Tahrifin kapsamı: İbn Hacer'in saydığı dört görüşün ve İbn Teymiyye'ye nispet edilen görüşün (İbn Hacer aktarımı) sunumu.",
+      "İbn Abbas'a nispet edilen iki söz birbirine ters: Buhârî 7523 ve “kimse lafzı yok edemez” cümlesi. İbn Hacer ikincisinin Buhârî'nin kendi sözü olabileceğini söyler.",
+      "“Hepsi uydurma demek İslamî bir ölçü değildir” cümlesi ve Mâide 47 itirazına verilen cevap.",
+      "Yedi harf ve kıraat farklarının kısa anlatımı; “hiçbir nüshada tek harf fark yoktur demek doğru olmaz” cümlesi.",
+      "İbn Mes'ûd'un tavrı yalnız TDV özetine dayanıyor; birincil rivayetler ayrıca açılmadı.",
+      "Nakledilen iki şahit rivayetlerinin bir kısmı kopuk senetli; sayfada belirtildi.",
+      "Hz. Ali'nin Hz. Osman'ı onayladığı rivayetin “sahih senet” hükmü Süyûtî'ye aittir.",
+      "Görselde Hz. İsa ve Hz. Musa için verilen yıllar Britannica'dandır. “MS 30” ansiklopedinin vefat yılıdır; satırda vefattan söz edilmedi, “dönemi” dendi."
+    ],
+    "terimler": [
+      {
+        "kimlik": "mushaf",
+        "terim": "Mushaf",
+        "kisaAciklama": "İki kapak arasında toplanmış yazılı Kur'an. Kaynaklarda daha çok Hz. Osman döneminde yazılıp çoğaltılan nüshalar için kullanılır.",
+        "kaynakAdi": "TDV İslâm Ansiklopedisi, “Mushaf”",
+        "kaynakUrl": "https://islamansiklopedisi.org.tr/mushaf"
+      },
+      {
+        "kimlik": "arza",
+        "terim": "Arza",
+        "kisaAciklama": "Her ramazanda, o güne kadar inen ayetlerin Cebrâil ile Hz. Peygamber arasında karşılıklı okunması.",
+        "arapca": "العرضة",
+        "kaynakAdi": "TDV İslâm Ansiklopedisi, “Arza”",
+        "kaynakUrl": "https://islamansiklopedisi.org.tr/arza"
+      },
+      {
+        "kimlik": "tahrif",
+        "terim": "Tahrif",
+        "kisaAciklama": "Bir metnin sözünü veya anlamını değiştirmek. Önceki kitaplarda değişikliğin sözde mi yoksa yalnız yorumda mı olduğu âlimler arasında tartışmalıdır.",
+        "kaynakAdi": "İbn Hacer, Fethu'l-bârî, c. 13, s. 523-524",
+        "kaynakUrl": "https://shamela.ws/book/1673/7954"
+      },
+      {
+        "kimlik": "yedi-harf",
+        "terim": "Yedi harf",
+        "kisaAciklama": "Kur'an'ın sözleri ve okunuşuyla ilgili yedi vecih veya lehçe. Tam olarak neyi anlattığı tartışmalıdır.",
+        "kaynakAdi": "TDV İslâm Ansiklopedisi, “Yedi Harf”",
+        "kaynakUrl": "https://islamansiklopedisi.org.tr/yedi-harf"
+      },
+      {
+        "kimlik": "palimpsest",
+        "terim": "Palimpsest",
+        "kisaAciklama": "İlk yazısı silinip üzerine yeniden yazılmış el yazması. San'a'daki Kur'an nüshası böyledir.",
+        "kaynakAdi": "Islamic Awareness, radyokarbon sayfası (San'a nüshası için; genel tanım ayrıca bir sözlükten doğrulanmalı)",
+        "kaynakUrl": "https://www.islamic-awareness.org/quran/text/mss/radio.html"
+      },
+      {
+        "kimlik": "radyokarbon",
+        "terim": "Radyokarbon (karbon-14) testi",
+        "kisaAciklama": "Canlı kökenli malzemenin yaşını ölçen yöntem. Parşömende hayvanın ölüm tarihi için aralık verir; yazının tarihini göstermez.",
+        "kaynakAdi": "University of Birmingham, sık sorulanlar",
+        "kaynakUrl": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/faqs"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "src/layouts/Konu.astro: “Hikmeti: bu hüküm neyi gözetir?” başlığı ve altındaki hüküm notu fıkhî olmayan konulara uymuyor. adimlarBasligi gibi isteğe bağlı bir hikmetBasligi alanı iyi olur.",
+      "src/layouts/Konu.astro: gorusAyriligi, mezhep görüşü olmasa da “Mezhep görüşleri” başlığı altında çıkıyor. Bu yüzden o alanı kullanmadım, içeriği Derin bölümüne taşıdım.",
+      "Hadis çevirisindeki ve ayet açıklamasındaki paragraf araları sayfada görünmüyor (HadisKarti ve ayet açıklaması kutusu); uzun hadislerde okumayı zorlaştırıyor.",
+      "Sözlüğe mushaf, arza, tahrif, yedi-harf, palimpsest ve radyokarbon eklenmeli.",
+      "İlgili sorulardan hadis-cesitleri henüz yazılmadığı için şimdilik yerine başka bir konu görünüyor."
+    ],
+    "dogrulama": "npm run denetle: hata yok; kalan uyarılar sözlükte henüz bulunmayan 6 terim ve yazılmamış hadis-cesitleri. npm run kontrol: 0 hata, 0 uyarı. Özet 65 kelime. Çekimler: iki tasarım × açık/koyu × 390 ve 1280 px, ayrıca üst, delil, itiraz öncesi ve Derin bölümleri. Görselin 8 çekiminden 5'ini (a-açık-390, a-koyu-1280, b-koyu-390, b-açık-1280, b-açık-390) ve sayfa bölümlerini açıp baktım; diğer 3'ünü (a-açık-1280, a-koyu-390, b-koyu-1280) açmadım. 360 px'te iki görünümde de yatay taşma 0, en küçük dokunma hedefi 54 px, görünüm düğmeleri çalışıyor. Yapılmayanlar: itirazlar ve Kaynaklar bölümünün ekran görüntüsüne bakılmadı; JS kapalı hâl ve klavye gezintisi tarayıcıda denenmedi; npm run build ve Lighthouse çalıştırılmadı. Kaynak sınırları: Sadeghi-Bergmann makalesinin yalnız özeti okundu, 578-669 aralığı islamic-awareness.org üzerinden ikinci eldendir (sayfada yazılı). Shoemaker'ın kitabı açılamadı, kendi blog yazısı kullanıldı. Nongbri makalesinin yalnız özeti okundu. TDV “Tahrif”, “Kıraat” ve “Hâfız” maddeleri doğrulama istediği için açılmadı.",
+    "telifNotlari": [
+      "TDV İslâm Ansiklopedisi: telifli. Kendi cümlemizle özetlendi, birer ikişer cümlelik alıntı ve bağlantı verildi. “Tevrat”, “İncil”, “Kur'an” ve “Mushaf” maddelerinden birden çok kısa alıntı var.",
+      "Birmingham ve Tübingen üniversiteleri, Israel Museum, Israel Antiquities Authority, British Library, Britannica, Shoemaker'ın blog yazısı, Islamic Awareness ve makaleler (van Putten, Nongbri, Fudge, Sadeghi-Bergmann): telifli kabul edildi. Yalnız olgu, tarih ve kısa alıntı kullanıldı; hiçbir görsel alınmadı.",
+      "Klasik Arapça eserlerden (shamela.ws) kısa alıntılar alındı. Eserler telifsizdir; tahkikli baskıların hakları için ayrı bir inceleme yapılmadı.",
+      "Hadis Türkçeleri sitenin kendi anlam aktarımıdır (editor-meali).",
+      "indirilen/ klasöründe telifli web sayfalarının ham kopyaları var; herkese açık depoya konmamalı."
+    ]
+  },
+  "peygamberligin-delilleri": {
+    "konu": "peygamberligin-delilleri",
+    "tamamlandi": true,
+    "dosyalar": [
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/konular/peygamberligin-delilleri.md",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/components/gorsel/DelilKartlari.astro",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/hirakl-ebu-sufyan-buhari-7.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/hatice-teselli-buhari-3.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/safa-tepesi-buhari-4770.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/ukbe-kabe-buhari-3856.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/akabe-gunu-buhari-3231.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/vefatta-biraktigi-buhari-2739.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/zirh-rehin-buhari-2916.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/beni-nadir-geliri-buhari-2904.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/hasir-izi-buhari-4913.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/sukreden-kul-buhari-4837.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/gunes-tutulmasi-buhari-1060.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/rum-ibn-abbas-tirmizi-3193.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/rum-niyar-tirmizi-3194.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/el-munkiz.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/mealimu-usulid-din.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/serhul-isfahaniyye.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/es-sifa.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/watt-prophet-statesman.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/tesei-2018.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/silverstein-2020.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/vasiliev-byzantine.yaml",
+      "c:/Users/kfati/Projects/Sadaka-i câriye/arastirma/peygamberligin-delilleri/ (uret.mjs, ayikla.mjs, al.mjs, tara.mjs, bul.mjs, no.mjs, g.mjs, isler.mjs, isler.json, kaynaklar.json, hadisler.json, indirilen/, goruntuler/)"
+    ],
+    "ozet": "Sayfa, peygamberliği \"bilerek yalan söyledi / çıkar peşindeydi / içtenlikle yanıldı\" açıklamalarını tek tek tartarak temellendirir. Yedi delil var: doğruluk ünü, çektiği zorluklar, reddettiği teklifler, fetihten sonraki sade hayat, gece ibadeti, güneş tutulmasını kendi lehine kullanmaması ve Rûm 2-4. Her delilde itiraz ve cevap yer alır. Varılan sonuç: ahlak delilleri ilk iki açıklamayı iyice zayıflatır, ama \"içtenlikle yanıldı\" itirazına tek başına yetmez. Orada Kur'an'ın kendisi, Rûm haberi ve getirdiği değişim devreye girer; delilin gücü bütünden gelir (Gazzâlî, Râzî ve İbn Teymiyye'ye dayanarak). Dört ana itirazın cevabında \"cevabın sınırı\" da yazılıdır. Görsel, delilden itiraza, oradan cevaba adım adım açılan yedi karttır.",
+    "aciFarklari": [
+      "Reddettiği teklifler: Mal, liderlik ve krallık teklifleri yalnız İbn Hişâm'daki kopuk senetli rivayetlerden okundu (ilkinde 'bana anlatıldı', ikincisinde adı verilmeyen 'bir ilim ehli'). Kesin bilgi gibi yazılmadı, zayıflığı hem metinde hem kartta söylendi. Asıl dayanak İsrâ 73-74 ve Sâd 86 yapıldı.",
+      "'Güneşi sağ elime, ayı sol elime verseler' sözü delil olarak kullanılmadı. Elbânî senedini zayıf ve mu'dal sayar (Silsiletü'd-daîfe 909), benzer anlamda başka bir lafzı hasen bulur. Derin bölümünde anlatıldı.",
+      "Fetihten sonraki sade hayat: 'Hiçbir geliri yoktu' denemez. Buhârî 2904'e göre Nadîroğulları'nın malları ona ayrılmıştı. Metin 'imkânsızlıktan değil, seçimdendi' diye kuruldu.",
+      "Rûm 2-4: 'Tam 3-9 yılda gerçekleşti' denmedi. Süre hangi yenilgi ile hangi zaferin sayıldığına bağlı: 614-622 arası 8, 619-627 arası 8, ama 614-627 arası 13 yıl. Zaferin Bedir'e mi Hudeybiye'ye mi rastladığı da tartışmalı. Farklı okuyuş, Tesei'nin 'olaydan sonra oluştu' görüşü ve Silverstein'ın temkinli tutumu da yazıldı.",
+      "Zorluk, sade hayat ve ibadet delilleri samimiyeti gösterir, doğruluğu tek başına ispatlamaz. Sayfa bunu açıkça söyler; tarif edilen açıdan daha temkinlidir.",
+      "Kullanıcının listesine iki delil eklendi: doğruluk ünü (Yûnus 16, Safâ tepesi, Herakleios) ve güneş tutulması (Buhârî 1060)."
+    ],
+    "kaynakGerekli": [
+      "Konu metninde [KAYNAK GEREKLİ] bırakılmadı. Ayetlerin altında görünen işaret, henüz alınmamış mealdendir: 10:16, 17:73-74, 17:79, 30:2-5, 38:86."
+    ],
+    "ilahiyatciDikkat": [
+      "Kartların altındaki 'Bu delil hangi açıklamayı zayıflatır?' ölçüsü benim değerlendirmem, kaynaktan alınmadı; sayfada da böyle yazıyor. Uygun olup olmadığına bakılmalı.",
+      "Genel çerçeve: 'Bu, matematikteki gibi zorlayıcı bir ispat değildir' ve 'hiçbir kart tek başına ispat değildir' ifadeleri kelam açısından onay ister. Râzî, Kur'an mucizesi için 'kesin delil' der.",
+      "İsrâ 73-74: Taberî, Hz. Peygamber'in müşriklere az kalsın yaklaşacağını söyleyen rivayetler aktarır. İsmet (peygamberlerin korunmuşluğu) konusuyla ilgili olduğu için Tefsir özetlerindeki ifade dikkatle okunmalı.",
+      "Aynı ayette 'kendi kitabını yazan birinden beklenen dil bu değildir' cümlesi bizim çıkarımımız; metinde böyle belirtildi.",
+      "İlk vahiyden sonraki 'Kendim için korktum' sözü ve İbn Teymiyye'nin bunu yorumlayışı.",
+      "Rûm 2-5: 'yendi / yenilecekler' okuyuşu, Bedir-Hudeybiye ihtilafı, yıl hesapları ve Tesei'nin iddiasına verilen cevap.",
+      "Hz. Ebû Bekir'in bahse girmesi: 'o zaman yasaklanmamıştı' kaydıyla verildi (Tirmizî 3194'ün kendi ifadesi).",
+      "Gece namazının yalnız ona farz olduğu görüşü ihtilaflıdır; 'âlimlerin bir kısmı' diye yazıldı.",
+      "Hadislerin Türkçesi benim anlam aktarımım. Özellikle Buhârî 3231, 7 ve Tirmizî 3193 Arapçasıyla karşılaştırılmalı."
+    ],
+    "terimler": [
+      {
+        "kimlik": "nubuvvet",
+        "terim": "Nübüvvet",
+        "kisaAciklama": "Peygamberlik. Râzî'nin açıklamasıyla: insanları inançta ve davranışta eksiklikten olgunluğa taşıma görevi.",
+        "kaynakAdi": "Fahreddin er-Râzî, Meâlimü usûli'd-dîn, s. 102",
+        "kaynakUrl": "https://shamela.ws/book/6372/73"
+      },
+      {
+        "kimlik": "bid",
+        "terim": "Bıd'",
+        "kisaAciklama": "Arapçada küçük bir sayı aralığı. İbn Kesîr'e göre üç ile dokuz arasıdır. Rûm sûresindeki 'birkaç yıl' ifadesinin aslıdır.",
+        "arapca": "البضع",
+        "kaynakAdi": "İbn Kesîr, Tefsîr, c. 6, s. 303",
+        "kaynakUrl": "https://shamela.ws/book/8473/3208"
+      },
+      {
+        "kimlik": "teheccud",
+        "terim": "Teheccüd",
+        "kisaAciklama": "Bir süre uyuduktan sonra gece kalkıp kılınan namaz. Yatsıdan sonraki namaz diyenler de vardır.",
+        "arapca": "التهجد",
+        "kaynakAdi": "İbn Kesîr, Tefsîr, c. 5, s. 103",
+        "kaynakUrl": "https://shamela.ws/book/8473/2514"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "src/layouts/Konu.astro: hikmet başlığı 'Hikmeti: bu hüküm neyi gözetir?' ve altındaki 'Hüküm delile dayanır…' notu kelam konularına uymuyor. İsteğe bağlı bir hikmetBasligi / hikmetNotu alanı iyi olur.",
+      "src/layouts/Konu.astro: 'Bu ayet ne getirdi?' başlığı ile etiketlerin aria-label'ı ('Hükmün dayanağı') fıkıh diline göre yazılmış; kelam sayfalarında nötr bir ifade daha uygun.",
+      "src/content/sozluk/: nubuvvet, bid ve teheccud terimleri eklenmeli (denetle uyarı veriyor).",
+      "İlgili soru 'mucizeler' henüz yazılmamış. O dosya gelince uyarı kapanır; şu an yerine Kelam'dan 'duzen-ve-kaos' kartı çıkıyor.",
+      "Meal alınacak ayetler: 10:16, 17:73-74, 17:79, 30:2-5, 38:86.",
+      "Geliştirme sunucusu yeni konu dosyasını ilk yazımda görmedi ve 404 verdi; dosyayı yeniden yazınca düzeldi. Başka sayfada olursa aynı yol denenebilir."
+    ],
+    "dogrulama": "Kontroller: npm run kontrol 0 hata, 0 uyarı. npm run denetle bu konuda hata vermedi; 4 uyarı var (sözlükte olmayan 3 terim, henüz yazılmamış 'mucizeler'). Özet betiğin sayımıyla 67 kelime. Sayfa yerelde 200 dönüyor.\nKaynaklar: Alıntılar indirilen sayfalardan betikle kesildi. Tesei ve Silverstein alıntıları PDF metninden alındı; PDF'in düşürdüğü ū ve – işaretleri ile Watt sayfasındaki bir tarama hatası ('Iying' → 'lying') onarıldı.\nEkran görüntüleri: iki tasarım × açık/koyu × 390 ve 1280 px çekildi. Açıp baktıklarım: telefonda dördü de; 1280 px'te A-koyu ve B-koyu; kartın ilk hâli; 360 px ölçümü (sayfa genişliği 360, yatay taşma yok); 1000 px'te sayfanın 1, 2, 4, 5, 7, 9 ve 11. bölümleri. 1280 px açık tema görüntüleri ile diğer bölümler çekildi ama açılmadı. Bazı görüntülerde seçili düğme renk geçişinin ortasında, soluk yakalandı; A-açık telefon görüntüsünde son hâli düzgün.\nGörüntülerden sonra üç küçük değişiklik yapıldı (iki cümle, bir ek atıf). Denetimler yeniden çalıştırıldı, ekran görüntüsü yenilenmedi.\nYapılmayanlar: ekran okuyucu ve klavye denemesi, JavaScript kapalı deneme, kontrast ölçümü, Lighthouse, canlı derleme (npm run build).\nAçılamayan siteler: TDV İslâm Ansiklopedisi, sunnah.com, Britannica ve Encyclopaedia Iranica 403 verdi, kullanılmadı. Hadisler Şâmile'deki baskılardan alındı.",
+    "telifNotlari": [
+      "Klasik Arapça eserler (Buhârî, Tirmizî, Taberî, İbn Kesîr, İbn Hişâm, Gazzâlî, Râzî, İbn Teymiyye, Kādî İyâz): yazarları çok eski; Şâmile'den kısa alıntı yapıldı. Çağdaş tahkikli baskıların dipnotları alınmadı.",
+      "Elbânî (ö. h. 1420): çağdaş ve telifli. Yalnız hükmünü gösteren kısa bir bölüm alıntılandı; istenirse daha da kısaltılabilir.",
+      "Watt 1961 (Oxford University Press): telifli olduğu varsayıldı. Özetlendi, iki kısa cümle parçası alıntılandı.",
+      "Tesei 2018 ve Silverstein 2020 (Der Islam): telifli. Özetlendi, üç kısa alıntı (Tesei) ve bir kısa alıntı (Silverstein) var. Metinler almuslih.org'daki PDF'lerden okundu; sayfada DOI bağlantısı veriliyor. PDF'ler arastirma/peygamberligin-delilleri/indirilen/ içinde duruyor. Depo herkese açık olacağı için bu klasör depoya konmamalı.",
+      "Vasiliev: ellopos.net'teki çevrimiçi metin; telif durumu doğrulanmadı. Tarihler alındı, yalnız dört kısa cümle parçası alıntılandı. Sitede baskı künyesi görülmedi.",
+      "Dış görsel, ses veya yazı tipi eklenmedi. Hadislerin Türkçesi editörün kendi ifadesidir."
+    ]
+  },
+  "mucizeler": {
+    "konu": "mucizeler",
+    "tamamlandi": true,
+    "dosyalar": [
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\konular\\mucizeler.md",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\components\\gorsel\\MucizeKartlari.astro",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\el-bidaye.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\el-mevduat.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\tarihul-islam.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\menahilus-safa.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\bakkal-hissi-mucize-2025.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\ay-yarildi-buhari-3636.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\parmaklardan-su-buhari-3576.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\hendek-yemegi-buhari-4101.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\hurma-kutugu-buhari-3584.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\yagmur-duasi-buhari-1013.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\yemegin-tesbihi-buhari-3579.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\kudus-gosterildi-buhari-3886.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\selam-veren-tas-muslim-2277.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\bedir-olum-yerleri-muslim-1779.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\magara-orumcek-ahmed-3251.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\magara-guvercin-daife-1128.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\gunesin-donmesi-sifa.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\konusan-merkep-mevduat.yaml",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\mucizeler\\ayikla.mjs",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\mucizeler\\alintilar.json",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\mucizeler\\uret.mjs"
+    ],
+    "ozet": "Konu sayfası (durum: incelemede) ve filtreli kart görseli hazır. 20 kart var: Kur'an 5, sahih hadis 10, zayıf/tartışmalı 6, uydurma denilen 4 (bazı kartlar iki grupta). Sayfada özet, 4 delil, 4 açıklama, 4 derin bölüm, 2 hikmet, 3 itiraz ve cevabı (her birinde cevabın sınırı), 3 tefsir özeti, 4 görüş ve 3 ilgili soru bulunuyor. Rivayetlerin hükmü ve hükmü veren âlim kaynaklı; tek istisna gölge rivayetindeki 'çok zayıf' nitelemesi, o benim sınıflamam.",
+    "aciFarklari": [
+      "Ay'ın yarılması yalnız 'Kur'an'da geçen' diye yazılamadı; hadisi sahih, ama Kamer 1'in yorumunda ihtilaf aktarılıyor (Kurtubî, Mâverdî'nin 'henüz olmadı' görüşünü cumhura nispet ettiğini nakleder; İbn Kesîr ittifak ve tevatürden söz eder). İkisi de yazıldı.",
+      "'Zayıf rivayet' tek grup olarak kaynaklara uymadı; 'zayıf/tartışmalı' ve 'uydurma denilen' diye ikiye ayrıldı.",
+      "Mağaradaki örümcek ağı için tek hüküm yok: İbn Kesîr hasen, Arnaût ve Elbânî zayıf der.",
+      "Güneşin geri dönmesi çok ihtilaflı: Tahâvî ve Kādî İyâz sabit sayar, İbn Hacer 'uydurma' hükmünü hatalı bulur; İbnü'l-Cevzî, Mizzî, İbn Teymiyye ve Elbânî uydurma, İbn Kesîr zayıf-münker der.",
+      "Ceylan anlatısında 'selam verme' kısmının senedi yok; konuşması hakkında ise Sehâvî'ye göre birbirini güçlendiren rivayetler var. Tek hükümle verilmedi."
+    ],
+    "kaynakGerekli": [
+      "Metinde [KAYNAK GEREKLİ] işareti yok; ayet mealleri ortak meal alımını bekliyor.",
+      "Ay yüzeyindeki yarıkların mucizeye delil sayılması hakkındaki NASA/SSERVI açıklaması doğrulanamadı (sayfa boş geldi); metinde güvenilir kaynak bulunamadığı söylendi.",
+      "TDV İslâm Ansiklopedisi 'mûcize' maddesine ve sunnah.com'a erişilemedi (403); kullanılmadılar."
+    ],
+    "ilahiyatciDikkat": [
+      "Kamer 1'in yorum ihtilafının sunuluşu.",
+      "İsrâ'nın beden/ruh ihtilafı ve Hz. Âişe ile Muâviye'ye nispet edilen görüş.",
+      "Güneşin dönmesi rivayeti: Hz. Ali'yle ilgili olduğu için hassas, ihtilafın dili kontrol edilmeli.",
+      "Gölgesinin olmaması rivayetine 'çok zayıf' demek benim sınıflamam; Süyûtî yalnız râvi için 'uydurmacı, yalancı' der.",
+      "Kisrâ'nın sarayı rivayeti: Zehebî 'münker garip' der.",
+      "Abduh, Reşîd Rızâ ve Seyyid Ahmed Han'ın görüşleri ikinci elden aktarıldı (Ali Bakkal 2025, s. 27 ve sonuç).",
+      "Hadislerin Türkçesi editör aktarımı; Hendek ve yağmur hadisleri özetlenerek verildi, Arapçayla karşılaştırılmalı.",
+      "Konuşan merkep (Ya'fûr) rivayetinin uydurma uyarısıyla da olsa sayfada durması uygun mu?",
+      "Alıntılar shamela.ws dijital nüshalarından; basılı nüshayla karşılaştırılmadı."
+    ],
+    "terimler": [
+      {
+        "kimlik": "mucize",
+        "terim": "Mucize",
+        "kisaAciklama": "Allah'ın peygamberi eliyle gösterdiği, insanların benzerini getirmekten âciz kaldığı olağanüstü iş.",
+        "kaynakAdi": "Kādî İyâz, eş-Şifâ, c. 1, s. 252",
+        "kaynakUrl": "https://shamela.ws/book/1753/260"
+      },
+      {
+        "kimlik": "hissi-mucize",
+        "terim": "Hissî mucize",
+        "kisaAciklama": "Gözle görme gibi duyularla algılanan mucize; Kur'an gibi akla hitap eden mucizeden ayrılır.",
+        "kaynakAdi": "Ali Bakkal, 2025, Akdeniz İlahiyat Dergisi",
+        "kaynakUrl": "https://dergipark.org.tr/en/pub/akdenizilahiyatdergisi/issue/91335/1664718"
+      },
+      {
+        "kimlik": "mutevatir",
+        "terim": "Mütevâtir",
+        "kisaAciklama": "Her tabakada çok kişinin aktardığı ve işitene kesin bilgi veren haber. (Tanım, arama sonucundaki kısmi metinden özetlendi; sözlüğe girmeden tam sayfa okunmalı.)",
+        "kaynakAdi": "İbn Hacer, Nüzhetü'n-nazar (Ruhaylî tahkiki), s. 50-51",
+        "kaynakUrl": "https://shamela.ws/book/37456/50"
+      },
+      {
+        "kimlik": "munker",
+        "terim": "Münker",
+        "kisaAciklama": "Zayıf bir râvinin, kendisinden daha güvenilir olanlara aykırı aktardığı rivayet. (Tanım, arama sonucundaki kısmi metinden özetlendi; bazı âlimler terimi daha geniş kullanabilir, kontrol edilmeli.)",
+        "kaynakAdi": "İbn Hacer, Nüzhetü'n-nazar (Ruhaylî tahkiki), s. 96-98",
+        "kaynakUrl": "https://shamela.ws/book/37456/90"
+      },
+      {
+        "kimlik": "mevzu",
+        "terim": "Mevzû (uydurma)",
+        "kisaAciklama": "Râvisi hadiste yalancılıkla suçlanan, uydurma sayılan rivayet; bu hüküm kesin değil, güçlü kanaatle verilir. (Tanım, arama sonucundaki kısmi metinden özetlendi; tam sayfa okunmalı.)",
+        "kaynakAdi": "İbn Hacer, Nüzhetü'n-nazar (Ruhaylî tahkiki), s. 120",
+        "kaynakUrl": "https://shamela.ws/book/37456/114"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "src/layouts/Konu.astro: 'Hikmeti: bu hüküm neyi gözetir?' başlığı, altındaki 'Hüküm delile dayanır…' notu ve 'Hükmün dayanağı' aria etiketi kelam konularına uymuyor. Şemaya isteğe bağlı başlık/not alanı eklenebilir.",
+      "Beş terimin sözlük dosyası gerekli: mucize, hissi-mucize, mutevatir, munker, mevzu. Son üçü hadis-cesitleri konusundaki tanımlarla birleştirilmeli.",
+      "Toplu meal alımına eklenecek ayetler: 17:88, 17:1, 54:1-2, 30:2-4, 8:17, 17:59, 29:50-51.",
+      "İlgili sorulardaki hadis-cesitleri, son denetimde henüz yoktu; eklenince bağlantı yeniden kontrol edilmeli.",
+      "Surelerin 1. ayetinde Tanzil metni besmeleyi ayete bitişik gösteriyor (İsrâ 1'de görüldü); AyetBlogu veya src/lib/kuran.ts tarafında ele alınabilir."
+    ],
+    "dogrulama": "Yapılan: ayikla.mjs hatasız (alıntılar indirilen metinle eşleşti). npm run denetle hatasız; uyarılar yalnız eksik sözlük terimleri ve o sırada olmayan hadis-cesitleri konusu. npm run kontrol 0 hata, 0 uyarı. Sayfa yerelde HTTP 200; 360 px'te yatay taşma yok. İki tasarım × açık/koyu × 390/1280 ekran görüntüleri çekildi, bir kısmına gözle bakıldı ve düzen sorunsuzdu; bir masaüstü koyu çekimde boyanmamış bir karo çıktı, yeniden çekimde düzeldi. Yapılmayan: kalan görüntülerin tek tek incelenmesi, klavye ve ekran okuyucu sınaması, JavaScript kapalı görünüm, kontrast ölçümü, npm run build, basılı nüshayla karşılaştırma. Mütevâtir, münker ve mevzû tanımlarının kaynak sayfaları tam okunmadı, yalnız arama sonucundaki parçalar görüldü.",
+    "telifNotlari": [
+      "Klasik eserlerden kısa Arapça alıntılar shamela.ws dijital nüshalarından alındı.",
+      "Elbânî'nin eserleri ve Arnaût'un tahkiki çağdaş ve telifli; yalnız kısa alıntı ve atıf var. Güvercin rivayetinin metni Elbânî'nin kitabındaki aktarımdan alındı.",
+      "Ali Bakkal'ın makalesi kendi cümlelerimizle özetlendi, alıntı yok.",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\mucizeler\\indirilen\\ klasörü (bakkal.pdf ve shamela sayfaları) herkese açık depoya konmamalı.",
+      "Görselde dışarıdan alınmış malzeme ve peygamber/sahabe tasviri yok."
+    ]
+  },
+  "teselsul": {
+    "konu": "teselsul",
+    "tamamlandi": true,
+    "dosyalar": [
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/konular/teselsul.md",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/components/gorsel/Domino.astro",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/rabbini-kim-yaratti-buhari-3276.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/tur-suresi-cubeyr-buhari-4854.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/hadisler/allah-vardi-buhari-3191.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/serhul-makasid.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/dusturul-ulema.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/sep-kozmolojik.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/src/content/kaynaklar/sep-sonsuz-gerileme.yaml",
+      "C:/Users/kfati/Projects/Sadaka-i câriye/arastirma/teselsul/ (alintilar.json, hadisler.json, ayikla.mjs, uret.mjs, isler.mjs, isler.json, yardımcı betikler, indirilen/, goruntuler/)"
+    ],
+    "ozet": "Sayfa teselsülü ödünç şeker torbası örneğiyle açıklar. Delili Gazzâlî (el-İktisâd) ve Râzî'den (Meâlim) dört adımda kurar: Sonradan var olanın sebebi vardır; muhtaçların toplamı da muhtaçtır; zincir, sebebe muhtaç olmayan ezelî bir varlıkta durur. Tûr 35-36, Hadîd 3 ve “Rabbini kim yarattı?” hadisi (Buhârî 3276) yer alır. Hikmet ayrı başlıktadır: Mâzerî'nin gelip geçen vesvese ile yerleşik şüphe ayrımı. Dört itiraz, cevapları ve cevapların sınırıyla yazıldı: “Allah'ı kim yarattı?”, Hume'un “parçalar açıklandıysa bütün de açıklanmıştır” itirazı, “neden evrenin kendisi olmasın?” ve “domino yanıltıyor, geçmiş ezelî olabilir”. Sonuç: Delil güçlüdür ama tartışmasız değildir. Tek başına yalnız sebepsiz bir ilk varlığa götürür, O'nun sıfatlarını ispatlamaz. Derin bölümünde iki tür teselsül, burhân-ı tatbîk ve eleştirisi, kuantum itirazı, üç tefsir ve altı görüş var. Görselde ilk taş yokken hiçbir taş devrilmez, eklenince sırayla devrilir; “Bir taş geri git” düğmesi geriye gitmenin bekleyişi bitirmediğini gösterir.",
+    "aciFarklari": [
+      "Domino tarifi (“ilk taş yokken hiçbir taş devrilmez”) kelamcıların iddiasını gösterir, onu ispatlamaz. Çağdaş felsefede buna karşı “ezelden beri devriliyorsa ilk taşa gerek yok” denir (SEP §8.3). Görselin altına benzetmenin ispat olmadığı yazıldı, itiraz ayrıca ele alındı.",
+      "Domino zaman sırasını çağrıştırır. Râzî'nin delili ise zamana değil muhtaçlığa dayanır. Bu fark görselin notunda ve dördüncü itirazda belirtildi.",
+      "Teselsülün imkânsızlığı her türü için ittifaklı değildir. İbn Teymiyye'ye göre faillerin zincirinde ittifak, olayların zincirinde iki meşhur görüş vardır. Bugünkü felsefede faillerin zincirini mümkün görenler de olduğu not edildi.",
+      "Klasik burhân-ı tatbîk kesin delil gibi sunulmadı. Teftâzânî onu kendisi tartışmaya açık bırakır (Şerhu'l-Makāsıd c. 1, s. 168-169). Hume'un itirazının benzerini de “on adam” örneğiyle ondan önce yazmıştır (s. 167).",
+      "Tûr 35 “sonsuz zincir” ihtimalini anmaz. “Teselsül” kelimesinin ayette geçmediği ve ifadenin başka tefsirleri bulunduğu yazıldı.",
+      "Konu fıkhî olmadığı için hazır “Hikmeti: bu hüküm neyi gözetir?” başlığı uymuyordu. Hikmet, “duzen-ve-kaos” sayfasındaki gibi ayrı bir Açıklama bölümü oldu."
+    ],
+    "kaynakGerekli": [
+      "Konu metninde [KAYNAK GEREKLİ] kalmadı. Yalnız Tûr 35-36 ve Hadîd 3 mealleri, toplu meal alımını beklediği için sayfada bu etiketle görünüyor."
+    ],
+    "ilahiyatciDikkat": [
+      "“İki ayrı teselsül” bölümü: İbn Teymiyye'nin olaylar zinciri (havâdis lâ evvele lehâ) hakkındaki görüşü ile İbn Hacer'in buna yönelik sert ifadesi (Fethu'l-bârî 13/410) yan yana veriliyor. Dengesi kontrol edilmeli.",
+      "İkinci itiraz: Teftâzânî'nin “on adam” itirazını orada cevapsız bıraktığı yazıldı. Bu, s. 165-169'un okunmasına dayanır; eserin başka yerinde cevap verip vermediği taranmadı.",
+      "Gazzâlî'nin Tehâfüt'teki sözleri filozoflara karşı tartışma (ilzam) içindir. s. 155-156'daki iki alıntı filozofların ağzındandır ve metinde böyle belirtildi.",
+      "Buhârî 4854: Süfyân, “kalbim neredeyse uçacaktı” kısmını Zührî'den kendisi işitmediğini söyler; hadis notunda yazıldı.",
+      "Buhârî 3191 ile “O'ndan önce hiçbir şey yoktu” lafızlı öteki rivayetin farkı İbn Hacer üzerinden özetlendi.",
+      "Görseldeki ilk taş için “Allah'ı resmetmez; Râzî'ye göre var eden zincirin dışındadır” notu yeterli mi, bakılmalı.",
+      "Özetteki “Kelam âlimleri bunu imkânsız görür” genel ifadesi ile “Bekârın eşi kim?” benzetmesi uygun mu? Benzetme editörün kendisine aittir."
+    ],
+    "terimler": [
+      {
+        "kimlik": "teselsul",
+        "terim": "Teselsül",
+        "kisaAciklama": "Birlikte var olan sonsuz şeylerin bir sıra içinde dizilmesi; özellikle sebeplerin geriye doğru hiç bitmeden sürmesi.",
+        "arapca": "التسلسل",
+        "kaynakAdi": "Ahmednagarî, Destûru'l-ulemâ, c. 1, s. 198",
+        "kaynakUrl": "https://shamela.ws/book/7038/192"
+      },
+      {
+        "kimlik": "devir",
+        "terim": "Devir (kısır döngü)",
+        "kisaAciklama": "Sonlu sayıda şeyin birbirinin sebebi olması: A'nın B'yi, B'nin de A'yı var etmesi. Bir şeyin kendinden önce var olmasını gerektirdiği için imkânsız sayılır.",
+        "arapca": "الدور",
+        "kaynakAdi": "Teftâzânî, Şerhu'l-Makāsıd, c. 1, s. 164",
+        "kaynakUrl": "https://raw.githubusercontent.com/OpenITI/0800AH/master/data/0792IbnCumarTaftazani/0792IbnCumarTaftazani.SharhMaqasid/0792IbnCumarTaftazani.SharhMaqasid.ShamAY0033884-ara1"
+      },
+      {
+        "kimlik": "hadis-kelam",
+        "terim": "Hâdis (kelam terimi)",
+        "kisaAciklama": "Yokken sonradan var olan şey. Hz. Peygamber'in sözü anlamındaki “hadis” ile karıştırılmamalıdır.",
+        "arapca": "الحادث",
+        "kaynakAdi": "Gazzâlî, el-İktisâd, s. 25",
+        "kaynakUrl": "https://shamela.ws/book/9217/17"
+      },
+      {
+        "kimlik": "kadim",
+        "terim": "Kadîm",
+        "kisaAciklama": "Varlığından önce yokluk bulunmayan, başlangıcı olmayan.",
+        "arapca": "القديم",
+        "kaynakAdi": "Gazzâlî, el-İktisâd, s. 30",
+        "kaynakUrl": "https://shamela.ws/book/9217/22"
+      },
+      {
+        "kimlik": "mumkin",
+        "terim": "Mümkin",
+        "kisaAciklama": "Var olması da olmaması da mümkün olan; varlığı kendinden olmadığı için var edene muhtaç olan şey.",
+        "arapca": "الممكن",
+        "kaynakAdi": "Gazzâlî, el-İktisâd, s. 25",
+        "kaynakUrl": "https://shamela.ws/book/9217/17"
+      },
+      {
+        "kimlik": "vacibul-vucud",
+        "terim": "Vâcibü'l-vücûd",
+        "kisaAciklama": "Varlığı kendinden ve zorunlu olan; bütün mümkinlerin kendisine dayandığı varlık.",
+        "arapca": "واجب الوجود",
+        "kaynakAdi": "Râzî, Meâlimü usûli'd-dîn, s. 44",
+        "kaynakUrl": "https://shamela.ws/book/6372/22"
+      },
+      {
+        "kimlik": "burhan-i-tatbik",
+        "terim": "Burhân-ı tatbîk",
+        "kisaAciklama": "Eşleştirme delili: Sonsuz sanılan zincir, bir halka eksiğiyle yan yana konur; buradan zincirin sonlu olduğu sonucuna varılmak istenir.",
+        "arapca": "برهان التطبيق",
+        "kaynakAdi": "Teftâzânî, Şerhu'l-Makāsıd, c. 1, s. 167-168",
+        "kaynakUrl": "https://raw.githubusercontent.com/OpenITI/0800AH/master/data/0792IbnCumarTaftazani/0792IbnCumarTaftazani.SharhMaqasid/0792IbnCumarTaftazani.SharhMaqasid.ShamAY0033884-ara1"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe yukarıdaki 7 terim eklenmeli; denetim şu an bunlar için “sözlükte yok” uyarısı veriyor.",
+      "Meal: 52:35, 52:36 ve 57:3 toplu alıma girmeli.",
+      "kaynaklar/der-u-tearuz.yaml yalnız Vikikaynak metnini gösteriyor. Bu sayfa Muhammed Reşâd Sâlim neşrini kullanıyor (Câmiatü'l-İmâm Muhammed b. Suûd, 2. baskı, 1411/1991, https://shamela.ws/book/21506). Var olan dosyaya dokunmadım, neşri atfın “yer” alanına yazdım. Künye birleştirilebilir.",
+      "Şablon, ayet açıklamasındaki (aciklama) paragrafları ayırmıyor; bölümlerde ayırıyor. Aynı ayırma buraya da uygulanabilir.",
+      "Konu.astro'daki “Hikmeti: bu hüküm neyi gözetir?” ve “Hükmün dayanağı” ifadeleri kelam konularına uymuyor. Adım başlığı gibi değiştirilebilir bir alan (ör. hikmetBasligi) işe yarar."
+    ],
+    "dogrulama": "npm run denetle: hata yok, bu konu için yalnız 7 “terim sözlükte yok” uyarısı. npm run kontrol: 0 hata, 0 uyarı, 0 ipucu. Sayfa yerel sunucuda 200 döndü, üç ilgili soru bağlantısı çıkıyor. Özet 58 kelime. 25 ekran görüntüsü çekildi (A/B × açık/koyu, 390 ve 1280 px, ilk taş var/yok, sayfa bölümleri). Bunların 13'ünü açıp baktım. A-koyu ve B-koyu 390 px görsel karelerini, 390 px itiraz ve derin bölümlerini, 1280 px açıklama ve delil bölümlerini çektim ama açmadım. Bulduğum bir kusuru, soldaki silik taşın kenardan kesilmesini, düzelttim. 360 px'te yatay taşma yok (genişlik 360). Düğme davranışı betikle ölçüldü: başlangıç, geri git, ekle, sürerken kaldır, yeniden ekle, bitiş. Hareket azaltma kipinde taşlar kendiliğinden devrilmiyor, “Sıradaki taş” ile ilerliyor; bu kip matchMedia taklit edilerek denendi. Yapılmayanlar: JS kapalı hâl, gerçek ekran okuyucu, klavye denemesi, Lighthouse ve canlı derleme (npm run build). Alıntılar indirilen sayfalardan betikle kopyalandı. Shamela alıntılarında sayfa numarası sayfa başlığıyla denetlendi. Şerhu'l-Makāsıd sayfaları OpenITI işaretlerinden çıkarıldı, basılı kitapla karşılaştırılmadı. TDV İslâm Ansiklopedisi ve sunnah.com otomatik isteği engellediği için kullanılmadı.",
+    "telifNotlari": [
+      "Klasik Arapça eserlerden (Gazzâlî, Râzî, Teftâzânî, İbn Teymiyye, Kurtubî, İbn Kesîr, Nevevî, İbn Hacer, Ahmednagarî) kısa alıntı yapıldı. Eserler telif süresi dışında; tahkikli baskıların dizgisi için ayrı bir hak iddiası olup olmadığı incelenmedi.",
+      "Şerhu'l-Makāsıd metni OpenITI'nin GitHub deposundan alındı. Deponun lisansını doğrulamadım; siteye yalnız kısa alıntılar girdi, LISANSLAR.md'ye eklenmesi değerlendirilmeli.",
+      "Stanford Felsefe Ansiklopedisi (Reichenbach 2026, Cameron 2026) telifli. Kendi cümlelerimizle özetlendi, alıntılar bir iki cümleyi geçmiyor. Şeker torbası örneği Cameron'dan kaynak gösterilerek kendi sözlerimizle aktarıldı.",
+      "Hume, Dialogues (1779): telif süresi dışında; metin Project Gutenberg'den.",
+      "Hadis çevirileri editör aktarımıdır. Tûr 35-37'nin meali hadis çevirisine yazılmadı, yalnız ayet numaraları verildi.",
+      "Domino görseli tamamen bizim SVG/CSS kodumuz; dış görsel, yazı tipi veya kütüphane eklenmedi."
+    ]
+  },
+  "hadis-cesitleri": {
+    "konu": "hadis-cesitleri",
+    "tamamlandi": true,
+    "dosyalar": [
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\konular\\hadis-cesitleri.md",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\components\\gorsel\\HadisAgaci.astro",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\kaynaklar\\ (6 yeni künye: nuzhetun-nazar, ibnus-salah, tedribur-ravi, usulus-serahsi, kesful-esrar, et-tarifat)",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\src\\content\\hadisler\\ (24 yeni hadis: kasten-yalan-buhari-1291, ilmin-alinmasi-buhari-100, peygamber-sevgisi-buhari-15, ameller-niyete-buhari-1, satis-ustune-satis-buhari-2139, misvak-tirmizi-22, calisanin-hakki-muslim-1662, odullu-yaris-ebu-davud-2574, azatlinin-mirasi-tirmizi-2106, alisveriste-muhayyerlik-buhari-2113, tesehhud-ibn-mesud-ebu-davud-970, yedi-sinif-buhari-660, gizli-sadaka-muslim-1031, namazda-cizgi-ebu-davud-689, zulmu-haram-kildim-muslim-2577, anlayacaklari-dille-buhari-127, mestlere-mesh-buhari-203, hala-teyze-buhari-5109, mess-i-zeker-ebu-davud-181, sahit-ve-yemin-muslim-1712, taze-hurma-ebu-davud-3359, yetimin-mali-tirmizi-641, sutu-biriktirilen-hayvan-buhari-2150, berva-mehri-ebu-davud-2116)",
+      "c:\\Users\\kfati\\Projects\\Sadaka-i câriye\\arastirma\\hadis-cesitleri\\ (k.mjs alıntı listesi, ayikla.mjs, alintilar.json 169 kayıt, uret.mjs, goruntu.mjs, isler.json, yardımcı al/bak/no/yerel.mjs, indirilen/, goruntuler/)"
+    ],
+    "ozet": "Sayfa hadislerin neden derecelere ayrıldığını anlatır (özet 63 kelime). Görsel, \"Ehl-i hadis / Hanefî\" düğmesiyle dalları değişen, tıkladıkça açılan bir ağaçtır. Ehl-i hadis ağacı 5 dal ve 23 tür, Hanefî ağacı 4 dal ve 12 tür içerir. Her türde tanım, örnek, neden o türde olduğu, kaynak bağlantısı ve yazılı bir hüküm etiketi vardır. Mütevâtir, meşhur ve mürselde bir bağlantı öteki ağaçtaki karşılığını açar. Ehl-i hadis tarafı başlıca İbn Hacer, İbnü's-Salâh ve Süyûtî'ye, Hanefî tarafı Serahsî ile Pezdevî/Abdülazîz el-Buhârî'ye dayanır. Açıklama bölümünde Hucurât 6, delil adımları, iki usulün farkı, aynı hadisin iki ağaçta farklı dala düşmesi, hikmet ve üç itiraz (insan yargısı, mezhebe göre hadis seçme, arz rivayetinin zayıflığı) yer alır. Sonuç: Hadisçi en çok zincire bakar, Hanefî usulcü buna Kur'an'la, yaygın sünnetle ve yaygınlıkla uyumu ekler. Zayıf uydurma demek değildir, meşhur da her zaman sahih demek değildir.",
+    "aciFarklari": [
+      "Her tür için hadis örneği istenmişti, ama kaynaklar bazı türlerde hadis metni vermiyor. Metrûkta Süyûtî yalnız zincir örneği veriyor. Râvisinde eksiklik olan türde Serahsî yalnız râvi türlerini sayıyor. Fıkıhla tanınan sahâbî türünde Serahsî isim listesi veriyor. Hanefî mütevâtirinde örnek, rek'at sayıları ve zekât miktarları. İlk ikisi kartta açıkça yazıldı; sonuncularda kaynağın verdiği örnek olduğu gibi kullanıldı.",
+      "\"Hanefî\" ve \"Ehl-i hadis\" tek ses değil. Kerhî râvide fakihlik şartı aramıyor. Ebû Yûsuf ile Muhammed taze hurma hadisiyle amel ediyor. Sayfa bunu görüş ayrılığı olarak yazıyor.",
+      "\"Meşhur\" iki gelenekte farklı şey demek: hadisçide yol sayısı, Hanefîde güç derecesi. Ayrı bölümde anlatıldı.",
+      "Niyet hadisi yaygın olarak meşhur, hatta mütevâtir sanılır. İbn Hacer ve Süyûtî'ye göre ilk basamaklarında tek râvilidir, bu yüzden garîb örneği yapıldı.",
+      "Kahkaha hadisini mürsel diye niteleyen İbn Kudâme'dir. Serahsî el-Mebsût'ta onu Zeyd b. Hâlid adıyla anıyor. Kartta belirtildi.",
+      "Bazı eşleştirmeler kaynağın değil sitenin seçimi: sahih örneği (Buhârî 2139, 'en sahih sened' zincirinden), merfû, mevkûf, maktû' ve kudsî örnekleri, Hanefî mürselindeki kahkaha örneği. Hz. Âişe örneği ise kaynakta başka bir tartışmada geçiyor. Sayfada yalnız sahih örneğinin seçimi ile Hz. Âişe örneğinin bağlamı açıkça belirtildi."
+    ],
+    "kaynakGerekli": [
+      "3. itirazın cevabı: Abdülazîz el-Buhârî, arz rivayetini İmam Buhârî'nin \"kitabında\" andığını söylüyor ama kitabın adını vermiyor. Başka kaynaktan doğrulanamadı; metinde [KAYNAK GEREKLİ] duruyor.",
+      "Hucurât 6'nın meali henüz alınmadı (toplu meal adımını bekliyor)."
+    ],
+    "ilahiyatciDikkat": [
+      "Ebû Hüreyre'nin \"ezberiyle tanınan, fıkhı az\" sınıfında anılması. Serahsî'nin \"maâzallah\" kaydı, Kerhî'nin farklı görüşü ve onun fakih olduğu savunması birlikte verildi; ton kontrol edilmeli.",
+      "Mess-i zeker (Büsre), şahit ve yemin, taze hurma, musarrât: Sahih sayılan ya da Buhârî/Müslim'de geçen hadislerle Hanefîlerin neden amel etmediği anlatılıyor.",
+      "Arz (hadisi Kur'an'a sunma) rivayeti: Şâfiî'nin reddi ve Yahya b. Maîn'e nispet edilen \"zındıklar uydurdu\" sözü.",
+      "Hüküm etiketleri (Delil olur, Şarta bağlı, Bu hâliyle delil olmaz, Sağlamlık bildirmez) sitenin sadeleştirmesidir. Özellikle mürsel, muallak, müdelles ve mestûr için uygunluğuna bakılmalı.",
+      "Kudsî hadis tarifi yalnız Cürcânî'den; başka tarifler incelenmedi.",
+      "Hucurât 6'nın iniş olayı (Velîd b. Ukbe rivayeti) hassas olduğu için bilerek yazılmadı.",
+      "Teşehhüd hadisinin son cümlesi: Arnaût isnadı sahih sayıyor ama cümlenin kime ait olduğunun tartışmalı olduğunu belirtiyor. Kartta sıhhat \"sahih\", ayrıntı notta.",
+      "Mess-i zeker kartında \"hasen-sahih\" hükmü Tirmizî'den, el-Muğnî aracılığıyla alındı; Tirmizî'nin kendi sayfasından alınmadı. Taze hurma kartında da Tirmizî'nin hükmü Arnaût'un dipnotundan geliyor.",
+      "Hadislerin Türkçesi sitenin kendi anlam aktarımıdır. Buhârî 15'te anlam için parantez içinde \"(tam)\" eklendi ve notta belirtildi."
+    ],
+    "terimler": [
+      {
+        "kimlik": "sened",
+        "terim": "Sened (isnad)",
+        "kisaAciklama": "Bir sözü bize ulaştıran kişilerin zinciri; metne götüren yol.",
+        "arapca": "سند",
+        "kaynakAdi": "İbn Hacer, Nüzhetü'n-nazar, s. 106",
+        "kaynakUrl": "https://shamela.ws/book/1565/102"
+      },
+      {
+        "kimlik": "metin",
+        "terim": "Metin",
+        "kisaAciklama": "Rivayet zincirinin sonunda ulaşılan sözün kendisi.",
+        "arapca": "متن",
+        "kaynakAdi": "İbn Hacer, Nüzhetü'n-nazar, s. 106",
+        "kaynakUrl": "https://shamela.ws/book/1565/102"
+      },
+      {
+        "kimlik": "adalet-zabt",
+        "terim": "Adalet ve zabt",
+        "kisaAciklama": "Râvide aranan iki özellik: dürüst ve sorumlu yaşamak (adalet), duyduğunu sağlam koruyup istediğinde doğru aktarabilmek (zabt).",
+        "arapca": "العدالة والضبط",
+        "kaynakAdi": "İbn Hacer, Nüzhetü'n-nazar, s. 58",
+        "kaynakUrl": "https://shamela.ws/book/1565/54"
+      },
+      {
+        "kimlik": "mutevatir",
+        "terim": "Mütevâtir",
+        "kisaAciklama": "Baştan sona her nesilde, yalanda birleşmesi olağan sayılmayacak kadar çok kişinin, duyu bilgisine dayanarak aktardığı ve kesin bilgi veren haber.",
+        "arapca": "متواتر",
+        "kaynakAdi": "İbn Hacer, Nüzhetü'n-nazar, s. 43",
+        "kaynakUrl": "https://shamela.ws/book/1565/39"
+      },
+      {
+        "kimlik": "haber-i-vahid",
+        "terim": "Haber-i vâhid (âhâd)",
+        "kisaAciklama": "Mütevâtir şartlarını taşımayan haber. Râvisi güvenilirse çoğunluğa göre onunla amel edilir.",
+        "arapca": "خبر الواحد",
+        "kaynakAdi": "İbn Hacer, Nüzhetü'n-nazar, s. 51",
+        "kaynakUrl": "https://shamela.ws/book/1565/47"
+      },
+      {
+        "kimlik": "mursel",
+        "terim": "Mürsel",
+        "kisaAciklama": "Tâbiînden birinin, kimden duyduğunu söylemeden doğrudan \"Resûlullah şöyle dedi\" diyerek aktardığı haber.",
+        "arapca": "مرسل",
+        "kaynakAdi": "İbn Hacer, Nüzhetü'n-nazar, s. 82",
+        "kaynakUrl": "https://shamela.ws/book/1565/78"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlüğe sened, metin, adalet-zabt ve haber-i-vahid eklenmeli (npm run denetle bu dördü için uyarı veriyor).",
+      "src/content/sozluk/mutevatir.yaml şu an [KAYNAK GEREKLİ] ve atıfsız. Bu rapordaki tanım, Nüzhetü'n-nazar s. 43'ün açılıp okunan sayfasından geliyor ve onun yerine konabilir. mursel.yaml da aynı eserin s. 82'sine bağlanabilir.",
+      "49:6 meali toplu meal adımında alınmalı.",
+      "Terimler bölümündeki Arapça yazımlardan \"العدالة والضبط\" ve \"سند\" kaynaktan betikle kopyalanmadı, terim adı olarak yazıldı; sözlüğe girerken bakılmalı."
+    ],
+    "dogrulama": "npm run denetle: bu konuda hata yok, yalnız 4 eksik sözlük terimi uyarısı. npm run kontrol: 0 hata, 0 uyarı. Sayfa yerelde 200 dönüyor. 169 alıntının tamamı indirilen sayfalardan betikle çıkarıldı.\nEkran görüntüleri: 16 görüntü çekildi, 11'ine gözle bakıldı. Görselin bakılanları: a-açık 390, b-koyu 390, a-koyu 1280, b-açık 1280. Bakılmayanlar: a-koyu 390, b-açık 390, a-açık 1280, b-koyu 1280 ve sayfa-1280-3 (hikmetin sonu ile itirazlar). Derin katmanın \"Meşhur\" bölümünden sonrası, yani Derin'deki hadis kartları, kaynak listesi ve ilgili sorular, hiç görüntülenmedi.\n360 px'te betikle ölçüm: iki ağaç tam açıkken yatay taşma 0, 44 px'ten küçük dokunma hedefi 0, kırık iç bağlantı 0, toplam 35 tür. Ağaçlar arası bağlantı doğru ağacı açıp odağı ilgili başlığa taşıyor ve aria-live durumu yazıyor.\nGörüntülerden sonra üç küçük metin düzeltmesi yapıldı (Hanefî dal notu, İbn Sîrin alıntısı, hikmet notu). Son denetimler bunlarla geçti, ama ekran görüntüsü yenilenmedi.\nYapılmayanlar: gerçek ekran okuyucu ve elle klavye denemesi (yapı yerel details/summary ve button öğelerine dayanıyor), JS kapalı tarayıcı denemesi, npm run build.\nsunnah.com 403 verdiği için hadisler shamela.ws nüshalarından alındı; numaralar o baskılara göre ve sunnah.com ile karşılaştırılmadı.",
+    "telifNotlari": [
+      "Klasik eserlerin (İbn Hacer, İbnü's-Salâh, Süyûtî, Serahsî, Abdülazîz el-Buhârî, Cürcânî, Şâfiî, İbn Kudâme, Mergînânî ve hadis kitapları) müelliflerinin hepsi yüzyıllar önce vefat etmiştir. Shamela.ws nüshalarından yalnız kısa alıntılar alındı. Kullanılan neşirlerin çoğu çağdaş tahkiklidir; LISANSLAR.md'ye ayrı kayıt yapılmadı.",
+      "Şuayb el-Arnaût'un (çağdaş muhakkik) dipnotlarından alınan sıhhat hükümleri kendi cümlemizle özetlendi. İki kısa Arapça cümlesi (Ebû Dâvûd 689 ve 970 notları) atıf alıntısı olarak duruyor. Risk istenmiyorsa bu iki alıntı kaldırılıp yalnız atıf bırakılabilir.",
+      "Nûreddin Itr'ın dipnotlarından alıntı yapılmadı.",
+      "Hadis Türkçeleri sitenin kendi anlam aktarımıdır; hazır çeviri veya meal kopyalanmadı. Dış görsel, ses, yazı tipi veya veri seti kullanılmadı.",
+      "arastirma/hadis-cesitleri/indirilen/ klasöründe shamela.ws sayfalarının tam kopyaları var. Depo herkese açık olacağı için bu klasör yayına alınmamalı; .gitignore kapsamında olup olmadığına bakmadım."
+    ]
+  }
+}

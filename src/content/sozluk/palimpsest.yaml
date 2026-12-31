@@ -1,0 +1,9 @@
+# kuranin-korunmasi konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
+terim: "Palimpsest"
+kisaAciklama: >-
+  İlk yazısı silinip üzerine yeniden yazılmış el yazması. San'a'daki Kur'an nüshası böyledir.
+durum: "incelemede"
+atiflar:
+  - kaynak: "islamic-awareness-karbon"
+    yer: "terimin geçtiği bölüm"
+    url: "https://www.islamic-awareness.org/quran/text/mss/radio.html"

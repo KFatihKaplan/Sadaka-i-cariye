@@ -1,0 +1,80 @@
+{
+  "kayitlar": [
+    {
+      "id": "dso-herkes-aralik-2025",
+      "eser": "dso-mers-salgin-haberi-2025",
+      "cilt_sayfa": "24 Aralık 2025, tavsiye bölümü",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON591",
+      "ozgun_metin": "people should avoid drinking raw camel milk or camel urine or eating meat that has not been properly cooked.",
+      "turkce_aktarim": "İnsanlar çiğ deve sütü ve deve idrarı içmekten kaçınmalıdır.",
+      "dogrulama": "Sayfadan araçla kopyalandı (2026-12-31).",
+      "notlar": ""
+    },
+    {
+      "id": "dso-risk-grubu",
+      "eser": "dso-mers-bilgi-notu",
+      "cilt_sayfa": "24 Aralık 2026 sürümü, “Treatment and prevention”",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+      "ozgun_metin": "Individuals at greater risk of developing severe disease should avoid contact with camels, handling or drinking raw camel milk or camel urine, or eating meat that has not been properly cooked.",
+      "turkce_aktarim": "Ağır hastalık riski yüksek olanlar kaçınmalıdır.",
+      "dogrulama": "Sayfadan araçla kopyalandı (2026-12-31).",
+      "notlar": ""
+    },
+    {
+      "id": "dso-bulasma",
+      "eser": "dso-mers-bilgi-notu",
+      "cilt_sayfa": "24 Aralık 2026 sürümü, “Transmission”",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+      "ozgun_metin": "Human infection occurs from direct contact with camels and possibly indirectly through the handling or consumption of camel-related raw products or secretions (e.g. milk and urine).",
+      "turkce_aktarim": "Dolaylı bulaşma “muhtemel” diye anlatılır.",
+      "dogrulama": "Sayfadan araçla kopyalandı (2026-12-31).",
+      "notlar": ""
+    },
+    {
+      "id": "dso-tedavi-yok-olum",
+      "eser": "dso-mers-bilgi-notu",
+      "cilt_sayfa": "24 Aralık 2026 sürümü, “Key facts”",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+      "ozgun_metin": "Approximately 37% of MERS cases reported to WHO have died, but this is likely an overestimation as surveillance systems may miss mild or asymptomatic MERS cases. There is currently no specific treatment or vaccine licensed for MERS",
+      "turkce_aktarim": "Bildirilen vakaların yaklaşık %37'si öldü; oran olduğundan yüksek olabilir.",
+      "dogrulama": "Sayfadan araçla kopyalandı (2026-12-31).",
+      "notlar": ""
+    },
+    {
+      "id": "emhj-sonuc",
+      "eser": "emhj-deve-idrari-2023",
+      "cilt_sayfa": "29(8): 657-663, özet",
+      "url": "https://www.emro.who.int/emhj-volume-29-2023/volume-29-issue-8/use-of-camel-urine-is-of-no-benefit-to-cancer-patients-observational-study-and-literature-review.html",
+      "ozgun_metin": "No clinical benefit was observed after the treatment; 2 patients developed brucellosis. […] Camel urine had no clinical benefits for any of the cancer patients, it may even have caused zoonotic infection. The promotion of camel urine as a traditional medicine should be stopped because there is no scientific evidence to support it.",
+      "turkce_aktarim": "20 kanser hastasında klinik yarar görülmedi, ikisinde bruselloz gelişti.",
+      "dogrulama": "Sayfadan araçla kopyalandı (2026-12-31).",
+      "notlar": "Küçük, kontrol grubu olmayan gözlem çalışması."
+    },
+    {
+      "id": "emhj-laboratuvar",
+      "eser": "emhj-deve-idrari-2023",
+      "cilt_sayfa": "29(8): 657-663, tartışma",
+      "url": "https://www.emro.who.int/emhj-volume-29-2023/volume-29-issue-8/use-of-camel-urine-is-of-no-benefit-to-cancer-patients-observational-study-and-literature-review.html",
+      "ozgun_metin": "None of the basic scientific studies about the use of camel urine in cancer patients present sufficient evidence for its use in modern medicine. Most studies are still in their early stages, using in vivo and in vitro studies on animal cells, and do not involve actual patients.",
+      "turkce_aktarim": "Laboratuvar çalışmaları tıpta kullanım için yeterli kanıt değildir.",
+      "dogrulama": "Sayfadan araçla kopyalandı (2026-12-31).",
+      "notlar": ""
+    },
+    {
+      "id": "farag-idrarda-bulunmadi",
+      "eser": "farag-mers-idrar-2019",
+      "cilt_sayfa": "66(5): 437-438, başlık",
+      "url": "https://repub.eur.nl/pub/118136",
+      "ozgun_metin": "Failure to detect MERS-CoV RNA in urine of naturally infected dromedary camels",
+      "turkce_aktarim": "Doğal yolla enfekte develerin idrarında MERS-CoV RNA'sı saptanamadı.",
+      "dogrulama": "Sayfadan araçla kopyalandı (2026-12-31).",
+      "notlar": "Yalnız künye sayfası açılabildi; tam metin okunamadı."
+    }
+  ],
+  "bulunamayanlar": [
+    "Diyanet / Din İşleri Yüksek Kurulu'nun deve idrarı hakkında bir kararı: aramada bulunamadı.",
+    "el-Kānûn fi't-tıb metninin kendisi: açılamadı; İbn Sînâ'nın sözü İbn Kayyim'in naklinden verildi.",
+    "Farag ve ark. 2019 tam metni: erişilemedi, yalnız başlığa dayanıldı.",
+    "sunnah.com ve TDV İslâm Ansiklopedisi otomatik erişimi engelledi; hadisler shamela.ws'den alındı."
+  ]
+}

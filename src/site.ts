@@ -17,7 +17,7 @@ export const BOLUMLER = [
 
 export type BolumKimligi = (typeof BOLUMLER)[number]['id'];
 
-export const DAYANAK_ADLARI = { ayet: 'Ayet', hadis: 'Hadis', icma: 'İcma', kiyas: 'Kıyas' } as const;
+export const DAYANAK_ADLARI = { ayet: 'Ayet', hadis: 'Hadis', icma: 'İcma', kiyas: 'Kıyas', akil: 'Aklî delil', veri: 'Veri' } as const;
 export type Dayanak = keyof typeof DAYANAK_ADLARI;
 
 export const MEZHEP_ADLARI = { hanefi: 'Hanefî', safii: 'Şâfiî', maliki: 'Mâlikî', hanbeli: 'Hanbelî' } as const;

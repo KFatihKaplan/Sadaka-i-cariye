@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Bu dosya ELLE düzenlenir. Meal metinleri burada değil, betiğin ürettiği meal.json içindedir. 'secili': sitede gösterilen meal. 'durum' alanını 'onayli' yapmak, mealin canlı sitede görünmesine izin verir; bunu yalnız site sahibi yapar.",
+  "_aciklama": "Bu dosya ELLE düzenlenir. Meal metinleri burada değil, betiğin ürettiği meal.json içindedir. 'secili': sitede gösterilen meal. 'durum' alanını 'onayli' yapmak, mealin canlı sitede görünmesine izin verir; bunu yalnız site sahibi yapar. 'kesmeYerine': kaynak sitenin kesme işareti (') yerine kullandığı işaret; betik onu kesmeye çevirir (ham metin meal.json'da 'ham' alanında aynen durur).",
   "secili": "izmirli",
   "mealler": {
     "izmirli": {
@@ -7,6 +7,7 @@
       "kunye": "İsmail Hakkı İzmirli (ö. 1946), Meânî-i Kur'ân (ilk baskı: İstanbul 1927)",
       "adres": "https://www.kuranmeali.com/",
       "sayfadakiKimlik": "ismailhakkiizmirli",
+      "kesmeYerine": "/",
       "durum": "taslak",
       "dogrulama": "Dijital metin kuranmeali.com'dan alındı. Beş ayette Eren Yayınları baskısının taramasıyla kelime kelime örtüşüyor; 1927 (Osmanlıca) ve 1932 (Latin harfli) baskılarla karşılaştırılamadı."
     },
@@ -26,13 +27,6 @@
       "bul": "iksindbüyük",
       "koy": "ikisinde büyük",
       "gerekce": "Dijital kopyadaki dizgi bozukluğu. İlk baskıyı esas alan tenkitli neşirde (Türkiye Yazma Eserler Kurumu, 2021) 'ikisinde büyük' yazar."
-    },
-    {
-      "meal": "izmirli",
-      "ayet": "5:91",
-      "bul": "Allah/ı",
-      "koy": "Allah'ı",
-      "gerekce": "Dijital kopyadaki işaret bozukluğu. Eren Yayınları baskısında \"Allah'ı\" yazar."
     }
   ],
   "notlar": [

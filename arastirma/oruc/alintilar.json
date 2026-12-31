@@ -1,0 +1,604 @@
+{
+  "kayitlar": [
+    {
+      "id": "taberi-183-farz",
+      "eser": "taberi",
+      "yer": "c. 3, s. 152",
+      "url": "https://shamela.ws/book/7798/1803",
+      "ozgun_metin": "فُرِض عليكم الصيامُ",
+      "turkce_aktarim": "“Yazıldı”: oruç size farz kılındı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-183-takva",
+      "eser": "taberi",
+      "yer": "c. 3, s. 156",
+      "url": "https://shamela.ws/book/7798/1807",
+      "ozgun_metin": "لِتتقُوا أكلَ الطعامِ وشربَ الشرابِ وجِماعَ النساءِ فيه. يقولُ: فرَضتُ عليكم الصومَ والكفَّ عما تكونون بتركِ الكَفِّ عنه مُفطرِين؛ لتتَّقُوا ما يُفْطِرُكُم في وقتِ صومِكم",
+      "turkce_aktarim": "Takva burada: yemeden, içmeden ve cinsel ilişkiden sakınasınız diye.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-183-ehli-kitap",
+      "eser": "taberi",
+      "yer": "c. 3, s. 155",
+      "url": "https://shamela.ws/book/7798/1806",
+      "ozgun_metin": "فُرِض عليكم الصيامُ كما فُرِض على الذين مِن قبلِكم مِن أهلِ الكتابِ",
+      "turkce_aktarim": "Oruç, sizden önceki Ehl-i kitaba farz kılındığı gibi size de farz kılındı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-ucgun-ata",
+      "eser": "taberi",
+      "yer": "c. 3, s. 157",
+      "url": "https://shamela.ws/book/7798/1808",
+      "ozgun_metin": "كان عليهم الصيامُ ثلاثةَ أيامٍ من كلِّ شهرٍ -ولم يُسَمَّ الشهرُ- أيامًا معدوداتٍ. قال: وكان هذا صيامَ الناسِ قبلَ ذلك، ثم فرَض اللهُ ﷿ على الناسِ شهرَ رمضانَ",
+      "turkce_aktarim": "Atâ: Önce her aydan üç gün oruç vardı; sonra ramazan ayı farz kılındı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-ucgun-tatavvu",
+      "eser": "taberi",
+      "yer": "c. 3, s. 159",
+      "url": "https://shamela.ws/book/7798/1810",
+      "ozgun_metin": "أمَرهم بصيامِ ثلاثةِ أيامٍ من كلِّ شهرٍ تطوُّعًا لا فريضةً",
+      "turkce_aktarim": "Üç günü farz olarak değil, gönüllü olarak tutmalarını istedi.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-ucgun-tercih",
+      "eser": "taberi",
+      "yer": "c. 3, s. 159",
+      "url": "https://shamela.ws/book/7798/1810",
+      "ozgun_metin": "لم يأتِ خبرٌ تقومُ به حجةٌ بأن صومًا فُرِض على أهلِ الإسلامِ غيرَ صومِ شهرِ رمضانَ، ثم نُسِخ بصومِ شهرِ رمضانَ",
+      "turkce_aktarim": "Ramazandan başka bir orucun önce farz kılınıp sonra kaldırıldığına dair kesin delil sayılacak bir haber gelmemiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-184-tercih",
+      "eser": "taberi",
+      "yer": "c. 3, s. 178",
+      "url": "https://shamela.ws/book/7798/1829",
+      "ozgun_metin": "وأوْلَى هذه الأقوالِ بتأويلِ الآيةِ قولُ مَن قال: ﴿وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ﴾ منسوخٌ بقولِ اللهِ تعالى ذكرُه: ﴿فَمَنْ شَهِدَ مِنْكُمُ الشَّهْرَ فَلْيَصُمْهُ",
+      "turkce_aktarim": "En uygun görüş: fidye seçeneği, “aya yetişen onu tutsun” ayetiyle neshedilmiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-184-icma",
+      "eser": "taberi",
+      "yer": "c. 3, s. 178",
+      "url": "https://shamela.ws/book/7798/1829",
+      "ozgun_metin": "وكان الجميعُ من أهلِ الإسلامِ مُجْمعينَ على أن مَن كان مُطِيقًا من الرجالِ الأصحَّاءِ المقيمينَ غيرِ المسافرينَ صومَ شهرِ رمضانَ، فغيرُ جائزٍ له الإفطارُ فيه والافتداءُ منه بطعامِ مسكينٍ",
+      "turkce_aktarim": "Sağlıklı ve mukim, orucu tutabilen erkeğin oruç yerine fidye veremeyeceğinde bütün Müslümanlar birleşir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-hasta",
+      "eser": "taberi",
+      "yer": "c. 3, s. 203",
+      "url": "https://shamela.ws/book/7798/1854",
+      "ozgun_metin": "والصوابُ من القولِ فى ذلك عندنا أن المرضَ الذى أذِنَ اللهُ ﷿ بالإفطارِ معه فى شهرِ رمضانَ، من كان الصومُ جاهدَه جَهدًا غيرَ مُحتمَلٍ",
+      "turkce_aktarim": "Oruç bozmaya izin verilen hastalık, orucun kişiyi dayanılmaz ölçüde zorladığı hastalıktır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-183",
+      "eser": "ibn-kesir",
+      "yer": "c. 1, s. 497",
+      "url": "https://shamela.ws/book/8473/546",
+      "ozgun_metin": "لما فيه زكاة النفس وطهارتها وتنقيتها من الأخلاط الرديئة والأخلاق الرذيلة",
+      "turkce_aktarim": "Oruçta nefsin arınması, kötü huylardan temizlenmesi vardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-183-ornek",
+      "eser": "ibn-kesir",
+      "yer": "c. 1, s. 497",
+      "url": "https://shamela.ws/book/8473/546",
+      "ozgun_metin": "وذكر أنه كما أوجبه عليهم فقد أوجبه على من كان قبلهم، فلهم فيه أسوة",
+      "turkce_aktarim": "Öncekilere de farz kılındığını bildirir; onlarda bu ümmet için örnek vardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-184-tahyir",
+      "eser": "ibn-kesir",
+      "yer": "c. 1, s. 498",
+      "url": "https://shamela.ws/book/8473/547",
+      "ozgun_metin": "وأما الصحيح المقيم الذي يُطيق الصيام، فقد كان مخيَّرًا بين الصيام وبين الإطعام، إن شاء صام، وإن شاء أفطر، وأطعم عن كل يوم مسكينا",
+      "turkce_aktarim": "Sağlıklı ve mukim olan, oruç tutmakla her gün için bir yoksul doyurmak arasında serbestti.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-184-hasil",
+      "eser": "ibn-kesir",
+      "yer": "c. 1, s. 500",
+      "url": "https://shamela.ws/book/8473/549",
+      "ozgun_metin": "فحاصل الأمر أن النسخ ثابت في حق الصحيح المقيم بإيجاب الصيام عليه، بقوله: ﴿فَمَنْ شَهِدَ مِنْكُمُ الشَّهْرَ فَلْيَصُمْهُ﴾ وأما الشيخ الفاني [الهرم] (٣) الذي لا يستطيع الصيام فله أن يفطر ولا قضاء عليه",
+      "turkce_aktarim": "Özetle: nesih, sağlıklı ve mukim kişi hakkındadır; oruca gücü yetmeyen yaşlı ise tutmaz ve kaza etmez.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-185",
+      "eser": "ibn-kesir",
+      "yer": "c. 1, s. 503",
+      "url": "https://shamela.ws/book/8473/552",
+      "ozgun_metin": "هذا إيجاب حَتْمٍ على من شهد استهلال الشهر -أي كان مقيما في البلد حين دخل شهر رمضان، وهو صحيح في بدنه -أن يصوم لا محالة",
+      "turkce_aktarim": "Bu, ay başladığında mukim ve sağlıklı olana kesin bir farzdır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-185-nesh",
+      "eser": "ibn-kesir",
+      "yer": "c. 1, s. 503",
+      "url": "https://shamela.ws/book/8473/552",
+      "ozgun_metin": "ونَسَخت هذه الآية الإباحة المتقدمة لمن كان صحيحًا مقيما أن يفطر ويفدي بإطعام مسكين عن كل يوم",
+      "turkce_aktarim": "Bu ayet, sağlıklı ve mukim olana tanınan fidye iznini kaldırdı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-185-kolaylik",
+      "eser": "ibn-kesir",
+      "yer": "c. 1, s. 503",
+      "url": "https://shamela.ws/book/8473/552",
+      "ozgun_metin": "إنما رخَّصَ لكم في الفطر في حال المرض وفي السفر، مع تحتمه في حق المقيم الصحيح، تيسيرًا عليكم ورحمة بكم",
+      "turkce_aktarim": "Hastalıkta ve yolculukta oruç tutmamaya, size kolaylık ve rahmet olsun diye izin verdi.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-186",
+      "eser": "ibn-kesir",
+      "yer": "c. 1, s. 509",
+      "url": "https://shamela.ws/book/8473/558",
+      "ozgun_metin": "الباعثة على الدعاء، متخللة بين أحكام الصيام، إرشاد إلى الاجتهاد في الدعاء عند إكمال العِدّة، بل وعندَ كلّ فطر",
+      "turkce_aktarim": "Dua ayetinin oruç hükümlerinin arasında gelmesi, ayın tamamlanmasında ve her iftarda duaya gayret etmeye yönlendirir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-187",
+      "eser": "ibn-kesir",
+      "yer": "c. 1, s. 510",
+      "url": "https://shamela.ws/book/8473/559",
+      "ozgun_metin": "هذه رُخْصة من الله تعالى للمسلمين، ورَفْع لما كان عليه الأمر في ابتداء الإسلام، فإنه كان إذا أفطر أحدهم إنما يحل له الأكل والشرب والجماع إلى صلاة العشاء أو ينام قبل ذلك، فمتى نام أو صلى العشاء حرم عليه الطعام والشراب والجماع إلى الليلة القابلة. فوجدوا من ذلك مَشَقة كبيرة",
+      "turkce_aktarim": "Bu bir kolaylıktır; daha önce uyuyan ya da yatsıyı kılan kişiye ertesi akşama kadar yeme, içme ve cinsel ilişki yasaktı ve bundan büyük sıkıntı çekiyorlardı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-183-hilaf-yok",
+      "eser": "kurtubi",
+      "yer": "c. 2, s. 272",
+      "url": "https://shamela.ws/book/20855/744",
+      "ozgun_metin": "كُتِبَ عَلَيْهِمُ الصِّيَامُ وَأَلْزَمَهُمْ إِيَّاهُ وَأَوْجَبَهُ عَلَيْهِمْ، وَلَا خِلَافَ فِيهِ",
+      "turkce_aktarim": "Orucu onlara yazdı, gerekli ve farz kıldı; bunda ihtilaf yoktur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-183-iki-sebep",
+      "eser": "kurtubi",
+      "yer": "c. 2, s. 274",
+      "url": "https://shamela.ws/book/20855/746",
+      "ozgun_metin": "أَنَّ الصَّوْمَ يَمْنَعُ مِنْ مَلَاذِّ النَّفْسِ وَشَهَوَاتِهَا مَا لَا يَمْنَعُ مِنْهُ سَائِرُ الْعِبَادَاتِ. الثَّانِي أَنَّ الصَّوْمَ سِرٌّ بَيْنَ الْعَبْدِ وَبَيْنَ رَبِّهِ لَا يَظْهَرُ إِلَّا لَهُ، فَلِذَلِكَ صَارَ مُخْتَصًّا بِهِ",
+      "turkce_aktarim": "Oruç nefsin isteklerini başka ibadetlerin engellemediği ölçüde engeller; ayrıca kul ile Rabbi arasında bir sırdır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-183-takva",
+      "eser": "kurtubi",
+      "yer": "c. 2, s. 276",
+      "url": "https://shamela.ws/book/20855/748",
+      "ozgun_metin": "لِتَتَّقُوا الْمَعَاصِيَ. وَقِيلَ: هُوَ عَلَى الْعُمُومِ، لِأَنَّ الصِّيَامَ كَمَا قَالَ عَلَيْهِ السَّلَامُ: (الصِّيَامُ جُنَّةٌ وَوِجَاءٌ) «١» وَسَبَبُ تَقْوَى، لِأَنَّهُ يُمِيتُ الشَّهَوَاتِ",
+      "turkce_aktarim": "“Günahlardan sakınasınız diye”; oruç takvaya sebeptir, çünkü istekleri dizginler.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-184-iki",
+      "eser": "kurtubi",
+      "yer": "c. 2, s. 288",
+      "url": "https://shamela.ws/book/20855/760",
+      "ozgun_metin": "فَقَدْ ثَبَتَ بِالْأَسَانِيدِ الصِّحَاحِ عَنِ ابْنِ عَبَّاسٍ أَنَّ الْآيَةَ لَيْسَتْ بِمَنْسُوخَةٍ وَأَنَّهَا مُحْكَمَةٌ فِي حَقِّ مَنْ ذُكِرَ. وَالْقَوْلُ الْأَوَّلُ صَحِيحٌ أَيْضًا، إِلَّا أَنَّهُ يُحْتَمَلُ أَنْ يَكُونَ النَّسْخُ هُنَاكَ",
+      "turkce_aktarim": "İbn Abbas'tan ayetin neshedilmediği sağlam senetlerle sabittir; ilk görüş de doğrudur, fakat oradaki nesih…",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-184-tahsis",
+      "eser": "kurtubi",
+      "yer": "c. 2, s. 289",
+      "url": "https://shamela.ws/book/20855/761",
+      "ozgun_metin": "بِمَعْنَى التَّخْصِيصِ، فَكَثِيرًا مَا يُطْلِقُ الْمُتَقَدِّمُونَ النَّسْخَ بِمَعْنَاهُ",
+      "turkce_aktarim": "…“kapsamını daraltma” anlamında olabilir; öncekiler “nesih” kelimesini çoğu kez bu anlamda kullanırdı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-184-kiraat",
+      "eser": "kurtubi",
+      "yer": "c. 2, s. 287",
+      "url": "https://shamela.ws/book/20855/759",
+      "ozgun_metin": "وَلَيْسَتْ مِنَ الْقُرْآنِ، خِلَافًا لِمَنْ أَثْبَتَهَا قُرْآنًا، وَإِنَّمَا هِيَ قِرَاءَةٌ عَلَى التَّفْسِيرِ",
+      "turkce_aktarim": "“Yutavvekûnehû” okuyuşu Kur'an'dan değildir; açıklama niteliğinde bir okuyuştur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-184-yasli",
+      "eser": "kurtubi",
+      "yer": "c. 2, s. 289",
+      "url": "https://shamela.ws/book/20855/761",
+      "ozgun_metin": "وَأَجْمَعُوا عَلَى أَنَّ الْمَشَايِخَ وَالْعَجَائِزَ الَّذِينَ لَا يُطِيقُونَ الصِّيَامَ أَوْ يُطِيقُونَهُ عَلَى مَشَقَّةٍ شَدِيدَةٍ أَنْ يُفْطِرُوا",
+      "turkce_aktarim": "Oruca gücü yetmeyen ya da çok zorlanan yaşlıların tutmayabileceğinde birleşmişlerdir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-hasta",
+      "eser": "kurtubi",
+      "yer": "c. 2, s. 276",
+      "url": "https://shamela.ws/book/20855/748",
+      "ozgun_metin": "لِلْمَرِيضِ حَالَتَانِ: إِحْدَاهُمَا أَلَّا يُطِيقَ الصَّوْمَ بِحَالٍ، فَعَلَيْهِ الْفِطْرُ وَاجِبًا. الثَّانِيَةُ- أَنْ يَقْدِرَ عَلَى الصَّوْمِ بِضَرَرٍ وَمَشَقَّةٍ، فَهَذَا يُسْتَحَبُّ لَهُ الْفِطْرُ وَلَا يَصُومُ إِلَّا جَاهِلٌ",
+      "turkce_aktarim": "Hastanın iki hâli vardır: Hiç güç yetiremiyorsa tutmaması gerekir; zarar ve zorlukla tutabiliyorsa tutmaması daha iyidir, ancak bilgisiz olan tutar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-183-sevk",
+      "eser": "razi",
+      "yer": "c. 5, s. 239",
+      "url": "https://shamela.ws/book/23635/860",
+      "ozgun_metin": "هَذِهِ الْعِبَادَةَ كَانَتْ مَكْتُوبَةً وَاجِبَةً عَلَى الْأَنْبِيَاءِ وَالْأُمَمِ مِنْ لَدُنْ آدَمَ إِلَى عَهْدِكُمْ، مَا أَخْلَى اللَّهُ أُمَّةً مِنْ إِيجَابِهَا عَلَيْهِمْ لَا يَفْرِضُهَا عَلَيْكُمْ وَحْدَكُمْ وَفَائِدَةُ هَذَا الْكَلَامِ أَنَّ الصَّوْمَ عِبَادَةٌ شَاقَّةٌ، وَالشَّيْءُ الشَّاقُّ إِذَا عَمَّ سَهُلَ تحمله",
+      "turkce_aktarim": "Bu ibadet önceki peygamberlere ve ümmetlere de farzdı. Oruç zor bir ibadettir; zor bir şey yaygın olunca katlanmak kolaylaşır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-183-takva",
+      "eser": "razi",
+      "yer": "c. 5, s. 240",
+      "url": "https://shamela.ws/book/23635/861",
+      "ozgun_metin": "أَنَّ الصَّوْمَ يُورِثُ التَّقْوَى لِمَا فِيهِ مِنَ انْكِسَارِ الشَّهْوَةِ وَانْقِمَاعِ الْهَوَى فَإِنَّهُ يَرْدَعُ عَنِ الْأَشَرِ وَالْبَطَرِ وَالْفَوَاحِشِ",
+      "turkce_aktarim": "Oruç takva kazandırır: şehveti kırar, hevâyı bastırır; şımarıklıktan ve çirkin işlerden alıkoyar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-183-kolay",
+      "eser": "razi",
+      "yer": "c. 5, s. 241",
+      "url": "https://shamela.ws/book/23635/862",
+      "ozgun_metin": "فَإِذَا سَهُلَ عَلَيْكُمُ اتِّقَاءُ اللَّهِ بِتَرْكِ الْمَطْعُومِ وَالْمَنْكُوحِ، كَانَ اتِّقَاءُ اللَّهِ بِتَرْكِ سَائِرِ الْأَشْيَاءِ أَسْهَلَ وَأَخَفَّ",
+      "turkce_aktarim": "Yemeyi ve eşle birlikteliği Allah için bırakmak size kolay gelirse, diğer şeyleri bırakmak daha kolay olur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-184-rahmet",
+      "eser": "razi",
+      "yer": "c. 5, s. 243",
+      "url": "https://shamela.ws/book/23635/864",
+      "ozgun_metin": "بَيَّنَ أَنَّهُ مُخْتَصٌّ بِأَيَّامٍ مَعْدُودَةٍ، فَإِنَّهُ لَوْ جَعَلَهُ أَبَدًا أَوْ فِي أَكْثَرِ الْأَوْقَاتِ لَحَصَلَتِ الْمَشَقَّةُ الْعَظِيمَةُ ثُمَّ بَيَّنَ رَابِعًا: أَنَّهُ خَصَّهُ مِنَ الْأَوْقَاتِ بِالشَّهْرِ الَّذِي أُنْزِلَ فِيهِ الْقُرْآنُ لِكَوْنِهِ أَشْرَفَ الشُّهُورِ بِسَبَبِ هَذِهِ الْفَضِيلَةِ، ثُمَّ بَيَّنَ خَامِسًا: إِزَالَةَ الْمَشَقَّةِ فِي إِلْزَامِهِ فَأَبَاحَ تَأْخِيرَهُ لِمَنْ شَقَّ عَلَيْهِ مِنَ الْمُسَافِرِينَ وَالْمَرْضَى إِلَى أَنْ يَصِيرُوا إِلَى الرَّفَاهِيَةِ وَالسُّكُونِ",
+      "turkce_aktarim": "Oruç sayılı günlere özgüdür; sürekli olsaydı büyük sıkıntı olurdu. Zorlanan yolcu ve hasta için ertelenmesine izin verildi.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-184-asamm",
+      "eser": "razi",
+      "yer": "c. 5, s. 249",
+      "url": "https://shamela.ws/book/23635/870",
+      "ozgun_metin": "وَلَوْ كَانَتِ الْآيَةُ نَاسِخَةً لِهَذَا لَمَا كَانَ قَوْلُهُ: يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلا يُرِيدُ بِكُمُ الْعُسْرَ لَائِقًا بِهَذَا الْمَوْضِعِ، لِأَنَّ هَذَا التَّقْدِيرَ أَوْجَبَ الصَّوْمَ عَلَى سَبِيلِ التَّضْيِيقِ، وَرَفَعَ وَجُوبَهُ عَلَى سَبِيلِ التَّخْيِيرِ، فَكَانَ ذَلِكَ رَفْعًا لِلْيُسْرِ وَإِثْبَاتًا لِلْعُسْرِ",
+      "turkce_aktarim": "İtiraz: Ayet seçeneği kaldırsaydı kolaylığı kaldırıp zorluğu getirmiş olurdu; “kolaylık diler” sözü oraya uymazdı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-184-cogunluk",
+      "eser": "razi",
+      "yer": "c. 5, s. 249",
+      "url": "https://shamela.ws/book/23635/870",
+      "ozgun_metin": "وَأَكْثَرُ الْمُفَسِّرِينَ وَالْفُقَهَاءِ عَلَى الْقَوْلِ الثَّانِي",
+      "turkce_aktarim": "Müfessirlerin ve fakihlerin çoğu ikinci görüştedir (seçenek vardı, sonra kaldırıldı).",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-184-tilavet",
+      "eser": "razi",
+      "yer": "c. 5, s. 242",
+      "url": "https://shamela.ws/book/23635/863",
+      "ozgun_metin": "أَنَّ الِاتِّصَالَ فِي التِّلَاوَةِ لَا يُوجِبُ الِاتِّصَالَ فِي النُّزُولِ",
+      "turkce_aktarim": "Ayetlerin okunuşta yan yana olması, aynı anda indiklerini göstermez.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-185-kolay",
+      "eser": "razi",
+      "yer": "c. 5, s. 258",
+      "url": "https://shamela.ws/book/23635/879",
+      "ozgun_metin": "أَوْجَبَ الصَّوْمَ عَلَى سَبِيلِ السُّهُولَةِ وَالْيُسْرِ فَإِنَّهُ مَا أَوْجَبَهُ إِلَّا فِي مُدَّةٍ قَلِيلَةٍ مِنَ السَّنَةِ ثُمَّ ذَلِكَ الْقَلِيلُ مَا أَوْجَبَهُ عَلَى الْمَرِيضِ وَلَا عَلَى الْمُسَافِرِ وَكُلُّ ذَلِكَ رِعَايَةً لِمَعْنَى الْيُسْرِ وَالسُّهُولَةِ",
+      "turkce_aktarim": "Allah orucu kolaylık yoluyla farz kıldı: yılın az bir bölümünde; onu da hastaya ve yolcuya hemen gerekli kılmadı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-185-kuran",
+      "eser": "razi",
+      "yer": "c. 5, s. 252",
+      "url": "https://shamela.ws/book/23635/873",
+      "ozgun_metin": "فَلَمَّا كَانَ هَذَا الشَّهْرُ مُخْتَصًّا بِنُزُولِ الْقُرْآنِ، وَجَبَ أَنْ يَكُونَ مُخْتَصًّا بِالصَّوْمِ",
+      "turkce_aktarim": "Bu ay Kur'an'ın inişiyle seçildiği için oruçla da seçilmesi uygun düştü.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-183-zayif",
+      "eser": "razi",
+      "yer": "c. 5, s. 240",
+      "url": "https://shamela.ws/book/23635/861",
+      "ozgun_metin": "التَّشْبِيهَ يَعُودُ إِلَى وَقْتِ الصَّوْمِ وَإِلَى قَدْرِهِ، وَهَذَا ضَعِيفٌ لِأَنَّ تَشْبِيهَ الشَّيْءِ بِالشَّيْءِ يَقْتَضِي اسْتِوَاءَهُمَا فِي أَمْرٍ مِنَ الْأُمُورِ فَأَمَّا أَنْ يُقَالَ: إِنَّهُ يَقْتَضِي الِاسْتِوَاءَ فِي كُلِّ الْأُمُورِ فَلَا",
+      "turkce_aktarim": "Benzerliği orucun vaktine ve miktarına bağlayan görüş zayıftır; bir şeyi başka bir şeye benzetmek her yönden eşitlik gerektirmez.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-184-asamm-2",
+      "eser": "razi",
+      "yer": "c. 5, s. 249",
+      "url": "https://shamela.ws/book/23635/870",
+      "ozgun_metin": "وَالْمُرَادُ مِنْ قَوْلِهِ: وَعَلَى الَّذِينَ يُطِيقُونَهُ الْمُسَافِرُ وَالْمَرِيضُ اللَّذَانِ يُمْكِنُهُمَا الصَّوْمَ، فَكَانَتِ الْمُغَايَرَةُ حَاصِلَةً فَثَبَتَ بِمَا بَيَّنَّا أَنَّ الْقَوْلَ الَّذِي اخْتَارَهُ الْأَصَمُّ لَيْسَ بِضَعِيفٍ",
+      "turkce_aktarim": "Bu görüşe göre “gücü yetenler”, oruç tutabilen yolcu ve hastadır; bu görüş zayıf değildir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-187-ad",
+      "eser": "ibn-kesir",
+      "yer": "c. 1, s. 511",
+      "url": "https://shamela.ws/book/8473/560",
+      "ozgun_metin": "صِرْمة بن قيس الأنصاري غلبته عينه بعد صلاة المغرب، فنام",
+      "turkce_aktarim": "Sırma b. Kays el-Ensârî'yi akşam namazından sonra uyku bastırdı, uyudu.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-sinir",
+      "eser": "el-mugni",
+      "yer": "c. 3, s. 105",
+      "url": "https://shamela.ws/book/8463/1064",
+      "ozgun_metin": "وَالنَّهَارُ الَّذِي يَجِبُ صِيَامُهُ مِنْ طُلُوعِ الْفَجْرِ إلَى غُرُوبِ الشَّمْسِ",
+      "turkce_aktarim": "Oruç tutulması gereken gündüz, fecrin doğuşundan güneşin batışına kadardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-rusd-gebe",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 2, s. 62",
+      "url": "https://shamela.ws/book/21739/308",
+      "ozgun_metin": "أَنَّهُمَا يُطْعِمَانِ وَلَا قَضَاءَ عَلَيْهِمَا، وَهُوَ مَرْوِيٌّ عَنِ ابْنِ عُمَرَ وَابْنِ عَبَّاسٍ",
+      "turkce_aktarim": "Yalnız yoksul doyururlar, kaza gerekmez; İbn Ömer ve İbn Abbas'tan aktarılır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-icma",
+      "eser": "el-mugni",
+      "yer": "c. 3, s. 104",
+      "url": "https://shamela.ws/book/8463/1063",
+      "ozgun_metin": "وَصَوْمُ رَمَضَانَ وَاجِبٌ، وَالْأَصْلُ فِي وُجُوبِهِ الْكِتَابُ، وَالسُّنَّةُ، وَالْإِجْمَاعُ",
+      "turkce_aktarim": "Ramazan orucu farzdır; dayanağı Kitap, sünnet ve icmâdır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-icma-2",
+      "eser": "el-mugni",
+      "yer": "c. 3, s. 104",
+      "url": "https://shamela.ws/book/8463/1063",
+      "ozgun_metin": "وَأَجْمَعَ الْمُسْلِمُونَ عَلَى وُجُوبِ صِيَامِ شَهْرِ رَمَضَانَ",
+      "turkce_aktarim": "Müslümanlar ramazan orucunun farz olduğunda birleşmiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-gebe",
+      "eser": "el-mugni",
+      "yer": "c. 3, s. 149",
+      "url": "https://shamela.ws/book/8463/1108",
+      "ozgun_metin": "أَنَّ الْحَامِلَ وَالْمُرْضِعَ، إذَا خَافَتَا عَلَى أَنْفُسِهِمَا، فَلَهُمَا الْفِطْرُ، وَعَلَيْهِمَا الْقَضَاءُ فَحَسْبُ. لَا نَعْلَمُ فِيهِ بَيْنَ أَهْلِ الْعِلْمِ اخْتِلَافًا؛ لِأَنَّهُمَا بِمَنْزِلَةِ الْمَرِيضِ الْخَائِفِ عَلَى نَفْسِهِ",
+      "turkce_aktarim": "Kendileri için korkan gebe ve emziren tutmaz, yalnız kaza eder; bunda ihtilaf bilmiyoruz.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-gebe-cocuk",
+      "eser": "el-mugni",
+      "yer": "c. 3, s. 149",
+      "url": "https://shamela.ws/book/8463/1108",
+      "ozgun_metin": "وَإِنْ خَافَتَا عَلَى وَلَدَيْهِمَا أَفْطَرَتَا، وَعَلَيْهِمَا الْقَضَاءُ وَإِطْعَامُ مِسْكِينٍ عَنْ كُلِّ يَوْمٍ",
+      "turkce_aktarim": "Çocukları için korkarlarsa tutmaz, hem kaza eder hem her gün için bir yoksul doyururlar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-yasli",
+      "eser": "el-mugni",
+      "yer": "c. 3, s. 151",
+      "url": "https://shamela.ws/book/8463/1110",
+      "ozgun_metin": "أَنَّ الشَّيْخَ الْكَبِيرَ، وَالْعَجُوزَ، إذَا كَانَ يُجْهِدُهُمَا الصَّوْمُ، وَيَشُقُّ عَلَيْهِمَا مَشَقَّةً شَدِيدَةً، فَلَهُمَا أَنْ يُفْطِرَا وَيُطْعِمَا لِكُلِّ يَوْمٍ مِسْكِينًا",
+      "turkce_aktarim": "Orucun çok zorladığı yaşlılar tutmayabilir ve her gün için bir yoksul doyurur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-aciz",
+      "eser": "el-mugni",
+      "yer": "c. 3, s. 151",
+      "url": "https://shamela.ws/book/8463/1110",
+      "ozgun_metin": "فَإِنْ كَانَ عَاجِزًا عَنْ الْإِطْعَامِ أَيْضًا فَلَا شَيْءَ عَلَيْهِ، وَ {لا يُكَلِّفُ اللَّهُ نَفْسًا إِلا وُسْعَهَا",
+      "turkce_aktarim": "Yaşlı kişi yoksul doyurmaya da güç yetiremiyorsa ona bir şey gerekmez; Allah kimseye gücünün üstünde yüklemez.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-iyilesmez",
+      "eser": "el-mugni",
+      "yer": "c. 3, s. 151",
+      "url": "https://shamela.ws/book/8463/1110",
+      "ozgun_metin": "وَالْمَرِيضُ الَّذِي لَا يُرْجَى بُرْؤُهُ، يُفْطِرُ، وَيُطْعِمُ لِكُلِّ يَوْمٍ مِسْكِينًا؛ لِأَنَّهُ فِي مَعْنَى الشَّيْخِ",
+      "turkce_aktarim": "İyileşmesi umulmayan hasta da yaşlı gibidir: tutmaz, her gün için bir yoksul doyurur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-icma",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 116",
+      "url": "https://shamela.ws/book/11820/167",
+      "ozgun_metin": "صوم رمضان فريضة لقوله تعالى: ﴿كُتِبَ عَلَيْكُمُ الصِّيَامُ﴾ [البقرة: ١٨٣] وعلى فرضيته انعقد الإجماع",
+      "turkce_aktarim": "Ramazan orucu farzdır; farz oluşunda icmâ vardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-hasta",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 123",
+      "url": "https://shamela.ws/book/11820/177",
+      "ozgun_metin": "ومن كان مريضا في رمضان فخاف إن صام ازداد مرضه أفطر وقضى",
+      "turkce_aktarim": "Oruç tutarsa hastalığının artmasından korkan hasta tutmaz, kaza eder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-gebe",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 124",
+      "url": "https://shamela.ws/book/11820/178",
+      "ozgun_metin": "والحامل والمرضع إذا خافتا على أنفسهما أو ولديهما أفطرتا وقضتا\" دفعا للحرج \"ولا كفارة عليهما\" لأنه إفطار بعذر \"ولا فدية عليهما",
+      "turkce_aktarim": "Gebe ve emziren kendileri ya da çocukları için korkarsa tutmaz ve kaza eder; keffâret de fidye de gerekmez.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-yasli",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 124",
+      "url": "https://shamela.ws/book/11820/178",
+      "ozgun_metin": "والشيخ الفاني الذي لا يقدر على الصيام يفطر ويطعم لكل يوم مسكينا",
+      "turkce_aktarim": "Oruca gücü yetmeyen yaşlı tutmaz, her gün için bir yoksul doyurur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-rusd-icma",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 2, s. 46",
+      "url": "https://shamela.ws/book/21739/292",
+      "ozgun_metin": "وَأَمَّا الْإِجْمَاعُ: فَإِنَّهُ لَمْ يُنْقَلْ إِلَيْنَا خِلَافٌ عَنْ أَحَدٍ مِنَ الْأَئِمَّةِ فِي ذَلِكَ",
+      "turkce_aktarim": "İcmâ: İmamların hiçbirinden bu konuda aykırı görüş nakledilmemiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-rusd-sebep",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 2, s. 63",
+      "url": "https://shamela.ws/book/21739/309",
+      "ozgun_metin": "وَسَبَبُ اخْتِلَافِهِمْ: تَرَدُّدُ شَبَهِهِمَا بَيْنَ الَّذِي يُجْهِدُهُ الصَّوْمُ وَبَيْنَ الْمَرِيضِ",
+      "turkce_aktarim": "Ayrılığın sebebi: Bu kişiler orucun zorladığı kimseye mi, hastaya mı benziyor?",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-rusd-yasli",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 2, s. 63",
+      "url": "https://shamela.ws/book/21739/309",
+      "ozgun_metin": "وَأَمَّا الشَّيْخُ الْكَبِيرُ وَالْعَجُوزُ اللَّذَانِ لَا يَقْدِرَانِ عَلَى الصِّيَامِ: فَإِنَّهُمْ أَجْمَعُوا عَلَى أَنَّ لَهُمَا أَنْ يُفْطِرَا، وَاخْتَلَفُوا فِيمَا عَلَيْهِمَا إِذَا أَفْطَرَا، فَقَالَ قَوْمٌ: عَلَيْهِمَا الْإِطْعَامُ. وَقَالَ قَوْمٌ: لَيْسَ عَلَيْهِمَا إِطْعَامٌ. وَبِالْأَوَّلِ قَالَ الشَّافِعِيُّ وَأَبُو حَنِيفَةَ، وَبِالثَّانِي قَالَ مَالِكٌ إِلَّا أَنَّهُ اسْتَحَبَّهُ",
+      "turkce_aktarim": "Oruca gücü yetmeyen yaşlının tutmayabileceğinde birleşmişlerdir; fidye Şâfiî ve Ebû Hanîfe'ye göre gerekir, Mâlik'e göre gerekmez ama iyidir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-yasli",
+      "eser": "minhacut-talibin",
+      "yer": "s. 78",
+      "url": "https://shamela.ws/book/12096/91",
+      "ozgun_metin": "والأظهر وجوب المد على من أفطر للكبر",
+      "turkce_aktarim": "Yaşlılık sebebiyle tutmayana bir müd gerekir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-gebe",
+      "eser": "minhacut-talibin",
+      "yer": "s. 78",
+      "url": "https://shamela.ws/book/12096/91",
+      "ozgun_metin": "وأما الحامل والمرضع فإن أفطرتا خوفا على نفسهما وجب القضاء بلا فدية أو على الولد لزمتهما الفدية في الأظهر",
+      "turkce_aktarim": "Gebe ve emziren kendileri için tutmazsa yalnız kaza; çocuk için tutmazsa fidye de gerekir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kafi-gebe",
+      "eser": "el-kafi",
+      "yer": "c. 1, s. 340",
+      "url": "https://shamela.ws/book/7367/247",
+      "ozgun_metin": "والحامل كالمريض تفطر وتقضي ولو أطعمت مع ذلك كان أحسن وذلك إذا خشيت على نفسها أو على من ما في بطنها ولم تطق الصوم. أو المرضع إذا خافت على ولدها فإنها تفطر وتقضي الأيام التي أفطرتها وتطعم عن كل يوم مدا لمسكين مع القضاء",
+      "turkce_aktarim": "Gebe hasta gibidir: tutmaz, kaza eder. Çocuğu için korkan emziren ise kazayla birlikte her gün için bir müd yedirir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-abidin-tarih",
+      "eser": "reddul-muhtar",
+      "yer": "c. 2, s. 370",
+      "url": "https://shamela.ws/book/21613/1026",
+      "ozgun_metin": "وَفُرِضَ بَعْدَ صَرْفِ الْقِبْلَةِ إلَى الْكَعْبَةِ لِعَشْرٍ فِي شَعْبَانَ بَعْدَ الْهِجْرَةِ بِسَنَةٍ وَنِصْفٍ",
+      "turkce_aktarim": "Kıblenin Kâbe'ye çevrilmesinden sonra, hicretten bir buçuk yıl sonra şâbanın onunda farz kılındı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-abidin-sira",
+      "eser": "reddul-muhtar",
+      "yer": "c. 2, s. 370",
+      "url": "https://shamela.ws/book/21613/1026",
+      "ozgun_metin": "أَشَقُّ التَّكَالِيفِ عَلَى النُّفُوسِ فَاقْتَضَتْ الْحِكْمَةُ الْإِلَهِيَّةُ أَنْ يَبْدَأَ فِي التَّكَالِيفِ بِالْأَخَفِّ، وَهُوَ الصَّلَاةُ تَمْرِينًا لِلْمُكَلَّفِ وَرِيَاضَةً لَهُ ثُمَّ يُثَنِّي بِالْوَسَطِ وَهُوَ الزَّكَاةُ وَيُثَلِّثُ بِالْأَشَقِّ وَهُوَ الصَّوْمُ",
+      "turkce_aktarim": "Oruç nefse en ağır gelen yükümlülüktür; ilahî hikmet hafif olan namazla başlamayı, zekâtla sürdürmeyi, oruçla tamamlamayı gerektirdi.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "konu": "TDV İslâm Ansiklopedisi “Oruç”, “Şâban”, “Ramazan” maddeleri",
+      "neden": "Site otomatik isteğe 403 döndü; metin kullanılmadı. Tarih İbn Âbidîn'den alındı."
+    },
+    {
+      "konu": "sunnah.com hadis sayfaları",
+      "neden": "Tarayıcı doğrulaması istedi; hadisler shamela.ws'deki basılı nüshalardan alındı."
+    }
+  ]
+}

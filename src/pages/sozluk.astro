@@ -1,0 +1,52 @@
+---
+// SÖZLÜK: bütün konuların ortak terim listesi. Terimler src/content/sozluk/ içindedir.
+import Temel from '../layouts/Temel.astro';
+import Atif from '../components/konu/Atif.astro';
+import ArapcaMetin from '../components/ortak/ArapcaMetin.astro';
+import DurumRozeti from '../components/ortak/DurumRozeti.astro';
+import Metin from '../components/ortak/Metin.astro';
+import { sozluguGetir, taslaklarGorunur } from '../lib/icerik';
+
+const terimler = await sozluguGetir();
+---
+
+<Temel baslik="Sözlük" aciklama="Sitede geçen terimlerin kısa açıklamaları.">
+  <header class="sayfa-basligi">
+    <h1>Sözlük</h1>
+    <p>Sitede geçen terimlerin kısa açıklamaları.</p>
+  </header>
+  {
+    terimler.length > 0 ? (
+      <dl class="sozluk">
+        {terimler.map((t) => (
+          <div id={t.id}>
+            <dt>
+              {t.data.terim}
+              {t.data.arapca && <ArapcaMetin boyut="alinti" etiket="span">{t.data.arapca}</ArapcaMetin>}
+              {taslaklarGorunur && <DurumRozeti durum={t.data.durum} />}
+            </dt>
+            <dd>
+              <p><Metin metin={t.data.kisaAciklama} /></p>
+              {t.data.atiflar.map((atif) => <Atif atif={atif} nerede={`sozluk/${t.id}`} />)}
+            </dd>
+          </div>
+        ))}
+      </dl>
+    ) : (
+      <p class="bos-durum">Sözlük hazırlanıyor. Terimler ilahiyatçı onayından geçtikçe burada yayımlanacak.</p>
+    )
+  }
+</Temel>
+
+<style>
+  .sozluk { display: grid; gap: var(--b3); margin: 0; }
+  .sozluk > div {
+    display: grid; gap: var(--b2); padding: var(--b4) var(--b5); scroll-margin-top: var(--b8);
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap);
+  }
+  .sozluk > div:target { border-color: var(--vurgu); outline: 2px solid var(--vurgu); outline-offset: 2px; }
+  dt { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--b3); font: 700 1.15rem var(--yazi-baslik); }
+  dt :global(.arapca) { font-size: 1.3rem; line-height: 1.6; font-weight: 400; }
+  dd { margin: 0; display: grid; gap: var(--b2); }
+  dd p { font: 1rem/1.65 var(--yazi-okuma); }
+</style>

@@ -1,0 +1,3 @@
+[{"url":"http://localhost:4321/kelam/duzen-ve-kaos/","cikti":"arastirma/duzen-ve-kaos/goruntuler/az-hareket-390.png","genislik":390,"yukseklik":1300,"mobil":true,
+ "onBetik":"const m=window.matchMedia.bind(window);window.matchMedia=(q)=>q.includes('reduced-motion')?{matches:true,media:q,addEventListener(){},addListener(){}}:m(q)",
+ "sonBetik":"(()=>{const f=document.querySelector('[data-sarkac]');for(let i=0;i<3;i++)f.querySelector('[data-adim]').click();f.querySelector('[data-tablo]').open=true;f.querySelector('.yan').scrollIntoView();scrollBy(0,-80)})()"}]

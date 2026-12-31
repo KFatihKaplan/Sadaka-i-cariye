@@ -21,6 +21,10 @@ function dosyalar(klasor) {
 
 const satirlar = [];
 const hatalar = [];
+const uyarilar = [];
+const konuKimlikleri = new Set(dosyalar(join(KOK, 'konular')).map((yol) => relative(join(KOK, 'konular'), yol).replaceAll('\\', '/').replace(/\.md$/, '')));
+const terimKimlikleri = new Set(dosyalar(join(KOK, 'sozluk')).map((yol) => relative(join(KOK, 'sozluk'), yol).replaceAll('\\', '/').replace(/\.ya?ml$/, '')));
+const liste = (metin, alan) => (new RegExp('^' + alan + ':\\s*\\[(.*)\\]', 'm').exec(metin)?.[1] ?? '').split(',').map((x) => x.trim().replace(/^["']|["']$/g, '')).filter(Boolean);
 for (const yol of dosyalar(KOK).sort()) {
   const metin = readFileSync(yol, 'utf8');
   const durum = /^durum:\s*["']?(\w+)/m.exec(metin)?.[1];
@@ -28,6 +32,14 @@ for (const yol of dosyalar(KOK).sort()) {
   const eksik = (metin.match(YER_TUTUCU) ?? []).length;
   const ad = relative(KOK, yol).replaceAll('\\', '/');
   satirlar.push({ ad, durum, eksik });
+  if (ad.startsWith('konular/')) {
+    // Özet en çok 80 kelime
+    const ozet = /^kisaCevap:\s*(?:>-\r?\n((?:[ \t]+.*\r?\n|\r?\n)+)|"(.*)")/m.exec(metin);
+    const kelime = (ozet?.[1] ?? ozet?.[2] ?? '').trim().split(/\s+/).filter(Boolean).length;
+    if (kelime > 80) uyarilar.push(`${ad}: özet (kisaCevap) ${kelime} kelime; en çok 80 olmalı.`);
+    for (const kimlik of liste(metin, 'ilgili')) if (!konuKimlikleri.has(kimlik)) uyarilar.push(`${ad}: ilgili soru "${kimlik}" bulunamadı.`);
+    for (const kimlik of liste(metin, 'terimler')) if (!terimKimlikleri.has(kimlik)) uyarilar.push(`${ad}: "${kimlik}" terimi sözlükte yok.`);
+  }
   if (durum === 'onayli') {
     if (eksik > 0) hatalar.push(`${ad}: onaylı içerikte ${eksik} doldurulmamış yer var.`);
     if (!/^inceleyen:\s*\S/m.test(metin) || !/^onayTarihi:\s*\S/m.test(metin)) {
@@ -49,6 +61,8 @@ const mealAyarlari = JSON.parse(readFileSync('src/data/kuran/meal-ayarlari.json'
 const seciliMeal = mealAyarlari.mealler[mealAyarlari.secili];
 console.log(`\nSeçili meal: ${seciliMeal?.ad ?? '(yok)'} · durum: ${seciliMeal?.durum ?? '-'}`);
 if (seciliMeal && seciliMeal.durum !== 'onayli') console.log(`  Doğrulama notu: ${seciliMeal.dogrulama}`);
+
+if (uyarilar.length > 0) console.log('\nUYARI:\n' + uyarilar.map((u) => `  - ${u}`).join('\n'));
 
 if (hatalar.length > 0) {
   console.error('\nHATA:\n' + hatalar.map((h) => `  - ${h}`).join('\n'));

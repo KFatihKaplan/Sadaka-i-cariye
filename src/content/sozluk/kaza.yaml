@@ -1,0 +1,10 @@
+# oruc konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
+terim: "Kaza"
+kisaAciklama: >-
+  Vaktinde yapılamayan ibadeti sonradan yerine getirmek. Oruçta: tutulmayan gün sayısınca başka
+  günlerde oruç tutmak.
+durum: "incelemede"
+atiflar:
+  - kaynak: "taberi"
+    yer: "c. 3, s. 160"
+    url: "https://shamela.ws/book/7798/1811"

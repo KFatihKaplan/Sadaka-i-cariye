@@ -1,0 +1,14 @@
+---
+// "Kelam" bölümündeki her konu için bir sayfa üretir.
+// Canlı derlemede yalnız onaylı konular gelir (bkz. src/lib/icerik.ts).
+import Konu from '../../layouts/Konu.astro';
+import { konulariGetir } from '../../lib/icerik';
+
+export async function getStaticPaths() {
+  const konular = await konulariGetir('kelam');
+  return konular.map((konu) => ({ params: { kimlik: konu.id }, props: { konu } }));
+}
+const { konu } = Astro.props;
+---
+
+<Konu konu={konu} />

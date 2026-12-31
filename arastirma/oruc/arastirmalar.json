@@ -1,0 +1,40 @@
+{
+  "kayitlar": [
+    {
+      "id": "kilo",
+      "eser": "fernando-oruc-kilo-2019",
+      "yer": "özet (Nutrients 11/2, 478)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30813495/",
+      "ozgun_metin": "At 2-5 weeks after the end of Ramadan, there was a return towards, or to, pre-Ramadan measurements in weight and body composition.",
+      "dil": "en",
+      "dogrulama": "PubMed özetinden betikle kopyalandı; makalenin tam metni okunmadı."
+    },
+    {
+      "id": "kilo-gecici",
+      "eser": "fernando-oruc-kilo-2019",
+      "yer": "özet (Nutrients 11/2, 478)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30813495/",
+      "ozgun_metin": "there are consistent-albeit transient-reductions in weight and fat mass with the Ramadan fast",
+      "dil": "en",
+      "dogrulama": "PubMed özetinden betikle kopyalandı; makalenin tam metni okunmadı."
+    },
+    {
+      "id": "epidiar",
+      "eser": "epidiar-2004",
+      "yer": "özet (s. 2306-2311)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15451892/",
+      "ozgun_metin": "Severe hypoglycemic episodes were significantly more frequent during Ramadan compared with other months (type 1 diabetes, 0.14 vs. 0.03 episode/month, P = 0.0174; type 2 diabetes, 0.03 vs. 0.004 episode/month, P < 0.0001)",
+      "dil": "en",
+      "dogrulama": "PubMed özetinden betikle kopyalandı; makalenin tam metni okunmadı."
+    },
+    {
+      "id": "idf-dar",
+      "eser": "idf-dar-diyabet-ramazan-2021",
+      "yer": "özet (185, 109185)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35016991/",
+      "ozgun_metin": "Though individuals with some illness and serious medical conditions, including some people with diabetes, can be exempted from fasting, many will fast anyway. It is of paramount importance that people with diabetes that fast are given the appropriate guidance and receive proper care.",
+      "dil": "en",
+      "dogrulama": "PubMed özetinden betikle kopyalandı; makalenin tam metni okunmadı."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/a-acik-390.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('[data-durum=\"ogul-kiz\"]').click();document.querySelector('[data-miras]').scrollIntoView();document.title='tasma:'+(document.documentElement.scrollWidth-innerWidth);new Promise(r=>setTimeout(r,700))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/a-acik-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": false,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('[data-durum=\"ogul-kiz\"]').click();document.querySelector('[data-miras]').scrollIntoView();document.title='tasma:'+(document.documentElement.scrollWidth-innerWidth);new Promise(r=>setTimeout(r,700))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/a-koyu-390.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('[data-durum=\"baba-bir\"]').click();document.querySelector('[data-miras]').scrollIntoView();document.title='tasma:'+(document.documentElement.scrollWidth-innerWidth);new Promise(r=>setTimeout(r,700))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/a-koyu-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": false,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('[data-durum=\"baba-bir\"]').click();document.querySelector('[data-miras]').scrollIntoView();document.title='tasma:'+(document.documentElement.scrollWidth-innerWidth);new Promise(r=>setTimeout(r,700))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/b-acik-390.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('[data-durum=\"sad-kizlari\"]').click();document.querySelector('[data-miras]').scrollIntoView();document.title='tasma:'+(document.documentElement.scrollWidth-innerWidth);new Promise(r=>setTimeout(r,700))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/b-acik-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": false,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "sonBetik": "document.querySelector('[data-durum=\"sad-kizlari\"]').click();document.querySelector('[data-miras]').scrollIntoView();document.title='tasma:'+(document.documentElement.scrollWidth-innerWidth);new Promise(r=>setTimeout(r,700))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/b-koyu-390.png",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "olcek": 1,
+  "mobil": true,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('[data-durum=\"koca-anne-baba\"]').click();document.querySelector('[data-miras]').scrollIntoView();document.title='tasma:'+(document.documentElement.scrollWidth-innerWidth);new Promise(r=>setTimeout(r,700))"
+ },
+ {
+  "url": "http://localhost:4321/sorular/miras/",
+  "cikti": "arastirma/miras/goruntuler/b-koyu-1280.png",
+  "genislik": 1280,
+  "yukseklik": 1000,
+  "olcek": 1,
+  "mobil": false,
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "sonBetik": "document.querySelector('[data-durum=\"koca-anne-baba\"]').click();document.querySelector('[data-miras]').scrollIntoView();document.title='tasma:'+(document.documentElement.scrollWidth-innerWidth);new Promise(r=>setTimeout(r,700))"
+ }
+]

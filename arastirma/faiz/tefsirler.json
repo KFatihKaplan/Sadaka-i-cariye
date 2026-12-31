@@ -1,0 +1,461 @@
+{
+  "eserler": [
+    "kurtubi",
+    "taberi",
+    "razi",
+    "ibn-kesir",
+    "cessas",
+    "bidayetul-muctehid",
+    "el-mugni",
+    "el-hidaye",
+    "el-icma",
+    "minhacut-talibin",
+    "muslim"
+  ],
+  "kayitlar": [
+    {
+      "id": "kurtubi-ribanin-anlami",
+      "eser": "kurtubi",
+      "soru": "Riba nedir?",
+      "cilt_sayfa": "3/348",
+      "url": [
+        "https://shamela.ws/book/20855/1256"
+      ],
+      "ozgun_metin": "وَالرِّبَا الَّذِي عَلَيْهِ عُرْفُ الشَّرْعِ شَيْئَانِ: تَحْرِيمُ النَّسَاءِ، وَالتَّفَاضُلُ فِي الْعُقُودِ وَفِي الْمَطْعُومَاتِ عَلَى مَا نُبَيِّنُهُ. وَغَالِبُهُ مَا كَانَتِ الْعَرَبُ تَفْعَلُهُ، مِنْ قَوْلِهَا لِلْغَرِيمِ: أَتَقْضِي أَمْ تُرْبِي؟ فَكَانَ الْغَرِيمُ يَزِيدُ فِي عَدَدِ الْمَالِ وَيَصْبِرُ الطَّالِبُ عَلَيْهِ. وَهَذَا كُلُّهُ مُحَرَّمٌ بِاتِّفَاقِ الْأُمَّةِ",
+      "turkce_aktarim": "Şeriatın örfünde riba iki şeydir: vadenin (nesâ) haramlığı ve fazlalık. Çoğu, Arapların borçluya “Öder misin, artırır mısın?” demesidir; borçlu malın sayısını artırır, alacaklı beklerdi. Bunların hepsi ümmetin ittifakıyla haramdır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-beyi-riba-gibi",
+      "eser": "kurtubi",
+      "soru": "2:275 “alışveriş de riba gibidir” sözü",
+      "cilt_sayfa": "3/356",
+      "url": [
+        "https://shamela.ws/book/20855/1264"
+      ],
+      "ozgun_metin": "أَيْ إِنَّمَا الزِّيَادَةُ عِنْدَ حُلُولِ الْأَجَلِ آخِرًا كَمَثَلِ أَصْلِ الثَّمَنِ فِي أَوَّلِ الْعَقْدِ، وَذَلِكَ أَنَّ الْعَرَبَ كَانَتْ لَا تَعْرِفُ رِبًا إِلَّا ذَلِكَ، فَكَانَتْ إِذَا حَلَّ دَيْنُهَا قَالَتْ لِلْغَرِيمِ: إِمَّا أَنْ تَقْضِيَ وَإِمَّا أَنْ تُرْبِيَ، أَيْ تَزِيدُ فِي الدَّيْنِ. فَحَرَّمَ اللَّهُ سُبْحَانَهُ ذَلِكَ وَرَدَّ عَلَيْهِمْ قَوْلَهُمْ بِقَوْلِهِ الْحَقِّ:\" وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبا\" وَأَوْضَحَ أَنَّ الْأَجَلَ إِذَا حَلَّ وَلَمْ يَكُنْ عِنْدَهُ مَا يُؤَدِّي أُنْظِرَ إِلَى الْمَيْسَرَةِ",
+      "turkce_aktarim": "Vade dolunca eklenen fazlayı akdin başındaki bedel gibi saydılar; Araplar ribanın başka türünü bilmezdi. Allah bunu haram kıldı, sözlerini reddetti ve ödeyemeyene genişliğe kadar süre verileceğini açıkladı.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-hikmet",
+      "eser": "kurtubi",
+      "soru": "Hikmet",
+      "cilt_sayfa": "3/359",
+      "url": [
+        "https://shamela.ws/book/20855/1267"
+      ],
+      "ozgun_metin": "قَالَ جَعْفَرُ بْنُ مُحَمَّدٍ الصَّادِقُ رَحِمَهُمَا اللَّهُ: حَرَّمَ اللَّهُ الرِّبَا لِيَتَقَارَضَ النَّاسُ […] وَقَالَ بَعْضُ النَّاسِ: حَرَّمَهُ اللَّهُ لِأَنَّهُ مَتْلَفَةٌ لِلْأَمْوَالِ مَهْلَكَةٌ لِلنَّاسِ",
+      "turkce_aktarim": "Ca’fer es-Sâdık: Allah ribayı insanlar birbirine borç versin diye haram kıldı. Bazıları: malları telef edip insanları helake götürdüğü için haram kıldı.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-mahk",
+      "eser": "kurtubi",
+      "soru": "2:276",
+      "cilt_sayfa": "3/362",
+      "url": [
+        "https://shamela.ws/book/20855/1270"
+      ],
+      "ozgun_metin": "يَعْنِي فِي الدُّنْيَا أَيْ يُذْهِبُ بَرَكَتَهُ وَإِنْ كَانَ كَثِيرًا. رَوَى ابْنُ مَسْعُودٍ عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ:\" إِنَّ الرِّبَا وَإِنْ كَثُرَ فَعَاقِبَتُهُ إِلَى قُلٍّ\". وَقِيلَ:\" يَمْحَقُ اللَّهُ الرِّبا\" يَعْنِي فِي الْآخِرَةِ",
+      "turkce_aktarim": "Dünyada bereketini giderir, çok olsa bile. Ahirette olduğu da söylenmiştir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-buyuk-gunah",
+      "eser": "kurtubi",
+      "soru": "2:279",
+      "cilt_sayfa": "3/364",
+      "url": [
+        "https://shamela.ws/book/20855/1272"
+      ],
+      "ozgun_metin": "دَلَّتْ هَذِهِ الْآيَةُ عَلَى أَنَّ أَكْلَ الرِّبَا وَالْعَمَلَ بِهِ مِنَ الْكَبَائِرِ، وَلَا خِلَافَ فِي ذلك",
+      "turkce_aktarim": "Ayet ribayı yemenin ve onunla iş görmenin büyük günahlardan olduğunu gösterir; bunda görüş ayrılığı yoktur.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-zulum",
+      "eser": "kurtubi",
+      "soru": "2:279",
+      "cilt_sayfa": "3/365",
+      "url": [
+        "https://shamela.ws/book/20855/1273"
+      ],
+      "ozgun_metin": "فردهم تعالى مع التوبة إلى رؤوس أَمْوَالِهِمْ وَقَالَ لَهُمْ:\" لَا تَظْلِمُونَ\" فِي أَخْذِ الرِّبَا\" وَلا تُظْلَمُونَ\" فِي أَنْ يُتَمَسَّكَ بِشَيْءٍ من رؤوس أَمْوَالِكُمْ فَتَذْهَبُ أَمْوَالُكُمْ",
+      "turkce_aktarim": "Tevbe ile birlikte onları anaparalarına döndürdü: riba alarak zulmetmezsiniz, anaparanızdan bir şey tutularak zulme de uğramazsınız.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-kat-kat",
+      "eser": "kurtubi",
+      "soru": "3:130",
+      "cilt_sayfa": "4/202",
+      "url": [
+        "https://shamela.ws/book/20855/1545"
+      ],
+      "ozgun_metin": "إِشَارَةٌ إِلَى تَكْرَارِ التَّضْعِيفِ عَامًا بَعْدَ عَامٍ كَمَا كَانُوا يَصْنَعُونَ، فَدَلَّتْ هَذِهِ الْعِبَارَةُ الْمُؤَكَّدَةُ عَلَى شُنْعَةِ فِعْلِهِمْ وَقُبْحِهِ، وَلِذَلِكَ ذُكِرَتْ حَالَةُ التَّضْعِيفِ خَاصَّةً",
+      "turkce_aktarim": "“Kat kat” ifadesi, katlamanın yıldan yıla tekrarına işarettir; yaptıklarının çirkinliğini göstermek için özellikle bu hal anılmıştır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-vadeyi-uzat",
+      "eser": "taberi",
+      "soru": "2:275",
+      "cilt_sayfa": "5/43",
+      "url": [
+        "https://shamela.ws/book/7798/3160"
+      ],
+      "ozgun_metin": "وذلك أنّ الذين كانوا يأكلونَ الرِّبا مِن أَهلِ الجاهليةِ، كان إذا حَلَّ مالُ أحدِهم على غَريمهِ يقولُ الغريمُ لصاحبِ الحقِّ: زِدْنى في الأجلِ وأزيدَك في مالِكَ. فكان يُقالُ لهُما إذا فَعلَا ذلك: هذا ربًا لا يَحِلُّ. فإذا قِيلَ لهما ذلك قالَا: سواءٌ علينا زِدْنا في أوَّل البيع أو عندَ مِحلِّ المالِ. فكذَّبَهم اللهُ في قِيلِهم",
+      "turkce_aktarim": "Cahiliyede vade dolunca borçlu “vadeyi uzat, malını artırayım” derdi. “Bu riba, helal değil” denince “alışverişin başında da artırsak, vade dolunca da artırsak bizce birdir” derlerdi; Allah onları yalanladı.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-ticaret-kari",
+      "eser": "taberi",
+      "soru": "2:275",
+      "cilt_sayfa": "5/43",
+      "url": [
+        "https://shamela.ws/book/7798/3160"
+      ],
+      "ozgun_metin": "الأرْباحَ في التجارةِ والشراءِ والبيعِ، ﴿وَحَرَّمَ الرِّبَا﴾، يَعنى الزِّيادَةَ التي يُزادُها ربُّ المالِ بسببِ زيادَتِه غريمَه في الأجلِ وتأخيرِه دَيْنَه عليه",
+      "turkce_aktarim": "Ticaret, alım ve satımdaki kârları helal kıldı; ribayı, yani vadeyi uzatmaya karşılık alacaklının aldığı fazlayı haram kıldı.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-mahk",
+      "eser": "taberi",
+      "soru": "2:276",
+      "cilt_sayfa": "5/45",
+      "url": [
+        "https://shamela.ws/book/7798/3162"
+      ],
+      "ozgun_metin": "يَنقُصُ اللهُ الرِّبا فيذْهِبُه […] يُضاعِفُ أجرَها لرَبِّها، ويُنمِّيها له",
+      "turkce_aktarim": "Allah ribayı eksiltir ve giderir; sadakaların ecrini ise kat kat artırır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-kalani-birakin",
+      "eser": "taberi",
+      "soru": "2:278",
+      "cilt_sayfa": "5/49",
+      "url": [
+        "https://shamela.ws/book/7798/3166"
+      ],
+      "ozgun_metin": "اترُكوا طلبَ ما بقِىَ لكم مِن فَضْلٍ على رءوسِ أموالِكم التي كانتْ لكم قبلَ أن تُرْبُوا عليها",
+      "turkce_aktarim": "Anaparalarınızın üstünde kalan fazlayı istemeyi bırakın.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "taberi-sakif",
+      "eser": "taberi",
+      "soru": "2:278-279 iniş olayı",
+      "cilt_sayfa": "5/50",
+      "url": [
+        "https://shamela.ws/book/7798/3167"
+      ],
+      "ozgun_metin": "كانت ثَقيفٌ قد صالَحَتِ النبيَّ ﷺ على أنّ ما لهم مِن ربًا على الناسِ [فهو لهم]، وما كان للناسِ عليهم من ربًا فهو مَوْضوعٌ، فلمَّا كان الفتحُ، استعمَلَ عَتَّابَ بنَ أَسِيدٍ على مكةَ، وكانت بنو عَمرِو بن عُميرِ بن عَوْفٍ يأخذون الرِّبَا مِن بنى المغيرةِ، وكانت بنو المغيرةِ يُرْبُون لهم في الجاهليةِ، فجاء الإسلامُ ولهم عليهم مالٌ كثيرٌ، فأتاهم بنو عَمرٍو يطلُبون رِبَاهم، فأبَى بنو المغيرةِ أنْ يُعطُوهم في الإسلامِ، ورَفَعوا ذلك إلى عَتَّابِ بن أَسِيدٍ، فَكَتَب عتَّابٌ إلى رسولِ اللهِ ﷺ، فنزلَتْ: ﴿يَاأَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَذَرُوا مَا بَقِيَ مِنَ الرِّبَا إِنْ كُنْتُمْ مُؤْمِنِينَ فَإِنْ لَمْ تَفْعَلُوا فَأْذَنُوا بِحَرْبٍ مِنَ اللَّهِ وَرَسُولِهِ﴾",
+      "turkce_aktarim": "İbn Cüreyc: Sakîf’ten Amr b. Umeyr oğulları, Mugīre oğullarından cahiliyeden kalan ribayı istedi; onlar İslam’da ödemeyi reddetti. Mekke valisi Attâb b. Esîd durumu Resûlullah’a yazdı, bu ayetler indi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "Taberî bunu İbn Cüreyc’in sözü olarak verir; senedinde sahabi adı geçmez."
+    },
+    {
+      "id": "taberi-yuz-ikiyuz-dortyuz",
+      "eser": "taberi",
+      "soru": "3:130",
+      "cilt_sayfa": "6/50; 6/51",
+      "url": [
+        "https://shamela.ws/book/7798/3888",
+        "https://shamela.ws/book/7798/3889"
+      ],
+      "ozgun_metin": "إنما كان الرِّبا في الجاهليةِ فى التضعيفِ وفى السِّنِّ، يكونُ للرجلِ فضلُ دَيْنٍ، فيَأتيه إذا حلَّ الأجلُ، فيقولُ له: [تَقْضِى أو تُرْبى]؟ فإن كان عندَه شيءٌ يَقْضيه قضَى، وإلا حوَّله إلى السِّنِّ التي فوقَ ذلك، إن كانت ابنةَ مَخاضٍ جَعَلها ابنةَ لبونٍ فى السنةِ الثانيةِ، ثم حِقَّةً، ثم جَذَعةً، ثم رَبَاعِيًا، ثم هكذا إلى فوقَ. وفى العَيْنِ، يأتيه، فإن لم يكنْ عندَه أضعَفه فى العامِ القابلِ، فإن لم يكنْ عندَه أضعَفه أيضًا، تكونُ مائةٌ فيجعلُها إلى قابلٍ مائتين، فإن لم يكنْ عندَه جعَلها أربعَمائةٍ، يُضعِفُها له كلَّ سنةٍ، أو يَقْضيه",
+      "turkce_aktarim": "İbn Zeyd babasından (Zeyd b. Eslem): Cahiliyede riba katlamada ve hayvanın yaşındaydı. Vade dolunca “Öder misin, artırır mısın?” derdi. Parada, borçlunun elinde yoksa ertesi yıl ikiye katlardı: yüz ise iki yüz, yine yoksa dört yüz; ödeyinceye kadar her yıl katlardı.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "razi-nesie-ribasi",
+      "eser": "razi",
+      "soru": "Riba nedir?",
+      "cilt_sayfa": "7/72",
+      "url": [
+        "https://shamela.ws/book/23635/1219"
+      ],
+      "ozgun_metin": "أَمَّا رِبَا النَّسِيئَةِ فَهُوَ الْأَمْرُ الَّذِي كَانَ مَشْهُورًا مُتَعَارَفًا فِي الْجَاهِلِيَّةِ، وَذَلِكَ أَنَّهُمْ كَانُوا يَدْفَعُونَ الْمَالَ عَلَى أَنْ يَأْخُذُوا كُلَّ شَهْرٍ قَدْرًا مُعَيَّنًا، وَيَكُونُ رَأْسُ الْمَالِ بَاقِيًا، ثُمَّ إِذَا حَلَّ الدَّيْنُ طَالَبُوا الْمَدْيُونَ بِرَأْسِ الْمَالِ، فَإِنْ تَعَذَّرَ عَلَيْهِ الْأَدَاءُ زَادُوا فِي الْحَقِّ وَالْأَجَلِ، فَهَذَا هُوَ الرِّبَا الَّذِي كَانُوا فِي الْجَاهِلِيَّةِ يَتَعَامَلُونَ بِهِ",
+      "turkce_aktarim": "Nesîe ribası cahiliyede bilinen ribadır: her ay belli bir miktar almak üzere mal verir, anapara baki kalırdı. Vade dolunca anaparayı ister, borçlu ödeyemezse hem borcu hem vadeyi artırırlardı.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "razi-karsiliksiz-mal",
+      "eser": "razi",
+      "soru": "Hikmet 1",
+      "cilt_sayfa": "7/74",
+      "url": [
+        "https://shamela.ws/book/23635/1221"
+      ],
+      "ozgun_metin": "الرِّبَا يَقْتَضِي أَخْذَ مَالِ الْإِنْسَانِ مِنْ غَيْرِ عِوَضٍ، لِأَنَّ مَنْ يَبِيعُ الدِّرْهَمَ بِالدِّرْهَمَيْنِ نَقْدًا أَوْ نَسِيئَةً فَيَحْصُلُ لَهُ زِيَادَةُ دِرْهَمٍ مِنْ غَيْرِ عِوَضٍ، وَمَالُ الْإِنْسَانِ مُتَعَلَّقُ حَاجَتِهِ وَلَهُ حُرْمَةٌ عَظِيمَةٌ، قَالَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: «حُرْمَةُ مَالِ الْإِنْسَانِ كَحُرْمَةِ دَمِهِ» فَوَجَبَ أَنْ يَكُونَ أَخْذُ مَالِهِ مِنْ غَيْرِ عِوَضٍ مُحَرَّمًا",
+      "turkce_aktarim": "Riba, insanın malını karşılıksız almayı gerektirir; insanın malının büyük bir dokunulmazlığı vardır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "razi-itiraz-firsat",
+      "eser": "razi",
+      "soru": "İtiraz: paranın kullanımının karşılığı",
+      "cilt_sayfa": "7/74",
+      "url": [
+        "https://shamela.ws/book/23635/1221"
+      ],
+      "ozgun_metin": "لِمَ لَا يَجُوزُ أَنْ يَكُونَ لِبَقَاءِ رَأْسِ الْمَالِ فِي يَدِهِ مُدَّةً مَدِيدَةً عِوَضًا عَنِ الدِّرْهَمِ الزَّائِدِ، وَذَلِكَ لِأَنَّ رَأْسَ الْمَالِ لَوْ بَقِيَ فِي يَدِهِ هَذِهِ الْمُدَّةَ لَكَانَ يُمْكِنُ الْمَالِكُ أَنْ يَتَّجِرَ فِيهِ وَيَسْتَفِيدَ بِسَبَبِ تِلْكَ التِّجَارَةِ رِبْحًا فَلَمَّا تَرَكَهُ فِي يَدِ الْمَدْيُونِ وَانْتَفَعَ بِهِ الْمَدْيُونُ لَمْ يَبْعُدْ أَنْ يَدْفَعَ إِلَى رَبِّ الْمَالِ ذَلِكَ الدِّرْهَمَ الزَّائِدَ عِوَضًا عَنِ انْتِفَاعِهِ بِمَالِهِ. قُلْنَا: إِنَّ هَذَا الِانْتِفَاعَ الَّذِي ذَكَرْتُمْ أَمْرٌ مَوْهُومٌ قَدْ يَحْصُلُ وَقَدْ لَا يَحْصُلُ، وَأَخْذُ الدِّرْهَمِ الزَّائِدِ أَمْرٌ مُتَيَقَّنٌ، فَتَفْوِيتُ الْمُتَيَقَّنِ لِأَجْلِ الْأَمْرِ الْمَوْهُومِ لَا يَنْفَكُّ عَنْ نَوْعِ ضَرَرٍ",
+      "turkce_aktarim": "İtiraz: Para borçluda kaldığı sürece sahibi onunla ticaret yapıp kazanabilirdi; fazlalık bunun karşılığı olamaz mı? Cevap: Bu kazanç vehmî bir şeydir, olabilir de olmayabilir de; alınan fazlalık ise kesindir. Kesin olanı vehmî olan için vermek bir tür zarardan uzak değildir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "razi-calisma",
+      "eser": "razi",
+      "soru": "Hikmet 2",
+      "cilt_sayfa": "7/74",
+      "url": [
+        "https://shamela.ws/book/23635/1221"
+      ],
+      "ozgun_metin": "اللَّهُ تَعَالَى إِنَّمَا حَرَّمَ الرِّبَا مِنْ حَيْثُ إِنَّهُ يَمْنَعُ النَّاسَ عَنِ الِاشْتِغَالِ بِالْمَكَاسِبِ، وَذَلِكَ لِأَنَّ صَاحِبَ الدِّرْهَمِ إِذَا تَمَكَّنَ بِوَاسِطَةِ عَقْدِ الرِّبَا مِنْ تَحْصِيلِ الدِّرْهَمِ الزَّائِدِ نَقْدًا كَانَ أَوْ نَسِيئَةً خَفَّ عَلَيْهِ اكْتِسَابُ وَجْهِ الْمَعِيشَةِ، فَلَا يَكَادُ يَتَحَمَّلُ مَشَقَّةَ الْكَسْبِ وَالتِّجَارَةِ وَالصِّنَاعَاتِ الشَّاقَّةِ، وَذَلِكَ يُفْضِي إِلَى انْقِطَاعِ مَنَافِعِ الْخَلْقِ، وَمِنَ الْمَعْلُومِ أَنَّ مَصَالِحَ الْعَالَمِ لَا تَنْتَظِمُ إِلَّا بِالتِّجَارَاتِ وَالْحِرَفِ وَالصِّنَاعَاتِ وَالْعِمَارَاتِ",
+      "turkce_aktarim": "Riba insanları kazanç yollarıyla uğraşmaktan alıkoyar; oysa dünyanın düzeni ancak ticaret, meslek, sanat ve imarla yürür.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "razi-iyilik",
+      "eser": "razi",
+      "soru": "Hikmet 3",
+      "cilt_sayfa": "7/74",
+      "url": [
+        "https://shamela.ws/book/23635/1221"
+      ],
+      "ozgun_metin": "أَنَّهُ يُفْضِي إِلَى انْقِطَاعِ الْمَعْرُوفِ بَيْنَ النَّاسِ مِنَ الْقَرْضِ، لِأَنَّ الرِّبَا إِذَا طَابَتِ النُّفُوسُ بِقَرْضِ الدِّرْهَمِ وَاسْتِرْجَاعِ مِثْلِهِ، وَلَوْ حَلَّ الرِّبَا لَكَانَتْ حَاجَةُ الْمُحْتَاجِ تَحْمِلُهُ عَلَى أَخْذِ الدِّرْهَمِ بِدِرْهَمَيْنِ، فَيُفْضِي ذَلِكَ إِلَى انْقِطَاعِ الْمُوَاسَاةِ وَالْمَعْرُوفِ وَالْإِحْسَانِ",
+      "turkce_aktarim": "Riba, insanlar arasında borç vererek iyilik etmenin kesilmesine yol açar.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "razi-zengin-fakir",
+      "eser": "razi",
+      "soru": "Hikmet 4",
+      "cilt_sayfa": "7/74",
+      "url": [
+        "https://shamela.ws/book/23635/1221"
+      ],
+      "ozgun_metin": "أَنَّ الْغَالِبَ أَنَّ الْمُقْرِضَ يَكُونُ غَنِيًّا، وَالْمُسْتَقْرِضَ يَكُونُ فَقِيرًا، فَالْقَوْلُ بِتَجْوِيزِ عَقْدِ الرِّبَا تَمْكِينٌ لِلْغَنِيِّ مِنْ أَنْ يَأْخُذَ مِنَ الفقير الضعيف ما لا زَائِدًا، وَذَلِكَ غَيْرُ جَائِزٍ بِرَحْمَةِ الرَّحِيمِ",
+      "turkce_aktarim": "Çoğunlukla borç veren zengin, borç alan fakirdir. Ribaya izin vermek, zengine zayıf fakirden fazladan mal alma imkânı vermektir; bu Rahîm olanın rahmetine uymaz.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "razi-nass-yeter",
+      "eser": "razi",
+      "soru": "Delil–hikmet farkı",
+      "cilt_sayfa": "7/74",
+      "url": [
+        "https://shamela.ws/book/23635/1221"
+      ],
+      "ozgun_metin": "أَنَّ حُرْمَةَ الرِّبَا قَدْ ثَبَتَتْ بِالنَّصِّ، وَلَا يَجِبُ أَنْ يَكُونَ حِكَمُ جَمِيعِ التَّكَالِيفِ مَعْلُومَةً لِلْخَلْقِ، فَوَجَبَ الْقَطْعُ بِحُرْمَةِ عَقْدِ الرِّبَا، وَإِنْ كُنَّا لَا نَعْلَمُ الْوَجْهَ فِيهِ",
+      "turkce_aktarim": "Ribanın haramlığı nas ile sabittir; bütün yükümlülüklerin hikmetinin insanlarca bilinmesi gerekmez. Gerekçesini bilmesek de haram olduğuna kesin hükmetmek gerekir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-anapara",
+      "eser": "ibn-kesir",
+      "soru": "2:279",
+      "cilt_sayfa": "1/717",
+      "url": [
+        "https://shamela.ws/book/8473/766"
+      ],
+      "ozgun_metin": "أي: بأخذ الزيادة (وَلا تُظْلَمُونَ) أي: بوضع رؤوس الأموال أيضا، بل لكم ما بذلتم من غير زيادة عليه ولا نقص منه",
+      "turkce_aktarim": "Fazlayı alarak zulmetmezsiniz; anaparanız düşürülerek zulme de uğramazsınız. Verdiğiniz ne ise eksiksiz, fazlasız sizindir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-son-inenler",
+      "eser": "ibn-kesir",
+      "soru": "İniş zamanı",
+      "cilt_sayfa": "1/711",
+      "url": [
+        "https://shamela.ws/book/8473/760"
+      ],
+      "ozgun_metin": "عن ابن عباس قال: آخر ما نزل على رسول الله ﷺ آية الربا",
+      "turkce_aktarim": "İbn Abbas: Resûlullah’a en son inen, riba ayetidir (Buhârî 4544).",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-sakif",
+      "eser": "ibn-kesir",
+      "soru": "2:278-279 iniş olayı",
+      "cilt_sayfa": "1/716",
+      "url": [
+        "https://shamela.ws/book/8473/765"
+      ],
+      "ozgun_metin": "وقد ذكر زيد بن أسلم، وابن جُرَيج، ومقاتل بن حيان، والسدي: أن هذا السياق نزل في بني عمرو بن عمير من ثقيف، وبني المغيرة من بني مخزوم، كان بينهم ربا في الجاهلية، فلما جاء الإسلام ودخلوا فيه، طلبت ثقيف أن تأخذه منهم، فتشاوروا وقالت بنو المغيرة: لا نؤدي الربا في الإسلام فكتب في ذلك عتاب بن أسيد نائب مكة إلى رسول الله ﷺ، فنزلت هذه الآية",
+      "turkce_aktarim": "Zeyd b. Eslem, İbn Cüreyc, Mukâtil b. Hayyân ve Süddî bu ayetlerin Sakîf’ten Amr b. Umeyr oğulları ile Mahzûm’dan Mugīre oğulları hakkında indiğini zikreder.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-mana-suret",
+      "eser": "ibn-kesir",
+      "soru": "Görünüşte meşru akit",
+      "cilt_sayfa": "1/712",
+      "url": [
+        "https://shamela.ws/book/8473/761"
+      ],
+      "ozgun_metin": "قالوا: وما يشهد عليه ويكتب إلا إذا أظهر في صورة عقد شرعي ويكون داخله فاسدا، فالاعتبار بمعناه لا بصورته",
+      "turkce_aktarim": "Ribaya ancak dışı meşru bir akit gibi gösterilip içi bozuk olduğunda şahitlik edilir ve yazılır; itibar akdin görünüşüne değil anlamınadır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "razi-ibn-abbas",
+      "eser": "razi",
+      "soru": "İbn Abbas’ın görüşü",
+      "cilt_sayfa": "7/72",
+      "url": [
+        "https://shamela.ws/book/23635/1219"
+      ],
+      "ozgun_metin": "الْمَرْوِيُّ عَنِ ابْنِ عَبَّاسٍ أَنَّهُ كَانَ لَا يُحَرِّمُ إِلَّا الْقِسْمَ الْأَوَّلَ فَكَانَ يَقُولُ: لَا رِبَا إِلَّا فِي النَّسِيئَةِ، وَكَانَ يُجَوِّزُ بِالنَّقْدِ، فَقَالَ لَهُ أَبُو سَعِيدٍ الْخُدْرِيُّ: شَهِدْتُ مَا لَمْ تَشْهَدْ، أَوْ سَمِعْتُ مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَا لَمْ تَسْمَعْ ثُمَّ رُوِيَ أَنَّهُ رَجَعَ عَنْهُ",
+      "turkce_aktarim": "İbn Abbas’ın yalnız ilk türü (nesîe ribasını) haram saydığı, sonra bundan döndüğü rivayet edilir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "cessas-vade-bedeli",
+      "eser": "cessas",
+      "soru": "Riba nedir?",
+      "cilt_sayfa": "1/566",
+      "url": [
+        "https://shamela.ws/book/7370/719"
+      ],
+      "ozgun_metin": "أَنَّهُ مَعْلُومٌ أَنَّ رِبَا الْجَاهِلِيَّةِ إنَّمَا كَانَ قَرْضًا مُؤَجَّلًا بِزِيَادَةٍ مَشْرُوطَةٍ، فَكَانَتْ الزِّيَادَةُ بَدَلًا مِنْ الْأَجَلِ، فَأَبْطَلَهُ اللَّهُ تَعَالَى وَحَرَّمَهُ وَقَالَ: {وَإِنْ تُبْتُمْ فَلَكُمْ رُؤُوسُ أَمْوَالِكُمْ} وَقَالَ تَعَالَى: {وَذَرُوا مَا بَقِيَ مِنَ الرِّبا} حَظَرَ أَنْ يُؤْخَذَ لِلْأَجَلِ عِوَضٌ",
+      "turkce_aktarim": "Cahiliye ribası, şart koşulan fazlalıkla verilen vadeli borçtu; fazlalık vadenin bedeliydi. Allah bunu iptal edip haram kıldı; vade için bedel alınmasını yasakladı.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    },
+    {
+      "id": "cessas-kat-kat",
+      "eser": "cessas",
+      "soru": "3:130",
+      "cilt_sayfa": "2/47",
+      "url": [
+        "https://shamela.ws/book/7370/987"
+      ],
+      "ozgun_metin": "وَفِي هَذَا دَلَالَةٌ عَلَى أَنَّ الْمَخْصُوصَ بِالذِّكْرِ لَا يَدُلُّ عَلَى أَنَّ مَا عَدَاهُ بِخِلَافِهِ; لِأَنَّهُ لَوْ كَانَ كَذَلِكَ لَوَجَبَ أَنْ يَكُونَ ذِكْرُ تَحْرِيمِ الرِّبَا أَضْعَافًا مُضَاعَفَةً دَلَالَةٌ عَلَى إبَاحَتِهِ إذَا لَمْ يَكُنْ أَضْعَافًا مُضَاعَفَةً, فَلَمَّا كَانَ الرِّبَا مَحْظُورًا بِهَذِهِ الصِّفَةِ وَبِعَدَمِهَا دَلَّ ذَلِكَ عَلَى فَسَادِ قَوْلِهِمْ فِي ذَلِكَ, وَيَلْزَمُهُمْ فِي ذَلِكَ أَنْ تَكُونَ هَذِهِ الدَّلَالَةُ مَنْسُوخَةً بِقَوْلِهِ تَعَالَى: {وَحَرَّمَ الرِّبا}",
+      "turkce_aktarim": "Âl-i İmrân 130’da “kat kat” kaydının geçmesi, kat kat olmayanın helal olduğunu göstermez; riba bu nitelikte olsa da olmasa da yasaktır. Öyle olsaydı bile “Allah ribayı haram kıldı” sözüyle bu delalet kalkmış olurdu.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": ""
+    }
+  ],
+  "elmalili_tefsir": [
+    {
+      "id": "elm-cahiliye-borcu",
+      "ayet": "2:275",
+      "cilt_sayfa": "s. 953",
+      "url": "https://archive.org/download/Elmalili-Tefsiri/2-Bakara.pdf",
+      "ozgun_metin": "Her hangi bir borçta va'de hulûl ettiği zaman borçlu veremezse alacaklısına «veremiyeceğim, irba et ya'ni artır» derdi, yine bir mıkdar daha riba zammedilir ve bu suretle va'de yenilendikçe borcun mıkdarı artardı ve arta arta aslının bir veya bir kaç mislini bulurdu.",
+      "ozet": "Vade gelip borçlu veremezse “artır” derdi; vade yenilendikçe borç artar, arta arta aslının bir veya birkaç mislini bulurdu.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "PDF’de kayıp ş/ğ harfleri betikte sırayla geri kondu; basılı nüshayla karşılaştırılmadı."
+    },
+    {
+      "id": "elm-bugunku-faiz",
+      "ayet": "2:275",
+      "cilt_sayfa": "s. 953",
+      "url": "https://archive.org/download/Elmalili-Tefsiri/2-Bakara.pdf",
+      "ozgun_metin": "Cihanın bu günkü faiz muamelâtı da mahiyyeten devri cahiliyenin bu âdetinden başka bir şey değildir. Zaman zaman faız mıkdarının ve eşkâlinin çoğalması veya azalması ise mahiyyeti muameleyi tebdil etmez.",
+      "ozet": "Bugünkü dünya faiz işlemleri de mahiyetçe cahiliye âdetinden başka bir şey değildir; oranın ve şeklin değişmesi işlemin mahiyetini değiştirmez.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "PDF’de kayıp ş/ğ harfleri betikte sırayla geri kondu; basılı nüshayla karşılaştırılmadı."
+    },
+    {
+      "id": "elm-ticaret-farki",
+      "ayet": "2:275",
+      "cilt_sayfa": "s. 952",
+      "url": "https://archive.org/download/Elmalili-Tefsiri/2-Bakara.pdf",
+      "ozgun_metin": "On kuruşa alınna bir şey on bir kuruşa satıldığı zamandır ki bir kuruş kâr denilir. Riba ise bir akid zımnında olur. Bir akidde cins ve mıkdarı müttehid iki mal biribirine tekabül ettirilerek mubadele edilmiş olduğu halde arada bir tarafa bedelli olmak üzere verildiği halde karşılığı yokdur, Meselâ birine bedelini bilâhare almak üzere karzan on lira verdiğiniz, harcetti, bir müddet sonra yerine on lira getirib verdi, verdiği anda bu muamele bey'ı saft suretile iki on lirayı bir mukabeledir. Bunlar cins ve mıkdarında tamamen mütekabildir. Fakat o on lira yerine, meselâ on lira on kuruş verilirse bu on kuruş açıktan, bedelsiz verilmiş bir ziyadedir.",
+      "ozet": "On kuruşa alınanı on bire satmak kârdır; borçta alınan fazla ise karşılıksız bir ziyadedir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "PDF’de kayıp ş/ğ harfleri betikte sırayla geri kondu; basılı nüshayla karşılaştırılmadı."
+    },
+    {
+      "id": "elm-hayal-hakikat",
+      "ayet": "2:275",
+      "cilt_sayfa": "s. 958",
+      "url": "https://archive.org/download/Elmalili-Tefsiri/2-Bakara.pdf",
+      "ozgun_metin": "Alınan fazı görünür, bilinir, muayyen bir mal, onun bedeli farzedilen şey ise ne görülür, ne tutulur, ne bilinir, ne hisde mevcuddur, ne akılda, ancak şöyle olabilirdi diye karanlık namütenahi farazıyat içinde dolaşan bir kuvve, bir hayaldır.",
+      "ozet": "Alınan fazla belli bir maldır; karşılığı sayılan şey ise “olabilirdi” denen bir hayaldir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "PDF’de kayıp ş/ğ harfleri betikte sırayla geri kondu; basılı nüshayla karşılaştırılmadı."
+    },
+    {
+      "id": "elm-kazanamazsa",
+      "ayet": "2:275",
+      "cilt_sayfa": "s. 959",
+      "url": "https://archive.org/download/Elmalili-Tefsiri/2-Bakara.pdf",
+      "ozgun_metin": "O zavallı fakir de belki kazanırım ümidile alır, kazanabilirse faızciye verir, kazanamazsa mahvolur gider.",
+      "ozet": "Zavallı borçlu “belki kazanırım” umuduyla alır; kazanabilirse faizciye verir, kazanamazsa mahvolur.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "PDF’de kayıp ş/ğ harfleri betikte sırayla geri kondu; basılı nüshayla karşılaştırılmadı."
+    },
+    {
+      "id": "elm-servet-inhisar",
+      "ayet": "2:275",
+      "cilt_sayfa": "s. 955",
+      "url": "https://archive.org/download/Elmalili-Tefsiri/2-Bakara.pdf",
+      "ozgun_metin": "Fakat riba devam ettikçe de servetler inhisardan kurtulmıyacak, fakr azalmayacaktır.",
+      "ozet": "Riba sürdükçe servetler tekelden kurtulmayacak, fakirlik azalmayacaktır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "PDF’de kayıp ş/ğ harfleri betikte sırayla geri kondu; basılı nüshayla karşılaştırılmadı."
+    },
+    {
+      "id": "elm-faizci",
+      "ayet": "2:275",
+      "cilt_sayfa": "s. 956",
+      "url": "https://archive.org/download/Elmalili-Tefsiri/2-Bakara.pdf",
+      "ozgun_metin": "Fâizci riba almak için daima bir muhtac gözetir. Ve her riba bir bedel verilmeden alınan açık bir fazla olduğu için muhtacın ihtiyacını tehvin yerine sa'y-ü amelini mukabilsiz gasbederek dolayısile teşdid eder ve hakikatte o cemiyyet ribacılara münhasır olur.",
+      "ozet": "Faizci hep bir muhtaç gözetir; bedelsiz fazla, muhtacın emeğini karşılıksız alır ve sıkıntısını artırır.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "PDF’de kayıp ş/ğ harfleri betikte sırayla geri kondu; basılı nüshayla karşılaştırılmadı."
+    },
+    {
+      "id": "elm-inis-zamani",
+      "ayet": "2:275",
+      "cilt_sayfa": "s. 955",
+      "url": "https://archive.org/download/Elmalili-Tefsiri/2-Bakara.pdf",
+      "ozgun_metin": "Ahkâmı riba, bı'seti seniyyenin son senelerinde ve fethi Mekke sıralarında nâzil olmuştur. Ve hattâ tatbikatı umumiyesi ile i'lânı Haccetülvedaa müsadif bulunmuştur.",
+      "ozet": "Riba hükümleri peygamberliğin son yıllarında, Mekke’nin fethi sıralarında indi; genel uygulaması Vedâ haccında ilan edildi.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "PDF’de kayıp ş/ğ harfleri betikte sırayla geri kondu; basılı nüshayla karşılaştırılmadı."
+    },
+    {
+      "id": "elm-inis-sirasi",
+      "ayet": "2:275",
+      "cilt_sayfa": "s. 955",
+      "url": "https://archive.org/download/Elmalili-Tefsiri/2-Bakara.pdf",
+      "ozgun_metin": "ba'dehü bu âyetler nâzil oldu. Bu bize gösterir ki ribanın ref'i bir gayei tekâmüldür.",
+      "ozet": "Önce Âl-i İmrân’daki ayet, sonra bu ayetler indi; bu, ribanın kaldırılmasının bir olgunlaşma hedefi olduğunu gösterir.",
+      "dogrulama": "sayfadan-kopyalandi",
+      "notlar": "PDF’de kayıp ş/ğ harfleri betikte sırayla geri kondu; basılı nüshayla karşılaştırılmadı."
+    }
+  ]
+}

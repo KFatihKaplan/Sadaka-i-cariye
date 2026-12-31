@@ -1,0 +1,217 @@
+---
+// MezhepAgaci: aynı ayetin farklı usullerle nasıl farklı sonuçlara vardığını dallanan bir ağaçta adım adım açar.
+// Bütün metinler konu dosyasındaki gorsel.veri içinden gelir. JS kapalıyken üç ağaç da açık hâlde alt alta okunur.
+interface Mezhep { id: string; ad: string }
+interface Dal { okuma: string; usul: string; sonuc: string; mezhepler: string[]; not?: string; kaynaklar: { ad: string; url: string }[] }
+interface Mesele { id: string; ad: string; ayet: string; ayetHedef: string; delil: string; ortak: string; soru: string; dallar: Dal[] }
+interface Veri { baslik: string; uyari: string; mezhepler: Mezhep[]; meseleler: Mesele[] }
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+const mezhepAdi = (id: string) => veri.mezhepler.find((m) => m.id === id)?.ad ?? id;
+---
+
+<figure class="gorsel" data-gorsel data-agac>
+  <figcaption>{veri.baslik}</figcaption>
+  <p class="uyari">{veri.uyari}</p>
+
+  <div class="secim" role="group" aria-label="Mesele seç" data-denetim hidden>
+    {veri.meseleler.map((m, i) => <button type="button" data-mesele-sec={m.id} aria-pressed={i === 0 ? 'true' : 'false'}>{m.ad}</button>)}
+  </div>
+
+  {
+    veri.meseleler.map((m) => (
+      <section class="agac" data-mesele={m.id} aria-label={m.ad}>
+        <h3 class="mesele-adi">{m.ad}</h3>
+        <div class="kok">
+          <p class="etiket">Ortak delil · <a href={m.ayetHedef}>{m.ayet}</a></p>
+          <p>{m.delil}</p>
+          <p class="ortak">{m.ortak}</p>
+        </div>
+        <div class="soru"><p>{m.soru}</p></div>
+        <ol class="dallar" style={`--dal-sayisi:${m.dallar.length}`}>
+          {m.dallar.map((d) => (
+            <li class="dal" data-dal={d.mezhepler.join(' ')}>
+              <div class="dugum okuma">
+                <p class="etiket">Okuma</p>
+                <p>{d.okuma}</p>
+              </div>
+              <div class="dugum usul" data-kademe="2">
+                <p class="etiket">Neden? (usul)</p>
+                <p>{d.usul}</p>
+              </div>
+              <div class="dugum sonuc" data-kademe="3">
+                <p class="etiket">Sonuç</p>
+                <p class="hukum">{d.sonuc}</p>
+                <ul class="mezhepler" aria-label="Bu sonuca varan mezhepler">
+                  {d.mezhepler.map((id) => <li data-mezhep={id}>{mezhepAdi(id)}</li>)}
+                </ul>
+                {d.not && <p class="not">{d.not}</p>}
+                <p class="kaynak">
+                  Kaynak:{' '}
+                  {d.kaynaklar.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener external">{k.ad}</a></>)}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))
+  }
+
+  <div class="denetim" data-denetim hidden>
+    <div class="adim-dugmeleri">
+      <button type="button" class="ana" data-ilerle>Dalları aç</button>
+      <button type="button" data-hepsi>Hepsini göster</button>
+      <button type="button" data-sifirla>Başa dön</button>
+    </div>
+    <div class="izle" role="group" aria-label="Bir mezhebin yolunu izle">
+      <span aria-hidden="true">Yolunu izle:</span>
+      {veri.mezhepler.map((m) => <button type="button" data-izle={m.id} aria-pressed="false">{m.ad}</button>)}
+    </div>
+  </div>
+  <p class="durum" aria-live="polite" data-durum></p>
+</figure>
+
+<style>
+  .gorsel {
+    margin: 0; padding: var(--b5); display: grid; gap: var(--b4); min-width: 0;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+    font-family: var(--yazi-arayuz);
+  }
+  figcaption { font: var(--baslik-agirlik) 1.2rem/1.35 var(--yazi-baslik); letter-spacing: var(--baslik-aralik); }
+  .gorsel p { margin: 0; }
+  .uyari { font-size: .88rem; color: var(--metin-soluk); }
+  .etiket { font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--metin-soluk); }
+  .gorsel a { color: var(--vurgu); text-underline-offset: 3px; }
+
+  button {
+    min-height: var(--dokunma); padding: 0 var(--b4); font: 600 .9rem var(--yazi-arayuz); cursor: pointer;
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+    transition: background var(--gecis), border-color var(--gecis);
+  }
+  button:hover:not(:disabled) { border-color: var(--vurgu); }
+  button:disabled { opacity: .5; cursor: default; }
+  button[aria-pressed="true"], .ana { background: var(--vurgu); color: var(--vurgu-metin); border-color: var(--vurgu); }
+  button[aria-pressed="true"]::before { content: "✓ "; }
+  .secim, .adim-dugmeleri, .izle { display: flex; flex-wrap: wrap; gap: var(--b2); align-items: center; }
+  .denetim { display: grid; gap: var(--b3); }
+  .secim[hidden], .denetim[hidden] { display: none; }
+  .izle span { font-size: .88rem; color: var(--metin-soluk); }
+  .durum { min-height: 1.4em; font-size: .92rem; }
+
+  .agac { --hat: 2px solid var(--vurgu); min-width: 0; }
+  .agac[hidden] { display: none; }
+  .mesele-adi { font: var(--baslik-agirlik) 1.05rem var(--yazi-baslik); margin: 0 0 var(--b3); }
+  /* Düğmeler çalışırken meselenin adı zaten seçili düğmede yazar. */
+  .gorsel:global(.canli) .mesele-adi { display: none; }
+  .kok, .soru p, .dugum { border-radius: var(--yaricap); padding: var(--b3) var(--b4); }
+  .kok { display: grid; gap: var(--b2); background: var(--vurgu-yumusak); border: 1px solid var(--vurgu); max-width: 620px; margin-inline: auto; }
+  .ortak { font-size: .9rem; color: var(--metin-soluk); }
+  .soru { display: grid; justify-items: start; }
+  .soru::before { content: ""; height: var(--b4); margin-left: var(--b3); border-left: var(--hat); }
+  .soru p { font-weight: 700; text-align: center; background: var(--yuzey-2); border: 1px dashed var(--vurgu); }
+
+  /* Telefon: dallar soldaki gövdeden sağa çıkar. */
+  .dallar { list-style: none; margin: 0 0 0 var(--b3); padding: 0; }
+  .dal { position: relative; display: grid; gap: var(--b2); padding: var(--b4) 0 0 var(--b5); min-width: 0; }
+  .dal::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: var(--hat); }
+  .dal:last-child::before { bottom: auto; height: calc(var(--b4) + 26px); }
+  .dal::after { content: ""; position: absolute; left: 0; top: calc(var(--b4) + 24px); width: var(--b5); border-top: var(--hat); }
+  .dugum { position: relative; border: 1px solid var(--cizgi); background: var(--yuzey); display: grid; gap: var(--b1); font-size: .94rem; line-height: 1.5; align-content: start; overflow-wrap: anywhere; }
+  .okuma { border-color: var(--vurgu); font-weight: 600; }
+  .usul { background: var(--yuzey-2); }
+  .sonuc { gap: var(--b2); border-left: 4px solid var(--ikincil); }
+  .hukum { font: 600 1.02rem/1.4 var(--yazi-okuma); }
+  .mezhepler { list-style: none; display: flex; flex-wrap: wrap; gap: var(--b1); margin: 0; padding: 0; }
+  .mezhepler li { padding: 2px var(--b3); border: 1px solid var(--ikincil); border-radius: var(--yaricap-dugme); font-size: .85rem; font-weight: 700; color: var(--ikincil); }
+  .not, .kaynak { font-size: .82rem; color: var(--metin-soluk); }
+  .dallar[hidden], .dugum[hidden] { display: none; }
+
+  .dal[data-iz="yok"] .dugum { opacity: .68; border-style: dashed; }
+  .dal[data-iz="var"] .dugum { border-width: 2px; border-color: var(--vurgu); }
+  .mezhepler li[data-izlenen] { background: var(--ikincil); color: var(--yuzey); }
+  .mezhepler li[data-izlenen]::before { content: "✓ "; }
+
+  /* Geniş ekran: gövde aşağı iner, dallar yan yana açılır. */
+  @media (min-width: 900px) {
+    .soru { justify-items: center; }
+    .soru::before { margin-left: 0; }
+    .dallar { margin: 0; display: grid; row-gap: var(--b2); grid-template-columns: repeat(var(--dal-sayisi), minmax(0, 1fr)); }
+    .soru::after { content: ""; height: var(--b4); border-left: var(--hat); }
+    .agac:has(.dallar[hidden]) .soru::after { display: none; }
+    .dal { padding: var(--b5) var(--b2) 0; grid-template-rows: subgrid; grid-row: span 3; }
+    .dal::before, .dal:last-child::before { left: 0; right: 0; top: 0; bottom: auto; height: 0; border-left: 0; border-top: var(--hat); }
+    .dal:first-child::before { left: 50%; }
+    .dal:last-child::before { right: 50%; }
+    .dal::after { left: 50%; top: 0; width: 0; height: var(--b5); border-top: 0; border-left: var(--hat); }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .acildi { animation: belir .35s ease both; }
+    @keyframes belir { from { opacity: 0; transform: translateY(-6px); } }
+  }
+  @media (max-width: 420px) { .gorsel { padding: var(--b4) var(--b3); } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-agac]').forEach((kok) => {
+    const agaclar = [...kok.querySelectorAll<HTMLElement>('[data-mesele]')];
+    const meseleDugmeleri = [...kok.querySelectorAll<HTMLButtonElement>('[data-mesele-sec]')];
+    const izleDugmeleri = [...kok.querySelectorAll<HTMLButtonElement>('[data-izle]')];
+    const ilerle = kok.querySelector<HTMLButtonElement>('[data-ilerle]')!;
+    const hepsi = kok.querySelector<HTMLButtonElement>('[data-hepsi]')!;
+    const sifirla = kok.querySelector<HTMLButtonElement>('[data-sifirla]')!;
+    const durum = kok.querySelector<HTMLElement>('[data-durum]')!;
+    const SON = 3; // 0: delil ve soru · 1: okumalar · 2: usul · 3: sonuç
+    const YAZI = ['Dalları aç', 'Nedenini göster', 'Sonuçları göster', 'Hepsi açık'];
+    let mesele = agaclar[0]!.dataset.mesele!;
+    kok.classList.add('canli');
+    let kademe = 0;
+    let izlenen = '';
+
+    const goster = (oge: HTMLElement, acik: boolean) => {
+      const yeni = acik && oge.hidden !== false;
+      oge.hidden = !acik;
+      oge.classList.toggle('acildi', yeni);
+    };
+    const ciz = () => {
+      for (const agac of agaclar) {
+        const secili = agac.dataset.mesele === mesele;
+        agac.hidden = !secili;
+        if (!secili) continue;
+        goster(agac.querySelector<HTMLElement>('.dallar')!, kademe >= 1);
+        agac.querySelectorAll<HTMLElement>('[data-kademe]').forEach((d) => goster(d, kademe >= Number(d.dataset.kademe)));
+        agac.querySelectorAll<HTMLElement>('[data-dal]').forEach((dal) => {
+          if (izlenen) dal.dataset.iz = dal.dataset.dal!.split(' ').includes(izlenen) ? 'var' : 'yok';
+          else delete dal.dataset.iz;
+          dal.querySelectorAll<HTMLElement>('[data-mezhep]').forEach((m) => m.toggleAttribute('data-izlenen', m.dataset.mezhep === izlenen));
+        });
+      }
+      meseleDugmeleri.forEach((d) => d.setAttribute('aria-pressed', String(d.dataset.meseleSec === mesele)));
+      izleDugmeleri.forEach((d) => d.setAttribute('aria-pressed', String(d.dataset.izle === izlenen)));
+      ilerle.textContent = YAZI[kademe]!;
+      ilerle.disabled = hepsi.disabled = kademe === SON;
+      sifirla.disabled = kademe === 0 && !izlenen;
+
+      const agac = agaclar.find((x) => x.dataset.mesele === mesele)!;
+      const yol = agac.querySelector<HTMLElement>('[data-iz="var"]');
+      if (izlenen && yol) {
+        const ad = izleDugmeleri.find((d) => d.dataset.izle === izlenen)!.textContent;
+        durum.textContent = `${ad} yolu: ${yol.querySelector('.hukum')!.textContent}`;
+      } else if (kademe === 0) durum.textContent = 'Sen olsan bu soruya nasıl cevap verirdin? Sonra dalları aç.';
+      else durum.textContent = `${agac.querySelectorAll('[data-dal]').length} dal açık: ${['', 'okumalar', 'okumalar ve nedenleri', 'okumalar, nedenleri ve sonuçları'][kademe]}.`;
+    };
+
+    meseleDugmeleri.forEach((d) => d.addEventListener('click', () => { mesele = d.dataset.meseleSec!; ciz(); }));
+    ilerle.addEventListener('click', () => { kademe = Math.min(SON, kademe + 1); ciz(); if (ilerle.disabled) sifirla.focus(); });
+    hepsi.addEventListener('click', () => { kademe = SON; ciz(); sifirla.focus(); });
+    sifirla.addEventListener('click', () => { kademe = 0; izlenen = ''; ciz(); ilerle.focus(); });
+    izleDugmeleri.forEach((d) => d.addEventListener('click', () => {
+      izlenen = izlenen === d.dataset.izle ? '' : d.dataset.izle!;
+      if (izlenen) kademe = SON;
+      ciz();
+    }));
+    kok.querySelectorAll<HTMLElement>('[data-denetim]').forEach((d) => { d.hidden = false; });
+    ciz();
+  });
+</script>

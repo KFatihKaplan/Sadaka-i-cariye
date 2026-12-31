@@ -5,6 +5,7 @@
 import ham from '../data/kuran/quran-uthmani.txt?raw';
 import ayarVerisi from '../data/kuran/meal-ayarlari.json';
 import mealVerisi from '../data/kuran/meal.json';
+import sureVerisi from '../data/kuran/sure-adlari.json';
 
 const arapca = new Map<string, string>();
 for (const satir of ham.split(/\r?\n/)) {
@@ -12,8 +13,8 @@ for (const satir of ham.split(/\r?\n/)) {
   if (eslesme) arapca.set(`${eslesme[1]}:${eslesme[2]}`, eslesme[3]!);
 }
 
-/** Sitede geçen surelerin Türkçe adları. Yeni sure kullanılınca buraya eklenir. */
-const SURE_ADLARI: Record<number, string> = { 2: 'Bakara', 4: 'Nisâ', 5: 'Mâide', 16: 'Nahl' };
+/** Surelerin Türkçe adları: scripts/sure-adlari-al.mjs ile alınır. */
+const SURELER = sureVerisi.sureler as Record<string, { ad: string; ayetSayisi: number }>;
 
 // ---------------------------------------------------------------- MEAL
 export interface MealBilgisi {
@@ -29,6 +30,8 @@ export interface MealMetni {
   metin: string;
   /** Bu ayetin mealine dair uyarı (eksik ifade, farklı bölümleme…). */
   not?: string;
+  /** Kaynak bu ayeti başka ayetlerle tek cümlede çevirmişse ayet numaraları: "88, 89". Metin hepsinde aynıdır. */
+  birlikte?: string;
 }
 
 const ayarlar = ayarVerisi as {
@@ -36,7 +39,7 @@ const ayarlar = ayarVerisi as {
   mealler: Record<string, Omit<MealBilgisi, 'kimlik'>>;
   notlar: { meal: string; ayet: string; not: string }[];
 };
-const metinler = (mealVerisi as { mealler?: Record<string, Record<string, { metin: string }>> }).mealler ?? {};
+const metinler = (mealVerisi as { mealler?: Record<string, Record<string, { metin: string; birlikte?: string }>> }).mealler ?? {};
 
 const bilgi = (kimlik: string): MealBilgisi => ({ kimlik, ...ayarlar.mealler[kimlik]! });
 /** Sitede gösterilen meal. */
@@ -49,8 +52,13 @@ export const DIGER_MEALLER: MealBilgisi[] = Object.keys(ayarlar.mealler)
 export function mealMetni(kimlik: string, anahtar: string): MealMetni | undefined {
   const kayit = metinler[kimlik]?.[anahtar];
   if (!kayit) return undefined;
-  const not = ayarlar.notlar.find((n) => n.meal === kimlik && n.ayet === anahtar)?.not;
-  return { metin: kayit.metin, ...(not && { not }) };
+  const not = [
+    kayit.birlikte && `Bu mealde ${kayit.birlikte}. ayetler birlikte çevrilmiştir.`,
+    ayarlar.notlar.find((n) => n.meal === kimlik && n.ayet === anahtar)?.not,
+  ]
+    .filter(Boolean)
+    .join(' ');
+  return { metin: kayit.metin, ...(not && { not }), ...(kayit.birlikte && { birlikte: kayit.birlikte }) };
 }
 
 // ---------------------------------------------------------------- AYET
@@ -59,6 +67,19 @@ export interface Ayet {
   ayet: number;
   anahtar: string;
   arapca: string;
+}
+
+// Tanzil dosyası, surelerin ilk ayetinin başına besmeleyi de yazar (Fâtiha'da besmele 1. ayetin kendisidir;
+// Tevbe'de besmele yoktur). Besmele o ayetin parçası olmadığı için tek ayet gösterirken ayrılır.
+// Ayetin kendi metnine dokunulmaz: yalnız baştaki dört kelime, Fâtiha 1 ile aynıysa atlanır
+// (Tîn ve Kadr'de ilk harf şeddelidir; karşılaştırmada şedde yok sayılır).
+const SEDDE = /\u0651/g;
+const BESMELE = (arapca.get('1:1') ?? '').replace(SEDDE, '');
+function besmelesiz(sure: number, ayet: number, metin: string): string {
+  if (ayet !== 1 || sure === 1 || !BESMELE) return metin;
+  const kelimeler = metin.split(' ');
+  if (kelimeler.slice(0, 4).join(' ').replace(SEDDE, '') !== BESMELE) return metin;
+  return kelimeler.slice(4).join(' ');
 }
 
 /** "2:219" veya "5:90-91" biçimindeki referansı ayetlere çevirir. Bulunamazsa derleme durur. */
@@ -73,7 +94,7 @@ export function ayetleriGetir(ref: string): Ayet[] {
     const anahtar = `${sure}:${ayet}`;
     const metin = arapca.get(anahtar);
     if (!metin) throw new Error(`Ayet bulunamadı: ${anahtar}`);
-    sonuc.push({ sure, ayet, anahtar, arapca: metin });
+    sonuc.push({ sure, ayet, anahtar, arapca: besmelesiz(sure, ayet, metin) });
   }
   return sonuc;
 }
@@ -81,7 +102,7 @@ export function ayetleriGetir(ref: string): Ayet[] {
 /** "5:90-91" → "Mâide 90-91" */
 export function ayetAdi(ref: string): string {
   const [sure, ayetler] = ref.split(':');
-  const ad = SURE_ADLARI[Number(sure)];
-  if (!ad) throw new Error(`${sure}. surenin adı src/lib/kuran.ts içindeki SURE_ADLARI listesinde yok.`);
+  const ad = SURELER[String(Number(sure))]?.ad;
+  if (!ad) throw new Error(`Geçersiz sure numarası: ${sure}`);
   return `${ad} ${ayetler}`;
 }

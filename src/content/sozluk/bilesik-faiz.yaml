@@ -1,0 +1,10 @@
+# faiz konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
+terim: "Bileşik faiz"
+kisaAciklama: >-
+  Ödenmeyen faizin anaparaya eklenmesi ve sonraki dönemde onun üzerinden de faiz işlemesi. Elmalılı
+  buna mürekkeb faiz der.
+durum: "incelemede"
+atiflar:
+  - kaynak: "elmalili"
+    yer: "s. 953"
+    url: "https://archive.org/download/Elmalili-Tefsiri/2-Bakara.pdf"

@@ -1,0 +1,898 @@
+{
+  "kayitlar": [
+    {
+      "id": "mugni-dil",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 172",
+      "url": "https://shamela.ws/book/8463/170",
+      "ozgun_metin": "التَّيَمُّمُ فِي اللُّغَةِ الْقَصْدُ",
+      "turkce_aktarim": "Teyemmüm sözlükte yönelmek, kastetmek demektir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-tarif",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 172",
+      "url": "https://shamela.ws/book/8463/170",
+      "ozgun_metin": "ثُمَّ نُقِلَ فِي عُرْفِ الْفُقَهَاءِ إلَى مَسْحِ الْوَجْهِ وَالْيَدَيْنِ بِشَيْءٍ مِنْ الصَّعِيدِ",
+      "turkce_aktarim": "Fakihlerin dilinde yüzü ve elleri yer yüzeyinden bir şeyle mesh etmek anlamına gelmiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-delil",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 172",
+      "url": "https://shamela.ws/book/8463/170",
+      "ozgun_metin": "وَهُوَ جَائِزٌ بِالْكِتَابِ وَالسُّنَّةِ وَالْإِجْمَاعِ",
+      "turkce_aktarim": "Kitap, sünnet ve icmâ ile caizdir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-icma",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 172",
+      "url": "https://shamela.ws/book/8463/170",
+      "ozgun_metin": "فَأَجْمَعَتْ الْأُمَّةُ عَلَى جَوَازِ التَّيَمُّمِ فِي الْجُمْلَةِ",
+      "turkce_aktarim": "Ümmet, teyemmümün genel olarak caiz olduğunda icmâ etmiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-tek-vurus",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 179",
+      "url": "https://shamela.ws/book/8463/177",
+      "ozgun_metin": "الْمَسْنُونُ عِنْدَ أَحْمَدَ التَّيَمُّمُ بِضَرْبَةٍ وَاحِدَةٍ. فَإِنْ تَيَمَّمَ بِضَرْبَتَيْنِ جَازَ. وَقَالَ الْقَاضِي: الْإِجْزَاءُ يَحْصُلُ بِضَرْبَةٍ، وَالْكَمَالُ ضَرْبَتَانِ",
+      "turkce_aktarim": "Ahmed'e göre sünnet olan tek vuruştur; iki vuruş da caizdir. Kādî: bir vuruş yeter, kemali ikidir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-kef",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 179",
+      "url": "https://shamela.ws/book/8463/177",
+      "ozgun_metin": "نَعَمْ ضَرْبَةٌ لِلْوَجْهِ وَالْكَفَّيْنِ، وَمَنْ قَالَ ضَرْبَتَيْنِ، فَإِنَّمَا هُوَ شَيْءٌ زَادَهُ",
+      "turkce_aktarim": "Ahmed: Yüz ve eller için bir vuruş; iki diyen kendiliğinden eklemiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-hadisler",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 180",
+      "url": "https://shamela.ws/book/8463/178",
+      "ozgun_metin": "قَالَ الْخَلَّالُ: الْأَحَادِيثُ فِي ذَلِكَ ضَعِيفَةٌ جِدًّا",
+      "turkce_aktarim": "Hallâl: Bu konudaki (iki vuruş, dirseğe kadar) hadisler çok zayıftır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-ibn-omer",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 180",
+      "url": "https://shamela.ws/book/8463/178",
+      "ozgun_metin": "وَقَالَ أَحْمَدُ: لَيْسَ بِصَحِيحٍ عَنْ النَّبِيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - إنَّمَا هُوَ عَنْ ابْنِ عُمَرَ، وَهُوَ عِنْدَهُمْ حَدِيثٌ مُنْكَرٌ",
+      "turkce_aktarim": "Ahmed: Hz. Peygamber'den sahih değildir; İbn Ömer'in sözüdür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-toprak",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 182",
+      "url": "https://shamela.ws/book/8463/180",
+      "ozgun_metin": "لَا يَجُوزُ التَّيَمُّمُ إلَّا بِتُرَابٍ طَاهِرٍ ذِي غُبَارٍ يَعْلَقُ بِالْيَدِ",
+      "turkce_aktarim": "Teyemmüm ancak ele bulaşan tozu olan temiz toprakla caizdir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-vakit",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 194",
+      "url": "https://shamela.ws/book/8463/192",
+      "ozgun_metin": "وَلِأَنَّهَا طَهَارَةُ ضَرُورَةٍ، فَتَقَيَّدَتْ بِالْوَقْتِ؛ كَطَهَارَةِ الْمُسْتَحَاضَةِ",
+      "turkce_aktarim": "Zaruret temizliği olduğu için vakitle sınırlıdır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-kiyas",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 193",
+      "url": "https://shamela.ws/book/8463/191",
+      "ozgun_metin": "وَلَكِنَّ الْقِيَاسَ أَنَّهُ بِمَنْزِلَةِ الطَّهَارَةِ حَتَّى يَجِدَ الْمَاءَ، أَوْ يُحْدِثَ",
+      "turkce_aktarim": "Ahmed: Kıyasa göre su bulununcaya ya da abdest bozuluncaya kadar abdest gibidir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-iki-vurus",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 27",
+      "url": "https://shamela.ws/book/11820/28",
+      "ozgun_metin": "والتيمم ضربتان: يمسح بإحداهما وجهه وبالأخرى يديه إلى المرفقين",
+      "turkce_aktarim": "Teyemmüm iki vuruştur: biriyle yüz, diğeriyle dirseklere kadar kollar mesh edilir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-silkele",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 27",
+      "url": "https://shamela.ws/book/11820/28",
+      "ozgun_metin": "وينفض يديه بقدر ما يتناثر التراب",
+      "turkce_aktarim": "Toprak dökülecek kadar ellerini silkeler.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-hasta",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 27",
+      "url": "https://shamela.ws/book/11820/28",
+      "ozgun_metin": "ولو كان يجد الماء إلا أنه مريض يخاف إن استعمل الماء اشتد مرضه يتيمم",
+      "turkce_aktarim": "Su bulduğu hâlde kullanırsa hastalığının artmasından korkan hasta teyemmüm eder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-cins",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 28",
+      "url": "https://shamela.ws/book/11820/29",
+      "ozgun_metin": "ويجوز التيمم عند أبي حنيفة ومحمد رحمهما الله بكل ما كان من جنس الأرض كالتراب والرمل والحجر والجص والنورة والكحل والزرنيخ",
+      "turkce_aktarim": "Ebû Hanîfe ve Muhammed: toprak, kum, taş, kireç gibi yer cinsinden her şeyle caizdir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-toz",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 28",
+      "url": "https://shamela.ws/book/11820/29",
+      "ozgun_metin": "ثم لا يشترط أن يكون عليه غبار عند أبي حنيفة",
+      "turkce_aktarim": "Ebû Hanîfe'ye göre üzerinde toz bulunması şart değildir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-niyet",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 28",
+      "url": "https://shamela.ws/book/11820/29",
+      "ozgun_metin": "والنية فرض في التيمم\" وقال زفر رحمه الله تعالى: ليست بفرض",
+      "turkce_aktarim": "Teyemmümde niyet farzdır; Züfer farz saymaz.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-namaz",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 29",
+      "url": "https://shamela.ws/book/11820/30",
+      "ozgun_metin": "ويصلى بتيممه ما شاء من الفرائض والنوافل",
+      "turkce_aktarim": "Teyemmümüyle dilediği kadar farz ve nafile kılar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-sebep",
+      "eser": "minhacut-talibin",
+      "yer": "s. 17",
+      "url": "https://shamela.ws/book/12096/17",
+      "ozgun_metin": "مرض يخاف معه من استعماله على منفعة عضو وكذا بطء البرء أو الشين الفاحش في عضو ظاهر في الأظهر وشدة البرد كمرض",
+      "turkce_aktarim": "Suyun uzva zarar vermesinden veya iyileşmenin gecikmesinden korkulan hastalık; şiddetli soğuk da hastalık gibidir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-susuzluk",
+      "eser": "minhacut-talibin",
+      "yer": "s. 17",
+      "url": "https://shamela.ws/book/12096/17",
+      "ozgun_metin": "أن يحتاج إليه لعطش محترم ولو مآلا",
+      "turkce_aktarim": "Suya, korunması gereken bir canın susuzluğu için ihtiyaç duyması.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-toprak",
+      "eser": "minhacut-talibin",
+      "yer": "s. 17",
+      "url": "https://shamela.ws/book/12096/17",
+      "ozgun_metin": "يتيمم بكل تراب طاهر حتى ما يداوى به وبرمل فيه غبار",
+      "turkce_aktarim": "Her temiz toprakla ve tozlu kumla teyemmüm edilir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-niyet",
+      "eser": "minhacut-talibin",
+      "yer": "s. 17",
+      "url": "https://shamela.ws/book/12096/17",
+      "ozgun_metin": "ونية استباحة الصلاة لا رفع الحدث",
+      "turkce_aktarim": "Niyet, hadesi kaldırmaya değil namazı mubah kılmaya yapılır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-dirsek",
+      "eser": "minhacut-talibin",
+      "yer": "s. 18",
+      "url": "https://shamela.ws/book/12096/18",
+      "ozgun_metin": "مع مرفقيه",
+      "turkce_aktarim": "Yüzünü, sonra dirsekleriyle birlikte kollarını mesh eder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-iki",
+      "eser": "minhacut-talibin",
+      "yer": "s. 18",
+      "url": "https://shamela.ws/book/12096/18",
+      "ozgun_metin": "الأصح المنصوص وجوب ضربتين وإن أمكن بضربة بخرقة ونحوها والله أعلم",
+      "turkce_aktarim": "Nevevî: Daha doğru ve İmam Şâfiî'nin metninde olan, iki vuruşun vâcip oluşudur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-hafif",
+      "eser": "minhacut-talibin",
+      "yer": "s. 18",
+      "url": "https://shamela.ws/book/12096/18",
+      "ozgun_metin": "ويقدم يمينه وأعلى وجهه ويخفف الغبار",
+      "turkce_aktarim": "Sağ kolunu ve yüzünün üstünü öne alır, tozu hafifletir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "minhac-farz",
+      "eser": "minhacut-talibin",
+      "yer": "s. 18",
+      "url": "https://shamela.ws/book/12096/18",
+      "ozgun_metin": "ولا يصلي بتيمم غير فرض ويتنفل ما شاء",
+      "turkce_aktarim": "Bir teyemmümle tek farz, dilediği kadar nafile kılar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-niyet",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 185",
+      "url": "https://shamela.ws/book/8463/183",
+      "ozgun_metin": "وَسَائِرُ أَهْلِ الْعِلْمِ عَلَى إيجَابِ النِّيَّةِ فِيهِ",
+      "turkce_aktarim": "İlim ehlinin geri kalanı teyemmümde niyeti gerekli görür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-bilek",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 186",
+      "url": "https://shamela.ws/book/8463/184",
+      "ozgun_metin": "فَيَضْرِبُ ضَرْبَةً وَاحِدَةً، فَيَمْسَحُ وَجْهَهُ بِبَاطِنِ أَصَابِعِ يَدَيْهِ، وَظَاهِرَ كَفَّيْهِ إلَى الْكُوعَيْنِ بِبَاطِنِ رَاحَتَيْهِ",
+      "turkce_aktarim": "Bir kez vurur; parmak içleriyle yüzünü, avuçlarıyla bileklere kadar ellerinin dışını mesh eder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "mugni-ufle",
+      "eser": "el-mugni",
+      "yer": "c. 1, s. 181",
+      "url": "https://shamela.ws/book/8463/179",
+      "ozgun_metin": "إذَا عَلَا عَلَى يَدَيْهِ تُرَابٌ كَثِيرٌ، لَمْ يُكْرَهْ نَفْخُهُ",
+      "turkce_aktarim": "Ellerine çok toprak yapışırsa üflemek mekruh olmaz.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kafi-sifat",
+      "eser": "el-kafi",
+      "yer": "c. 1, s. 181",
+      "url": "https://shamela.ws/book/7367/51",
+      "ozgun_metin": "وصفة التيمم أن يضرب بيديه على الصعيد الطاهر ثم يمسح بهما وجهه ويعمه بإمرار يديه عليه ثم ضربة أخرى بيديه يمسح اليمنى باليسرى واليسرى باليمنى إلى المرفقين",
+      "turkce_aktarim": "Ellerini toprağa vurur, yüzünü mesheder; sonra ikinci vuruşla kollarını dirseklere kadar mesheder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kafi-tek",
+      "eser": "el-kafi",
+      "yer": "c. 1, s. 182",
+      "url": "https://shamela.ws/book/7367/52",
+      "ozgun_metin": "ولو مسح وجهه وذراعيه بضربة واحدة أجزأه ولو تيمم إلى الكوعين فقد اختلف أهل المدينة وأصحاب مالك في ذلك فقيل: لا شيء عليه وقيل: يعيد في الوقت وهو تحصيل مذهب ابن القاسم",
+      "turkce_aktarim": "Tek vuruş yeter; yalnız bileklere kadar mesheden için görüşler ayrıdır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kafi-iade",
+      "eser": "el-kafi",
+      "yer": "c. 1, s. 182",
+      "url": "https://shamela.ws/book/7367/52",
+      "ozgun_metin": "وقيل: يعيد على كل حال إذا لم يتيمم إلى المرفقين وهو قول ابن نافع وابن عبد الحكم وابن سحنون وهذا أحب إلى",
+      "turkce_aktarim": "Dirseğe kadar mesh etmeyen her durumda iade eder diyenler vardır; İbn Abdilber bunu tercih eder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kafi-niyet",
+      "eser": "el-kafi",
+      "yer": "c. 1, s. 181",
+      "url": "https://shamela.ws/book/7367/51",
+      "ozgun_metin": "ولا يجزأ التيمم إلا بنية",
+      "turkce_aktarim": "Teyemmüm niyetsiz yeterli olmaz.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kafi-hasta",
+      "eser": "el-kafi",
+      "yer": "c. 1, s. 181",
+      "url": "https://shamela.ws/book/7367/51",
+      "ozgun_metin": "والجنب الصحيح إذا خاف من شدة البرد التلف تيمم وكذلك المريض إذا خاف الزيادة في مرضه أو تأخر برؤه أو لم يجد من يناوله الماء تيمم",
+      "turkce_aktarim": "Soğuktan ölmekten korkan cünüp, hastalığının artmasından korkan veya kendisine su verecek kimse bulamayan hasta teyemmüm eder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kafi-tas",
+      "eser": "el-kafi",
+      "yer": "c. 1, s. 183",
+      "url": "https://shamela.ws/book/7367/53",
+      "ozgun_metin": "والحجارة والحصاة والثلج الملتئم على وجه الأرض واختلف قوله في التيمم على الثلج",
+      "turkce_aktarim": "Taş, çakıl ve yere yapışmış kar da sayılır; kar konusunda Mâlik'ten farklı görüşler gelmiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kafi-yer",
+      "eser": "el-kafi",
+      "yer": "c. 1, s. 182",
+      "url": "https://shamela.ws/book/7367/52",
+      "ozgun_metin": "والصعيد كل ما اتصل بالأرض وصعد عليها من السباخ",
+      "turkce_aktarim": "Saîd, yere bitişik olan ve üstünde yükselen her şeydir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kafi-namaz",
+      "eser": "el-kafi",
+      "yer": "c. 1, s. 183",
+      "url": "https://shamela.ws/book/7367/53",
+      "ozgun_metin": "ولا يصلي صلاتي فرض ولا صلوات مكتوبة بتيمم واحد",
+      "turkce_aktarim": "Bir teyemmümle iki farz kılınmaz.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kafi-susuz",
+      "eser": "el-kafi",
+      "yer": "c. 1, s. 180",
+      "url": "https://shamela.ws/book/7367/50",
+      "ozgun_metin": "ومن لم يكن معه من الماء إلا مقدار ما يحتاج إليه لشربه وهو عاطش يخاف على نفسه ولا يرجو الماء فهو كمن لا ماء له ويتيمم",
+      "turkce_aktarim": "Yalnız içecek kadar suyu olan, suyu olmayan gibidir ve teyemmüm eder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rusd-buyuk",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 70",
+      "url": "https://shamela.ws/book/21739/62",
+      "ozgun_metin": "اتَّفَقَ الْعُلَمَاءُ عَلَى أَنَّ هَذِهِ الطَّهَارَةَ هِيَ بَدَلٌ مِنَ الطَّهَارَةِ الصُّغْرَى، وَاخْتَلَفُوا فِي الْكُبْرَى، فَرُوِيَ عَنْ عُمَرَ وَابْنِ مَسْعُودٍ أَنَّهُمَا كَانَا لَا يَرَيَانِهَا بَدَلًا مِنَ الْكُبْرَى، وَكَانَ عَلِيٌّ وَغَيْرُهُ مِنَ الصَّحَابَةِ يَرَوْنَ أَنَّ التَّيَمُّمَ يَكُونُ بَدَلًا مِنَ الطَّهَارَةِ الْكُبْرَى، وَبِهِ قَالَ عَامَّةُ الْفُقَهَاءِ",
+      "turkce_aktarim": "Abdest yerine geçtiğinde ittifak, gusül yerine geçtiğinde ihtilaf vardır; Ömer ve İbn Mes'ûd kabul etmezdi.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rusd-cumhur",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 71",
+      "url": "https://shamela.ws/book/21739/63",
+      "ozgun_metin": "لَكِنَّ الْجُمْهُورَ رَأَوْا أَنَّ ذَلِكَ قَدْ ثَبَتَ مِنْ حَدِيثِ عَمَّارٍ، وَعِمْرَانَ بْنِ الْحُصَيْنِ، خَرَّجَهُمَا الْبُخَارِيُّ، وَإِنَّ نِسْيَانَ عُمَرَ لَيْسَ مُؤَثِّرًا فِي وُجُوبِ الْعَمَلِ بِحَدِيثِ عَمَّارٍ",
+      "turkce_aktarim": "Çoğunluk, Ammâr ve İmrân hadisleriyle bunu sabit görmüştür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rusd-hazir",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 72",
+      "url": "https://shamela.ws/book/21739/64",
+      "ozgun_metin": "وَأَمَّا الْحَاضِرُ الصَّحِيحُ الَّذِي يَعْدَمُ الْمَاءَ، فَذَهَبَ مَالِكٌ وَالشَّافِعِيُّ إِلَى جَوَازِ التَّيَمُّمِ لَهُ، وَقَالَ أَبُو حَنِيفَةَ: لَا يَجُوزُ التَّيَمُّمُ لِلْحَاضِرِ الصَّحِيحِ وَإِنْ عَدِمَ الْمَاءَ",
+      "turkce_aktarim": "Yerleşik ve sağlıklı kişi su bulamazsa: Mâlik ve Şâfiî teyemmümü caiz görür, Ebû Hanîfe görmez.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rusd-ayrilik",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 75",
+      "url": "https://shamela.ws/book/21739/67",
+      "ozgun_metin": "وَالسَّبَبُ فِي اخْتِلَافِهِمْ اشْتِرَاكُ اسْمِ الْيَدِ فِي لِسَانِ الْعَرَبِ، وَذَلِكَ أَنَّ الْيَدَ فِي كَلَامِ الْعَرَبِ يُقَالُ عَلَى ثَلَاثَةِ مَعَانٍ: عَلَى الْكَفِّ فَقَطْ وَهُوَ أَظْهَرُهَا اسْتِعْمَالًا، وَيُقَالُ عَلَى الْكَفِّ وَالذِّرَاعِ، وَيُقَالُ عَلَى الْكَفِّ وَالسَّاعِدِ وَالْعَضُدِ",
+      "turkce_aktarim": "Ayrılığın sebebi Arapçada “yed” kelimesinin birden çok anlama gelmesidir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rusd-kiyas",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 75",
+      "url": "https://shamela.ws/book/21739/67",
+      "ozgun_metin": "فَذَهَبَ الْجُمْهُورُ إِلَى تَرْجِيحِ هَذِهِ الْأَحَادِيثِ عَلَى حَدِيثِ عَمَّارٍ الثَّابِتِ مِنْ جِهَةِ عَضُدِ الْقِيَاسِ لَهَا: أَعْنِي مِنْ جِهَةِ قِيَاسِ التَّيَمُّمِ عَلَى الْوُضُوءِ",
+      "turkce_aktarim": "Çoğunluk, abdeste kıyasla desteklendiği için dirsek hadislerini tercih etti.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rusd-tercih",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 75",
+      "url": "https://shamela.ws/book/21739/67",
+      "ozgun_metin": "إِنَّ الصَّوَابَ هُوَ أَنْ يَعْتَقِدَ أَنَّ الْفَرْضَ إِنَّمَا هُوَ الْكَفَّانِ فَقَطْ",
+      "turkce_aktarim": "İbn Rüşd: Doğrusu, farzın yalnız eller olduğudur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rusd-malik",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 75",
+      "url": "https://shamela.ws/book/21739/67",
+      "ozgun_metin": "الِاسْتِحْبَابُ إِلَى الْمَرْفِقَيْنِ، وَالْفَرْضُ الْكَفَّانِ، وَهُوَ مَرْوِيٌّ عَنْ مَالِكٍ",
+      "turkce_aktarim": "Dirseğe kadarı müstehap, farz olan ellerdir; Mâlik'ten rivayet edilmiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rusd-vurus",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 76",
+      "url": "https://shamela.ws/book/21739/68",
+      "ozgun_metin": "وَالسَّبَبُ فِي اخْتِلَافِهِمْ أَنَّ الْآيَةَ مُجْمَلَةٌ فِي ذَلِكَ، وَالْأَحَادِيثَ مُتَعَارِضَةٌ، وَقِيَاسُ التَّيَمُّمِ عَلَى الْوُضُوءِ فِي جَمِيعِ أَحْوَالِهِ غَيْرُ مُتَّفَقٍ عَلَيْهِ",
+      "turkce_aktarim": "Ayet bu konuda ayrıntı vermez, hadisler farklıdır, abdeste kıyas da ittifaklı değildir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rusd-min",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 76",
+      "url": "https://shamela.ws/book/21739/68",
+      "ozgun_metin": "وَسَبَبُ اخْتِلَافِهِمْ الِاشْتِرَاكُ الَّذِي فِي حَرْفِ \" مِنْ \" فِي قَوْله تَعَالَى: {فَامْسَحُوا بِوُجُوهِكُمْ وَأَيْدِيكُمْ مِنْهُ} [المائدة: ٦] وَذَلِكَ أَنَّ \" مِنْ \" تَرِدُ لِلتَّبْعِيضِ، وَقَدْ تَرِدُ لِتَمْيِيزِ الْجِنْسِ",
+      "turkce_aktarim": "Toprağın uzva ulaşması ihtilafı “min” edatının iki anlamından doğar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rusd-toprak",
+      "eser": "bidayetul-muctehid",
+      "yer": "c. 1, s. 77",
+      "url": "https://shamela.ws/book/21739/69",
+      "ozgun_metin": "اشْتِرَاكُ اسْمِ الصَّعِيدِ فِي لِسَانِ الْعَرَبِ، فَإِنَّهُ مَرَّةً يُطْلَقُ عَلَى التُّرَابِ الْخَالِصِ، وَمَرَّةً يُطْلَقُ عَلَى جَمِيعِ أَجْزَاءِ الْأَرْضِ الظَّاهِرَةِ",
+      "turkce_aktarim": "“Saîd” bazen saf toprağa, bazen yeryüzünün bütün görünen parçalarına denir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "nevevi-ozel",
+      "eser": "serhu-sahihi-muslim",
+      "yer": "c. 4, s. 56",
+      "url": "https://shamela.ws/book/1711/767",
+      "ozgun_metin": "وَاعْلَمْ أَنَّ التَّيَمُّمَ ثَابِتٌ بِالْكِتَابِ وَالسُّنَّةِ وَإِجْمَاعِ الْأُمَّةِ وَهُوَ خِصِّيصَةٌ خَصَّ اللَّهُ سُبْحَانَهُ وَتَعَالَى بِهِ هَذِهِ الْأُمَّةَ",
+      "turkce_aktarim": "Teyemmüm Kitap, sünnet ve icmâ ile sabittir; bu ümmete özgüdür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "nevevi-iki-uzuv",
+      "eser": "serhu-sahihi-muslim",
+      "yer": "c. 4, s. 56",
+      "url": "https://shamela.ws/book/1711/767",
+      "ozgun_metin": "وَأَجْمَعَتِ الْأُمَّةُ عَلَى أَنَّ التَّيَمُّمَ لَا يَكُونُ إِلَّا فِي الْوَجْهِ واليدين سواء كان عن حدث أصغر أوأكبر",
+      "turkce_aktarim": "Teyemmümün yalnız yüz ve ellerde olduğunda ümmet icmâ etmiştir; küçük veya büyük hades fark etmez.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "nevevi-dirsek",
+      "eser": "serhu-sahihi-muslim",
+      "yer": "c. 4, s. 56",
+      "url": "https://shamela.ws/book/1711/767",
+      "ozgun_metin": "فَمَذْهَبُنَا وَمَذْهَبُ الْأَكْثَرِينَ أَنَّهُ لَا بُدَّ مِنْ ضَرْبَتَيْنِ ضَرْبَةٍ لِلْوَجْهِ وَضَرْبَةٍ لِلْيَدَيْنِ إِلَى الْمِرْفِقَيْنِ",
+      "turkce_aktarim": "Bizim ve çoğunluğun görüşü: iki vuruş; biri yüz, biri dirseklere kadar kollar için.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "nevevi-tek",
+      "eser": "serhu-sahihi-muslim",
+      "yer": "c. 4, s. 56",
+      "url": "https://shamela.ws/book/1711/767",
+      "ozgun_metin": "وَذَهَبَتْ طَائِفَةٌ إِلَى أَنَّ الْوَاجِبَ ضَرْبَةٌ وَاحِدَةٌ لِلْوَجْهِ وَالْكَفَّيْنِ وَهُوَ مَذْهَبُ عَطَاءٍ وَمَكْحُولٍ وَالْأَوْزَاعِيِّ وَأَحْمَدَ واسحاق وبن الْمُنْذِرِ وَعَامَّةِ أَصْحَابِ الْحَدِيثِ",
+      "turkce_aktarim": "Atâ, Evzâî, Ahmed, İshak ve hadisçilerin geneli: tek vuruş, yüz ve eller.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "nevevi-cunup",
+      "eser": "serhu-sahihi-muslim",
+      "yer": "c. 4, s. 57",
+      "url": "https://shamela.ws/book/1711/768",
+      "ozgun_metin": "وَلَمْ يُخَالِفْ فِيهِ أَحَدٌ مِنَ الْخَلَفِ وَلَا أَحَدٌ مِنَ السَّلَفِ إِلَّا مَا جَاءَ عَنْ عُمَرَ بْنِ الْخَطَّابِ وَعَبْدِ اللَّهِ بْنِ مَسْعُودٍ رَضِيَ اللَّهُ عَنْهُمَا وَحُكِيَ مِثْلُهُ عَنْ إِبْرَاهِيمَ النَّخَعِيِّ الْإِمَامِ التَّابِعِيِّ وَقِيلَ إِنَّ عُمَرَ وَعَبْدَ اللَّهِ رَجَعَا عَنْهُ",
+      "turkce_aktarim": "Cünübün teyemmümüne yalnız Ömer, İbn Mes'ûd ve Nehaî karşı çıktı; ilk ikisinin döndüğü de söylenir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "nevevi-toprak",
+      "eser": "serhu-sahihi-muslim",
+      "yer": "c. 4, s. 57",
+      "url": "https://shamela.ws/book/1711/768",
+      "ozgun_metin": "فذهب الشافعي وأحمد وبن الْمُنْذِرِ وَدَاوُدُ الظَّاهِرِيُّ وَأَكْثَرُ الْفُقَهَاءِ إِلَى أَنَّهُ لايجوز التَّيَمُّمُ إِلَّا بِتُرَابٍ طَاهِرٍ لَهُ غُبَارٌ يَعْلَقُ بِالْعُضْوِ وَقَالَ أَبُو حَنِيفَةَ وَمَالِكٌ يَجُوزُ التَّيَمُّمُ بِجَمِيعِ أَنْوَاعِ الْأَرْضِ حَتَّى بِالصَّخْرَةِ الْمَغْسُولَةِ",
+      "turkce_aktarim": "Şâfiî ve Ahmed: tozu uzva bulaşan toprak; Ebû Hanîfe ve Mâlik: yıkanmış kaya dâhil yerin her türü.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "icma-toprak",
+      "eser": "el-icma",
+      "yer": "s. 36",
+      "url": "https://shamela.ws/book/12445/34",
+      "ozgun_metin": "وأجمعوا على أن التيمم بالتراب الغبار جائز",
+      "turkce_aktarim": "Tozlu toprakla teyemmümün caiz olduğunda icmâ ettiler.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "icma-iade",
+      "eser": "el-icma",
+      "yer": "s. 36",
+      "url": "https://shamela.ws/book/12445/34",
+      "ozgun_metin": "وأجمعوا على أن من تيمم وصلى، ثم وجد الماء خروج الوقت أن لا إعادة عليه",
+      "turkce_aktarim": "Teyemmümle kılıp vakit çıktıktan sonra su bulana iade gerekmediğinde icmâ ettiler.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "icma-su",
+      "eser": "el-icma",
+      "yer": "s. 36",
+      "url": "https://shamela.ws/book/12445/34",
+      "ozgun_metin": "وأجمعوا على أن من تيمم كما أُمر، ثم وجد الماء قبل دخوله في الصلاة، أن طهارته تنتقض، وعليه أن يعيد الطهارة، ويصلي",
+      "turkce_aktarim": "Namaza başlamadan su bulanın teyemmümünün bozulduğunda icmâ ettiler.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kesir-kolaylik",
+      "eser": "ibn-kesir",
+      "yer": "c. 2, s. 321",
+      "url": "https://shamela.ws/book/8473/1103",
+      "ozgun_metin": "ومن عفوه عنكم وغَفره لكم أن شرع (٣) التيمم، وأباح لكم فعل الصلاة به إذا فقدتم (٤) الماء توسعة عليكم ورخصة لكم",
+      "turkce_aktarim": "Teyemmümü meşru kılması, Allah'ın affından ve size tanıdığı genişliktendir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kesir-once",
+      "eser": "ibn-kesir",
+      "yer": "c. 2, s. 321",
+      "url": "https://shamela.ws/book/8473/1103",
+      "ozgun_metin": "لأن هذه الآية التي في النساء متقدمة النزول على آية المائدة، وبيانه أن هذه نزلت قبل تحتم تحريم الخمر، والخمر إنما حرم بعد أحد، يقال: في محاصرة النبي ﷺ لبني النضير بعد أحد بيسير، وأما المائدة فإنها من أواخر ما نزل",
+      "turkce_aktarim": "Nisâ'daki ayet Mâide'dekinden önce indi: içki kesin yasaklanmadan önceydi; Mâide ise son inenlerdendir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kesir-bedel",
+      "eser": "ibn-kesir",
+      "yer": "c. 2, s. 319",
+      "url": "https://shamela.ws/book/8473/1101",
+      "ozgun_metin": "التيمم بدل عن الوضوء في التطهر (٢) به، لا أنه بدل منه في جميع أعضائه، بل يكفي مسح الوجه واليدين فقط بالإجماع",
+      "turkce_aktarim": "Teyemmüm abdestin yerini tutar ama bütün uzuvlarında değil; yüz ve eller yeter, bunda icmâ vardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kesir-zayif",
+      "eser": "ibn-kesir",
+      "yer": "c. 2, s. 319",
+      "url": "https://shamela.ws/book/8473/1101",
+      "ozgun_metin": "ولكن لا يصح؛ لأن في أسانيده ضعفاء لا يثبت الحديث بهم",
+      "turkce_aktarim": "“İki vuruş” hadisi sahih değildir; senetlerinde zayıf râviler vardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kesir-ihtiyar",
+      "eser": "ibn-kesir",
+      "yer": "c. 2, s. 319",
+      "url": "https://shamela.ws/book/8473/1101",
+      "ozgun_metin": "ورواه غيره من الثقات فوقفوه على فعل ابن عمر، قال البخاري وأبو زرعة وابن عَدِي: هو الصواب",
+      "turkce_aktarim": "Güvenilir râviler onu İbn Ömer'in kendi uygulaması olarak aktardı; Buhârî, Ebû Zür'a ve İbn Adî bunu doğru bulur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kesir-maide",
+      "eser": "ibn-kesir",
+      "yer": "c. 3, s. 60",
+      "url": "https://shamela.ws/book/8473/1325",
+      "ozgun_metin": "فلهذا سهل عليكم ويسَّر ولم يعسِّر، بل أباح التيمم عند المرض، وعند فقد الماء، توسعة عليكم ورحمة بكم",
+      "turkce_aktarim": "Bu yüzden size kolaylaştırdı; hastalıkta ve su yokken teyemmümü rahmet olarak serbest bıraktı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-avf",
+      "eser": "kurtubi",
+      "yer": "c. 5, s. 214",
+      "url": "https://shamela.ws/book/20855/1884",
+      "ozgun_metin": "هَذِهِ آيَةُ التَّيَمُّمِ، نَزَلَتْ فِي عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ أَصَابَتْهُ جَنَابَةٌ وَهُوَ جَرِيحٌ، فَرُخِّصَ لَهُ فِي أَنْ يَتَيَمَّمَ، ثُمَّ صَارَتِ الْآيَةُ عَامَّةً فِي جَمِيعِ النَّاسِ",
+      "turkce_aktarim": "Bu ayet yaralı hâlde cünüp olan Abdurrahman b. Avf hakkında indi, sonra herkes için genel oldu.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-iki-ayet",
+      "eser": "kurtubi",
+      "yer": "c. 5, s. 216",
+      "url": "https://shamela.ws/book/20855/1886",
+      "ozgun_metin": "لَيْسَ التَّيَمُّمُ مَذْكُورًا فِي غَيْرِ هَاتَيْنِ الْآيَتَيْنِ وَهُمَا مَدَنِيَّتَانِ",
+      "turkce_aktarim": "Teyemmüm bu iki ayetten başka yerde anılmaz; ikisi de Medine'de inmiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-darlik",
+      "eser": "kurtubi",
+      "yer": "c. 6, s. 108",
+      "url": "https://shamela.ws/book/20855/2205",
+      "ozgun_metin": "أَيْ مِنْ ضِيقٍ فِي الدِّينِ",
+      "turkce_aktarim": "Yani dinde darlık istemez.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-nimet",
+      "eser": "kurtubi",
+      "yer": "c. 6, s. 108",
+      "url": "https://shamela.ws/book/20855/2205",
+      "ozgun_metin": "أَيْ بِالتَّرْخِيصِ فِي التَّيَمُّمِ عِنْدَ الْمَرَضِ وَالسَّفَرِ",
+      "turkce_aktarim": "Nimetin tamamlanması: hastalıkta ve yolculukta teyemmüm izni verilmesiyle.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-itiraz",
+      "eser": "razi",
+      "yer": "c. 11, s. 300",
+      "url": "https://shamela.ws/book/23635/1965",
+      "ozgun_metin": "أَنَّ الشَّرْعَ أَقَامَ التَّيَمُّمَ مَقَامَ الْوُضُوءِ، وَلَا شَكَّ أَنَّهُ ضِدُّ النَّظَافَةِ وَالْوَضَاءَةِ",
+      "turkce_aktarim": "Din teyemmümü abdestin yerine koydu; oysa o, temizliğin ve parlaklığın zıddıdır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-umum",
+      "eser": "razi",
+      "yer": "c. 11, s. 300",
+      "url": "https://shamela.ws/book/23635/1965",
+      "ozgun_metin": "الْعِبْرَةَ بِعُمُومِ اللَّفْظِ لَا بِخُصُوصِ السَّبَبِ",
+      "turkce_aktarim": "Ölçü, sebebin özel oluşu değil sözün genel oluşudur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-taabbud",
+      "eser": "razi",
+      "yer": "c. 11, s. 300",
+      "url": "https://shamela.ws/book/23635/1965",
+      "ozgun_metin": "إِمَّا لِمَحْضِ التَّعَبُّدِ أَوْ لِحِكَمٍ خَفِيَّةٍ لَا نَعْرِفُهَا",
+      "turkce_aktarim": "Ya yalnız kulluk için ya da bilmediğimiz gizli hikmetler için.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-anlam",
+      "eser": "razi",
+      "yer": "c. 11, s. 314",
+      "url": "https://shamela.ws/book/23635/1979",
+      "ozgun_metin": "التَّيَمُّمُ طَهَارَةٌ غَيْرُ مَعْقُولَةٍ الْمَعْنَى، فَوَجَبَ الِاقْتِصَارُ فِيهِ عَلَى مَوْرِدِ النَّصِّ",
+      "turkce_aktarim": "Teyemmüm, sebebi akılla bulunamayan bir temizliktir; nasta gelenle yetinmek gerekir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kayyim-itiraz",
+      "eser": "ilamul-muvakkiin",
+      "yer": "c. 3, s. 191",
+      "url": "https://shamela.ws/book/17798/985",
+      "ozgun_metin": "أن التراب مُلَوَّث لا يُزيلُ دَرَنًا ولا وَسَخًا ولا يطهِّر البدن كما لا يطهِّر الثوب",
+      "turkce_aktarim": "Toprak kirletir; kiri gidermez, elbiseyi temizlemediği gibi bedeni de temizlemez.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kayyim-cevap",
+      "eser": "ilamul-muvakkiin",
+      "yer": "c. 3, s. 191",
+      "url": "https://shamela.ws/book/17798/985",
+      "ozgun_metin": "فالترابُ أصلُ ما خلق منه الناس، والماءُ حياةُ كل شيء",
+      "turkce_aktarim": "Toprak insanların yaratıldığı asıl, su her şeyin hayatıdır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kayyim-ic",
+      "eser": "ilamul-muvakkiin",
+      "yer": "c. 3, s. 191",
+      "url": "https://shamela.ws/book/17798/985",
+      "ozgun_metin": "وإن لَوَّثَ ظاهرًا فإنه يُطهِّر باطنًا ويقوِّي (٤) طهارة الباطن فيزيل دَنَسَ الظاهرِ أو يخففه",
+      "turkce_aktarim": "Dıştan bulaştırsa da içi temizler.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kayyim-tevazu",
+      "eser": "ilamul-muvakkiin",
+      "yer": "c. 3, s. 191",
+      "url": "https://shamela.ws/book/17798/985",
+      "ozgun_metin": "وفي تتريب الوجه من الخضوع والتعظيم للَّه والذل له والانكسار للَّه ما هو من أحبِّ العبادات إليه وأنفعها للعبد",
+      "turkce_aktarim": "Yüzü toprağa değdirmekte Allah'a boyun eğiş ve O'nu yüceltme vardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kayyim-cunup",
+      "eser": "ilamul-muvakkiin",
+      "yer": "c. 3, s. 192",
+      "url": "https://shamela.ws/book/17798/986",
+      "ozgun_metin": "إذ في ذلك من المشقة والحرج والعُسر ما يُناقض رخصة التيمم",
+      "turkce_aktarim": "Bütün bedeni toprakla mesh etmek teyemmüm kolaylığıyla çelişecek bir zorluk olurdu.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hacer-maide",
+      "eser": "fethul-bari",
+      "yer": "c. 1, s. 434",
+      "url": "https://shamela.ws/book/1673/920",
+      "ozgun_metin": "وَخَفِيَ عَلَى الْجَمِيعِ مَا ظَهَرَ لِلْبُخَارِيِّ مِنْ أَنَّ الْمُرَادَ بِهَا آيَةُ الْمَائِدَةِ بِغَيْرِ تَرَدُّدٍ",
+      "turkce_aktarim": "Hepsinin gözünden kaçan, Buhârî'nin gördüğüdür: kastedilen tereddütsüz Mâide ayetidir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hacer-ibn-arabi",
+      "eser": "fethul-bari",
+      "yer": "c. 1, s. 434",
+      "url": "https://shamela.ws/book/1673/920",
+      "ozgun_metin": "هَذِهِ مُعْضِلَةٌ مَا وَجَدْتُ لِدَائِهَا مِنْ دَوَاءٍ ; لِأَنَّا لَا نَعْلَمُ أَيَّ الْآيَتَيْنِ عَنَتْ عَائِشَةُ",
+      "turkce_aktarim": "İbnü'l-Arabî: Çaresini bulamadığım bir güçlüktür; Âişe'nin hangi ayeti kastettiğini bilmiyoruz.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hacer-kurtubi",
+      "eser": "fethul-bari",
+      "yer": "c. 1, s. 434",
+      "url": "https://shamela.ws/book/1673/920",
+      "ozgun_metin": "وَقَالَ الْقُرْطُبِيُّ: هِيَ آيَةُ النِّسَاءِ. وَوَجَّهَهُ بِأَنَّ آيَةَ الْمَائِدَةِ تُسَمَّى آيَةَ الْوُضُوءِ وَآيَةُ النِّسَاءِ لَا ذِكْرَ فِيهَا لِلْوُضُوءِ فَيُتَّجَهُ تَخْصِيصُهَا بِآيَةِ التَّيَمُّمِ",
+      "turkce_aktarim": "Kurtubî: Nisâ ayetidir; Mâide'dekine abdest ayeti denir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hacer-abdest",
+      "eser": "fethul-bari",
+      "yer": "c. 1, s. 434",
+      "url": "https://shamela.ws/book/1673/920",
+      "ozgun_metin": "مَعْلُومٌ عِنْدَ جَمِيعِ أَهْلِ الْمَغَازِي أَنَّهُ ﷺ لَمْ يُصَلِّ مُنْذُ افْتُرِضَتِ الصَّلَاةُ عَلَيْهِ إِلَّا بِوُضُوءٍ، وَلَا يَدْفَعُ ذَلِكَ إِلَّا جَاهِلٌ أَوْ مُعَانِدٌ",
+      "turkce_aktarim": "İbn Abdilber: Hz. Peygamber'in namaz farz kılındığından beri abdestsiz kılmadığı bilinir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hacer-gazve",
+      "eser": "fethul-bari",
+      "yer": "c. 1, s. 432",
+      "url": "https://shamela.ws/book/1673/918",
+      "ozgun_metin": "يُقَالُ إِنَّهُ كَانَ فِي غَزَاةِ بَنِي الْمُصْطَلِقِ، وَجَزَمَ بِذَلِكَ فِي الِاسْتِذْكَارِ",
+      "turkce_aktarim": "İbn Abdilber: Bunun Benî Mustalik gazvesinde olduğu söylenir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hacer-uzak",
+      "eser": "fethul-bari",
+      "yer": "c. 1, s. 432",
+      "url": "https://shamela.ws/book/1673/918",
+      "ozgun_metin": "وَاسْتَبْعَدَ بَعْضُ شُيُوخِنَا ذَلِكَ قَالَ: لِأَنَّ الْمُرَيْسِيعَ مِنْ نَاحِيَةِ مَكَّةَ بَيْنَ قُدَيْدٍ وَالسَّاحِلِ، وَهَذِهِ الْقِصَّةُ كَانَتْ مِنْ نَاحِيَةِ خَيْبَرَ",
+      "turkce_aktarim": "Bazı hocalarımız bunu uzak gördü; çünkü Müreysî Mekke tarafında, bu olay Hayber tarafındadır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hacer-sonra",
+      "eser": "fethul-bari",
+      "yer": "c. 1, s. 435",
+      "url": "https://shamela.ws/book/1673/921",
+      "ozgun_metin": "فَهَذَا يَدُلُّ عَلَى تَأَخُّرِهَا عَنْ غَزْوَةِ بَنِي الْمُصْطَلِقِ ; لِأَنَّ إِسْلَامَ أَبِي هُرَيْرَةَ كَانَ فِي السَّنَةِ السَّابِعَةِ",
+      "turkce_aktarim": "Bu, olayın Benî Mustalik gazvesinden sonra olduğunu gösterir; Ebû Hüreyre yedinci yılda Müslüman oldu.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hacer-tek-olay",
+      "eser": "fethul-bari",
+      "yer": "c. 1, s. 435",
+      "url": "https://shamela.ws/book/1673/921",
+      "ozgun_metin": "فَكَانَ نُزُولُ آيَةِ الْمَائِدَةِ بِسَبَبِ عِقْدِ عَائِشَةَ، وَآيَةِ النِّسَاءِ بِسَبَبِ قِلَادَةِ أَسْمَاءَ، وَمَا تَقَدَّمَ مِنِ اتِّحَادِ الْقِصَّةِ أَظْهَرُ",
+      "turkce_aktarim": "Buhârî iki ayrı olaya meyleder; olayın tek olması daha açıktır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hacer-emanet",
+      "eser": "fethul-bari",
+      "yer": "c. 1, s. 435",
+      "url": "https://shamela.ws/book/1673/921",
+      "ozgun_metin": "وَالْجَمْعُ بَيْنَهُمَا أَنَّ إِضَافَةَ الْقِلَادَةِ إِلَى عَائِشَةَ لِكَوْنِهَا فِي يَدِهَا وَتَصَرُّفِهَا، وَإِلَى أَسْمَاءَ لِكَوْنِهَا مِلْكَهَا",
+      "turkce_aktarim": "Kolye Âişe'nin elinde, Esmâ'nın mülküydü; iki anlatım böyle birleşir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hacer-sekil",
+      "eser": "fethul-bari",
+      "yer": "c. 1, s. 434",
+      "url": "https://shamela.ws/book/1673/920",
+      "ozgun_metin": "لَمْ يَقَعْ فِي شَيْءٍ مِنْ طُرُقِ حَدِيثِ عَائِشَةَ هَذَا كَيْفِيَّةُ التَّيَمُّمِ",
+      "turkce_aktarim": "Âişe hadisinin hiçbir tarikinde teyemmümün nasıl yapıldığı geçmez.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "muslim-522",
+      "eser": "muslim",
+      "yer": "no: 522",
+      "url": "https://shamela.ws/book/1727/1112",
+      "ozgun_metin": "وَجُعِلَتْ لَنَا الأَرْضُ كُلُّهَا مَسْجِدًا. وَجُعِلَتْ تُرْبَتُهَا لَنَا طَهُورًا، إِذَا لَمْ نَجِدِ الْمَاءَ",
+      "turkce_aktarim": "Bize bütün yeryüzü mescit, su bulamadığımızda toprağı da temizleyici kılındı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "vahidi-4-43",
+      "eser": "vahidi",
+      "yer": "s. 154",
+      "url": "https://shamela.ws/book/11314/151",
+      "ozgun_metin": "فَأَنْزَلَ اللَّهُ تَعَالَى آيَةَ التَّيَمُّمِ",
+      "turkce_aktarim": "Vâhidî aynı olayı Nisâ 43 başlığı altında verir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "konu": "sunnah.com hadis sayfaları",
+      "neden": "Site otomatik isteğe bot doğrulaması gösterdi; aşılmaya çalışılmadı. Hadisler Shamela'daki Buhârî (Sultâniyye), Müslim (Abdülbâkī) ve Ebû Dâvûd (Arnaût) baskılarından alındı."
+    },
+    {
+      "konu": "TDV İslâm Ansiklopedisi “Teyemmüm” maddesi",
+      "neden": "Kullanılmadı; birincil kaynaklar yeterli oldu."
+    },
+    {
+      "konu": "Olayın kesin yılı",
+      "neden": "Kaynaklar ayrılıyor (İbn Hacer, Fethu'l-bârî, c. 1, s. 432-435); metinde kesin yıl verilmedi."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# kuranin-korunmasi konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
+terim: "Mushaf"
+kisaAciklama: >-
+  İki kapak arasında toplanmış yazılı Kur'an. Kaynaklarda daha çok Hz. Osman döneminde yazılıp
+  çoğaltılan nüshalar için kullanılır.
+durum: "incelemede"
+atiflar:
+  - kaynak: "tdv-islam-ansiklopedisi"
+    yer: "“Mushaf”"
+    url: "https://islamansiklopedisi.org.tr/mushaf"

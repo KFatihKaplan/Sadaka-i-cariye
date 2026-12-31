@@ -12,8 +12,11 @@ Kural: hiçbir dinî bilgi hafızadan yazılmaz. Ajan sayfayı açar, metni **ar
 |---|---|---|
 | Tefsir, fıkıh, esbâb-ı nüzûl (Arapça) | `shamela.ws/book/<kitap>/<sayfa>` | Cilt/sayfa basılı nüshaya uyar; baskı künyesi kitap sayfasında |
 | Hadis metni, numara, hüküm | `sunnah.com/<kitap>:<numara>` | Elbânî hükümleri burada; Arnaût hükmü için shamela'daki tahkikli baskı |
+| Hadis metni (sunnah.com engellerse) | shamela: Buhârî `book/1681`, Müslim `book/1727`, Ebû Dâvûd (Arnaût tahkiki) `book/117359` | Hadis numarasıyla sayfayı bul; baskıyı ve numaralandırmayı kayda yaz |
 | Elmalılı tefsiri (Türkçe) | `archive.org/details/Elmalili-Tefsiri` | Metin kopyası; ş/ğ/ı/İ bozuk çıkar, betikle düzelt |
 | Meal adayları | `kuranmeali.com/AyetKarsilastirma.php?sure=&ayet=` | `scripts/meal-al.mjs` alır |
+
+31.12.2026 itibarıyla otomatik isteği engelleyenler: `sunnah.com` (bir süre sonra bot doğrulaması / 403), `islamansiklopedisi.org.tr` (403), Pew web sayfaları (403; rapor PDF'leri açılıyor). Engel aşılmaya çalışılmaz; başka kaynağa geçilir ve raporda yazılır.
 
 Çalışmayanlar: `dorar.net` (403), `quran.ksu.edu.sa` (bağlanamıyor), Kral Fehd Kompleksi sitesi. Vikikaynak'ta İzmirli/Elmalılı yok.
 

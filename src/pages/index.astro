@@ -1,7 +1,7 @@
 ---
-// ANA SAYFA: öne çıkan soru, soru kartları ve dört bölüme giriş.
-// (Arama kutusu ve "Beni şaşırt" düğmesi 2. aşamada eklenecek.)
+// ANA SAYFA: öne çıkan soru, arama kutusu, "Beni şaşırt", soru kartları ve dört bölüme giriş.
 import Temel from '../layouts/Temel.astro';
+import Arama from '../components/anasayfa/Arama.astro';
 import SoruKarti from '../components/konu/SoruKarti.astro';
 import DayanakEtiketi from '../components/ortak/DayanakEtiketi.astro';
 import Dugme from '../components/ortak/Dugme.astro';
@@ -31,6 +31,8 @@ const dayanaklar = Object.keys(DAYANAK_ADLARI) as Dayanak[];
       )
     }
   </section>
+
+  {konular.length > 0 && <Arama adresler={konular.map((konu) => yol(konuYolu(konu)))} />}
 
   {
     konular.length > 0 && (

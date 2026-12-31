@@ -25,10 +25,14 @@ function sar(metin, genislik = 100) {
 }
 function skaler(deger, n) {
   if (typeof deger !== 'string') return String(deger);
-  const s = deger.replace(/\s+/g, ' ').trim();
-  if (s.length <= 90) return JSON.stringify(s);
-  const arapca = (s.match(/[\u0600-\u06FF]/g) ?? []).length > s.length / 2;
-  return '>-\n' + (arapca ? [s] : sar(s)).map((satir) => B(n) + satir).join('\n');
+  // Paragraflar (satır sonuyla ayrılmış) korunur: katlamalı blokta boş satır = paragraf sonu.
+  const paragraflar = deger.split(/\n+/).map((p) => p.replace(/\s+/g, ' ').trim()).filter(Boolean);
+  if (paragraflar.length === 1 && paragraflar[0].length <= 90) return JSON.stringify(paragraflar[0]);
+  const satirlar = paragraflar.map((p) => {
+    const arapca = (p.match(/[\u0600-\u06FF]/g) ?? []).length > p.length / 2;
+    return (arapca ? [p] : sar(p)).map((satir) => B(n) + satir).join('\n');
+  });
+  return '>-\n' + satirlar.join('\n\n');
 }
 export function yamlYaz(deger, n = 0) {
   if (Array.isArray(deger)) {

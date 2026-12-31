@@ -10,6 +10,7 @@ import Atif from '../components/konu/Atif.astro';
 import AyetBlogu from '../components/konu/AyetBlogu.astro';
 import HadisKarti from '../components/konu/HadisKarti.astro';
 import SoruKarti from '../components/konu/SoruKarti.astro';
+import Terimler from '../components/konu/Terimler.astro';
 import ZamanCizgisi from '../components/konu/ZamanCizgisi.astro';
 import DayanakEtiketi from '../components/ortak/DayanakEtiketi.astro';
 import Ikon from '../components/ortak/Ikon.astro';
@@ -37,7 +38,23 @@ const ayetler = await Promise.all(
     olayHadisleri: a.inisOlayi ? await hadisleriCoz(a.inisOlayi.hadisler) : [],
   }))
 );
-const adimlar = await Promise.all(v.hukumAdimlari.map(async (adim) => ({ ...adim, hadisKayitlari: await hadisleriCoz(adim.hadisler) })));
+const hadisli = <T extends { hadisler: { collection: 'hadisler'; id: string }[] }>(liste: T[]) =>
+  Promise.all(liste.map(async (oge) => ({ ...oge, hadisKayitlari: await hadisleriCoz(oge.hadisler) })));
+const adimlar = await hadisli(v.hukumAdimlari);
+const hikmetler = await hadisli(v.hikmetler);
+const itirazlar = await hadisli(v.itirazlar);
+const bolumler = await hadisli(v.bolumler);
+const aciklamaBolumleri = bolumler.filter((b) => b.katman === 'aciklama');
+const derinBolumler = bolumler.filter((b) => b.katman === 'derin');
+const paragraflar = (metin: string) => metin.split(/\n+/).map((p) => p.trim()).filter(Boolean);
+
+// Konuya özel görsel: src/components/gorsel/<bilesen>.astro (dosyayı eklemek yeterli, burası değişmez)
+const gorselModulleri = import.meta.glob<{ default: (props: { veri: unknown; konu: Konu }) => unknown }>('../components/gorsel/*.astro', { eager: true });
+let OzelGorsel: ((props: { veri: unknown; konu: Konu }) => unknown) | undefined;
+if (v.gorsel.tur === 'ozel') {
+  OzelGorsel = gorselModulleri[`../components/gorsel/${v.gorsel.bilesen}.astro`]?.default;
+  if (!OzelGorsel) throw new Error(`${nerede}: "${v.gorsel.bilesen}" adlı görsel bileşeni src/components/gorsel/ içinde yok.`);
+}
 
 // Sayfada atıf verilen bütün kaynakların listesi (tekrarsız)
 const kaynakKimlikleri = new Set<string>();
@@ -47,10 +64,11 @@ for (const a of ayetler) {
   topla(a.inisOlayi?.atiflar);
   a.olayHadisleri.forEach((h) => kaynakKimlikleri.add(h.data.kaynak.id));
 }
-for (const adim of adimlar) {
-  topla(adim.atiflar);
-  adim.hadisKayitlari.forEach((h) => kaynakKimlikleri.add(h.data.kaynak.id));
+for (const oge of [...adimlar, ...hikmetler, ...itirazlar, ...bolumler]) {
+  topla(oge.atiflar);
+  oge.hadisKayitlari.forEach((h) => kaynakKimlikleri.add(h.data.kaynak.id));
 }
+v.gorusler.forEach((g) => topla(g.atiflar));
 v.tefsirler.forEach((t) => topla(t.atiflar));
 v.mezhepler.forEach((m) => topla(m.atiflar));
 topla(v.gorusAyriligi?.atiflar);
@@ -64,15 +82,16 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
 
   <header class="konu-basligi">
     <h1>{v.soru}</h1>
-    <ul class="etiketler" aria-label="Hükmün dayanağı">
+    <ul class="etiketler" aria-label="Dayanaklar">
       {v.dayanaklar.map((tur) => <li><DayanakEtiketi tur={tur} /></li>)}
     </ul>
+    <Terimler kimlikler={v.terimler} />
   </header>
 
   <nav class="katmanlar" aria-label="Sayfa katmanları">
     <a href="#ozet"><strong>1 · Özet</strong><span>Kısa cevap</span></a>
-    <a href="#aciklama"><strong>2 · Açıklama</strong><span>Ayet ve olay</span></a>
-    <a href="#derin"><strong>3 · Derin</strong><span>Tefsir, mezhepler</span></a>
+    <a href="#aciklama"><strong>2 · Açıklama</strong><span>Delil, hikmet, itiraz</span></a>
+    <a href="#derin"><strong>3 · Derin</strong><span>Görüşler, kaynaklar</span></a>
   </nav>
 
   <section class="katman" id="ozet" aria-labelledby="ozet-baslik">
@@ -83,6 +102,7 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
         <ZamanCizgisi adimlar={ayetler.map((a) => ({ baslik: ayetAdi(a.ref), ustYazi: a.asama, aciklama: a.ozet, hedef: `#${a.kimlik}` }))} />
       )
     }
+    {OzelGorsel && <div class="ozel-gorsel"><OzelGorsel veri={v.gorsel.veri} konu={konu} /></div>}
   </section>
 
   <section class="katman" id="aciklama" aria-labelledby="aciklama-baslik">
@@ -96,8 +116,8 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
           <AyetBlogu ref={a.ref} kimlik={a.kimlik} />
           {(a.aciklama ?? a.ozet) && (
             <div class="kutu">
-              <h3>Bu ayet ne getirdi?</h3>
-              <p class="duzyazi"><Metin metin={(a.aciklama ?? a.ozet)!} /></p>
+              <h3>{a.asama ? 'Bu ayet ne getirdi?' : 'Bu ayet ne söylüyor?'}</h3>
+              <div class="duzyazi">{paragraflar((a.aciklama ?? a.ozet)!).map((p) => <p><Metin metin={p} /></p>)}</div>
               {a.aciklamaAtiflari.map((atif) => <Atif atif={atif} nerede={nerede} />)}
             </div>
           )}
@@ -120,7 +140,7 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
     {
       adimlar.length > 0 && (
         <>
-          <h3 class="ara-baslik">Hükme nasıl varıldı?</h3>
+          <h3 class="ara-baslik" id="delil">{v.adimlarBasligi ?? 'Delil: hükme nasıl varıldı?'}</h3>
           <ol class="adimlar">
             {adimlar.map((adim) => (
               <li>
@@ -133,6 +153,58 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
               </li>
             ))}
           </ol>
+        </>
+      )
+    }
+
+    {
+      aciklamaBolumleri.map((b) => (
+        <>
+          <h3 class="ara-baslik">{b.baslik}</h3>
+          <div class="serbest">
+            <div class="duzyazi">{paragraflar(b.metin).map((p) => <p><Metin metin={p} /></p>)}</div>
+            {b.ayetler.map((ref) => <AyetBlogu ref={ref} />)}
+            {b.hadisKayitlari.map((hadis) => <HadisKarti hadis={hadis} />)}
+            {b.atiflar.map((atif) => <Atif atif={atif} nerede={nerede} />)}
+          </div>
+        </>
+      ))
+    }
+
+    {
+      hikmetler.length > 0 && (
+        <>
+          <h3 class="ara-baslik" id="hikmet">{v.hikmetBasligi ?? 'Hikmeti: bu hüküm neyi gözetir?'}</h3>
+          <p class="aciklama-notu">{v.hikmetNotu ?? 'Hüküm delile dayanır; aşağıdakiler âlimlerin ve araştırmaların işaret ettiği faydalardır, hükmün gerekçesi değil.'}</p>
+          <ul class="hikmetler">
+            {hikmetler.map((h) => (
+              <li>
+                {h.baslik && <strong>{h.baslik}</strong>}
+                <div class="duzyazi">{paragraflar(h.metin).map((p) => <p><Metin metin={p} /></p>)}</div>
+                {h.hadisKayitlari.map((hadis) => <HadisKarti hadis={hadis} />)}
+                {h.atiflar.map((atif) => <Atif atif={atif} nerede={nerede} />)}
+              </li>
+            ))}
+          </ul>
+        </>
+      )
+    }
+
+    {
+      itirazlar.length > 0 && (
+        <>
+          <h3 class="ara-baslik" id="itiraz">İtirazlar ve cevaplar</h3>
+          {itirazlar.map((i) => (
+            <div class="itiraz">
+              <p class="soru"><span>İtiraz</span><Metin metin={i.itiraz} /></p>
+              <div class="cevap">
+                <span>Cevap</span>
+                <div class="duzyazi">{paragraflar(i.cevap).map((p) => <p><Metin metin={p} /></p>)}</div>
+                {i.hadisKayitlari.map((hadis) => <HadisKarti hadis={hadis} />)}
+                {i.atiflar.map((atif) => <Atif atif={atif} nerede={nerede} />)}
+              </div>
+            </div>
+          ))}
         </>
       )
     }
@@ -161,10 +233,10 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
     {
       (v.mezhepler.length > 0 || v.gorusAyriligi) && (
         <>
-          <h3 class="ara-baslik">Mezhep görüşleri</h3>
+          <h3 class="ara-baslik">{v.mezhepler.length > 0 ? 'Mezhep görüşleri' : 'Görüş ayrılığı'}</h3>
           {v.gorusAyriligi && (
             <div class="ayrilik">
-              <strong>Görüş ayrılığı</strong>
+              {v.mezhepler.length > 0 && <strong>Görüş ayrılığı</strong>}
               <p><Metin metin={v.gorusAyriligi.metin} /></p>
               {v.gorusAyriligi.atiflar.map((atif) => <Atif atif={atif} nerede={nerede} />)}
             </div>
@@ -180,6 +252,37 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
           </div>
         </>
       )
+    }
+
+    {
+      v.gorusler.length > 0 && (
+        <>
+          <h3 class="ara-baslik">Görüşler</h3>
+          <div class="mezhepler">
+            {v.gorusler.map((g) => (
+              <div class="mezhep">
+                <strong>{g.sahip}</strong>
+                <p><Metin metin={g.gorus} /></p>
+                {g.atiflar.map((atif) => <Atif atif={atif} nerede={nerede} />)}
+              </div>
+            ))}
+          </div>
+        </>
+      )
+    }
+
+    {
+      derinBolumler.map((b) => (
+        <>
+          <h3 class="ara-baslik">{b.baslik}</h3>
+          <div class="serbest">
+            <div class="duzyazi">{paragraflar(b.metin).map((p) => <p><Metin metin={p} /></p>)}</div>
+            {b.ayetler.map((ref) => <AyetBlogu ref={ref} />)}
+            {b.hadisKayitlari.map((hadis) => <HadisKarti hadis={hadis} />)}
+            {b.atiflar.map((atif) => <Atif atif={atif} nerede={nerede} />)}
+          </div>
+        </>
+      ))
     }
 
     {
@@ -269,6 +372,25 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
   .adimlar > li::before { content: counter(adim) "."; font-family: var(--yazi-baslik); font-weight: 700; font-size: 1.1rem; color: var(--ikincil); }
   .adim-ici { display: grid; gap: var(--b3); justify-items: start; min-width: 0; }
   .adim-ici > :global(.hadis), .adim-ici > :global(.atif) { justify-self: stretch; }
+
+  .ozel-gorsel { margin-top: var(--b5); }
+  .serbest { display: grid; gap: var(--b4); }
+  .serbest .duzyazi, .hikmetler .duzyazi, .cevap .duzyazi, .kutu .duzyazi { display: grid; gap: var(--b3); }
+  .aciklama-notu { font-size: .88rem; color: var(--metin-soluk); margin-bottom: var(--b3); }
+  .hikmetler { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b3); }
+  .hikmetler > li {
+    display: grid; gap: var(--b3); padding: var(--b4) var(--b5);
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-left: 3px solid var(--ikincil); border-radius: var(--yaricap);
+  }
+  .hikmetler strong { font-family: var(--yazi-baslik); font-size: 1.05rem; }
+  .itiraz { display: grid; gap: var(--b3); margin-bottom: var(--b4); }
+  .itiraz .soru, .itiraz .cevap { display: grid; gap: var(--b2); padding: var(--b4) var(--b5); border-radius: var(--yaricap); border: 1px solid var(--cizgi); }
+  .itiraz .soru { font: 1.05rem/1.6 var(--yazi-okuma); background: color-mix(in srgb, var(--d-kiyas) 8%, var(--yuzey)); border-color: color-mix(in srgb, var(--d-kiyas) 30%, var(--yuzey)); }
+  .itiraz .cevap { background: var(--yuzey); margin-left: var(--b5); }
+  .itiraz span { font: 700 .75rem var(--yazi-arayuz); letter-spacing: .08em; text-transform: uppercase; }
+  .itiraz .soru > span { color: var(--d-kiyas); }
+  .itiraz .cevap > span { color: var(--vurgu); }
+  @media (max-width: 520px) { .itiraz .cevap { margin-left: var(--b3); } }
 
   .acilir { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap); margin-bottom: var(--b2); }
   .acilir summary { padding: var(--b4); min-height: 48px; font-weight: 600; cursor: pointer; }

@@ -1,0 +1,12 @@
+# teselsul konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
+terim: "Devir (kısır döngü)"
+kisaAciklama: >-
+  Sonlu sayıda şeyin birbirinin sebebi olması: A'nın B'yi, B'nin de A'yı var etmesi. Bir şeyin
+  kendinden önce var olmasını gerektirdiği için imkânsız sayılır.
+arapca: "الدور"
+durum: "incelemede"
+atiflar:
+  - kaynak: "serhul-makasid"
+    yer: "c. 1, s. 164"
+    url: >-
+      https://raw.githubusercontent.com/OpenITI/0800AH/master/data/0792IbnCumarTaftazani/0792IbnCumarTaftazani.SharhMaqasid/0792IbnCumarTaftazani.SharhMaqasid.ShamAY0033884-ara1

@@ -1,0 +1,802 @@
+{
+  "kayitlar": [
+    {
+      "id": "taberi-hicr9",
+      "eser": "taberi",
+      "yer": "c. 14, s. 18",
+      "url": "https://shamela.ws/book/7798/9479",
+      "ozgun_metin": "وإنا للقرآن لحافظون، من أن يزادَ فيه باطلٌ ما ليس منه، أو يُنْقَصَ منه ما هو منه؛ من أحكامه وحدوده وفرائضه",
+      "turkce_aktarim": "Biz Kur'an'ı, ona ondan olmayan bir bâtılın eklenmesinden ya da ondan olan bir şeyin eksiltilmesinden koruruz.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kurtubi-hicr9",
+      "eser": "kurtubi",
+      "yer": "c. 10, s. 5",
+      "url": "https://shamela.ws/book/20855/3722",
+      "ozgun_metin": "فَتَوَلَّى سُبْحَانَهُ حِفْظَهُ فَلَمْ يَزَلْ مَحْفُوظًا، وَقَالَ فِي غَيْرِهِ: \" بِمَا اسْتُحْفِظُوا «١» \"، فَوَكَلَ حِفْظَهُ إِلَيْهِمْ فَبَدَّلُوا وَغَيَّرُوا",
+      "turkce_aktarim": "Kur'an'ın korunmasını Allah üstlendi; önceki kitapların korunmasını ise onlara bıraktı, onlar da değiştirdiler.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-iki-gorus",
+      "eser": "razi",
+      "yer": "c. 19, s. 123",
+      "url": "https://shamela.ws/book/23635/3370",
+      "ozgun_metin": "الضَّمِيرُ فِي قَوْلِهِ: لَهُ لَحافِظُونَ إِلَى مَاذَا يَعُودُ؟ فِيهِ قَوْلَانِ",
+      "turkce_aktarim": "“Onu” zamirinin neye döndüğü konusunda iki görüş vardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-tercih",
+      "eser": "razi",
+      "yer": "c. 19, s. 123",
+      "url": "https://shamela.ws/book/23635/3370",
+      "ozgun_metin": "إِلَّا أَنَّ الْقَوْلَ الْأَوَّلَ أَرْجَحُ الْقَوْلَيْنِ وَأَحْسَنُهُمَا مُشَابَهَةً لِظَاهِرِ التَّنْزِيلِ",
+      "turkce_aktarim": "Ancak ilk görüş (zamirin Kur'an'a döndüğü) daha ağır basar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-sahabe",
+      "eser": "razi",
+      "yer": "c. 19, s. 123",
+      "url": "https://shamela.ws/book/23635/3370",
+      "ozgun_metin": "فَإِنْ قِيلَ: فَلِمَ اشْتَغَلَتِ الصَّحَابَةُ بِجَمْعِ الْقُرْآنِ فِي الْمُصْحَفِ وَقَدْ وَعَدَ اللَّهُ تَعَالَى بِحِفْظِهِ وَمَا حَفِظَهُ اللَّهُ فَلَا خَوْفَ عَلَيْهِ. وَالْجَوَابُ: أَنَّ جَمْعَهُمْ لِلْقُرْآنِ كَانَ مِنْ أَسْبَابِ حِفْظِ اللَّهِ تَعَالَى إِيَّاهُ فَإِنَّهُ تَعَالَى لَمَّا أَنْ حَفِظَهُ قَيَّضَهُمْ لِذَلِكَ",
+      "turkce_aktarim": "Allah koruyacağını vaat etmişken sahabe neden Kur'an'ı topladı? Onların toplaması, Allah'ın onu koruma sebeplerindendi.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-ezber",
+      "eser": "razi",
+      "yer": "c. 19, s. 123",
+      "url": "https://shamela.ws/book/23635/3370",
+      "ozgun_metin": "بِأَنْ قَيَّضَ جَمَاعَةً يَحْفَظُونَهُ وَيَدْرُسُونَهُ وَيُشْهِرُونَهُ فِيمَا بَيْنَ الْخَلْقِ إِلَى آخِرِ بَقَاءِ التَّكْلِيفِ",
+      "turkce_aktarim": "Onu ezberleyen, okutan ve insanlar arasında yayan topluluklar var ederek korudu.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-cocuk",
+      "eser": "razi",
+      "yer": "c. 19, s. 123",
+      "url": "https://shamela.ws/book/23635/3370",
+      "ozgun_metin": "إِنَّ الشَّيْخَ الْمَهِيبَ لَوِ اتَّفَقَ لَهُ لَحْنٌ أَوْ هَفْوَةٌ فِي حَرْفٍ مِنْ كِتَابِ اللَّهِ تَعَالَى لَقَالَ لَهُ كُلُّ الصِّبْيَانِ: أَخْطَأْتَ أَيُّهَا الشَّيْخُ وَصَوَابُهُ كَذَا وَكَذَا",
+      "turkce_aktarim": "Saygın bir hoca bile bir harfte yanılsa bütün çocuklar “Yanıldın hocam, doğrusu şöyle” der.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "razi-dongu",
+      "eser": "razi",
+      "yer": "c. 19, s. 124",
+      "url": "https://shamela.ws/book/23635/3371",
+      "ozgun_metin": "وَهَذَا الِاسْتِدْلَالُ ضَعِيفٌ، لِأَنَّهُ يَجْرِي مَجْرَى إِثْبَاتِ الشَّيْءِ بِنَفْسِهِ",
+      "turkce_aktarim": "Bu delillendirme zayıftır; çünkü bir şeyi kendisiyle ispatlamaya benzer.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-maide48",
+      "eser": "ibn-kesir",
+      "yer": "c. 3, s. 128",
+      "url": "https://shamela.ws/book/8473/1393",
+      "ozgun_metin": "فإن اسم \"المهيمن\" يتضمن هذا كله، فهو أمين وشاهد وحاكم على كل كتاب قبله",
+      "turkce_aktarim": "“Müheymin” adı bunların hepsini içerir: kendinden önceki her kitap üzerinde güvenilir, şahit ve hakemdir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-cureyc",
+      "eser": "ibn-kesir",
+      "yer": "c. 3, s. 128",
+      "url": "https://shamela.ws/book/8473/1393",
+      "ozgun_metin": "القرآن أمين على الكتب المتقدمة، فما وافقه منها فهو حق، وما خالفه منها فهو باطل",
+      "turkce_aktarim": "İbn Cüreyc: Kur'an önceki kitaplar üzerinde güvenilir bir ölçüdür; onlardan ona uyan haktır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-78",
+      "eser": "ibn-kesir",
+      "yer": "c. 2, s. 65",
+      "url": "https://shamela.ws/book/8473/848",
+      "ozgun_metin": "وليس أحد من خلق الله يزيل لفظ كتاب من كتب الله، لكنهم يحرفونه: يتأولونه على غير تأويله",
+      "turkce_aktarim": "Hiç kimse Allah'ın kitaplarından birinin lafzını yok edemez; fakat onu asıl anlamından başka bir anlama yorarlar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-78-vehb",
+      "eser": "ibn-kesir",
+      "yer": "c. 2, s. 65",
+      "url": "https://shamela.ws/book/8473/848",
+      "ozgun_metin": "فإن عَنَى وَهْب ما بأيديهم من ذلك، فلا شك أنه قد دخلها التبديل والتحريف والزيادة والنقص",
+      "turkce_aktarim": "Ellerinde bulunan nüshalar kastediliyorsa onlara değiştirme, ekleme ve eksiltme girmiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-hacer-1",
+      "eser": "fethul-bari",
+      "yer": "c. 13, s. 523",
+      "url": "https://shamela.ws/book/1673/7954",
+      "ozgun_metin": "أَحَدُهَا: أَنَّهَا بُدِّلَتْ كُلُّهَا وَهُوَ مُقْتَضَى الْقَوْلِ الْمَحْكِيِّ بِجَوَازِ الِامْتِهَانِ وَهُوَ إِفْرَاطٌ، وَيَنْبَغِي حَمْلُ إِطْلَاقِ مَنْ أَطْلَقَهُ عَلَى الْأَكْثَرِ وَإِلَّا فَهِيَ مُكَابَرَةٌ، وَالْآيَاتُ وَالْأَخْبَارُ كَثِيرَةٌ فِي أَنَّهُ بَقِيَ مِنْهَا أَشْيَاءُ كَثِيرَةٌ لَمْ تُبَدَّلْ",
+      "turkce_aktarim": "Birinci görüş: Hepsi değiştirilmiştir. Bu aşırılıktır; onlardan pek çok şeyin değişmeden kaldığını gösteren ayet ve haberler çoktur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-hacer-2",
+      "eser": "fethul-bari",
+      "yer": "c. 13, s. 524",
+      "url": "https://shamela.ws/book/1673/7955",
+      "ozgun_metin": "ثَانِيهَا: أَنَّ التَّبْدِيلَ وَقَعَ وَلَكِنْ فِي مُعْظَمِهَا وَأَدِلَّتُهُ كَثِيرَةٌ، وَيَنْبَغِي حَمْلُ الْأَوَّلِ عَلَيْهِ. ثَالِثُهَا: وَقَعَ فِي الْيَسِيرِ مِنْهَا وَمُعْظَمُهَا بَاقٍ عَلَى حَالِهِ، وَنَصَرَهُ الشَّيْخُ تَقِيُّ الدِّينِ بْنُ تَيْمِيَّةَ فِي كِتَابِهِ الرَّدُّ الصَّحِيحُ عَلَى مَنْ بَدَّلَ دِينَ الْمَسِيحِ. رَابِعُهَا: إِنَّمَا وَقَعَ التَّبْدِيلُ وَالتَّغْيِيرُ فِي الْمَعَانِي لَا فِي الْأَلْفَاظِ وَهُوَ الْمَذْكُورُ هُنَا",
+      "turkce_aktarim": "İkinci: çoğunda değişiklik olmuştur. Üçüncü: azında olmuş, çoğu olduğu gibi kalmıştır; İbn Teymiyye bunu destekler. Dördüncü: değişiklik lafızda değil, anlamdadır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-hacer-celiski",
+      "eser": "fethul-bari",
+      "yer": "c. 13, s. 523",
+      "url": "https://shamela.ws/book/1673/7954",
+      "ozgun_metin": "وَهُوَ كَالصَّرِيحِ فِي أَنَّ قَوْلَهُ: وَلَيْسَ أَحَدٌ إِلَى آخِرِهِ مِنْ كَلَامِ الْبُخَارِيِّ ذَيَّلَ بِهِ تَفْسِيرَ ابْنِ عَبَّاسٍ وَهُوَ يَحْتَمِلُ أَنْ يَكُونَ بَقِيَّةَ كَلَامِ ابْنِ عَبَّاسٍ فِي تَفْسِيرِ الْآيَةِ",
+      "turkce_aktarim": "İbnü'l-Mulakkın'ın sözü, bu cümlenin Buhârî'ye ait olduğunu açıkça söyler gibidir; İbn Abbas'ın sözünün devamı olması da mümkündür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-hacer-tercih",
+      "eser": "fethul-bari",
+      "yer": "c. 13, s. 524",
+      "url": "https://shamela.ws/book/1673/7955",
+      "ozgun_metin": "وَإِنَّمَا النِّزَاعُ هَلْ حُرِّفَتِ الْأَلْفَاظُ أَوْ لَا؟ وَقَدْ وُجِدَ فِي الْكِتَابَيْنِ مَا لَا يَجُوزُ أَنْ يَكُونَ بِهَذِهِ الْأَلْفَاظِ مِنْ عِنْدَ اللَّهِ ﷿ أَصْلًا",
+      "turkce_aktarim": "Tartışma lafızların değişip değişmediğindedir. İki kitapta, bu lafızlarla Allah katından olması mümkün olmayan şeyler bulunmuştur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-hacer-4981",
+      "eser": "fethul-bari",
+      "yer": "c. 9, s. 7",
+      "url": "https://shamela.ws/book/1673/5096",
+      "ozgun_metin": "وَمُعْجِزَةُ الْقُرْآنِ مُسْتَمِرَّةٌ إِلَى يَوْمِ الْقِيَامَةِ",
+      "turkce_aktarim": "Kur'an mucizesi kıyamete kadar sürer.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "itkan-yazili",
+      "eser": "el-itkan",
+      "yer": "c. 1, s. 202",
+      "url": "https://shamela.ws/book/11728/195",
+      "ozgun_metin": "وَقَدْ كَانَ الْقُرْآنُ كُتِبَ كُلُّهُ فِي عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَكِنْ غَيْرُ مَجْمُوعٍ فِي مَوْضِعٍ وَاحِدٍ ولا مرتب السور",
+      "turkce_aktarim": "Kur'an'ın tamamı Hz. Peygamber döneminde yazılmıştı; ama tek yerde toplanmamıştı ve sureleri sıralanmamıştı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "itkan-hattabi",
+      "eser": "el-itkan",
+      "yer": "c. 1, s. 202",
+      "url": "https://shamela.ws/book/11728/195",
+      "ozgun_metin": "إِنَّمَا لَمْ يجمع الْقُرْآنَ فِي الْمُصْحَفِ لِمَا كَانَ يَتَرَقَّبُهُ مِنْ وُرُودِ نَاسِخٍ لِبَعْضِ أَحْكَامِهِ أَوْ تِلَاوَتِهِ فَلَمَّا انْقَضَى نُزُولُهُ بِوَفَاتِهِ أَلْهَمَ اللَّهُ الْخُلَفَاءَ الرَّاشِدِينَ ذَلِكَ",
+      "turkce_aktarim": "Hattâbî: Hz. Peygamber, bazı hükümleri ya da okunuşu kaldıran yeni vahiy gelebileceği için onu tek kitapta toplamadı; inişi onun vefatıyla bitince Allah bunu Râşid halifelere ilham etti.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "itkan-sahit",
+      "eser": "el-itkan",
+      "yer": "c. 1, s. 205",
+      "url": "https://shamela.ws/book/11728/198",
+      "ozgun_metin": "وَكَانَ لَا يَقْبَلُ مِنْ أحد شيئا حتى يشهد به شَهِيدَانِ وَهَذَا يَدُلُّ عَلَى أَنَّ زَيْدًا كَانَ لا يكتفي لمجرد وِجْدَانِهِ مَكْتُوبًا حَتَّى يَشْهَدَ بِهِ مَنْ تَلَقَّاهُ سَمَاعًا مَعَ كَوْنِ زَيْدٍ كَانَ يَحْفَظُ فَكَانَ يَفْعَلُ ذَلِكَ مُبَالَغَةً فِي الِاحْتِيَاطِ",
+      "turkce_aktarim": "İki şahit olmadıkça kimseden bir şey kabul etmezdi. Zeyd ezbere bildiği hâlde yalnız yazılı bulmakla yetinmez, son derece ihtiyatlı davranırdı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "itkan-sahit-anlam",
+      "eser": "el-itkan",
+      "yer": "c. 1, s. 205",
+      "url": "https://shamela.ws/book/11728/198",
+      "ozgun_metin": "وَكَأَنَّ الْمُرَادَ بِالشَّاهِدَيْنِ الْحِفْظُ وَالْكِتَابُ",
+      "turkce_aktarim": "İbn Hacer: İki şahitle kastedilen, ezber ve yazı olabilir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "itkan-tevbe",
+      "eser": "el-itkan",
+      "yer": "c. 1, s. 206",
+      "url": "https://shamela.ws/book/11728/199",
+      "ozgun_metin": "أَيْ لَمْ أَجِدْهَا مَكْتُوبَةً مَعَ غَيْرِهِ لْأَنَّهُ كَانَ لَا يَكْتَفِي بِالْحِفْظِ دُونَ الْكِتَابَةِ",
+      "turkce_aktarim": "“Başkasında bulamadım”, yani başkasında yazılı bulamadım; çünkü yazı olmadan yalnız ezberle yetinmiyordu.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "itkan-yil",
+      "eser": "el-itkan",
+      "yer": "c. 1, s. 209",
+      "url": "https://shamela.ws/book/11728/202",
+      "ozgun_metin": "وَكَانَ ذَلِكَ فِي سَنَةِ خَمْسٍ وَعِشْرِينَ قَالَ وَغَفَلَ بَعْضُ مَنْ أَدْرَكْنَاهُ فَزَعَمَ أَنَّهُ كَانَ فِي حُدُودِ سَنَةِ ثَلَاثِينَ وَلَمْ يَذْكُرْ لَهُ مُسْتَنَدًا",
+      "turkce_aktarim": "İbn Hacer: Bu, 25 yılındaydı; 30 yılı dolayında olduğunu ileri sürenler dayanak göstermedi.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "itkan-fark",
+      "eser": "el-itkan",
+      "yer": "c. 1, s. 210",
+      "url": "https://shamela.ws/book/11728/203",
+      "ozgun_metin": "الْفَرْقُ بَيْنَ جَمْعِ أَبِي بَكْرٍ وَجَمْعِ عُثْمَانَ أَنَّ جَمْعَ أَبِي بَكْرٍ كَانَ لِخَشْيَةِ أَنْ يَذْهَبَ مِنَ الْقُرْآنِ شيء بذهاب جملته لْأَنَّهُ لَمْ يَكُنْ مَجْمُوعًا فِي مَوْضِعٍ وَاحِدٍ",
+      "turkce_aktarim": "Ebû Bekir'in toplaması, taşıyanların ölmesiyle Kur'an'dan bir şeyin kaybolması korkusundandı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "itkan-fark-osman",
+      "eser": "el-itkan",
+      "yer": "c. 1, s. 210",
+      "url": "https://shamela.ws/book/11728/203",
+      "ozgun_metin": "وَجَمْعُ عُثْمَانَ كَانَ لَمَّا كَثُرَ الَاخْتِلَافُ فِي وُجُوهِ القراءة حتى قرؤوه بِلُغَاتِهِمْ عَلَى اتِّسَاعِ اللُّغَاتِ فَأَدَّى ذَلِكَ بَعْضَهُمِ إِلَى تَخْطِئَةِ بَعْضٍ",
+      "turkce_aktarim": "Osman'ınki ise okuyuş ayrılıkları çoğalıp insanlar birbirinin okuyuşunu yanlış saymaya başladığı içindi.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "itkan-ali",
+      "eser": "el-itkan",
+      "yer": "c. 1, s. 210",
+      "url": "https://shamela.ws/book/11728/203",
+      "ozgun_metin": "قَالَ عَلِيٌّ: لَا تَقُولُوا فِي عُثْمَانَ إِلَّا خَيْرًا فَوَاللَّهِ مَا فَعَلَ الَّذِي فَعَلَ فِي الْمَصَاحِفِ إِلَّا عَنْ مَلَأٍ مِنَّا",
+      "turkce_aktarim": "Ali: Osman hakkında yalnız iyi söz söyleyin; mushaflar konusunda yaptığını bizim topluluğumuzun gözü önünde ve onayıyla yaptı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "itkan-kac",
+      "eser": "el-itkan",
+      "yer": "c. 1, s. 211",
+      "url": "https://shamela.ws/book/11728/204",
+      "ozgun_metin": "اخْتُلِفَ فِي عِدَّةِ الْمَصَاحِفِ الَّتِي أَرْسَلَ بِهَا عُثْمَانُ إِلَى الْآفَاقِ فَالْمَشْهُورُ أَنَّهَا خَمْسَةٌ",
+      "turkce_aktarim": "Gönderilen mushafların sayısında ihtilaf edilmiştir; yaygın olan beştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "itkan-icma",
+      "eser": "el-itkan",
+      "yer": "c. 1, s. 211",
+      "url": "https://shamela.ws/book/11728/204",
+      "ozgun_metin": "الْإِجْمَاعُ وَالنُّصُوصُ الْمُتَرَادِفَةُ عَلَى أَنَّ تَرْتِيبَ الْآيَاتِ توقيفي لا شبهة في ذلك",
+      "turkce_aktarim": "Ayetlerin sırasının Hz. Peygamber'in bildirmesiyle belirlendiğinde icmâ ve birbirini destekleyen metinler vardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-kuran-yazi",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Kur'an” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/kuran",
+      "dil": "tr",
+      "ozgun_metin": "Hz. Peygamber gelen vahiyleri öncelikle insanlara tebliğ ediyor, ardından bunu vahiy kâtiplerine yazdırıyordu.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-kuran-osman",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Kur'an” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/kuran",
+      "dil": "tr",
+      "ozgun_metin": "25-30 (646-651) yılları arasında gerçekleştirilen bu çalışma sonunda (Keskioğlu, s. 161-162) çoğaltılan yedi (veya dört, beş, sekiz) Kur’an nüshası",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-kuran-imha",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Kur'an” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/kuran",
+      "dil": "tr",
+      "ozgun_metin": "Hz. Osman bunların dışında yazılmış Kur’an sayfalarının ve özel mushafların imha edilmesini emretmiştir",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-kuran-ibnmesud",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Kur'an” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/kuran",
+      "dil": "tr",
+      "ozgun_metin": "İbn Mes‘ûd, yapılan işten ziyade heyetin başkanlığına Zeyd b. Sâbit’in getirilmesini uygun görmemiş, fakat daha sonra Hz. Osman’ın uygulamasına tâbi olmuştur",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-kuran-ibadet",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Kur'an” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/kuran",
+      "dil": "tr",
+      "ozgun_metin": "Bu nakilde tayin edici olan etken Kur’an’ın okunmasının aynı zamanda bir ibadet olmasıdır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-kuran-nokta",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Kur'an” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/kuran",
+      "dil": "tr",
+      "ozgun_metin": "Hz. Osman’ın mushaflarında noktaların ve harekelemenin bulunmayışıydı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-mushaf-fark",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Mushaf” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/mushaf",
+      "dil": "tr",
+      "ozgun_metin": "bu mushafların kendi aralarında bazı farklılıkların bulunmasıdır",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-mushaf-asil",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Mushaf” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/mushaf",
+      "dil": "tr",
+      "ozgun_metin": "yapılan çalışmalar sonunda bunların imam mushaf veya Hz. Osman’ın diğer mushaflarından biri olmadığı anlaşılmıştır",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-arza",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Arza” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/arza",
+      "dil": "tr",
+      "ozgun_metin": "Her yıl ramazan ayında, o zamana kadar nâzil olan âyet ve sûreleri Cebrâil’in Hz. Peygamber’e, onun da Cebrâil’e okuması mânasına bir terim.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-mushaf-ozel",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Mushaf” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/mushaf",
+      "dil": "tr",
+      "ozgun_metin": "bu özel koleksiyonlar arasındaki birtakım farklılıklar, İslâm coğrafyasının değişik bölgelerinde farklı mushafların ve bu mushafları esas alan okuyuşların yaygınlaşması sonucunu doğurmuştur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-incil-yazma",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“İncil” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/incil",
+      "dil": "tr",
+      "ozgun_metin": "Hıristiyan inancına göre Hz. Îsâ İncil’i yazmamış, sadece tebliğ etmiş ve havârilerden onu tebliğ etmelerini istemiştir. Nitekim uygulamada da İncil yazıya geçirilmeden önce şifahen nakledilmiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-incil-tarih",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“İncil” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/incil",
+      "dil": "tr",
+      "ozgun_metin": "Genelde sinoptik İnciller’in 65-90 yılları arasında, Yuhanna İncili’nin I. yüzyılın sonuna doğru yazıldığı kabul edilmektedir",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-incil-ilham",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“İncil” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/incil",
+      "dil": "tr",
+      "ozgun_metin": "Hıristiyanlar, İnciller’in kutsal ruhun ilhamı altında kaleme alındığına inanmaktadır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-incil-kanon",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“İncil” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/incil",
+      "dil": "tr",
+      "ozgun_metin": "Hıristiyan kutsal yazılar koleksiyonunun listesinin nihaî şeklini alması IV. yüzyılda gerçekleşmiştir",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-incil-5-47",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“İncil” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/incil",
+      "dil": "tr",
+      "ozgun_metin": "Müfessirlere göre bu âyetten maksat, kendilerine İncil gönderilenlerin İncil’de yer alan ve Hz. Muhammed’e delâlet eden müjdeyi kabul edip ona göre davranmaları, İncil’de neshedilmeyen hükümleri uygulamaları ve İncil’i tahriften korumalarıdır",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-incil-tahrif",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“İncil” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/incil",
+      "dil": "tr",
+      "ozgun_metin": "Hıristiyanların kendi kutsal kitaplarını tahrif ettiklerine dair Kur’an’da açık bir beyan olmamakla beraber bazı dolaylı ifadelerden hareketle onların da tahrifte bulunduğu neticesine varılmıştır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-tevrat-inanc",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Tevrat” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/tevrat",
+      "dil": "tr",
+      "ozgun_metin": "Tevrat’ın baştan sona bütün harf ve kelimeleriyle vahye dayandığı inancı klasik Yahudiliğin temel dogmalarındandır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-tevrat-kopya",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Tevrat” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/tevrat",
+      "dil": "tr",
+      "ozgun_metin": "her kelimeyi bu nüshadan okuyarak sesli şekilde telaffuz etmeli, tek bir harfi dahi kendi ezberinden yazmamalıdır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-tevrat-halep",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Tevrat” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/tevrat",
+      "dil": "tr",
+      "ozgun_metin": "Bugünkü Tevrat’ın yazım şekli, büyük oranda Aaron ben Aşer tarafından tahminen milâttan sonra 950 yılında kaleme alınan ve Halep kodeksi diye bilinen nüshaya dayanmaktadır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-tevrat-kaynak",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Tevrat” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/tevrat",
+      "dil": "tr",
+      "ozgun_metin": "Tevrat’ın dört farklı kaynaktan derlenip meydana getirildiği ileri sürülmüştür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tdv-tevrat-samiri",
+      "eser": "tdv-islam-ansiklopedisi",
+      "yer": "“Tevrat” maddesi",
+      "url": "https://islamansiklopedisi.org.tr/tevrat",
+      "dil": "tr",
+      "ozgun_metin": "Sâmirîler’in Tevrat’ı ile yahudilerin Tevrat’ı arasında yaklaşık 6000’e yakın farklılık vardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "bham-tarih",
+      "eser": "birmingham-kuran-parsomeni",
+      "yer": "üniversitenin tanıtım sayfası",
+      "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is",
+      "dil": "en",
+      "ozgun_metin": "The result of radiocarbon dating of the parchment on which the text is written places the manuscript in the period between 568 and 645 with 95.4% probability.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "bham-kapsam",
+      "eser": "birmingham-kuran-parsomeni",
+      "yer": "üniversitenin 22 Temmuz 2015 haberi",
+      "url": "https://www.birmingham.ac.uk/news-archive/2015/birmingham-quran-manuscript-dated-among-the-oldest-in-the-world",
+      "dil": "en",
+      "ozgun_metin": "Consisting of two parchment leaves, the Qur’an manuscript contains parts of Suras (chapters) 18 to 20, written with ink in an early form of Arabic script known as Hijazi.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "bham-hayvan",
+      "eser": "birmingham-kuran-parsomeni",
+      "yer": "üniversitenin 22 Temmuz 2015 haberi",
+      "url": "https://www.birmingham.ac.uk/news-archive/2015/birmingham-quran-manuscript-dated-among-the-oldest-in-the-world",
+      "dil": "en",
+      "ozgun_metin": "the strong probability that the animal from which it was taken was alive during the lifetime of the Prophet Muhammad or shortly afterwards.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "bham-olum",
+      "eser": "birmingham-kuran-parsomeni",
+      "yer": "üniversitenin sık sorulanlar sayfası",
+      "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/faqs",
+      "dil": "en",
+      "ozgun_metin": "The radiocarbon result gives the date range for the death of the animal whose skin was used to make the parchment of the manuscript.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "bham-murekkep",
+      "eser": "birmingham-kuran-parsomeni",
+      "yer": "üniversitenin sık sorulanlar sayfası",
+      "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/faqs",
+      "dil": "en",
+      "ozgun_metin": "The inks have not been age-tested as there is currently no scientifically reliable method of dating inks.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "sanaa-lab",
+      "eser": "islamic-awareness-karbon",
+      "yer": "radyokarbon sayfası",
+      "url": "https://www.islamic-awareness.org/quran/text/mss/radio.html",
+      "dil": "en",
+      "ozgun_metin": "the radiocarbon dating results from the labs in Arizona, Zürich, and Oxford show very close agreement.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "sanaa-lyon",
+      "eser": "islamic-awareness-karbon",
+      "yer": "radyokarbon sayfası",
+      "url": "https://www.islamic-awareness.org/quran/text/mss/radio.html",
+      "dil": "en",
+      "ozgun_metin": "One may conclude that the radiocarbon tests completed at Lyon are suspect due to their irreproducibility.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "bham-vahiy",
+      "eser": "birmingham-kuran-parsomeni",
+      "yer": "üniversitenin tanıtım sayfası",
+      "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is",
+      "dil": "en",
+      "ozgun_metin": "the Prophet Muhammad received the revelations that form the Qur’an between 610 and 632. It is believed that the Qur’an in its codified form was established under the third Caliph, Uthman, around 650.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "tubingen",
+      "eser": "tubingen-kuran-parcasi",
+      "yer": "üniversitenin 10 Kasım 2014 bülteni",
+      "url": "https://uni-tuebingen.de/en/university/news-and-publications/press-release/raritaet-entdeckt-koranhandschrift-stammt-aus-der-fruehzeit-des-islam/",
+      "dil": "en",
+      "ozgun_metin": "Expert analysis of three samples of the manuscript parchment concluded that it was more than 95 percent likely to have originated in the period 649-675 AD - 20 to 40 years after the death of the Prophet Mohammed.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "sadeghi",
+      "eser": "sadeghi-bergmann-2010",
+      "yer": "özet (s. 343-436)",
+      "url": "https://brill.com/view/journals/arab/57/4/article-p343_1.xml",
+      "dil": "en",
+      "ozgun_metin": "The essay discusses a manuscript of the Qurān dating from the first half of the seventh century AD. The text does not belong to the Utmānic textual tradition, making this the only known manuscript of a non-Utmānic text type.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "sanaa-karbon",
+      "eser": "sadeghi-bergmann-2010",
+      "yer": "islamic-awareness.org aktarımı (ikinci elden)",
+      "url": "https://www.islamic-awareness.org/quran/text/mss/radio.html",
+      "dil": "en",
+      "ozgun_metin": "It has a 95% (2σ) probability of belonging to the period between 578 CE and 669 CE",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "van-putten",
+      "eser": "van-putten-2019",
+      "yer": "özet (BSOAS 82/2)",
+      "url": "https://hdl.handle.net/1887/79373",
+      "dil": "en",
+      "ozgun_metin": "It is argued that such consistency can only be explained by assuming that all these manuscripts come from a single written archetype, meaning there must have been a codification project sometime in the first century.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "van-putten-sonuc",
+      "eser": "van-putten-2019",
+      "yer": "sonuç bölümü (BSOAS 82/2)",
+      "url": "https://doi.org/10.1017/S0041977X19000338",
+      "dil": "en",
+      "ozgun_metin": "The manuscripts examined in this study are sufficiently early that a codification of the Uthmanic text type is perfectly consistent with an attribution to its traditional source: ʿUthmān b. ʿAffān.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "shoemaker-sinir",
+      "eser": "shoemaker-karbon-2023",
+      "yer": "yazarın yazısı",
+      "url": "https://ehrmanblog.org/radiocarbon-dating-of-the-quran-has-it-solved-the-problem-guest-post-by-stephen-shoemaker/",
+      "dil": "en",
+      "ozgun_metin": "Within a range of centuries, then, radiocarbon dating is rock solid. The problem in our case, however, is that debates around the formation of the Qur’an hinge on a matter of a couple of decades, rather than centuries.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "shoemaker-lab",
+      "eser": "shoemaker-karbon-2023",
+      "yer": "yazarın yazısı",
+      "url": "https://ehrmanblog.org/radiocarbon-dating-of-the-quran-has-it-solved-the-problem-guest-post-by-stephen-shoemaker/",
+      "dil": "en",
+      "ozgun_metin": "a folio dated to 611-660 by one lab was determined by another to date sometime between 433-599; another folio dated 590-660 by one lab was dated by another to 388-535.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "shoemaker-sekizinci",
+      "eser": "shoemaker-karbon-2023",
+      "yer": "yazarın yazısı",
+      "url": "https://ehrmanblog.org/radiocarbon-dating-of-the-quran-has-it-solved-the-problem-guest-post-by-stephen-shoemaker/",
+      "dil": "en",
+      "ozgun_metin": "There can be little question that the Qur’an as we now have it had come into existence by the early eighth century, which radiocarbon dating solidly confirms.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "fudge",
+      "eser": "fudge-2025",
+      "yer": "inceleme makalesi (BSOAS 88/3)",
+      "url": "https://www.cambridge.org/core/product/118AF4B5308122CE4AEAAAF257E97680",
+      "dil": "en",
+      "ozgun_metin": "The sources are far more complex and difficult than one would know from Shoemaker’s treatment.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "isaya",
+      "eser": "isaya-tomari",
+      "yer": "müzenin tanıtım sayfası",
+      "url": "http://dss.collections.imj.org.il/isaiah",
+      "dil": "en",
+      "ozgun_metin": "Dating from ca. 125 BCE, it is also one of the oldest of the Dead Sea Scrolls, some one thousand years older than the oldest manuscripts of the Hebrew Bible known to us before the scrolls' discovery.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "isaya-fark",
+      "eser": "isaya-tomari",
+      "yer": "müzenin tanıtım sayfası",
+      "url": "http://dss.collections.imj.org.il/isaiah",
+      "dil": "en",
+      "ozgun_metin": "The version of the text is generally in agreement with the Masoretic or traditional version codified in medieval codices, such as the Aleppo Codex, but it contains many variant readings, alternative spellings, scribal errors, and corrections.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kumran-tarih",
+      "eser": "kumran-iaa",
+      "yer": "giriş sayfası",
+      "url": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction",
+      "dil": "en",
+      "ozgun_metin": "Scroll dates range from the third century bce (mid–Second Temple period) to the first century of the Common Era, before the destruction of the Second Temple in 70 ce",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "kumran-benzer",
+      "eser": "kumran-iaa",
+      "yer": "giriş sayfası",
+      "url": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction",
+      "dil": "en",
+      "ozgun_metin": "Many biblical manuscripts closely resemble the Masoretic Text, the accepted text of the Hebrew Bible from the second half of the first millennium ce until today. This similarity is quite remarkable, considering that the Qumran Scrolls are over a thousand years older than previously identified biblical manuscripts. Strikingly, some biblical manuscripts feature differences from the standard Masoretic biblical language and spelling.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "masora",
+      "eser": "britannica",
+      "yer": "“Masoretic text” maddesi",
+      "url": "https://www.britannica.com/topic/Masoretic-text",
+      "dil": "en",
+      "ozgun_metin": "This monumental work was begun around the 6th century ad and completed in the 10th by scholars at Talmudic academies in Babylonia and Palestine, in an effort to reproduce, as far as possible, the original text of the Hebrew Old Testament",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "isa-tarih",
+      "eser": "britannica",
+      "yer": "“Jesus” maddesi",
+      "url": "https://www.britannica.com/biography/Jesus",
+      "dil": "en",
+      "ozgun_metin": "born c. 6–4 BCE, Bethlehem–died c. 30 CE, Jerusalem)",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "musa-tarih",
+      "eser": "britannica",
+      "yer": "“Moses” maddesi",
+      "url": "https://www.britannica.com/biography/Moses-Hebrew-prophet",
+      "dil": "en",
+      "ozgun_metin": "Flourished: 14th–13th century bce",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "p52",
+      "eser": "nongbri-p52-2020",
+      "yer": "özet (NTS 66/4)",
+      "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/palaeography-precision-and-publicity-further-thoughts-on-pryliii457-p52/1D4E56BF0E9D4DDDA313D0C2754E2F28",
+      "dil": "en",
+      "ozgun_metin": "Yet the date generally assigned to the fragment (‘about 125 ad ’) is based entirely on palaeography, or analysis of handwriting, which cannot provide such a precise date.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "p52-aralik",
+      "eser": "nongbri-p52-2020",
+      "yer": "özet (NTS 66/4)",
+      "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/palaeography-precision-and-publicity-further-thoughts-on-pryliii457-p52/1D4E56BF0E9D4DDDA313D0C2754E2F28",
+      "dil": "en",
+      "ozgun_metin": "the range of possible palaeographic dates for P52 extends into the third century.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "sina",
+      "eser": "codex-sinaiticus-bl",
+      "yer": "katalog kaydı, Add MS 43725",
+      "url": "https://searcharchives.bl.uk/catalog/032-002169711",
+      "dil": "en",
+      "ozgun_metin": "Date Range: 2nd quarter of the 4th century-3rd quarter of the 4th century",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "sina-duzeltme",
+      "eser": "codex-sinaiticus-bl",
+      "yer": "katalog kaydı, Add MS 43725",
+      "url": "https://searcharchives.bl.uk/catalog/032-002169711",
+      "dil": "en",
+      "ozgun_metin": "Includes numerous corrections, both in the hands of the original scribes and in those of later correctors.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ebubekir",
+      "eser": "britannica",
+      "yer": "“Rashidun” maddesi",
+      "url": "https://www.britannica.com/topic/Rashidun",
+      "dil": "en",
+      "ozgun_metin": "Abū Bakr (reigned 632–634), ʿUmar (reigned 634–644), ʿUthmān (reigned 644–656)",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "konu": "TDV “Tahrif”, “Kıraat”, “Hâfız” maddeleri",
+      "neden": "Site tarayıcı doğrulaması istedi (403); kullanılmadı."
+    },
+    {
+      "konu": "codexsinaiticus.org",
+      "neden": "Bağlantı zaman aşımı; tarih British Library katalog kaydından alındı."
+    },
+    {
+      "konu": "Sadeghi–Bergmann 2010 makalesinin tam metni",
+      "neden": "Ücretli; yalnız özet okundu. 578-669 aralığı islamic-awareness.org aktarımından (ikinci elden)."
+    },
+    {
+      "konu": "Shoemaker, Creating the Qur'an (2022) kitabı",
+      "neden": "PDF açılamadı; yazarın aynı bölümü özetleyen kendi yazısı kullanıldı."
+    }
+  ]
+}

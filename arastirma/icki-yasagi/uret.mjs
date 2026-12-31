@@ -7,7 +7,7 @@
 // DİKKAT: Bu betik src/content altındaki dosyaların ÜZERİNE YAZAR. İçerik elle düzeltildikten
 // sonra yeniden çalıştırılırsa düzeltmeler kaybolur. Çalıştırmak için: node arastirma/icki-yasagi/uret.mjs --yaz
 
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { dosyalariYaz, ilkAdres, temizle, yamlYaz as yaz } from '../../scripts/lib/icerik-yaz.mjs';
@@ -111,7 +111,7 @@ const hadisler = Object.fromEntries(
   Object.entries(hadisTanimi).map(([id, t]) => {
     const k = bul('hadis', id);
     return [id, {
-      durum: 'taslak',
+      durum: 'incelemede',
       kaynak: t.kaynak,
       numara: k.numara,
       numaralandirma: k.numaralandirma,
@@ -131,17 +131,18 @@ const hadisler = Object.fromEntries(
 
 // ---------------------------------------------------------------- KONU
 const konu = {
-  baslik: 'İçki bir anda mı yasaklandı?',
+  baslik: 'İçki neden aşama aşama yasaklandı?',
   soru: 'İçki yasağına hangi ayetlerle, hangi sırayla varıldı?',
   bolum: 'sorular',
-  durum: 'taslak',
+  durum: 'incelemede',
   sira: 1,
   kisaCevap:
-    'Hayır; yasak adım adım geldi. Tefsirlerde aktarılan yaygın sıraya göre önce Bakara 219 içkinin günahının faydasından büyük olduğunu bildirdi, sonra Nisâ 43 sarhoşken namaza yaklaşmayı yasakladı, en sonunda Mâide 90-91 “ondan kaçının” emriyle içkiyi kesin olarak haram kıldı. Mekke\'de inen Nahl 67\'yi bu sıranın ilk adımı sayanlar da saymayanlar da vardır.',
+    'Yasak bir anda değil, adım adım geldi. Tefsirlerde aktarılan yaygın sıraya göre önce Bakara 219 içkinin günahının faydasından büyük olduğunu bildirdi, sonra Nisâ 43 sarhoşken namaza yaklaşmayı yasakladı, en sonunda Mâide 90-91 “ondan kaçının” emriyle içkiyi kesin olarak haram kıldı. Mekke\'de inen Nahl 67\'yi bu sıranın ilk adımı sayanlar da saymayanlar da vardır.',
   gorsel: { tur: 'zaman-cizgisi' },
   dayanaklar: ['ayet', 'hadis', 'icma', 'kiyas'],
   etiketler: ['içki', 'tedric', 'nesih', 'haram'],
-  ilgili: [],
+  ilgili: ['faiz', 'oruc', 'teyemmum'],
+  terimler: ['nesih', 'tedric', 'hamr', 'icma', 'kiyas'],
   ayetler: [
     {
       ref: '16:67',
@@ -254,6 +255,35 @@ const konu = {
       atiflar: [atif('fikih', 'nevevi-iskar-illeti-kiyas'), atif('fikih', 'hidaye-hukum-tasinmaz'), atif('fikih', 'ibn-kayyim-nas-yeter')],
     },
   ],
+  hikmetler: [
+    {
+      baslik: 'Aklı ve toplumu korumak',
+      metin:
+        'Mâide 91 yasağın neyi gözettiğini kendisi söyler: şeytan içki ve kumarla insanların arasına düşmanlık ve kin sokmak, onları Allah\'ı anmaktan ve namazdan alıkoymak ister. İbn Kesîr, Nahl 67\'nin akıl sahiplerine seslenerek bitmesinden hareketle, sarhoş edici içeceklerin bu ümmete akıllarını korumak için haram kılındığını söyler; Bakara 219\'daki zararın da akıl ve dinle ilgili olduğunu belirtir.',
+      atiflar: [atif('tefsir', 'kurtubi-5-90-ictinab-emri'), atif('tefsir', 'ibn-kesir-16-67-mubahlik-sonra-tahrim'), atif('tefsir', 'ibn-kesir-2-219-hazirlayici-ayet')],
+    },
+    {
+      baslik: 'Neden bir anda değil?',
+      metin:
+        'Râzî\'nin Kaffâl\'den aktardığına göre insanlar içkiye alışmıştı ve ondan çok yararlanıyordu; bir defada yasaklansaydı bu onlara ağır gelirdi, bu yüzden yasak yumuşak bir sırayla geldi. Kurtubî de yasağın adım adım ve birçok olay üzerine gelmesini insanların içkiye düşkünlüğüyle açıklar.',
+      atiflar: [atif('tefsir', 'razi-2-219-dort-ayet-ve-hikmet'), atif('tefsir', 'kurtubi-5-90-tedric')],
+    },
+  ],
+  itirazlar: [
+    {
+      itiraz: 'Önce serbest bırakıp sonra yasaklamak bir çelişki, bir fikir değişikliği değil mi?',
+      cevap:
+        'Kaynaklar bunu fikir değişikliği olarak değil, bilinçli bir sıralama olarak anlatır. İlk ayetler içkiyi övmez, helal de ilan etmez: Bakara 219 günahının faydasından büyük olduğunu söyler; İbn Kesîr\'e göre bu ayet kesin yasağa zemin hazırlamış, hükmü açıkça söylemeyip ima etmiştir. Kaffâl ve Kurtubî sıralamanın gerekçesini insanların alışkanlığıyla açıklar. İbn Abbas ise önceki iki ayeti Mâide\'deki ayetin neshettiğini, yani hükmünü kaldırdığını söyler.\n\nBu cevabın sınırı da vardır: herkes “önce serbestti” demez. Cessâs ve Râzî\'ye göre içki zaten Bakara 219 ile haram kılınmıştı; Taberî\'ye göre de Nahl 67 içkiden hiç söz etmez. Yani “serbest bırakıldı” ifadesinin kendisi tartışmalıdır.',
+      hadisler: ['nesh-ibn-abbas-ebu-davud-3672'],
+      atiflar: [atif('tefsir', 'ibn-kesir-2-219-hazirlayici-ayet'), atif('tefsir', 'razi-2-219-dort-ayet-ve-hikmet'), atif('tefsir', 'cessas-2-219-tek-basina-yeterli'), atif('tefsir', 'taberi-16-67-diger-gorusler-ve-tercih')],
+    },
+    {
+      itiraz: 'Ayette “haram kılındı” denmiyor, yalnızca “ondan kaçının” deniyor. O hâlde içki gerçekten haram mı?',
+      cevap:
+        'Müfessirler bu farkı görmüş ve tersine yorumlamıştır. Kurtubî\'ye göre ölü hayvan, kan ve domuz etinin haramlığı haber kipiyle, içkininki ise yasaklama ve alıkoyma kipiyle gelmiştir; bu, haram kılmanın en güçlü ve en pekiştirilmiş şeklidir. Cessâs üç ifadeyi ayrı ayrı delil sayar: “şeytan işi pislik” nitelemesi ancak yasak olan için kullanılır, “ondan kaçının” kaçınmayı zorunlu kılan bir emirdir, “artık vazgeçtiniz mi?” ise “vazgeçin” demektir. Buna, üzümden yapılan içkinin azının da çoğunun da haram olduğu konusundaki icmâ eklenir.',
+      atiflar: [atif('tefsir', 'kurtubi-5-90-ictinab-emri'), atif('tefsir', 'cessas-5-90-uc-lafiz'), atif('fikih', 'ibn-munzir-hamr-icma')],
+    },
+  ],
   tefsirler: [
     {
       mufessir: 'Taberî (ö. h. 310) · Câmiu\'l-beyân',
@@ -325,9 +355,14 @@ const konu = {
 };
 
 // ---------------------------------------------------------------- ÇIKTI
-const NOT = '# Bu içerik TASLAKTIR. Kaynaklarıyla karşılaştırılıp onaylanmadan "durum: onayli" yapılmamalıdır.\n';
+const NOT = '# Bu içerik İNCELEMEDEDİR. Kaynaklarıyla karşılaştırılıp onaylanmadan "durum: onayli" yapılmamalıdır.\n';
 dosyalariYaz(KOK, {
-  ...Object.fromEntries(Object.entries(kaynaklar).map(([id, k]) => [`src/content/kaynaklar/${id}.yaml`, yaz(k, 0) + '\n'])),
+  // Eser künyeleri ortaktır: var olan dosyanın üzerine yazılmaz.
+  ...Object.fromEntries(
+    Object.entries(kaynaklar)
+      .filter(([id]) => !existsSync(join(KOK, `src/content/kaynaklar/${id}.yaml`)))
+      .map(([id, k]) => [`src/content/kaynaklar/${id}.yaml`, yaz(k, 0) + '\n'])
+  ),
   'src/content/konular/icki-yasagi.md': `---\n${NOT}${yaz(konu, 0)}\n---\n`,
   ...Object.fromEntries(Object.entries(hadisler).map(([id, h]) => [`src/content/hadisler/${id}.yaml`, NOT + yaz(h, 0) + '\n'])),
 });

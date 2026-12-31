@@ -30,3 +30,19 @@ Hedef: kullanıcıya **kaynaklı, dolu bir taslak** teslim etmek; ona yalnız do
 - `uret.mjs --yaz` dosyaların **üzerine yazar**. Kullanıcı içeriği elle düzeltmeye başladıysa betiği çalıştırma; düzeltmeyi doğrudan içerik dosyasında yap.
 - Konu onaylıyken dayandığı hadis veya meal onaysızsa derleme durur (bilerek).
 - `ilgili` en çok 3 konu alır; boş bırakılırsa ortak etiketlerle tamamlanır.
+
+## Konu bittikten sonra (ortak işler)
+Ajan yalnız kendi konu dosyalarını yazar; şunlar tek elden yapılır:
+1. Ajan raporunu `arastirma/RAPORLAR.json`'a ekle (konu kimliği → rapor).
+2. `node arastirma/sozluk-uret.mjs --yaz`: rapordaki terimlerden sözlük dosyaları. Aynı terimi iki konu tanımladıysa hangisinin alınacağı betikteki `SECIM` tablosunda; kaynağı künyelerde olmayan terim `[KAYNAK GEREKLİ]` ile yazılır.
+3. `node scripts/meal-al.mjs`: yeni ayetlerin meali. Çıktıdaki `SORUN` satırlarına bak; kaynağın birlikte çevirdiği ayetler (`birlikte`) sayfada tek kez gösterilir.
+4. `node arastirma/dogrulama-listesi.mjs`: `DOGRULAMA.md`.
+5. `npm run denetle` (ilgili soru ve terim uyarıları sıfır olmalı), `npm run kontrol`, `npm run build`.
+6. Ölçüm: `scripts/ekran-goruntusu.mjs` işine `"olc": true` ve bir `sonBetik` verilirse betiğin döndürdüğü değer yazdırılır (360 px taşma, eksik işareti sayısı, tıklama sonucu); `cikti` yoksa görüntü alınmaz.
+
+## Şablonun konuya göre değişen yerleri
+- `adimlarBasligi`: delil bölümünün başlığı (varsayılan “Delil: hükme nasıl varıldı?”).
+- `hikmetBasligi`, `hikmetNotu`: fıkhî hüküm olmayan ya da hassas konularda (kelam, tarih, mürted) hikmet başlığını ve altındaki notu değiştirir.
+- Ayet kutusunun başlığı: ayette `asama` varsa “Bu ayet ne getirdi?”, yoksa “Bu ayet ne söylüyor?”.
+- `gorusAyriligi` mezhep görüşü olmadan da kullanılabilir; başlık o zaman “Görüş ayrılığı” olur.
+- Uzun metinlerde paragraf arası satır sonuyla verilir (bölüm, hikmet, itiraz cevabı, ayet açıklaması, hadis çevirisi).

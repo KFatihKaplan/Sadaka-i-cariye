@@ -1,0 +1,152 @@
+---
+// OrucGelisimi: oruç hükmünün dört aşamada nasıl şekillendiğini gösterir. Aynı dört durum
+// her aşamada yan yana izlenir; değişen kural hem etiketle hem çerçeveyle belirtilir.
+interface Kaynak { ad: string; url: string }
+interface Kural { metin: string; degisti?: boolean; bos?: boolean }
+interface Asama { kisa: string; ad: string; ref?: string; hedef?: string; ozet: string; kurallar: Kural[]; kaynak: Kaynak }
+interface Veri { baslik: string; giris: string; satirlar: string[]; asamalar: Asama[]; not: string; kaynaklar: Kaynak[] }
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+---
+
+<figure class="gorsel" data-gorsel data-oruc>
+  <figcaption>{veri.baslik}</figcaption>
+  <p class="giris">{veri.giris}</p>
+
+  <div class="yol" role="group" aria-label="Aşama seç" hidden data-yalniz-js style={`--adet:${veri.asamalar.length}`}>
+    {veri.asamalar.map((a, i) => (
+      <button type="button" data-sec={i} aria-pressed="false">
+        <span class="sayi" aria-hidden="true">{i + 1}</span>
+        <span>{a.kisa}</span>
+      </button>
+    ))}
+  </div>
+
+  <ol class="asamalar">
+    {veri.asamalar.map((a, i) => (
+      <li data-asama>
+        <div class="ust">
+          <strong data-ad>{i + 1}. {a.ad}</strong>
+          {a.ref && <a class="ref" href={a.hedef}>{a.ref}</a>}
+        </div>
+        <p data-ozet>{a.ozet}</p>
+        <dl>
+          {a.kurallar.map((k, s) => (
+            <div class:list={['kural', k.degisti && 'degisti', k.bos && 'bos']} data-kural>
+              <dt>{veri.satirlar[s]}{k.degisti && <span class="etiket">● Değişti</span>}</dt>
+              <dd>{k.metin}</dd>
+            </div>
+          ))}
+        </dl>
+        <p class="kaynak">Kaynak: <a href={a.kaynak.url} rel="noopener external">{a.kaynak.ad}</a></p>
+      </li>
+    ))}
+  </ol>
+  <p class="duyuru" aria-live="polite" data-duyuru></p>
+
+  <div class="denetim" hidden data-yalniz-js>
+    <button type="button" data-geri>← Önceki aşama</button>
+    <button type="button" data-ileri>Sonraki aşama →</button>
+  </div>
+
+  <p class="not">{veri.not}</p>
+  <p class="not">Kaynak: {veri.kaynaklar.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener external">{k.ad}</a></>)}</p>
+</figure>
+
+<style>
+  .gorsel {
+    display: grid; gap: var(--b4); margin: 0; padding: var(--b4); min-width: 0;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk);
+    font-family: var(--yazi-arayuz);
+  }
+  @media (min-width: 640px) { .gorsel { padding: var(--b5); } }
+  [hidden] { display: none !important; }
+  p { margin: 0; }
+  figcaption { font-family: var(--yazi-baslik); font-weight: 700; font-size: 1.1rem; }
+  .giris { font-size: .92rem; color: var(--metin-soluk); }
+
+  button {
+    min-height: var(--dokunma); font: 600 .92rem var(--yazi-arayuz); cursor: pointer;
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+  }
+  button:focus-visible { outline: 3px solid var(--vurgu); outline-offset: 2px; }
+  button:disabled { color: var(--metin-soluk); border-style: dashed; cursor: default; }
+
+  .yol { position: relative; display: grid; grid-template-columns: repeat(var(--adet), 1fr); }
+  .yol::before {
+    content: ""; position: absolute; top: 22px; left: calc(50% / var(--adet)); right: calc(50% / var(--adet));
+    border-top: 2px solid var(--cizgi);
+  }
+  .yol button { position: relative; display: grid; justify-items: center; gap: var(--b1); padding: var(--b1) 0; font-size: .82rem; background: none; border: 0; color: var(--metin-soluk); }
+  .sayi {
+    display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; font-weight: 700; font-size: .95rem;
+    color: var(--metin); background: var(--yuzey); border: 2px solid var(--metin-soluk); transition: background var(--gecis), color var(--gecis);
+  }
+  .yol .gecildi .sayi { background: var(--vurgu-yumusak); border-color: var(--vurgu); }
+  .yol [aria-pressed="true"] { color: var(--vurgu); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  .yol [aria-pressed="true"] .sayi { background: var(--vurgu); border-color: var(--vurgu); color: var(--vurgu-metin); }
+
+  .asamalar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b5); }
+  .asamalar > li { display: grid; gap: var(--b3); align-content: start; line-height: 1.5; min-width: 0; }
+  .ust { display: flex; flex-wrap: wrap; align-items: center; gap: var(--b1) var(--b3); }
+  .ust strong { font-family: var(--yazi-baslik); font-size: 1.15rem; }
+  .ref { display: inline-flex; align-items: center; min-height: var(--dokunma); font-weight: 600; font-size: .9rem; color: var(--d-ayet); text-underline-offset: 3px; }
+
+  dl { margin: 0; display: grid; gap: var(--b2); }
+  @media (min-width: 640px) { dl { grid-template-columns: 1fr 1fr; } }
+  .kural { padding: var(--b3) var(--b4); background: var(--yuzey-2); border: 1px solid transparent; border-left: 4px solid var(--cizgi); border-radius: var(--yaricap); }
+  .kural.degisti { background: var(--vurgu-yumusak); border-color: var(--vurgu); }
+  .kural.bos { background: none; border: 1px dashed var(--cizgi); color: var(--metin-soluk); }
+  dt { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--b1) var(--b2); font-weight: 700; font-size: .85rem; }
+  .etiket { color: var(--vurgu); font-size: .8rem; }
+  dd { margin: var(--b1) 0 0; font-size: .95rem; }
+
+  .kaynak, .not { font-size: .85rem; line-height: 1.5; color: var(--metin-soluk); }
+  .kaynak a, .not a { color: inherit; text-underline-offset: 3px; }
+  .duyuru { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .denetim { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  .denetim button { flex: 1 1 130px; padding: var(--b2) var(--b3); }
+  [data-ileri]:not(:disabled) { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+
+  /* JS çalışınca: aşamalar üst üste durur, yalnız seçili olan görünür (yükseklik sabit kalır, düğmeler oynamaz). */
+  .canli { position: relative; }
+  .canli .asamalar > li { grid-area: 1 / 1; visibility: hidden; }
+  .canli .asamalar > li.secili { visibility: visible; }
+  @media (prefers-reduced-motion: reduce) { .sayi { transition: none; } }
+</style>
+
+<script>
+  for (const kok of document.querySelectorAll<HTMLElement>('[data-oruc]')) {
+    const asamalar = [...kok.querySelectorAll<HTMLElement>('[data-asama]')];
+    const dugmeler = [...kok.querySelectorAll<HTMLButtonElement>('[data-sec]')];
+    const geri = kok.querySelector<HTMLButtonElement>('[data-geri]')!;
+    const ileri = kok.querySelector<HTMLButtonElement>('[data-ileri]')!;
+    const duyuru = kok.querySelector<HTMLElement>('[data-duyuru]')!;
+    let sira = 0;
+
+    const goster = (yeni: number, duyur = true) => {
+      sira = Math.min(asamalar.length - 1, Math.max(0, yeni));
+      asamalar.forEach((a, i) => a.classList.toggle('secili', i === sira));
+      dugmeler.forEach((d, i) => {
+        d.setAttribute('aria-pressed', String(i === sira));
+        d.classList.toggle('gecildi', i < sira);
+      });
+      geri.disabled = sira === 0;
+      ileri.disabled = sira === asamalar.length - 1;
+      if (!duyur) return;
+      const a = asamalar[sira]!;
+      const metin = (secici: string) => a.querySelector(secici)?.textContent?.trim() ?? '';
+      const degisen = [...a.querySelectorAll('.degisti')].map((k) => `${k.querySelector('dt')?.firstChild?.textContent?.trim()}: ${k.querySelector('dd')?.textContent?.trim()}`);
+      duyuru.textContent = [metin('[data-ad]'), metin('[data-ozet]'), degisen.length ? 'Değişenler: ' + degisen.join(' ') : ''].filter(Boolean).join(' ');
+    };
+
+    dugmeler.forEach((d, i) => d.addEventListener('click', () => goster(i)));
+    // Uçta düğme kapanınca klavye odağı kaybolmasın.
+    geri.addEventListener('click', () => { goster(sira - 1); if (geri.disabled) ileri.focus(); });
+    ileri.addEventListener('click', () => { goster(sira + 1); if (ileri.disabled) geri.focus(); });
+
+    kok.classList.add('canli');
+    kok.querySelectorAll<HTMLElement>('[data-yalniz-js]').forEach((x) => (x.hidden = false));
+    goster(0, false);
+  }
+</script>

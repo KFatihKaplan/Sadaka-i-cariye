@@ -1,0 +1,222 @@
+[
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "olcek": 1,
+  "mobil": true,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/a-acik-tel.png",
+  "sonBetik": "document.querySelector('[data-sec=\"6\"]').click();const i=document.querySelectorAll('[data-ilerle]')[6];i.click();i.click();document.documentElement.style.scrollBehavior='auto';document.querySelector('[data-delil-kartlari]').scrollIntoView();window.scrollBy(0,-70)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1280,
+  "yukseklik": 1150,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/a-acik-masa.png",
+  "sonBetik": "document.querySelector('[data-sec=\"6\"]').click();const i=document.querySelectorAll('[data-ilerle]')[6];i.click();i.click();document.documentElement.style.scrollBehavior='auto';document.querySelector('[data-delil-kartlari]').scrollIntoView();window.scrollBy(0,-70)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "olcek": 1,
+  "mobil": true,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/a-koyu-tel.png",
+  "sonBetik": "document.querySelector('[data-sec=\"6\"]').click();const i=document.querySelectorAll('[data-ilerle]')[6];i.click();i.click();document.documentElement.style.scrollBehavior='auto';document.querySelector('[data-delil-kartlari]').scrollIntoView();window.scrollBy(0,-70)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','koyu')",
+  "genislik": 1280,
+  "yukseklik": 1150,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/a-koyu-masa.png",
+  "sonBetik": "document.querySelector('[data-sec=\"6\"]').click();const i=document.querySelectorAll('[data-ilerle]')[6];i.click();i.click();document.documentElement.style.scrollBehavior='auto';document.querySelector('[data-delil-kartlari]').scrollIntoView();window.scrollBy(0,-70)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "olcek": 1,
+  "mobil": true,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/b-acik-tel.png",
+  "sonBetik": "document.querySelector('[data-sec=\"6\"]').click();const i=document.querySelectorAll('[data-ilerle]')[6];i.click();i.click();document.documentElement.style.scrollBehavior='auto';document.querySelector('[data-delil-kartlari]').scrollIntoView();window.scrollBy(0,-70)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1280,
+  "yukseklik": 1150,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/b-acik-masa.png",
+  "sonBetik": "document.querySelector('[data-sec=\"6\"]').click();const i=document.querySelectorAll('[data-ilerle]')[6];i.click();i.click();document.documentElement.style.scrollBehavior='auto';document.querySelector('[data-delil-kartlari]').scrollIntoView();window.scrollBy(0,-70)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "genislik": 390,
+  "yukseklik": 1500,
+  "olcek": 1,
+  "mobil": true,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/b-koyu-tel.png",
+  "sonBetik": "document.querySelector('[data-sec=\"6\"]').click();const i=document.querySelectorAll('[data-ilerle]')[6];i.click();i.click();document.documentElement.style.scrollBehavior='auto';document.querySelector('[data-delil-kartlari]').scrollIntoView();window.scrollBy(0,-70)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','koyu')",
+  "genislik": 1280,
+  "yukseklik": 1150,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/b-koyu-masa.png",
+  "sonBetik": "document.querySelector('[data-sec=\"6\"]').click();const i=document.querySelectorAll('[data-ilerle]')[6];i.click();i.click();document.documentElement.style.scrollBehavior='auto';document.querySelector('[data-delil-kartlari]').scrollIntoView();window.scrollBy(0,-70)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 390,
+  "yukseklik": 1100,
+  "olcek": 1,
+  "mobil": true,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/ilk-hal.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';document.querySelector('[data-delil-kartlari]').scrollIntoView();window.scrollBy(0,-70)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1000,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/bolum-0.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,0)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1000,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/bolum-1.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,2300)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1000,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/bolum-2.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,4600)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1000,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/bolum-3.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,6900)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1000,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/bolum-4.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,9200)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1000,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/bolum-5.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,11500)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1000,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/bolum-6.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,13800)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1000,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/bolum-7.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,16100)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1000,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/bolum-8.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,18400)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1000,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/bolum-9.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,20700)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1000,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/bolum-10.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,23000)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','b');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 1000,
+  "yukseklik": 2400,
+  "olcek": 1,
+  "mobil": false,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/bolum-11.png",
+  "sonBetik": "document.documentElement.style.scrollBehavior='auto';window.scrollTo(0,25300)"
+ },
+ {
+  "url": "http://localhost:4321/kelam/peygamberligin-delilleri/",
+  "onBetik": "localStorage.setItem('gorunum-tasarim','a');localStorage.setItem('gorunum-tema','acik')",
+  "genislik": 360,
+  "yukseklik": 500,
+  "olcek": 1,
+  "mobil": true,
+  "cikti": "arastirma/peygamberligin-delilleri/goruntuler/tasma-360.png",
+  "sonBetik": "document.querySelector('[data-hepsi]').click();document.body.prepend(Object.assign(document.createElement('div'),{textContent:'genişlik '+document.documentElement.scrollWidth+' boy '+document.documentElement.scrollHeight,style:'position:fixed;top:80px;z-index:99;background:#fff;color:#000;font-size:24px'}))"
+ }
+]

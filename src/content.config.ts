@@ -7,7 +7,8 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const durum = z.enum(['taslak', 'incelemede', 'onayli']);
-const dayanak = z.enum(['ayet', 'hadis', 'icma', 'kiyas']);
+/** akil: aklî delil (kelam konuları) · veri: ölçüm, sayım, araştırma (tarih, bilim, istatistik) */
+const dayanak = z.enum(['ayet', 'hadis', 'icma', 'kiyas', 'akil', 'veri']);
 
 /** Onaylı içerikte kimin, ne zaman onayladığı zorunludur. */
 const onayAlanlari = {
@@ -30,7 +31,7 @@ const atif = z.object({
   url: z.url().optional(),
   /** Özgün dilde, kaynaktan birebir alınmış kısa alıntı. */
   alinti: z.string().optional(),
-  alintiDili: z.enum(['ar', 'tr']).default('ar'),
+  alintiDili: z.enum(['ar', 'tr', 'en']).default('ar'),
 });
 const atiflar = z.array(atif).default([]);
 
@@ -47,8 +48,19 @@ const konular = defineCollection({
       ...onayAlanlari,
       sira: z.number().default(100),
       kisaCevap: z.string(),
-      gorsel: z.object({ tur: z.enum(['yok', 'zaman-cizgisi', 'domino', 'agac']) }).default({ tur: 'yok' }),
-      dayanaklar: z.array(dayanak).min(1),
+      gorsel: z
+        .object({
+          /** zaman-cizgisi: ayetler listesinden kendiliğinden çizilir. ozel: konuya özel bileşen. */
+          tur: z.enum(['yok', 'zaman-cizgisi', 'ozel']),
+          /** tur "ozel" ise bileşenin adı: src/components/gorsel/<bilesen>.astro */
+          bilesen: z.string().regex(/^[A-Z][A-Za-z0-9]+$/).optional(),
+          /** Kartlarda görünen kısa ad. Örn: "Kaydıraçlı borç simülasyonu" */
+          ad: z.string().optional(),
+          /** Görselin metinleri ve sayıları; bileşene "veri" olarak verilir. Biçimi bileşen belirler. */
+          veri: z.unknown().optional(),
+        })
+        .default({ tur: 'yok' }),
+      dayanaklar: z.array(dayanak).default([]),
       ayetler: z
         .array(
           z.object({
@@ -73,15 +85,43 @@ const konular = defineCollection({
           })
         )
         .default([]),
+      /** DELİL: hükme (veya sonuca) hangi adımlarla varıldığı. */
       hukumAdimlari: z.array(z.object({ metin: z.string(), dayanak, hadisler: z.array(reference('hadisler')).default([]), atiflar })).default([]),
+      /** Delil bölümünün başlığı; boşsa "Delil: hükme nasıl varıldı?" */
+      adimlarBasligi: z.string().optional(),
+      /** Hikmet bölümünün başlığı ve altındaki not; fıkhî hüküm olmayan konularda (kelam, tarih) değiştirilir. */
+      hikmetBasligi: z.string().optional(),
+      hikmetNotu: z.string().optional(),
+      /** HİKMET: hükmün gözetilen faydaları. Delilden ayrı başlıkta gösterilir; hüküm hikmete değil delile dayanır. */
+      hikmetler: z.array(z.object({ baslik: z.string().optional(), metin: z.string(), hadisler: z.array(reference('hadisler')).default([]), atiflar })).default([]),
+      /** İTİRAZLAR: en güçlü itiraz dürüstçe yazılır ve cevaplanır. */
+      itirazlar: z.array(z.object({ itiraz: z.string(), cevap: z.string(), hadisler: z.array(reference('hadisler')).default([]), atiflar })).default([]),
+      /** Serbest bölümler: yukarıdaki kalıplara sığmayan anlatım. Paragraflar boş satırla ayrılır. */
+      bolumler: z
+        .array(
+          z.object({
+            baslik: z.string(),
+            katman: z.enum(['aciklama', 'derin']).default('aciklama'),
+            metin: z.string(),
+            ayetler: z.array(ayetRef).default([]),
+            hadisler: z.array(reference('hadisler')).default([]),
+            atiflar,
+          })
+        )
+        .default([]),
+      /** Dört mezhep dışındaki görüş sahipleri (âlim, ekol, çağdaş yaklaşım). */
+      gorusler: z.array(z.object({ sahip: z.string(), gorus: z.string(), atiflar })).default([]),
       tefsirler: z.array(z.object({ mufessir: z.string(), ozet: z.string(), atiflar })).default([]),
       mezhepler: z
         .array(z.object({ mezhep: z.enum(['hanefi', 'safii', 'maliki', 'hanbeli']), gorus: z.string(), atiflar }))
         .default([]),
       /** Görüş ayrılığı varsa burada açıkça yazılır. */
       gorusAyriligi: z.object({ metin: z.string(), atiflar }).optional(),
+      /** Bu konuda geçen terimler: src/content/sozluk/<kimlik>.yaml dosyalarının kimlikleri. */
+      terimler: z.array(z.string()).default([]),
       /** En çok üç ilgili soru; eksik kalırsa aynı etiketli konularla tamamlanır. */
-      ilgili: z.array(reference('konular')).max(3).default([]),
+      // Düz kimlik listesi: henüz yazılmamış bir konuya da işaret edebilir; olmayan kimlik sessizce atlanır.
+      ilgili: z.array(z.string()).max(3).default([]),
       etiketler: z.array(z.string()).default([]),
     })
     .superRefine(onayKurali),
@@ -137,8 +177,8 @@ const kaynaklar = defineCollection({
     eser: z.string(),
     baski: z.string().optional(),
     url: z.url().optional(),
-    tur: z.enum(['tefsir', 'hadis', 'fikih', 'kelam', 'usul', 'meal', 'diger']),
-    dil: z.enum(['ar', 'tr']).default('ar'),
+    tur: z.enum(['tefsir', 'hadis', 'fikih', 'kelam', 'usul', 'meal', 'siyer', 'tarih', 'bilim', 'rapor', 'diger']),
+    dil: z.enum(['ar', 'tr', 'en']).default('ar'),
   }),
 });
 

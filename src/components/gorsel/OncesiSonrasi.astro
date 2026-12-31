@@ -1,0 +1,155 @@
+---
+// OncesiSonrasi: Nisâ 3'ten önceki sınırsız uygulama ile sonraki sınırı ve şartı yan yana gösterir.
+// JS kapalıyken üç durum alt alta okunur; JS açıkken düğmelerle tek tek gezilir.
+interface Durum { id: string; etiket: string; sayi: number; acikUc: boolean; baslik: string; metin: string }
+interface Veri {
+  baslik: string;
+  aciklama: string;
+  durumlar: Durum[];
+  satirlar: { konu: string; oncesi: string; sonrasi: string }[];
+  kaynaklar: { ad: string; url: string }[];
+}
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+
+const R = 78;
+const nokta = (sira: number, toplam: number) => {
+  const aci = (sira / toplam) * 2 * Math.PI - Math.PI / 2;
+  return { x: 100 + R * Math.cos(aci), y: 100 + R * Math.sin(aci) };
+};
+const enCok = Math.max(...veri.durumlar.map((d) => d.sayi));
+---
+
+<figure class="gorsel" data-oncesi-sonrasi>
+  <figcaption>
+    <strong>{veri.baslik}</strong>
+    <span>{veri.aciklama}</span>
+  </figcaption>
+
+  <div class="dugmeler" role="group" aria-label="Gösterilecek durum" hidden>
+    {veri.durumlar.map((d, i) => (
+      <button type="button" data-durum={d.id} aria-pressed={i === 0 ? 'true' : 'false'}>{d.etiket}</button>
+    ))}
+  </div>
+
+  <div class="durumlar" aria-live="polite">
+    {veri.durumlar.map((d) => (
+      <section class="durum" data-panel={d.id}>
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <circle class:list={['halka', { acik: d.acikUc }]} cx="100" cy="100" r={R} />
+          {Array.from({ length: enCok }, (_, i) => nokta(i, enCok)).map((n) => (
+            !d.acikUc && <circle class="bos" cx={n.x} cy={n.y} r="3" />
+          ))}
+          {Array.from({ length: d.sayi }, (_, i) => nokta(i, d.sayi)).map((n) => (
+            <>
+              <line x1="100" y1="100" x2={n.x} y2={n.y} />
+              <rect x={n.x - 9} y={n.y - 9} width="18" height="18" rx="4" />
+            </>
+          ))}
+          <circle class="merkez" cx="100" cy="100" r="22" />
+          <text x="100" y="107">{d.sayi}{d.acikUc && '+'}</text>
+        </svg>
+        <div class="yazi">
+          <span class="ust">{d.etiket}</span>
+          <strong>{d.baslik}</strong>
+          <p>{d.metin}</p>
+        </div>
+      </section>
+    ))}
+  </div>
+
+  <table>
+    <caption>Öncesi ve sonrası karşılaştırması</caption>
+    <thead><tr><th scope="col">Konu</th><th scope="col">Öncesi</th><th scope="col">Sonrası</th></tr></thead>
+    <tbody>
+      {veri.satirlar.map((s) => (
+        <tr>
+          <th scope="row">{s.konu}</th>
+          <td data-taraf="oncesi"><span class="mobil" aria-hidden="true">Öncesi</span>{s.oncesi}</td>
+          <td data-taraf="sonrasi"><span class="mobil" aria-hidden="true">Sonrası</span>{s.sonrasi}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+
+  <p class="kaynak">Kaynak: {veri.kaynaklar.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener external">{k.ad}</a></>)}</p>
+</figure>
+
+<style>
+  .gorsel {
+    margin: 0; padding: var(--b5); display: grid; gap: var(--b4);
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+  }
+  figcaption { display: grid; gap: var(--b1); }
+  figcaption strong { font-family: var(--yazi-baslik); font-size: 1.15rem; }
+  figcaption span { font-size: .92rem; color: var(--metin-soluk); }
+
+  .dugmeler { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  .dugmeler[hidden] { display: none; }
+  button {
+    min-height: var(--dokunma); padding: var(--b2) var(--b4); cursor: pointer;
+    font: 600 .92rem var(--yazi-arayuz); color: var(--metin);
+    background: var(--yuzey-2); border: 1.5px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+    transition: background var(--gecis), color var(--gecis);
+  }
+  button[aria-pressed="true"] { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  button:focus-visible { outline: 3px solid var(--ikincil); outline-offset: 2px; }
+
+  .durumlar { display: grid; gap: var(--b4); }
+  .durum { display: grid; grid-template-columns: minmax(0, 200px) minmax(0, 1fr); gap: var(--b5); align-items: center; }
+  .durum[hidden] { display: none; }
+  svg { width: 100%; height: auto; display: block; }
+  .halka { fill: none; stroke: var(--cizgi); stroke-width: 2; }
+  .halka.acik { stroke-dasharray: 4 7; stroke: var(--metin-soluk); }
+  .bos { fill: var(--cizgi); }
+  line { stroke: var(--vurgu); stroke-width: 1.5; opacity: .55; }
+  rect { fill: var(--vurgu); }
+  [data-panel="oncesi"] line { stroke: var(--metin-soluk); }
+  [data-panel="oncesi"] rect { fill: var(--yuzey); stroke: var(--metin-soluk); stroke-width: 2; }
+  .merkez { fill: var(--yuzey); stroke: var(--ikincil); stroke-width: 3; }
+  text { font: 700 19px var(--yazi-arayuz); text-anchor: middle; fill: var(--metin); }
+  .yazi { display: grid; gap: var(--b1); }
+  .yazi strong { font-family: var(--yazi-baslik); font-size: 1.2rem; }
+  .yazi p { margin: 0; }
+  .ust { font: 700 .75rem var(--yazi-arayuz); letter-spacing: .06em; color: var(--ikincil); }
+
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; line-height: 1.5; }
+  caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  th, td { padding: var(--b3); text-align: left; vertical-align: top; border-top: 1px solid var(--cizgi); }
+  thead th { font: 700 .8rem var(--yazi-arayuz); color: var(--metin-soluk); border-top: 0; }
+  tbody th { font-family: var(--yazi-arayuz); width: 9.5em; }
+  td { width: 40%; }
+  td.secili { background: var(--vurgu-yumusak); }
+  .mobil { display: none; }
+  .kaynak { margin: 0; font-size: .85rem; line-height: 1.8; color: var(--metin-soluk); }
+  .kaynak a { color: var(--vurgu); text-underline-offset: 3px; }
+
+  @media (max-width: 620px) {
+    .gorsel { padding: var(--b4); }
+    .durum { grid-template-columns: minmax(0, 1fr); gap: var(--b3); }
+    svg { max-width: 190px; margin: 0 auto; }
+    table, tbody, tr, tbody th, td { display: block; width: auto; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    tr { border-top: 1px solid var(--cizgi); padding: var(--b3) 0; }
+    tbody th, td { border: 0; padding: var(--b2); }
+    td { border-radius: var(--yaricap); }
+    .mobil { display: block; font: 700 .75rem var(--yazi-arayuz); color: var(--ikincil); }
+  }
+  @media (prefers-reduced-motion: reduce) { button { transition: none; } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-oncesi-sonrasi]').forEach((kok) => {
+    const dugmeler = [...kok.querySelectorAll<HTMLButtonElement>('button[data-durum]')];
+    const paneller = [...kok.querySelectorAll<HTMLElement>('[data-panel]')];
+    const sec = (id: string) => {
+      dugmeler.forEach((d) => d.setAttribute('aria-pressed', String(d.dataset.durum === id)));
+      paneller.forEach((p) => (p.hidden = p.dataset.panel !== id));
+      const taraf = id === 'oncesi' ? 'oncesi' : 'sonrasi';
+      kok.querySelectorAll<HTMLElement>('td[data-taraf]').forEach((h) => h.classList.toggle('secili', h.dataset.taraf === taraf));
+    };
+    dugmeler.forEach((d) => d.addEventListener('click', () => sec(d.dataset.durum!)));
+    kok.querySelector<HTMLElement>('.dugmeler')!.hidden = false;
+    if (dugmeler[0]) sec(dugmeler[0].dataset.durum!);
+  });
+</script>

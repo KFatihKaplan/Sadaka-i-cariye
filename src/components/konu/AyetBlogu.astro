@@ -21,6 +21,16 @@ if (SECILI_MEAL && SECILI_MEAL.durum !== 'onayli' && !taslaklarGorunur) {
 const adaylar = taslaklarGorunur ? DIGER_MEALLER.filter((m) => ayetler.some((a) => mealMetni(m.kimlik, a.anahtar))) : [];
 
 /** Ayet sonu işareti için rakamı Arap-Hint rakamlarına çevirir (yalnız gösterim; metne dahil değildir). */
+/** Kaynak birkaç ayeti tek cümlede çevirmişse aynı meal iki kez basılmaz: yalnız ilk ayette gösterilir. */
+function mealSatirlari(mealKimligi: string) {
+  return ayetler.flatMap((a, sira) => {
+    const meal = mealMetni(mealKimligi, a.anahtar);
+    const onceki = sira > 0 ? mealMetni(mealKimligi, ayetler[sira - 1]!.anahtar) : undefined;
+    if (meal?.birlikte && onceki?.birlikte === meal.birlikte && onceki.metin === meal.metin) return [];
+    return [{ no: meal?.birlikte ?? String(a.ayet), meal }];
+  });
+}
+
 const arapRakam = (sayi: number) => String(sayi).replace(/\d/g, (r) => '٠١٢٣٤٥٦٧٨٩'[Number(r)]!);
 ---
 
@@ -41,12 +51,11 @@ const arapRakam = (sayi: number) => String(sayi).replace(/\d/g, (r) => '٠١٢٣
   </ArapcaMetin>
   <div class="meal">
     {
-      ayetler.map((a) => {
-        const meal = SECILI_MEAL && mealMetni(SECILI_MEAL.kimlik, a.anahtar);
+      (SECILI_MEAL ? mealSatirlari(SECILI_MEAL.kimlik) : ayetler.map((a) => ({ no: String(a.ayet), meal: undefined }))).map(({ no, meal }) => {
         return (
           <>
             <p>
-              {ayetler.length > 1 && <span class="no">{a.ayet}.</span>}
+              {ayetler.length > 1 && <span class="no">{no}.</span>}
               {meal ? meal.metin : <mark class="eksik">[KAYNAK GEREKLİ] Bu ayetin meali henüz eklenmedi.</mark>}
             </p>
             {meal?.not && <p class="meal-notu">Not: {meal.not}</p>}
@@ -62,12 +71,11 @@ const arapRakam = (sayi: number) => String(sayi).replace(/\d/g, (r) => '٠١٢٣
       adaylar.map((aday) => (
         <details>
           <summary>Diğer meal adayı: {aday.ad}</summary>
-          {ayetler.map((a) => {
-            const meal = mealMetni(aday.kimlik, a.anahtar);
+          {mealSatirlari(aday.kimlik).map(({ no, meal }) => {
             return (
               meal && (
                 <p>
-                  {ayetler.length > 1 && <span class="no">{a.ayet}.</span>}
+                  {ayetler.length > 1 && <span class="no">{no}.</span>}
                   {meal.metin}
                 </p>
               )

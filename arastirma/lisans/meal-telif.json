@@ -1,0 +1,111 @@
+{
+  "konu": "Elmalılı ve İzmirli meallerinin telif durumu (Türkiye ve ABD)",
+  "tarih": "2026-12-31",
+  "uyari": "Bu hukuki görüş değildir. Kaynaklar belirtilen tarihte açılıp okundu; 'çıkarım' yazan yerler kaynağın sözü değil, kaynaklardan yapılan akıl yürütmedir.",
+  "kaynaklar": {
+    "FSEK": { "ad": "5846 sayılı Fikir ve Sanat Eserleri Kanunu, güncel metin", "adres": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.5846.pdf" },
+    "FSEK-1951": { "ad": "5846 sayılı Kanun'un ilk metni, Resmî Gazete 13.12.1951, sayı 7981", "adres": "https://www.resmigazete.gov.tr/arsiv/7981.pdf" },
+    "4110": { "ad": "4110 sayılı Kanun, RG 12.6.1995, sayı 22311 (TBMM kopyası)", "adres": "https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc078/kanuntbmmc078/kanuntbmmc07804110.pdf" },
+    "Yildiz": { "ad": "Ozan Ali Yıldız, 'Eser Sahibine Tanınan Mali Hakların Koruma Süreleri', s. 1225-1227", "adres": "https://dergipark.org.tr/tr/download/article-file/2626409", "tur": "akademik makale (ikincil)" },
+    "Ates": { "ad": "Mustafa Ateş, sinemada hak sahipliği ve içtihatlar, TFM 2025; 11(1), s. 19-21", "adres": "https://dergipark.org.tr/en/download/article-file/4598924", "tur": "akademik makale (ikincil); Yargıtay kararlarını buradan aktarıyoruz" },
+    "YEK": { "ad": "Hak Dini Kur'an Dili, tenkitli metin, 1. cilt, Türkiye Yazma Eserler Kurumu Başkanlığı, 2021 (giriş bölümü)", "adres": "https://ekitap.yek.gov.tr/Uploads/ProductsFiles/e3bcffae-94c8-4654-b97e-caeb01ca8dbb.pdf" },
+    "Atik": { "ad": "Necmi Atik, 'Elmalılı Muhammed Hamdi Yazır'ın Yazdığı Son Meâl', İlahiyat Araştırmaları Dergisi 13 (2020)", "adres": "https://dergipark.org.tr/tr/download/article-file/2194950" },
+    "Kure": { "ad": "İzmirli, İsmail Hakkı maddesi", "adres": "https://kureansiklopedi.com/tr/detay/izmirli-ismail-hakki", "not": "TDV İslâm Ansiklopedisi sayfası 403 verdi, açılamadı. Bu sayfa özetleyici araçla okundu." },
+    "Circ38A": { "ad": "ABD Telif Ofisi, Circular 38A", "adres": "https://www.copyright.gov/circs/circ38a.pdf" },
+    "Circ38B": { "ad": "ABD Telif Ofisi, Circular 38B (URAA)", "adres": "https://www.copyright.gov/circs/circ38b.pdf" },
+    "Circ15A": { "ad": "ABD Telif Ofisi, Circular 15A", "adres": "https://www.copyright.gov/circs/circ15a.pdf" },
+    "USC104A": { "ad": "17 U.S.C. § 104A", "adres": "https://www.law.cornell.edu/uscode/text/17/104A" },
+    "USC107": { "ad": "17 U.S.C. § 107", "adres": "https://www.law.cornell.edu/uscode/text/17/107" },
+    "Cornell": { "ad": "Cornell kamu malı tablosu (1 Ocak 2026 sürümü)", "adres": "https://guides.library.cornell.edu/copyright/publicdomain" }
+  },
+  "turkiye": {
+    "bugunkuSure": [
+      { "iddia": "Süre: yaşam + 70 yıl.", "kaynak": "FSEK", "yer": "m. 27", "alinti": "Koruma süresi eser sahibinin yaşadığı müddetçe ve ölümünden itibaren 70 yıl devam eder" },
+      { "iddia": "Süre, ölümü izleyen yılın ilk günü başlar.", "kaynak": "FSEK", "yer": "m. 26", "alinti": "eser sahibinin öldüğü seneyi takip eden yılın ilk günü başlangıç tarihi sayılır" },
+      { "iddia": "Süre bitince herkes yararlanabilir.", "kaynak": "FSEK", "yer": "m. 26", "alinti": "koruma süresinin bitiminden sonra herkes, eser sahibine tanınan mali haklardan faydalanabilir" }
+    ],
+    "eskiSure": { "iddia": "1995'ten önce süre yaşam + 50 yıldı.", "kaynak": "FSEK-1951", "yer": "m. 27", "alinti": "Koruma süresi eser sahibinin yaşadığı müddetçe ve ölümünden itibaren 50 yıl devam eder." },
+    "elmalili": {
+      "vefat": { "deger": "27 Mayıs 1942", "kaynak": "YEK", "alinti": "27 Mayıs 1942'de vefat eden Elmalılı Muhammed Hamdi Yazır" },
+      "eskiSureninSonu": "31 Aralık 1992 (hesap)",
+      "yeniSureninSonu": "31 Aralık 2012 (hesap; 1995/2001 değişikliği eseri yeniden korumaya almış olsa bile en geç tarih)",
+      "bugun": "Korunmuyor"
+    },
+    "izmirli": {
+      "vefat": { "deger": "31 Ocak 1946", "kaynak": "Kure", "alinti": "31 Ocak 1946 tarihinde vefat etti" },
+      "eskiSureninSonu": "31 Aralık 1996 (hesap); yani 1995 değişikliğinde hâlâ korunuyordu",
+      "yeniSureninSonu": "31 Aralık 2016 (hesap)",
+      "bugun": "Korunmuyor"
+    },
+    "yenidenKoruma": {
+      "soru": "50 → 70 yıl değişikliği süresi dolmuş eserleri yeniden korumaya aldı mı; Elmalılı 1 Ocak 1996'da korunuyor muydu?",
+      "bulgular": [
+        { "iddia": "4110'un geçiş hükmü yalnız sayılan türleri düzenliyor; ilim ve edebiyat eserlerini anmıyor ve süresi dolmuş eserler hakkında açık bir şey söylemiyor.", "kaynak": "4110", "yer": "m. 29 (Ek m. 2)", "alinti": "Bu Kanundaki koruma süreleri komşu haklar, sinema eserleri, bilgisayar programları ve veri tabanları bakımından, Kanunun yürürlüğe girdiği tarihten sonra alenileşen eserlere, işlenmelere ve mahsullere uygulanır." },
+        { "iddia": "2001'de 4630 sayılı Kanun Ek m. 2'yi değiştirdi ve korumayı Türkiye'de mevcut bütün eserlere yaydı.", "kaynak": "FSEK", "yer": "Ek m. 2", "alinti": "T.C. vatandaşı eser sahipleri ... tarafından üretilmiş Türkiye'de mevcut bütün eserlere" },
+        { "iddia": "Süresi dolmuş hakların canlanıp canlanmadığı öğretide tartışmalı.", "kaynak": "Yildiz", "alinti": "koruma süresi dolmuş ve kamuya mal olmuş bir eser üzerindeki hakların canlandırıp canlandıramayacağı ise öğretide tartışmalıdır" },
+        { "iddia": "Yıldız canlanmayı kabul ediyor, ama bunu 1995'e değil 2001'deki 4630'a bağlıyor. 4110'un yeni süreleri yalnız sonraki eserlere uyguladığını genel olarak söylüyor; oysa kanun metni yalnız dört türü sayıyor.", "kaynak": "Yildiz", "alinti": "4630 sayılı Kanun, 4110 sayılı Kanun'un yürürlüğe girmesinden önce alenileşen eserlerin koruma süresini fiilen uzatmıştır." },
+        { "iddia": "Yargıtay (11. HD, 21.04.2010, 2010/4293) süresi 1995 başında dolmuş bir sinema filminde hakkın 2001'den itibaren yeniden doğduğunu kabul eden kararı onadı. Edebî esere ilişkin karar bulunamadı.", "kaynak": "Ates", "alinti": "21.02.2001 tarihinden itibaren bu film için davacı (yapımcı-eser sahibi) lehine yeniden hak meydana geldiğine" },
+        { "iddia": "Ateş bu içtihadı tartışmalı buluyor.", "kaynak": "Ates", "alinti": "hukukiliği tartışılan bir yorum olarak görülmeye devam edecektir" }
+      ],
+      "sonuc": "Kesin cevap yok. 'Korunmuyordu' okuması daha güçlü görünüyor (çıkarım): eski süre 1992 sonunda dolmuştu, 1995 kanununda açık bir canlandırma hükmü yok, canlanmayı kabul eden kaynaklar da onu 2001'e bağlıyor. Karşı okuma mümkün: 4110'daki sınırlama ilim ve edebiyat eserlerini saymadığından, 70 yıllık sürenin bunlara 12.6.1995'te hemen uygulandığı ileri sürülebilir."
+    }
+  },
+  "abd": {
+    "genel": [
+      { "iddia": "URAA restorasyonu, kaynak ülkesinde süresi dolduğu için kamu malı olmuş eserlere uygulanmaz.", "kaynak": "USC104A", "yer": "(h)(6)(B)", "alinti": "is not in the public domain in its source country through expiration of term of protection" },
+      { "iddia": "Türkiye için restorasyon tarihi 1 Ocak 1996.", "kaynak": "Circ38A", "yer": "Türkiye satırı ve § 104A(h)(2)", "alinti": "Turkey / Berne (Paris) Jan. 1, 1952; WTO Mar. 26, 1995" },
+      { "iddia": "Restore edilen eser yayımdan sonra 95 yıl korunur.", "kaynak": "Circ38B", "alinti": "the U. S. copyright term for works published before January 1, 1978, lasts for 95 years from the year of first publication" },
+      { "iddia": "Yurt dışında 1931'den önce yayımlananlar kamu malı.", "kaynak": "Cornell", "alinti": "Before 1931 / None / In the public domain" }
+    ],
+    "elmalili": {
+      "ciltTarihleri": { "deger": "1. cilt 1935; 2-6. ciltler 1936; 7-9. ciltler 1938", "kaynak": "YEK", "alinti": "ilk cildi 1935'te ... basılacaktır (2. - 6. ciltler 1936'da, 7., 8. ve fihrist cildi olan 9. ciltler de 1938 yılında basılmıştır)" },
+      "korunmuyorduysa": "1 Ocak 1996'da Türkiye'de kamu malı idiyse restorasyon olmadı; ABD'de de kamu malı.",
+      "korunuyorduysa": "Restorasyon oldu; koruma cilt cilt biter: 1935 cildi 31.12.2030, 1936 ciltleri 31.12.2031, 1938 ciltleri 31.12.2033 (hesap).",
+      "2001CanlanmasininEtkisi": "Ölçü 1 Ocak 1996 tarihindeki durum olduğundan, 2001'deki canlanma ABD'de restorasyon doğurmaz (çıkarım)."
+    },
+    "izmirli": {
+      "1927Baskisi": "Kamu malı; 95 yıl 31.12.2022'de doldu (hesap).",
+      "sonrakiBaskilar": "Latin harfli baskılarda 1927'de olmayan yeni ifade varsa, o kısımlar ABD'de 95 yıl korunabilir: 1931 baskısı 31.12.2026'ya, 1932 baskısı 31.12.2027'ye kadar (hesap). Eser 1 Ocak 1996'da Türkiye'de eski süreye göre bile korunuyordu, dolayısıyla restorasyon şartı bu baskılar için sağlanmış görünür. Yalnız harf çevirisi ise yeni ifade sayılmayabilir (çıkarım).",
+      "1931Kaynagi": { "kaynak": "Kure", "alinti": "son üç cüzü 1931 yılında ayrı ayrı basılmıştır" },
+      "1932": "1932 baskısını doğrulayan bir kaynak açılamadı."
+    },
+    "dokuzuncuDaire": { "aciklama": "GitHub'ın bulunduğu California'da geçerli Twin Books kararı, telif bildirimi olmadan yabancı dilde yayımlanmış eserleri ABD'de 'yayımlanmamış' sayıyor. Bu, iki eserin süre hesabını da değiştirebilir; ayrıca incelenmedi ve sonuca dayanak yapılmadı.", "kaynak": "Cornell", "alinti": "the decision is currently applicable in all of the 9th Judicial Circuit" }
+  },
+  "elmaliliHakSahibi": {
+    "sonuc": "Yazar, sonra mirasçıları. Diyanet'in sözleşmedeki hakkı ilk baskıyla sınırlı görünüyor.",
+    "bulgular": [
+      { "iddia": "26.10.1925 mukavelesi: ilk baskı hakkı Diyanet'in.", "kaynak": "YEK", "ikinciKaynak": "Atik", "yer": "Madde 8", "alinti": "İlk tab'ı Diyanet İşleri Riyaseti'nin hakkı olup on bin adet" },
+      { "iddia": "Sonraki baskı hakkı yalnız yazarların.", "kaynak": "YEK", "ikinciKaynak": "Atik", "yer": "Madde 11", "alinti": "Birinci tab'ından sonra hakk-ı tab' yalnız müelliflere ait bulunduğu cihetle müellifler, dilediği mikdarda eser-i mezkûru tab' edebileceklerdir" },
+      { "iddia": "1960 baskısı mirasçıların nezaretinde yapıldı.", "kaynak": "YEK", "alinti": "1960 yılında Nebioğlu Yayınları tarafından ve vârislerinin nezaretinde" }
+    ],
+    "eksik": "Meali Elmalılı'ya veren 23 Mayıs 1932 tarihli ikinci mukavelenin baskı hakkı maddeleri bulunamadı."
+  },
+  "resmiKurumlar": {
+    "yazmaEserlerKurumu": { "durum": "Devlet kurumu 2021-2023 tenkitli neşrini resmî sitesinde PDF olarak indirmeye açık tutuyor, fakat bu neşrin bütün haklarını saklı tutuyor. Buradan metin kopyalanmamalı.", "kaynak": "YEK", "alinti": "Başkanlığın izni olmaksızın tümüyle veya kısmen, hiçbir yolla ve hiçbir ortamda yayımlanamaz ve çoğaltılamaz.", "urunSayfasi": "https://ekitap.yek.gov.tr/urun/hak-dini-kur-an-dili--cilt-1-4-_743.aspx" },
+    "sadelestirmeler": { "durum": "Aynı neşrin girişi, 1992'den itibaren sadeleştirmeler yapıldığını 50 yıllık süreye bağlıyor. Bu, sürenin o tarihte dolmuş sayıldığını gösteren bir uygulama kanıtıdır, hukuki karar değildir.", "kaynak": "YEK", "alinti": "eser sahibinin hakları vefatından sonra 50 yıl korunduğu için (günümüzde bu süre 70 yıldır), Elmalılı'nın 50. vefat yılı olan 1992'den itibaren" },
+    "diyanet": "kuran.diyanet.gov.tr açılamadı veya içeriği betikle yüklendiği için okunamadı; Elmalılı mealinin orada bulunup bulunmadığı doğrulanmadı."
+  },
+  "alintiIleTamMetin": {
+    "turkiye": { "aciklama": "Süre dolduğu için iktibas istisnasına gerek yok. Süresi dolmamış bir eserde m. 35 yalnız bazı cümle ve fıkraların bağımsız bir esere, belli olacak şekilde ve kaynakla alınmasına izin verir; tamamının yayımı bu kapsama girmez.", "kaynak": "FSEK", "yer": "m. 35", "alinti": "Alenileşmiş bir eserin bazı cümle ve fıkralarının müstakil bir ilim ve edebiyat eserine alınması" },
+    "abd": { "aciklama": "Adil kullanım dört ölçüte bakar: amaç, eserin niteliği, alınan miktar ve pazara etki. Kâr amacı gütmeyen eğitim sitesinde birkaç ayetin meali lehte; mealin tamamı miktar ölçütünde aleyhte. Sonuç garanti değildir, olay bazında değerlendirilir.", "kaynak": "USC107", "alinti": "the amount and substantiality of the portion used in relation to the copyrighted work as a whole" }
+  },
+  "sonuc": {
+    "elmalili": {
+      "derece": "düşük risk",
+      "gerekce": "Türkiye'de süre her okumada dolmuş. ABD'de durum tartışmalı ama kamu malı okuması daha güçlü. Yalnız birkaç ayetin mealini atıfla kullanmak riski daha da azaltır. Tam metin için ABD belirsizliği en geç 31.12.2033'te biter."
+    },
+    "izmirli": {
+      "derece": "güvenli (1927 metni) / düşük risk (sitedeki dijital metin, baskısı doğrulanana kadar)",
+      "gerekce": "1927 metni iki ülkede de kamu malı. Sitedeki metin kuranmeali.com'dan alındı; hangi baskıya dayandığı ve sonradan sadeleştirilip sadeleştirilmediği bilinmiyor. Yeni bir editörün katkısı varsa onun telifi ayrıca sürebilir."
+    }
+  },
+  "belirsizler": [
+    "Elmalılı'nın eserinin 1 Ocak 1996'da Türkiye'de korunup korunmadığını çözen bir karar bulunamadı. Bulunan Yargıtay kararları sinema eserleri hakkında ve makaleden aktarıldı; karar metinleri okunmadı.",
+    "23 Mayıs 1932 tarihli mukavelenin baskı hakkı maddeleri bulunamadı.",
+    "İzmirli'nin 1932 baskısı doğrulanamadı; kuranmeali.com metninin hangi baskıya dayandığı bilinmiyor.",
+    "kuranmeali.com'un kullanım şartları ve olası veri tabanı hakkı bu araştırmada incelenmedi.",
+    "Eserlerin ABD'de telif bildirimiyle yayımlanıp yayımlanmadığı veya URAA niyet bildirimi verilip verilmediği aranmadı.",
+    "Twin Books kararının iki esere etkisi incelenmedi.",
+    "Diyanet'in çevrimiçi Kur'an portalında Elmalılı mealinin olup olmadığı doğrulanamadı."
+  ]
+}

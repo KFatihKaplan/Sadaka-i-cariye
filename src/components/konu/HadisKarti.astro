@@ -31,7 +31,7 @@ const kunye = `${kaynak.data.yazar}, ${kaynak.data.eser}, no: ${v.numara}`;
     </span>
     {taslaklarGorunur && <DurumRozeti durum={v.durum} />}
   </header>
-  <p class="ceviri"><Metin metin={v.ceviri} /></p>
+  <div class="ceviri">{v.ceviri.split(/\n+/).map((p) => p.trim()).filter(Boolean).map((p) => <p><Metin metin={p} /></p>)}</div>
   <details>
     <summary>Arapça metni göster</summary>
     <ArapcaMetin boyut="alinti">{v.arapca}</ArapcaMetin>
@@ -58,7 +58,7 @@ const kunye = `${kaynak.data.yazar}, ${kaynak.data.eser}, no: ${v.numara}`;
   .kunye { font: 600 .85rem var(--yazi-arayuz); color: var(--d-hadis); }
   .kunye a { text-underline-offset: 3px; }
   .kunye :global(.ikon) { width: 13px; height: 13px; margin-left: 4px; vertical-align: -1px; }
-  .ceviri { font: 1.05rem/1.7 var(--yazi-okuma); }
+  .ceviri { display: grid; gap: var(--b3); font: 1.05rem/1.7 var(--yazi-okuma); }
   summary { cursor: pointer; color: var(--vurgu); font: 600 .85rem var(--yazi-arayuz); min-height: 28px; width: fit-content; }
   details :global(.arapca) { margin-top: var(--b2); padding: var(--b3) var(--b4); background: var(--yuzey-2); border-radius: var(--yaricap); }
   dl { margin: 0; display: grid; gap: var(--b1); font-size: .85rem; color: var(--metin-soluk); }

@@ -1,0 +1,43 @@
+{
+  "konu": "zina",
+  "kayitlar": [
+    {
+      "id": "who-gunluk",
+      "eser": "dso-cybe-bilgi-notu",
+      "cilt_sayfa": "“Key facts” ve “Prevention of STIs” bölümleri (erişim: 31 Aralık 2026)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)",
+      "ozgun_metin": "More than 1 million curable sexually transmitted infections (STIs) are acquired every day worldwide in people 15–49 years old, the majority of which are asymptomatic.",
+      "dogrulama": "sayfadan-kopyalandi"
+    },
+    {
+      "id": "who-korunma",
+      "eser": "dso-cybe-bilgi-notu",
+      "cilt_sayfa": "“Prevention of STIs” bölümü (erişim: 31 Aralık 2026)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)",
+      "ozgun_metin": "Although highly effective, condoms do not fully offer protection for STIs that cause extra-genital ulcers (i.e., syphilis or genital herpes).",
+      "dogrulama": "sayfadan-kopyalandi"
+    },
+    {
+      "id": "whisman",
+      "eser": "whisman-2016",
+      "cilt_sayfa": "c. 55, sy. 4, s. 713-723 (özet)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919212/",
+      "ozgun_metin": "discovering a partner affair was associated with a higher prevalence of past-year MDE and a lower level of marital adjustment",
+      "dogrulama": "özet, Europe PMC API’sinden okundu; tam metin okunmadı"
+    },
+    {
+      "id": "smith",
+      "eser": "smith-wolfinger-2024",
+      "cilt_sayfa": "c. 45, sy. 3, s. 674-696 (özet)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10989935/",
+      "ozgun_metin": "Premarital sex predicts divorce, but we do not know why.",
+      "dogrulama": "özet, Europe PMC API’sinden okundu; tam metin okunamadı (site engeli)"
+    }
+  ],
+  "bulunamayanlar": [
+    "İsrâ 32 için iniş olayı: Vâhidî, Esbâbü’n-nüzûl, İsrâ bölümünde (shamela 11314/284-294) kayıt yok.",
+    "Elmalılı, İsrâ 32: archive.org kopyasında yalnız meal satırı görüldü, ayrı açıklama bulunamadı; alıntılanmadı.",
+    "sunnah.com robot denetimi verdiği için kullanılmadı; hadisler Shamela’daki baskılardan alındı.",
+    "Smith–Wolfinger 2024 ve Whisman 2016 tam metinleri açılamadı."
+  ]
+}

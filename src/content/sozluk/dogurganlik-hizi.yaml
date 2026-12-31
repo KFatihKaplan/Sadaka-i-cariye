@@ -1,0 +1,11 @@
+# musluman-nufusu konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
+terim: "Toplam doğurganlık hızı"
+kisaAciklama: >-
+  Bir kadının, belirli bir dönemin doğum oranları hayatı boyunca geçerli olsa sahip olacağı ortalama
+  çocuk sayısı.
+durum: "incelemede"
+atiflar:
+  - kaynak: "pew-dinlerin-gelecegi-2026"
+    yer: "s. 10 (dipnot 4)"
+    url: >-
+      https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf

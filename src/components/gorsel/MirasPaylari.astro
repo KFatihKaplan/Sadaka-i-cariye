@@ -1,0 +1,151 @@
+---
+// MirasPaylari: seçilen ailede her mirasçının payını kesir ve çubukla gösterir.
+// JS kapalıyken bütün örnekler alt alta okunur; JS açıkken düğmelerle tek tek gezilir.
+interface Pay { kim: string; cins: 'kadin' | 'erkek' | 'karma'; pay: number; not?: string }
+interface Durum {
+  id: string; grup: string; etiket: string; sonuc: string;
+  tablolar: { baslik: string; payda: number; paylar: Pay[] }[];
+  kaynaklar: { ad: string; url: string }[];
+}
+interface Veri { baslik: string; aciklama: string; gruplar: { id: string; ad: string }[]; durumlar: Durum[]; not: string }
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+
+const obeb = (a: number, b: number): number => (b ? obeb(b, a % b) : a);
+const kesir = (pay: number, payda: number) => {
+  if (pay === 0) return '0';
+  const o = obeb(pay, payda);
+  return `${pay / o}/${payda / o}`;
+};
+const yuzde = (pay: number, payda: number) => `%${((pay / payda) * 100).toLocaleString('tr-TR', { maximumFractionDigits: 1 })}`;
+const cinsAdi = { kadin: 'kadın', erkek: 'erkek', karma: 'kadın veya erkek' };
+const grupAdi = (id: string) => veri.gruplar.find((g) => g.id === id)?.ad;
+---
+
+<figure class="gorsel" data-miras>
+  <figcaption>
+    <strong>{veri.baslik}</strong>
+    <span>{veri.aciklama}</span>
+  </figcaption>
+
+  <div class="secim" hidden>
+    {veri.gruplar.map((g) => (
+      <div class="grup" role="group" aria-label={g.ad}>
+        <span class="grup-ad" aria-hidden="true">{g.ad}</span>
+        <div class="dugmeler">
+          {veri.durumlar.filter((d) => d.grup === g.id).map((d) => (
+            <button type="button" data-durum={d.id} aria-pressed="false">{d.etiket}</button>
+          ))}
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <ul class="aciklik" aria-label="İşaretler">
+    <li><i class="isaret kadin"></i>Kadın</li>
+    <li><i class="isaret erkek"></i>Erkek</li>
+    <li><i class="isaret karma"></i>Kadın veya erkek</li>
+  </ul>
+
+  <div class="paneller" aria-live="polite">
+    {veri.durumlar.map((d) => (
+      <section class="panel" data-panel={d.id}>
+        <h3>{d.etiket} <span class="rozet">{grupAdi(d.grup)}</span></h3>
+        {d.tablolar.map((t) => (
+          <div class="tablo">
+            <p class="tablo-baslik">{t.baslik}</p>
+            <ul class="paylar">
+              {t.paylar.map((p) => (
+                <li class:list={{ yok: p.pay === 0 }}>
+                  <span class="kim"><i class:list={['isaret', p.cins]}></i><span>{p.kim}<span class="gizli"> ({cinsAdi[p.cins]})</span>{p.not && <small>{p.not}</small>}</span></span>
+                  <span class="deger"><b>{kesir(p.pay, t.payda)}</b> <small>{yuzde(p.pay, t.payda)}</small></span>
+                  <span class="cubuk" aria-hidden="true"><span class={p.cins} style={`width:${(p.pay / t.payda) * 100}%`}></span></span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <p class="sonuc">{d.sonuc}</p>
+        <p class="kaynak">Kaynak: {d.kaynaklar.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener external">{k.ad}</a></>)}</p>
+      </section>
+    ))}
+  </div>
+
+  <p class="not">{veri.not}</p>
+</figure>
+
+<style>
+  .gorsel {
+    margin: 0; padding: var(--b5); display: grid; gap: var(--b4);
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+  }
+  figcaption { display: grid; gap: var(--b1); }
+  figcaption strong { font-family: var(--yazi-baslik); font-size: 1.15rem; }
+  figcaption span { font-size: .92rem; color: var(--metin-soluk); }
+
+  .secim { display: grid; gap: var(--b3); }
+  .secim[hidden] { display: none; }
+  .grup { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: var(--b2); align-items: center; }
+  .grup-ad { font: 700 .82rem var(--yazi-arayuz); color: var(--ikincil); }
+  .dugmeler { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  button {
+    min-height: var(--dokunma); padding: var(--b2) var(--b3); cursor: pointer;
+    font: 600 .9rem var(--yazi-arayuz); color: var(--metin);
+    background: var(--yuzey-2); border: 1.5px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+    transition: background var(--gecis), color var(--gecis);
+  }
+  button[aria-pressed="true"] { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  button:focus-visible { outline: 3px solid var(--ikincil); outline-offset: 2px; }
+
+  ul { list-style: none; margin: 0; padding: 0; }
+  .aciklik { display: flex; flex-wrap: wrap; gap: var(--b2) var(--b4); font: .85rem var(--yazi-arayuz); color: var(--metin-soluk); }
+  .aciklik li { display: flex; align-items: center; gap: var(--b2); }
+  .isaret { flex: none; display: inline-block; width: 14px; height: 14px; }
+  .kadin { background: var(--vurgu); }
+  .erkek { background: var(--ikincil); }
+  .karma { background: repeating-linear-gradient(45deg, var(--vurgu) 0 4px, var(--ikincil) 4px 8px); }
+  .isaret.kadin { border-radius: 50%; }
+  .isaret.karma { transform: rotate(45deg) scale(.85); }
+
+  .paneller { display: grid; gap: var(--b5); }
+  .panel { display: grid; gap: var(--b4); padding-top: var(--b4); border-top: 1px solid var(--cizgi); }
+  .panel[hidden] { display: none; }
+  h3 { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--b2) var(--b3); font-family: var(--yazi-baslik); font-size: 1.15rem; }
+  .rozet { font: 700 .75rem var(--yazi-arayuz); padding: var(--b1) var(--b2); color: var(--metin); background: var(--vurgu-yumusak); border-radius: var(--yaricap); }
+  .tablo { display: grid; gap: var(--b3); }
+  .tablo-baslik { margin: 0; font: 600 .95rem/1.5 var(--yazi-arayuz); }
+  .paylar { display: grid; gap: var(--b3); }
+  .paylar li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--b1) var(--b3); align-items: center; font-family: var(--yazi-arayuz); }
+  .kim { display: flex; align-items: center; gap: var(--b2); line-height: 1.4; }
+  small { font-size: .82rem; color: var(--metin-soluk); }
+  .kim small { display: block; }
+  .deger b { font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+  .cubuk { grid-column: 1 / -1; height: 14px; overflow: hidden; background: var(--yuzey-2); border: 1px solid var(--cizgi); border-radius: var(--yaricap); }
+  .cubuk span { display: block; height: 100%; }
+  .yok .kim { color: var(--metin-soluk); }
+  .yok .cubuk { border-style: dashed; }
+  .sonuc { margin: 0; padding: var(--b3) var(--b4); background: var(--vurgu-yumusak); border-radius: var(--yaricap); }
+  .kaynak, .not { margin: 0; font-size: .85rem; line-height: 1.7; color: var(--metin-soluk); }
+  .kaynak a { color: var(--vurgu); text-underline-offset: 3px; }
+  .gizli { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+  @media (max-width: 620px) {
+    .gorsel { padding: var(--b4); }
+    .grup { grid-template-columns: minmax(0, 1fr); gap: var(--b1); }
+  }
+  @media (prefers-reduced-motion: reduce) { button { transition: none; } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-miras]').forEach((kok) => {
+    const dugmeler = [...kok.querySelectorAll<HTMLButtonElement>('button[data-durum]')];
+    const paneller = [...kok.querySelectorAll<HTMLElement>('[data-panel]')];
+    const sec = (id: string) => {
+      dugmeler.forEach((d) => d.setAttribute('aria-pressed', String(d.dataset.durum === id)));
+      paneller.forEach((p) => (p.hidden = p.dataset.panel !== id));
+    };
+    dugmeler.forEach((d) => d.addEventListener('click', () => sec(d.dataset.durum!)));
+    kok.querySelector<HTMLElement>('.secim')!.hidden = false;
+    if (dugmeler[0]) sec(dugmeler[0].dataset.durum!);
+  });
+</script>

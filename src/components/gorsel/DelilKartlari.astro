@@ -1,0 +1,208 @@
+---
+// DelilKartlari: her delili, ona yöneltilen itirazı ve cevabı üç adımda açan kartlar;
+// altında delilin hangi rakip açıklamayı zayıflattığı yazar. JS kapalıyken bütün kartlar açık okunur.
+interface Kaynak { ad: string; url: string }
+interface Kart { ad: string; delil: string; itiraz: string; cevap: string; zayiflatir: string[]; kaynaklar: Kaynak[] }
+interface Veri {
+  baslik: string;
+  aciklama: string;
+  aciklamalar: { id: string; ad: string }[];
+  olcu: { zayiflatir: string; yetmez: string };
+  olcuNotu: string;
+  kartlar: Kart[];
+  sonuc: string;
+}
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+const toplam = veri.kartlar.length;
+---
+
+<figure class="gorsel" data-delil-kartlari>
+  <figcaption>
+    <strong>{veri.baslik}</strong>
+    <span>{veri.aciklama}</span>
+  </figcaption>
+
+  <div class="secim" role="group" aria-label="Delil seç" data-secim hidden>
+    {veri.kartlar.map((k, i) => (
+      <button type="button" class="sec" data-sec={i} aria-pressed={i === 0 ? 'true' : 'false'}>
+        <span class="no" aria-hidden="true">{i + 1}</span>{k.ad}
+      </button>
+    ))}
+  </div>
+
+  <ol class="kartlar">
+    {veri.kartlar.map((k, i) => (
+      <li class="kart" data-kart>
+        <div class="ust">
+          <h3 tabindex="-1">{k.ad}</h3>
+          <span class="sira">{i + 1} / {toplam}</span>
+        </div>
+
+        <div class="yuz delil">
+          <span class="etiket"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5" /></svg>Delil</span>
+          <p>{k.delil}</p>
+        </div>
+        <div class="yuz itiraz" data-yuz="itiraz">
+          <span class="etiket"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2 14 13.5H2Z" /></svg>İtiraz</span>
+          <p>{k.itiraz}</p>
+        </div>
+        <div class="yuz cevap" data-yuz="cevap">
+          <span class="etiket"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="2.5" width="11" height="11" rx="2" /></svg>Cevap</span>
+          <p>{k.cevap}</p>
+        </div>
+
+        <button type="button" class="ilerle" data-ilerle hidden></button>
+
+        <div class="olcu" data-olcu>
+          <p class="olcu-baslik">Bu delil hangi açıklamayı zayıflatır?</p>
+          <ul>
+            {veri.aciklamalar.map((a) => {
+              const evet = k.zayiflatir.includes(a.id);
+              return (
+                <li class:list={{ evet }}>
+                  <svg viewBox="0 0 16 16" aria-hidden="true">{evet ? <path d="M3 8.5 6.5 12 13 4.5" /> : <path d="M4 8h8" />}</svg>
+                  <span><strong>“{a.ad}”</strong> {evet ? veri.olcu.zayiflatir : veri.olcu.yetmez}</span>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+        <p class="kaynak">Kaynak: {k.kaynaklar.map((s, n) => <>{n > 0 && ' · '}<a href={s.url} rel="noopener external">{s.ad}</a></>)}</p>
+      </li>
+    ))}
+  </ol>
+
+  <div class="gezin" data-gezin hidden>
+    <button type="button" data-onceki>Önceki delil</button>
+    <button type="button" data-sonraki>Sonraki delil</button>
+    <button type="button" data-hepsi aria-pressed="false">Hepsini aç</button>
+  </div>
+  <p class="duyuru" aria-live="polite" data-duyuru></p>
+
+  <p class="sonuc">{veri.sonuc}</p>
+  <p class="not">{veri.olcuNotu}</p>
+</figure>
+
+<style>
+  .gorsel {
+    margin: 0; padding: var(--b5); display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--b4);
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+  }
+  figcaption { display: grid; gap: var(--b1); }
+  figcaption strong { font-family: var(--yazi-baslik); font-size: 1.15rem; }
+  figcaption span { font-size: .92rem; color: var(--metin-soluk); }
+  [hidden] { display: none !important; }
+
+  button {
+    min-height: var(--dokunma); padding: var(--b2) var(--b4); cursor: pointer;
+    font: 600 .92rem var(--yazi-arayuz); color: var(--metin);
+    background: var(--yuzey-2); border: 1.5px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+    transition: background var(--gecis), color var(--gecis);
+  }
+  button[aria-pressed="true"] { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  button:focus-visible, a:focus-visible, h3:focus-visible { outline: 3px solid var(--ikincil); outline-offset: 2px; }
+  h3:focus:not(:focus-visible) { outline: none; }
+
+  .secim, .gezin { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  .sec { display: inline-flex; align-items: center; gap: var(--b2); padding-inline: var(--b3); text-align: left; }
+  .sec .no { font-weight: 700; opacity: .85; }
+
+  .kartlar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--b5); }
+  .kart { display: grid; gap: var(--b3); padding-top: var(--b4); border-top: 1px solid var(--cizgi); }
+  .ust { display: flex; justify-content: space-between; align-items: baseline; gap: var(--b3); }
+  h3 { margin: 0; font-size: 1.15rem; }
+  .sira { flex: none; font: 600 .82rem var(--yazi-arayuz); color: var(--metin-soluk); }
+
+  .yuz { --renk: var(--vurgu); display: grid; gap: var(--b2); padding: var(--b4); background: var(--yuzey-2); border: 1px solid var(--cizgi); border-left: 4px solid var(--renk); border-radius: var(--yaricap); }
+  .yuz.itiraz { --renk: var(--d-kiyas); }
+  .yuz.cevap { --renk: var(--d-hadis); }
+  .yuz p { margin: 0; line-height: 1.6; }
+  .etiket { display: flex; align-items: center; gap: var(--b2); font: 700 .82rem var(--yazi-arayuz); color: var(--renk); }
+  .etiket svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+  .ilerle { justify-self: start; color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+
+  .olcu { display: grid; gap: var(--b2); }
+  .olcu-baslik { margin: 0; font: 700 .88rem var(--yazi-arayuz); }
+  .olcu ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--b2); }
+  .olcu li {
+    display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: var(--b2); padding: var(--b3);
+    font: .85rem/1.45 var(--yazi-arayuz); color: var(--metin-soluk); border: 1.5px dashed var(--cizgi); border-radius: var(--yaricap);
+  }
+  .olcu li strong { display: block; }
+  .olcu li.evet { color: var(--metin); background: var(--vurgu-yumusak); border: 1.5px solid var(--vurgu); }
+  .olcu svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .olcu li.evet svg { stroke: var(--vurgu); }
+
+  .kaynak, .not { margin: 0; font-size: .82rem; line-height: 1.6; color: var(--metin-soluk); overflow-wrap: anywhere; }
+  .kaynak a { color: inherit; text-underline-offset: 3px; }
+  .sonuc { margin: 0; padding-top: var(--b4); border-top: 1px solid var(--cizgi); font-weight: 600; }
+  .duyuru { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+
+  @media (max-width: 620px) {
+    .gorsel { padding: var(--b4); }
+    .olcu ul { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (prefers-reduced-motion: reduce) { button { transition: none; } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-delil-kartlari]').forEach((kok) => {
+    const bir = <T extends HTMLElement>(s: string, k: ParentNode = kok) => k.querySelector<T>(s)!;
+    const kartlar = [...kok.querySelectorAll<HTMLElement>('[data-kart]')];
+    const secim = [...kok.querySelectorAll<HTMLButtonElement>('[data-sec]')];
+    const duyuru = bir('[data-duyuru]');
+    const onceki = bir<HTMLButtonElement>('[data-onceki]');
+    const sonraki = bir<HTMLButtonElement>('[data-sonraki]');
+    const hepsi = bir<HTMLButtonElement>('[data-hepsi]');
+    // Her kartın adımı: 0 yalnız delil, 1 itiraz da açık, 2 cevap da açık
+    const adim = kartlar.map(() => 0);
+    let simdiki = 0;
+    let hepsiAcik = false;
+
+    const ciz = () => {
+      kartlar.forEach((k, i) => {
+        const a = hepsiAcik ? 2 : adim[i]!;
+        k.hidden = !hepsiAcik && i !== simdiki;
+        bir('[data-yuz="itiraz"]', k).hidden = a < 1;
+        bir('[data-yuz="cevap"]', k).hidden = a < 2;
+        bir('[data-olcu]', k).hidden = a < 2;
+        const d = bir('[data-ilerle]', k);
+        d.hidden = a >= 2;
+        d.textContent = a === 0 ? 'İtirazı göster' : 'Cevabı göster';
+      });
+      secim.forEach((d, i) => d.setAttribute('aria-pressed', String(!hepsiAcik && i === simdiki)));
+      onceki.hidden = sonraki.hidden = hepsiAcik;
+      hepsi.setAttribute('aria-pressed', String(hepsiAcik));
+      hepsi.textContent = hepsiAcik ? 'Tek tek göster' : 'Hepsini aç';
+    };
+    const git = (i: number, odakla: boolean) => {
+      hepsiAcik = false;
+      simdiki = (i + kartlar.length) % kartlar.length;
+      ciz();
+      const baslik = bir('h3', kartlar[simdiki]!);
+      if (odakla) baslik.focus();
+      else duyuru.textContent = `Delil ${simdiki + 1}: ${baslik.textContent}`;
+    };
+
+    secim.forEach((d, i) => d.addEventListener('click', () => git(i, false)));
+    onceki.addEventListener('click', () => git(simdiki - 1, true));
+    sonraki.addEventListener('click', () => git(simdiki + 1, true));
+    hepsi.addEventListener('click', () => { hepsiAcik = !hepsiAcik; ciz(); });
+    kartlar.forEach((k, i) => {
+      const d = bir('[data-ilerle]', k);
+      d.addEventListener('click', () => {
+        adim[i]!++;
+        ciz();
+        const yuz = bir(`[data-yuz="${adim[i] === 1 ? 'itiraz' : 'cevap'}"]`, k);
+        duyuru.textContent = yuz.textContent!.replace(/\s+/g, ' ').trim();
+        // Düğme gizlenince klavye odağı kaybolmasın
+        if (d.hidden) bir('h3', k).focus({ preventScroll: true });
+      });
+    });
+
+    bir('[data-secim]').hidden = false;
+    bir('[data-gezin]').hidden = false;
+    ciz();
+  });
+</script>

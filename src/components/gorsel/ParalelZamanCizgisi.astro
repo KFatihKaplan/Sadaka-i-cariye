@@ -1,0 +1,123 @@
+---
+// ParalelZamanCizgisi: üç kutsal kitabın yazılma ve nüsha tarihlerini aynı ölçekte alt alta gösterir;
+// ikinci görünüm Kur'an'ın ilk yüzyılına yaklaşır. Her satır açılıp ayrıntısı okunabilir.
+interface Kaynak { ad: string; url: string }
+interface Olay { ad: string; tarih: string; bas: number; son: number; belirsiz?: boolean; metin: string; kaynak: Kaynak }
+interface Serit { ad: string; renk: 'ayet' | 'icma' | 'kiyas' | 'veri'; olaylar: Olay[] }
+interface Gorunum { ad: string; bas: number; son: number; isaretler: { yil: number; ad: string }[]; not: string; notKaynak: Kaynak; seritler: Serit[] }
+interface Veri { baslik: string; giris: string; gorunumler: Gorunum[] }
+interface Props { veri: Veri; konu: unknown }
+const { veri } = Astro.props;
+const yer = (g: Gorunum, yil: number) => ((yil - g.bas) / (g.son - g.bas)) * 100;
+---
+
+<figure class="gorsel" data-gorsel data-paralel>
+  <figcaption>{veri.baslik}</figcaption>
+  <p class="giris">{veri.giris}</p>
+
+  <div class="secim" role="group" aria-label="Görünüm seç" hidden data-yalniz-js>
+    {veri.gorunumler.map((g) => <button type="button" data-sec aria-pressed="false">{g.ad}</button>)}
+  </div>
+
+  {veri.gorunumler.map((g) => (
+    <section data-gorunum aria-label={g.ad}>
+      <p class="gorunum-adi" data-ad>{g.ad}</p>
+      {g.seritler.map((s) => (
+        <div class="serit" style={`--renk: var(--d-${s.renk})`}>
+          <h4>{s.ad}</h4>
+          <div class="eksen" aria-hidden="true">
+            {g.isaretler.map((i) => <span style={`left:${yer(g, i.yil)}%`} class:list={[yer(g, i.yil) > 95 && 'sag']}>{i.ad}</span>)}
+          </div>
+          {s.olaylar.map((o) => (
+            <details>
+              <summary>
+                <span class="ust"><strong>{o.ad}</strong><span class="tarih">{o.tarih}</span></span>
+                <span class="iz" aria-hidden="true">
+                  {g.isaretler.map((i) => <i style={`left:${yer(g, i.yil)}%`} />)}
+                  {o.bas === o.son
+                    ? <b class="nokta" style={`left:${yer(g, o.bas)}%`} />
+                    : <b class:list={['cubuk', o.belirsiz && 'belirsiz']} style={`left:${yer(g, o.bas)}%;width:${yer(g, o.son) - yer(g, o.bas)}%`} />}
+                </span>
+              </summary>
+              <p>{o.metin}</p>
+              <p class="kaynak">Kaynak: <a href={o.kaynak.url} rel="noopener external">{o.kaynak.ad}</a></p>
+            </details>
+          ))}
+        </div>
+      ))}
+      {g.seritler.some((s) => s.olaylar.some((o) => o.belirsiz)) && <p class="not">Kesik çizgili çubuk: tarihi belirsiz.</p>}
+      <p class="not">{g.not} <a href={g.notKaynak.url} rel="noopener external">{g.notKaynak.ad}</a></p>
+    </section>
+  ))}
+  <p class="duyuru" aria-live="polite" data-duyuru></p>
+</figure>
+
+<style>
+  .gorsel {
+    display: grid; gap: var(--b4); margin: 0; padding: var(--b4); min-width: 0;
+    background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk);
+    font-family: var(--yazi-arayuz);
+  }
+  @media (min-width: 640px) { .gorsel { padding: var(--b5); } }
+  [hidden] { display: none !important; }
+  p, h4 { margin: 0; }
+  figcaption { font-family: var(--yazi-baslik); font-weight: 700; font-size: 1.1rem; }
+  .giris { font-size: .92rem; color: var(--metin-soluk); }
+
+  .secim { display: flex; flex-wrap: wrap; gap: var(--b2); }
+  button {
+    flex: 1 1 140px; min-height: var(--dokunma); padding: var(--b2) var(--b3); font: 600 .92rem var(--yazi-arayuz); cursor: pointer;
+    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-dugme);
+  }
+  button[aria-pressed="true"] { color: var(--vurgu-metin); background: var(--vurgu); border-color: var(--vurgu); }
+  button:focus-visible, summary:focus-visible { outline: 3px solid var(--vurgu); outline-offset: 2px; }
+
+  section { display: grid; gap: var(--b5); min-width: 0; }
+  .gorunum-adi { font-weight: 700; }
+  .canli .gorunum-adi { display: none; }
+  .serit { min-width: 0; }
+  h4 { font-family: var(--yazi-arayuz); font-size: .95rem; font-weight: 700; color: var(--renk); }
+
+  .eksen { position: relative; height: 1.5rem; margin: 0 var(--b3); font-size: .75rem; color: var(--metin-soluk); }
+  .eksen span { position: absolute; bottom: 0; transform: translateX(-50%); white-space: nowrap; }
+  .eksen .sag { transform: translateX(-100%); }
+
+  details { border-top: 1px solid var(--cizgi); font-size: .92rem; line-height: 1.5; }
+  details[open] { background: var(--yuzey-2); }
+  details p { padding: 0 var(--b3) var(--b2); }
+  summary { display: grid; gap: var(--b2); padding: var(--b2) var(--b3) var(--b3); min-height: var(--dokunma); cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  .ust { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--b3); }
+  .ust strong::before { content: "+"; display: inline-block; width: 1.1em; color: var(--renk); }
+  [open] .ust strong::before { content: "–"; }
+  .tarih { color: var(--metin-soluk); font-size: .85rem; font-variant-numeric: tabular-nums; }
+  .iz { position: relative; display: block; height: 14px; background: linear-gradient(var(--cizgi), var(--cizgi)) center / 100% 1px no-repeat; }
+  .iz i { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--cizgi); }
+  .iz b { position: absolute; box-sizing: border-box; }
+  .cubuk { top: 1px; height: 12px; min-width: 5px; background: var(--renk); border: 2px solid var(--renk); border-radius: 3px; }
+  .cubuk.belirsiz { background: var(--yuzey); border-style: dashed; }
+  .nokta { top: 1px; width: 12px; height: 12px; margin-left: -6px; background: var(--renk); transform: rotate(45deg); }
+
+  .kaynak, .not { font-size: .85rem; line-height: 1.5; color: var(--metin-soluk); }
+  .kaynak a, .not a { color: inherit; text-underline-offset: 3px; }
+  .duyuru { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+</style>
+
+<script>
+  for (const kok of document.querySelectorAll<HTMLElement>('[data-paralel]')) {
+    const gorunumler = [...kok.querySelectorAll<HTMLElement>('[data-gorunum]')];
+    const dugmeler = [...kok.querySelectorAll<HTMLButtonElement>('[data-sec]')];
+    const duyuru = kok.querySelector<HTMLElement>('[data-duyuru]')!;
+    const goster = (sira: number) => {
+      gorunumler.forEach((g, i) => (g.hidden = i !== sira));
+      dugmeler.forEach((d, i) => d.setAttribute('aria-pressed', String(i === sira)));
+    };
+    dugmeler.forEach((d, i) => d.addEventListener('click', () => {
+      goster(i);
+      duyuru.textContent = `Görünüm: ${d.textContent?.trim()}`;
+    }));
+    kok.classList.add('canli');
+    kok.querySelectorAll<HTMLElement>('[data-yalniz-js]').forEach((x) => (x.hidden = false));
+    goster(0);
+  }
+</script>

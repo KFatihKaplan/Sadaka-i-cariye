@@ -1,0 +1,10 @@
+# duzen-ve-kaos konusunun raporundan arastirma/sozluk-uret.mjs ile üretildi.
+terim: "Determinizm (belirlenimcilik)"
+kisaAciklama: >-
+  Aynı başlangıç durumundan, yasalar gereği hep aynı gelişmenin çıkması. Öngörülebilir olmakla aynı
+  şey değildir.
+durum: "incelemede"
+atiflar:
+  - kaynak: "bishop-chaos"
+    yer: "§1.1.1"
+    url: "https://plato.stanford.edu/entries/chaos/"
