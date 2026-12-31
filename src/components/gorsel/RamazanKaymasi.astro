@@ -1,6 +1,121 @@
 ---
-// RamazanKaymasi: hazırlanıyor (geçici iskelet; asıl bileşen yazılıyor).
-interface Props { veri: unknown; konu: unknown }
+// RamazanKaymasi: güneş yılı ile ay yılı arasındaki farkı ve Ramazan'ın başlangıcının yıllar içinde
+// takvimde nasıl geriye kaydığını gösterir. Bütün sayılar ve tarihler konu dosyasından gelir.
+interface Kaynak { ad: string; url: string }
+interface Veri {
+  aciklama?: string;
+  gunesYili: { gun: number; kaynak?: Kaynak };
+  ayYili: { gun: number; kaynak?: Kaynak };
+  fark?: { gun?: number; metin?: string };
+  devir?: { yil?: number; metin?: string; kaynak?: Kaynak };
+  baslangiclar: { hicri: number; tarih: string; kaynakUrl?: string }[];
+}
+interface Props { veri: Veri; konu: unknown }
 const { veri } = Astro.props;
+
+const sayi = (n: number) => n.toLocaleString('tr-TR', { maximumFractionDigits: 2 });
+const AYLAR = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
+const oran = Math.min(100, (veri.ayYili.gun / veri.gunesYili.gun) * 100);
+const satirlar = [...veri.baslangiclar]
+  .sort((a, b) => a.tarih.localeCompare(b.tarih))
+  .map((b) => {
+    const [yil, ay, gun] = b.tarih.split('-').map(Number) as [number, number, number];
+    const yilBasi = Date.UTC(yil, 0, 1);
+    const yilGunu = (Date.UTC(yil, ay - 1, gun) - yilBasi) / 86400000;
+    const yilUzunlugu = (Date.UTC(yil + 1, 0, 1) - yilBasi) / 86400000;
+    return {
+      ...b,
+      yil,
+      konum: (yilGunu / yilUzunlugu) * 100,
+      yazi: new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(b.tarih + 'T12:00:00Z')),
+    };
+  });
+const kaynakSiteleri = [...new Set(satirlar.flatMap((s) => (s.kaynakUrl ? [new URL(s.kaynakUrl).hostname.replace(/^www\./, '')] : [])))];
+const yilKaynaklari = [veri.gunesYili.kaynak, veri.ayYili.kaynak].filter((k, i, hepsi): k is Kaynak => Boolean(k) && hepsi.findIndex((x) => x?.url === k!.url && x?.ad === k!.ad) === i);
 ---
-<figure class="gorsel"><figcaption>Bu araç hazırlanıyor.</figcaption><pre hidden>{JSON.stringify(veri).length}</pre></figure>
+
+<figure class="gorsel" data-ramazan-kaymasi>
+  <figcaption>İki takvim, iki ayrı yıl</figcaption>
+  {veri.aciklama && <p class="giris">{veri.aciklama}</p>}
+
+  <div class="yillar">
+    <div class="cubuk">
+      <span>Güneş yılı</span>
+      <i style="width:100%"></i>
+      <b>{sayi(veri.gunesYili.gun)} gün</b>
+    </div>
+    <div class="cubuk ay">
+      <span>Ay yılı</span>
+      <i style={`width:${oran.toFixed(2)}%`}></i>
+      <b>{sayi(veri.ayYili.gun)} gün</b>
+    </div>
+  </div>
+  {veri.fark?.metin && <p class="fark">{veri.fark.gun != null && <strong>{sayi(veri.fark.gun)} gün fark. </strong>}{veri.fark.metin}</p>}
+  {yilKaynaklari.length > 0 && <p class="kucuk">{yilKaynaklari.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener external">{k.ad}</a></>)}</p>}
+
+  {satirlar.length > 0 && (
+    <div class="kayma">
+      <p class="alt-baslik">Ramazan'ın ilk günü yıldan yıla</p>
+      <div class="satir baslik" aria-hidden="true">
+        <span></span>
+        <div class="aylar">{AYLAR.map((a) => <i><span class="tam">{a}</span><span class="kisa">{a[0]}</span></i>)}</div>
+        <span></span>
+      </div>
+      <ol>
+        {satirlar.map((s) => (
+          <li class="satir" data-yil={s.yil}>
+            <span class="yil">{s.yil}</span>
+            <div class="serit" aria-hidden="true"><i style={`left:${s.konum.toFixed(2)}%`}></i></div>
+            <span class="tarih">{s.kaynakUrl ? <a href={s.kaynakUrl} rel="noopener external">{s.yazi}</a> : s.yazi} <small>({s.hicri})</small></span>
+          </li>
+        ))}
+      </ol>
+      {kaynakSiteleri.length > 0 && (
+        <p class="kucuk">Tarihlerin kaynağı: {kaynakSiteleri.join(', ')}. Her tarih kendi kaynak sayfasına bağlıdır; parantez içindeki sayı hicrî yıldır.</p>
+      )}
+    </div>
+  )}
+  {veri.devir?.metin && (
+    <p class="devir">
+      {veri.devir.yil != null && <strong>{sayi(veri.devir.yil)} yılda bir tur. </strong>}{veri.devir.metin}
+      {veri.devir.kaynak && <> <a href={veri.devir.kaynak.url} rel="noopener external">{veri.devir.kaynak.ad}</a></>}
+    </p>
+  )}
+</figure>
+
+<style>
+  .gorsel { display: grid; gap: var(--b4); margin: 0; padding: var(--b4); min-width: 0; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge); font-family: var(--yazi-arayuz); }
+  @media (min-width: 640px) { .gorsel { padding: var(--b5); } }
+  figcaption, .alt-baslik { font: 700 1.1rem var(--yazi-baslik); }
+  .giris { color: var(--metin-soluk); }
+  .kucuk { font-size: .82rem; color: var(--metin-soluk); }
+  a { color: var(--vurgu); text-underline-offset: 3px; }
+  .yillar { display: grid; gap: var(--b3); }
+  .cubuk { display: grid; grid-template-columns: 5.4em 1fr; gap: 2px var(--b3); align-items: center; font-size: .88rem; font-weight: 600; }
+  .cubuk i { display: block; height: 22px; border-radius: 4px; background: var(--ikincil); }
+  .cubuk.ay i { background: var(--vurgu); }
+  .cubuk b { grid-column: 2; font-size: .8rem; font-variant-numeric: tabular-nums; color: var(--metin-soluk); }
+  .fark, .devir { padding: var(--b3) var(--b4); border-left: 3px solid var(--sus); background: var(--yuzey-2); border-radius: 0 var(--yaricap) var(--yaricap) 0; font-size: .95rem; }
+  .kayma { display: grid; gap: var(--b2); padding-top: var(--b4); border-top: 1px solid var(--cizgi); }
+  ol { display: grid; gap: 4px; list-style: none; margin: 0; padding: 0; }
+  .satir { display: grid; grid-template-columns: 2.6em 1fr 8.2em; gap: var(--b2); align-items: center; font-size: .8rem; font-variant-numeric: tabular-nums; }
+  .yil { font-weight: 700; }
+  .tarih { text-align: right; color: var(--metin-soluk); white-space: nowrap; }
+  .tarih small { font-size: .9em; opacity: .8; }
+  .aylar { display: grid; grid-template-columns: repeat(12, 1fr); font-size: .62rem; font-weight: 600; color: var(--metin-soluk); }
+  .aylar i { font-style: normal; text-align: center; overflow: hidden; }
+  .aylar .kisa { display: none; }
+  @media (max-width: 560px) { .aylar .tam { display: none; } .aylar .kisa { display: inline; } }
+  .tarih a { color: inherit; text-decoration-color: var(--cizgi); }
+  .serit { position: relative; height: 16px; border-radius: 3px; background: repeating-linear-gradient(to right, var(--yuzey-2) 0, var(--yuzey-2) calc(100% / 12 - 2px), transparent calc(100% / 12 - 2px), transparent calc(100% / 12)); }
+  .serit i { position: absolute; top: -2px; bottom: -2px; width: 8px; margin-left: -4px; border-radius: 4px; background: var(--vurgu); }
+  .satir[data-bu-yil] .yil, .satir[data-bu-yil] .tarih { color: var(--vurgu); font-weight: 700; }
+  .satir[data-bu-yil] .serit i { background: var(--sus); width: 10px; margin-left: -5px; }
+  @media (max-width: 420px) { .satir { grid-template-columns: 2.6em 1fr 6.6em; font-size: .74rem; } .tarih small { display: none; } }
+</style>
+
+<script>
+  // İçinde bulunduğumuz yılın satırını vurgular (derleme tarihine değil, okurun tarihine göre).
+  const yil = String(new Date().getFullYear());
+  document.querySelectorAll<HTMLElement>(`[data-ramazan-kaymasi] li[data-yil="${yil}"]`).forEach((li) => li.setAttribute('data-bu-yil', ''));
+</script>

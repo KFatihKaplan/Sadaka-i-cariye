@@ -163,6 +163,10 @@ const sozluk = defineCollection({
       terim: z.string(),
       kisaAciklama: z.string(),
       arapca: z.string().optional(),
+      /** Açıklayıcı kutu: tanımı somutlaştıran tek cümle (yeni hüküm içermez). */
+      ornek: z.string().optional(),
+      /** Açıklayıcı kutu: okur bu kelimeyle nerede karşılaşır. */
+      nerede: z.string().optional(),
       atiflar,
       ...onayAlanlari,
     })

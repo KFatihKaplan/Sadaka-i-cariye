@@ -2,6 +2,7 @@
 // ANA SAYFA: öne çıkan soru, arama kutusu, "Beni şaşırt", soru kartları ve dört bölüme giriş.
 import Temel from '../layouts/Temel.astro';
 import Arama from '../components/anasayfa/Arama.astro';
+import BugunSeridi from '../components/ibadet/BugunSeridi.astro';
 import SoruKarti from '../components/konu/SoruKarti.astro';
 import DayanakEtiketi from '../components/ortak/DayanakEtiketi.astro';
 import Dugme from '../components/ortak/Dugme.astro';
@@ -11,7 +12,8 @@ import { konulariGetir, konuYolu } from '../lib/icerik';
 import { yol } from '../lib/yollar';
 import { BOLUMLER, DAYANAK_ADLARI, SITE, type Dayanak } from '../site';
 
-const konular = await konulariGetir();
+// İbadet konuları araç sayfalarıdır: aramada çıkar, ana sayfada “Bugün” şeridiyle ve kendi bölümüyle temsil edilir.
+const konular = (await konulariGetir()).filter((konu) => konu.data.bolum !== 'ibadet');
 const oneCikan = konular[0];
 const dayanaklar = Object.keys(DAYANAK_ADLARI) as Dayanak[];
 ---
@@ -34,6 +36,8 @@ const dayanaklar = Object.keys(DAYANAK_ADLARI) as Dayanak[];
 
   {konular.length > 0 && <Arama adresler={konular.map((konu) => yol(konuYolu(konu)))} />}
 
+  <BugunSeridi />
+
   {
     konular.length > 0 && (
       <>
@@ -50,7 +54,7 @@ const dayanaklar = Object.keys(DAYANAK_ADLARI) as Dayanak[];
 
   <div class="bolum-basligi">
     <h2>Bölümler</h2>
-    <p>Dört kapıdan biriyle başla.</p>
+    <p>Bir kapıdan başla.</p>
   </div>
   <div class="izgara dortlu">
     {

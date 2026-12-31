@@ -1,0 +1,10 @@
+# namaz-vakitleri konusunun raporundan arastirma/ibadet-sozluk.mjs ile üretildi.
+terim: "Temkin"
+kisaAciklama: "Hesapla bulunan vakte eklenen ya da ondan çıkarılan birkaç dakikalık pay. Yerin yüksekliği ve genişliği gibi farkları karşılar."
+ornek: "Aynı ilçede tepedeki ev güneşin batışını ovadakinden biraz geç görür; birkaç dakikalık pay bu farkı kapatır."
+nerede: "Takvimlerin açıklama sayfalarında ve imsak tartışmalarında"
+durum: "incelemede"
+atiflar:
+  - kaynak: "diyanet-vakit-hesaplama"
+    yer: "Sözlük, “Temkin Vakti”"
+    url: "https://vakithesaplama.diyanet.gov.tr/sozluk.php"

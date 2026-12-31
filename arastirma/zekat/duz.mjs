@@ -1,0 +1,3 @@
+import {readFileSync} from 'node:fs';
+export const duz=(h)=>h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/g,'').replace(/<(p|br|div|h\d|li)[^>]*>/g,'\n').replace(/<[^>]+>/g,'').replace(/&nbsp;/g,' ').replace(/&#x([0-9a-f]+);/gi,(_,x)=>String.fromCodePoint(parseInt(x,16))).replace(/&#(\d+);/g,(_,x)=>String.fromCodePoint(+x)).replace(/&quot;/g,'"').replace(/&amp;/g,'&').replace(/[ \t]+/g,' ').replace(/\n\s*\n+/g,'\n');
+if(process.argv[1].endsWith('duz.mjs'))for(const f of process.argv.slice(2)){const t=duz(readFileSync(f,'utf8'));const a=t.indexOf('Diyanet İşleri Uzmanları'),b=t.lastIndexOf('Hızlı Bağlantılar');console.log('#####',f,'\n'+t.slice(a,b).slice(0,6000));}

@@ -1,0 +1,446 @@
+{
+  "kayitlar": [
+    {
+      "id": "hidaye-abdest",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 15",
+      "url": "https://shamela.ws/book/11820/11",
+      "ozgun_metin": "ففرض الطهارة غسل الأعضاء الثلاثة ومسح الرأس\" بهذا النص",
+      "turkce_aktarim": "Abdestin farzı üç uzvu yıkamak ve başı mesh etmektir; dayanağı Mâide 6.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-bas",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 15",
+      "url": "https://shamela.ws/book/11820/11",
+      "ozgun_metin": "والمفروض في مسح الرأس مقدار الناصية وهو ربع الرأس\" لما روى المغيرة بن شعبة أن النبي ﷺ أتى سباطة قوم فبال وتوضأ ومسح على ناصيته وخفيه والكتاب مجمل فالتحق بيانا به",
+      "turkce_aktarim": "Başta farz olan ölçü perçem kadar, yani başın dörtte biridir; Mugîre hadisi ayetin kapalı yerini açıklar.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-gusul",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 19",
+      "url": "https://shamela.ws/book/11820/17",
+      "ozgun_metin": "وفرض الغسل: المضمضة والاستنشاق وغسل سائر البدن […] ولنا قوله تعالى: ﴿وَإِنْ كُنْتُمْ جُنُباً فَاطَّهَّرُوا﴾ [المائدة: ٦] وهو أمر بتطهير جميع البدن",
+      "turkce_aktarim": "Guslün farzı ağzı çalkalamak, burna su çekmek ve bütün bedeni yıkamaktır; ayet bütün bedeni temizlemeyi emreder.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-teyemmum",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 27",
+      "url": "https://shamela.ws/book/11820/28",
+      "ozgun_metin": "والتيمم ضربتان: يمسح بإحداهما وجهه وبالأخرى يديه إلى المرفقين",
+      "turkce_aktarim": "Teyemmüm iki vuruştur: biriyle yüz, öbürüyle dirseklere kadar kollar mesh edilir.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-teyemmum-niyet",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 28",
+      "url": "https://shamela.ws/book/11820/29",
+      "ozgun_metin": "والنية فرض في التيمم […] ولنا أنه ينبئ عن القصد فلا يتحقق دونه",
+      "turkce_aktarim": "Teyemmümde niyet farzdır; “teyemmüm” kelimesi zaten kastetmeyi bildirir.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-sart-temizlik",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 45",
+      "url": "https://shamela.ws/book/11820/55",
+      "ozgun_metin": "يجب على المصلي أن يقدم الطهارة من الأحداث والأنجاس على ما قدمناه\" قال الله تعالى: ﴿وَثِيَابَكَ فَطَهِّرْ﴾ [المدثر: ٤] وقال الله تعالى: ﴿وَإِنْ كُنْتُمْ جُنُباً فَاطَّهَّرُوا﴾ [المائدة: ٦]",
+      "turkce_aktarim": "Namaz kılan önce hadesten ve necasetten temizlenir (Müddessir 4, Mâide 6).",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-sart-setr",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 45",
+      "url": "https://shamela.ws/book/11820/55",
+      "ozgun_metin": "ويستر عورته\" لقوله تعالى: ﴿خُذُوا زِينَتَكُمْ عِنْدَ كُلِّ مَسْجِدٍ﴾ [لأعراف: ٣١] أي ما يواري عورتكم عند كل صلاة",
+      "turkce_aktarim": "Avret yerini örter (A‘râf 31).",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-sart-niyet",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 46",
+      "url": "https://shamela.ws/book/11820/56",
+      "ozgun_metin": "وينوي الصلاة التي يدخل فيها بنية لا يفصل بينها وبين التحريمة بعمل\" والأصل فيه قوله ﵊ \"الأعمال بالنيات […] والنية هي الإرادة والشرط أن يعلم بقلبه أي صلاة يصلي",
+      "turkce_aktarim": "Kılacağı namaza niyet eder; niyet, hangi namazı kıldığını kalben bilmektir.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-sart-kible",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 47",
+      "url": "https://shamela.ws/book/11820/57",
+      "ozgun_metin": "ويستقبل القبلة\" لقوله تعالى: ﴿فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ﴾ [البقرة: ١٤٤]",
+      "turkce_aktarim": "Kıbleye döner (Bakara 144).",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-alti-farz",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 47",
+      "url": "https://shamela.ws/book/11820/58",
+      "ozgun_metin": "فرائض الصلاة ستة: التحريمة\" لقوله تعالى: ﴿وَرَبَّكَ فَكَبِّرْ﴾ [المدثر: ٣] والمراد تكبيرة الافتتاح \"والقيام\" لقوله تعالى: ﴿وَقُومُوا لِلَّهِ قَانِتِينَ﴾ [البقرة: ٢٣٨] \"والقراءة\" لقوله تعالى: ﴿فَاقْرَأُوا مَا تَيَسَّرَ مِنَ الْقُرْآنِ﴾ [المزمل: ٢٠] والركوع والسجود لقوله تعالى: ﴿ارْكَعُوا وَاسْجُدُوا﴾ [الحج: ٧٧] \"والقعدة في آخر الصلاة مقدار التشهد\" لقوله ﵊ لابن مسعود ﵁ حين علمه التشهد \"إذا قلت هذا أو فعلت هذا فقد تمت صلاتك",
+      "turkce_aktarim": "Namazın farzları altıdır: iftitah tekbiri, kıyam, kıraat, rükû, secde, teşehhüt miktarı son oturuş; her birinin delili.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-tahrime-sart",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 48",
+      "url": "https://shamela.ws/book/11820/59",
+      "ozgun_metin": "وهو شرط عندنا خلافا للشافعي",
+      "turkce_aktarim": "İftitah tekbiri bizde (Hanefîlerde) şarttır, Şâfiî buna katılmaz.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-fatiha",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 50",
+      "url": "https://shamela.ws/book/11820/61",
+      "ozgun_metin": "فقراءة الفاتحة لا تتعين ركنا عندنا […] والزيادة عليه بخبر الواحد لا تجوز لكنه يوجب العمل فقلنا بوجوبهما",
+      "turkce_aktarim": "Fâtiha bizde rükün değildir; tek kanaldan gelen haber ayete ekleme yapmaz ama amel gerektirir, bu yüzden vaciptir.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-zekat",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 95",
+      "url": "https://shamela.ws/book/11820/133",
+      "ozgun_metin": "أما الوجوب فلقوله تعالى: ﴿وَآتُوا الزَّكَاةَ﴾ [البقرة: ٤٣] ولقوله ﷺ \"أدوا زكاة أموالكم\" وعليه إجماع الأمة. والمراد بالواجب الفرض لأنه لا شبهة فيه",
+      "turkce_aktarim": "Zekâtın farzlığı Bakara 43, hadis ve ümmetin icmâı ile sabittir.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-oruc",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 116",
+      "url": "https://shamela.ws/book/11820/167",
+      "ozgun_metin": "اعلم أن صوم رمضان فريضة لقوله تعالى: ﴿كُتِبَ عَلَيْكُمُ الصِّيَامُ﴾ [البقرة: ١٨٣] وعلى فرضيته انعقد الإجماع",
+      "turkce_aktarim": "Ramazan orucu farzdır (Bakara 183); farzlığında icmâ vardır.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "hidaye-hac",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 132",
+      "url": "https://shamela.ws/book/11820/187",
+      "ozgun_metin": "وهو فريضة محكمة ثبتت فرضيته بالكتاب وهو قوله تعالى: ﴿وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ﴾ [آل عمران: ٩٧] الآية \"ولا يجب في العمر الا مرة واحدة",
+      "turkce_aktarim": "Hac, Âl-i İmrân 97 ile sabit kesin bir farzdır; ömürde bir kez gerekir.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "kasani-namaz",
+      "eser": "bedaius-sanai",
+      "yer": "c. 1, s. 89",
+      "url": "https://shamela.ws/book/8183/88",
+      "ozgun_metin": "أَمَّا فَرْضِيَّتُهَا فَثَابِتَةٌ بِالْكِتَابِ، وَالسُّنَّةِ، وَالْإِجْمَاعِ، وَالْمَعْقُولِ. (أَمَّا) الْكِتَابُ فَقَوْلُهُ: تَعَالَى فِي غَيْرِ مَوْضِعٍ مِنْ الْقُرْآنِ: ﴿أَقِيمُوا الصَّلاةَ﴾ [الأنعام: ٧٢] وَقَوْلُهُ: ﴿إِنَّ الصَّلاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا﴾ [النساء: ١٠٣] أَيْ فَرْضًا مُؤَقَّتًا",
+      "turkce_aktarim": "Namazın farzlığı Kitap, sünnet, icmâ ve akılla sabittir.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "kasani-vakit",
+      "eser": "bedaius-sanai",
+      "yer": "c. 1, s. 121",
+      "url": "https://shamela.ws/book/8183/120",
+      "ozgun_metin": "الْوَقْتُ لِأَنَّ الْوَقْتَ كَمَا هُوَ سَبَبٌ لِوُجُوبِ الصَّلَاةِ فَهُوَ شَرْطٌ لِأَدَائِهَا، قَالَ اللَّهُ تَعَالَى: ﴿إِنَّ الصَّلاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا﴾ [النساء: ١٠٣] ، أَيْ فَرْضًا مُؤَقَّتًا حَتَّى لَا يَجُوزَ أَدَاءُ الْفَرْضِ قَبْلَ وَقْتِهِ",
+      "turkce_aktarim": "Vakit, namazın hem sebebi hem şartıdır (Nisâ 103); farz, vaktinden önce kılınamaz.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "kasani-rukun-sart",
+      "eser": "bedaius-sanai",
+      "yer": "c. 1, s. 105",
+      "url": "https://shamela.ws/book/8183/104",
+      "ozgun_metin": "كُلَّ مَا يَدُومُ مِنْ ابْتِدَاءِ الصَّلَاةِ إلَى انْتِهَائِهَا كَانَ شَرْطًا، وَمَا يَنْقَضِي ثُمَّ يُوجَدُ غَيْرُهُ فَهُوَ رُكْنٌ",
+      "turkce_aktarim": "Namazın başından sonuna kadar süren şey şart, bitip yerini başkasına bırakan şey rükündür.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "kasani-alti-rukun",
+      "eser": "bedaius-sanai",
+      "yer": "c. 1, s. 113",
+      "url": "https://shamela.ws/book/8183/112",
+      "ozgun_metin": "(وَمِنْهَا) الِانْتِقَالُ مِنْ رُكْنٍ إلَى رُكْنٍ؛ لِأَنَّهُ وَسِيلَةٌ إلَى الرُّكْنِ فَكَانَ فِي مَعْنَى الرُّكْنِ فَهَذِهِ السِّتَّةُ أَرْكَانُ الصَّلَاةِ، إلَّا أَنَّ الْأَرْبَعَةَ الْأُوَلَ مِنْ الْأَرْكَانِ الْأَصْلِيَّةِ دُونَ الْبَاقِيَتَيْنِ",
+      "turkce_aktarim": "Rükünden rükne geçiş de rükün anlamındadır; bu altı rüknün ilk dördü asıl rükünlerdir, son ikisi değil.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": "Kâsânî’nin altısı: kıyam, rükû, secde, kıraat, son oturuş, geçiş. İftitah tekbiri bu altıda yok; onu şart sayar."
+    },
+    {
+      "id": "serahsi-farz",
+      "eser": "usulus-serahsi",
+      "yer": "c. 1, s. 110",
+      "url": "https://shamela.ws/book/6301/102",
+      "ozgun_metin": "هَذِه المشروعات تَنْقَسِم على أَرْبَعَة أَقسَام فرض وواجب وَسنة وَنفل فالفرض اسْم لمقدر شرعا لَا يحْتَمل الزِّيَادَة وَالنُّقْصَان وَهُوَ مَقْطُوع بِهِ لكَونه ثَابتا بِدَلِيل مُوجب للْعلم قطعا من الْكتاب أَو السّنة المتواترة أَو الْإِجْمَاع",
+      "turkce_aktarim": "İbadetler dört kısımdır: farz, vacip, sünnet, nafile. Farz, dinin ölçüsünü belirlediği, arttırıp eksiltmeye kapalı, kesin delille sabit olandır.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "serahsi-farz-hukmu",
+      "eser": "usulus-serahsi",
+      "yer": "c. 1, s. 111",
+      "url": "https://shamela.ws/book/6301/103",
+      "ozgun_metin": "أَنه مُوجب للْعلم اعتقادا بِاعْتِبَار أَنه ثَابت بِدَلِيل مَقْطُوع بِهِ وَلِهَذَا يكفر جاحده وَمُوجب للْعَمَل بِالْبدنِ للُزُوم الْأَدَاء بدليله فَيكون الْمُؤَدِّي مُطيعًا لرَبه والتارك للْأَدَاء عَاصِيا لِأَنَّهُ بترك الْأَدَاء مبدل للْعَمَل لَا للاعتقاد",
+      "turkce_aktarim": "Farz hem inanmayı hem yapmayı gerektirir; inkâr eden dinden çıkar, yapmayan ise günahkâr olur.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "serahsi-kolaylik",
+      "eser": "usulus-serahsi",
+      "yer": "c. 1, s. 110",
+      "url": "https://shamela.ws/book/6301/102",
+      "ozgun_metin": "وَفِي هَذَا الِاسْم مَا ينبىء عَن شدَّة الرِّعَايَة فِي الْحِفْظ لِأَنَّهُ مَقْطُوع بِهِ وَمَا ينبىء عَن التَّخْفِيف لِأَنَّهُ مُقَدّر متناه كَيْلا يصعب علينا أَدَاؤُهُ",
+      "turkce_aktarim": "“Farz” adında hem titizlikle korumaya hem kolaylığa işaret vardır; yerine getirmesi zor gelmesin diye ölçülü ve sonludur.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "serahsi-vacip",
+      "eser": "usulus-serahsi",
+      "yer": "c. 1, s. 112",
+      "url": "https://shamela.ws/book/6301/104",
+      "ozgun_metin": "وَهَذَا نَحْو تعْيين قِرَاءَة الْفَاتِحَة فِي الصَّلَاة وتعديل الْأَركان وَالطَّهَارَة فِي الطّواف وَالسَّعْي فِي الْحَج وأصل الْعمرَة وَالْوتر […] أَنه لَا يكفر جاحده لِأَن دَلِيله لَا يُوجب علم الْيَقِين وَيجب الْعَمَل بِهِ لِأَن دَلِيله مُوجب للْعَمَل",
+      "turkce_aktarim": "Fâtiha, ta‘dîl-i erkân, vitir gibi: vacibi inkâr eden dinden çıkmaz, çünkü delili kesin bilgi vermez; ama yapılması gerekir.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "serahsi-sunnet",
+      "eser": "usulus-serahsi",
+      "yer": "c. 1, s. 114",
+      "url": "https://shamela.ws/book/6301/106",
+      "ozgun_metin": "حكم السّنة هُوَ الِاتِّبَاع […] السّنة سنتَانِ سنة أَخذهَا هدى وَتركهَا ضَلَالَة وَسنة أَخذهَا حسن وَتركهَا لَا بَأْس بِهِ",
+      "turkce_aktarim": "Sünnetin hükmü ona uymaktır. İki türlüdür: tutulması hidayet, bırakılması yanlış olan; tutulması güzel, bırakılmasında sakınca olmayan.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "serahsi-nafile",
+      "eser": "usulus-serahsi",
+      "yer": "c. 1, s. 115",
+      "url": "https://shamela.ws/book/6301/107",
+      "ozgun_metin": "أَنه يُثَاب على فعله وَلَا يُعَاقب على تَركه",
+      "turkce_aktarim": "Nafileyi yapan sevap alır, bırakan ceza görmez.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "serahsi-tadil",
+      "eser": "usulus-serahsi",
+      "yer": "c. 1, s. 113",
+      "url": "https://shamela.ws/book/6301/105",
+      "ozgun_metin": "أصل الرُّكُوع وَالسُّجُود ثَابت بِالنَّصِّ وتعديل الْأَركان ثَابت بِخَبَر الْوَاحِد",
+      "turkce_aktarim": "Rükû ve secdenin aslı ayetle, ta‘dîl-i erkân ise tek kanallı hadisle sabittir.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "nur-abdest",
+      "eser": "nurul-izah",
+      "yer": "s. 20",
+      "url": "https://shamela.ws/book/12117/14",
+      "ozgun_metin": "أركان الوضوء أربعة وهي فرائضه: ١ - الأول: غسل الوجه. وحده طولا: من مبدأ سطح الجبهة إلى أسفل الذقن. وحده عرضا: ما بين شحمتي الأذنين. ٢ - والثاني: غسل يديه مع مرفقيه ٣ - والثالث: غسل رجليه مع كعبيه ٤ - والرابع: مسح ربع رأسه",
+      "turkce_aktarim": "Abdestin rükünleri, yani farzları dörttür.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "nur-gusul",
+      "eser": "nurul-izah",
+      "yer": "s. 28",
+      "url": "https://shamela.ws/book/12117/31",
+      "ozgun_metin": "يفترض في الاغتسال أحد عشر شيئا ١ - غسل الفم. ٢ - والأنف. ٣ - والبدن مرة. ٤ - وداخل قلفة لا عسر في فسخها. ٥ - وسرة. ٦ - وثقب غير منضم. ٧ - وداخل المضفور من شعر الرجل مطلقا لا المضفور من شعر المرأة إن سرى الماء في أصوله. ٨ - وبشرة اللحية. ٩ - وبشرة الشارب. ١٠ - والحاجب. ١١ - والفرج الخارج",
+      "turkce_aktarim": "Gusülde on bir şey farzdır: ağız, burun, bedeni bir kez yıkamak ve bunun ayrıntıları.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "nur-teyemmum-sart",
+      "eser": "nurul-izah",
+      "yer": "s. 32",
+      "url": "https://shamela.ws/book/12117/37",
+      "ozgun_metin": "يصح التيمم بشروط ثمانية: الأول: النية",
+      "turkce_aktarim": "Teyemmüm sekiz şartla geçerli olur; ilki niyettir.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "nur-teyemmum-rukun",
+      "eser": "nurul-izah",
+      "yer": "s. 33",
+      "url": "https://shamela.ws/book/12117/38",
+      "ozgun_metin": "السادس: أن يكون بضربتين بباطن الكفين […] وركناه مسح اليدين والوجه",
+      "turkce_aktarim": "İki vuruş şarttır; rüknü ise kolları ve yüzü mesh etmektir.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "nur-yirmi-yedi",
+      "eser": "nurul-izah",
+      "yer": "s. 50-51",
+      "url": "https://shamela.ws/book/12117/58",
+      "ozgun_metin": "لابد لصحة الصلاة من سبعة وعشرين شيئا: ١ - الطهارة من الحدث […] وستر العورة […] واستقبال القبلة […] والوقت. ٨ - واعتقاد دخوله. ٩ - والنية […] والتحريمة […] والقيام في غير النفل. ١٥ - والقراءة",
+      "turkce_aktarim": "Namazın geçerli olması için yirmi yedi şey gerekir: hadesten temizlik, örtünme, kıble, vakit, niyet, iftitah tekbiri, kıyam, kıraat…",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "nur-dort-rukun",
+      "eser": "nurul-izah",
+      "yer": "s. 52",
+      "url": "https://shamela.ws/book/12117/60",
+      "ozgun_metin": "والأركان من المذكورات أربعة: ١ - القيام. ٢ - والقراءة. ٣- والركوع. ٤ - والسجود. وقيل: القعود الأخير مقدار التشهد",
+      "turkce_aktarim": "Bunların dördü rükündür: kıyam, kıraat, rükû, secde. Son oturuşun da rükün olduğu söylenmiştir.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-iman",
+      "eser": "ibn-kesir",
+      "yer": "c. 1, s. 736",
+      "url": "https://shamela.ws/book/8473/785",
+      "ozgun_metin": "فالمؤمنون يؤمنون بأن الله واحد أحد، فرد صمد، لا إله غيره، ولا رب سواه. ويصدقون بجميع الأنبياء والرسل والكتب المنزلة من السماء على عباد الله المرسلين والأنبياء",
+      "turkce_aktarim": "Müminler Allah’ın bir olduğuna inanır; bütün peygamberleri ve indirilen kitapları doğrular.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "ibn-kesir-136",
+      "eser": "ibn-kesir",
+      "yer": "c. 2, s. 434",
+      "url": "https://shamela.ws/book/8473/1216",
+      "ozgun_metin": "يأمر الله تعالى عباده المؤمنين بالدخول في جميع شرائع الإيمان وشعبه وأركانه ودعائمه، وليس هذا من باب تحصيل الحاصل، بل من باب تكميل الكامل وتقريره وتثبيته والاستمرار عليه",
+      "turkce_aktarim": "Allah müminlere imanın bütün esaslarını benimsemeyi ve bunda sebat etmeyi emreder.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": ""
+    },
+    {
+      "id": "fikhul-ekber-alti",
+      "eser": "el-fikhul-ekber",
+      "yer": "s. 5-9",
+      "url": "https://shamela.ws/book/6388/1",
+      "ozgun_metin": "أصل التَّوْحِيد وَمَا يَصح الِاعْتِقَاد عَلَيْهِ يجب ان يَقُول آمَنت بِاللَّه […] وَمَلَائِكَته وَكتبه وَرُسُله […] والبعث بعد الْمَوْت وَالْقدر خَيره وشره من الله تَعَالَى",
+      "turkce_aktarim": "İnancın temeli: “Allah’a, meleklerine, kitaplarına, peygamberlerine, öldükten sonra dirilmeye, kaderin iyisi ve kötüsüyle Allah’tan olduğuna inandım” demek.",
+      "dogrulama": "sayfadan betikle kopyalandı",
+      "notlar": "Metin Shamela’da dört kısa sayfaya bölünmüştür (book/6388/1-4); eser Ebû Hanîfe’ye nispet edilir."
+    },
+    {
+      "id": "sengun-tanim",
+      "eser": "sengun-otuz-iki-farz-2018",
+      "yer": "s. 9",
+      "url": "https://dergipark.org.tr/tr/download/article-file/593607",
+      "ozgun_metin": "Otuz iki farz; İslâm’ın beş şartı, îmânın altı şartı, namazın on iki farzı, abdestin dört farzı, guslün üç ve teyemmümün iki farzından oluşmaktadır.",
+      "turkce_aktarim": "",
+      "dogrulama": "PDF metninden betikle kopyalandı",
+      "notlar": "",
+      "dil": "tr"
+    },
+    {
+      "id": "sengun-mechul",
+      "eser": "sengun-otuz-iki-farz-2018",
+      "yer": "s. 10",
+      "url": "https://dergipark.org.tr/tr/download/article-file/593607",
+      "ozgun_metin": "Otuz iki ve elli dört farz meselesinin tarih içerisinde nasıl ve kim tarafından sistemleştirildiği meçhulümüzdür.",
+      "turkce_aktarim": "",
+      "dogrulama": "PDF metninden betikle kopyalandı",
+      "notlar": "",
+      "dil": "tr"
+    },
+    {
+      "id": "sengun-ezber",
+      "eser": "sengun-otuz-iki-farz-2018",
+      "yer": "s. 7",
+      "url": "https://dergipark.org.tr/tr/download/article-file/593607",
+      "ozgun_metin": "İslâm’ın şer’î, fıkhî ve ahlâkî esaslarını, birer spot cümle hâline getirme ve böylece ezberlenmesini ve zihinlere yerleşmesini kolaylaştırma düşüncesiyle kaleme alınmış olan otuz iki ve elli dört farza dair eserlerin sayısı bir hayli fazladır.",
+      "turkce_aktarim": "",
+      "dogrulama": "PDF metninden betikle kopyalandı",
+      "notlar": "",
+      "dil": "tr"
+    },
+    {
+      "id": "sengun-54",
+      "eser": "sengun-otuz-iki-farz-2018",
+      "yer": "s. 9",
+      "url": "https://dergipark.org.tr/tr/download/article-file/593607",
+      "ozgun_metin": "elli dört farz ise; yine temelleri Kur’ân-ı Kerîm ve sahîh hadîslere dayanan, Kur’ân âyetlerinden iktibas yöntemiyle düsturlaştırılan ve dinî- ahlâkî yönü daha ön planda olan esaslardır.",
+      "turkce_aktarim": "",
+      "dogrulama": "PDF metninden betikle kopyalandı",
+      "notlar": "",
+      "dil": "tr"
+    },
+    {
+      "id": "sengun-evlilik",
+      "eser": "sengun-otuz-iki-farz-2018",
+      "yer": "s. 7",
+      "url": "https://dergipark.org.tr/tr/download/article-file/593607",
+      "ozgun_metin": "bir zamanlar evlenecek erkeklere saydırılmadan kendisine kız verilmeyecek derecede önemli olan",
+      "turkce_aktarim": "",
+      "dogrulama": "PDF metninden betikle kopyalandı",
+      "notlar": "",
+      "dil": "tr"
+    },
+    {
+      "id": "kablander-genel",
+      "eser": "kablander-elli-dort-farz-2024",
+      "yer": "s. 384",
+      "url": "https://dergipark.org.tr/tr/download/article-file/3890692",
+      "ozgun_metin": "İslâm geleneğinde bir Müslümanın inanması ve bilmesi/amel etmesi istenen emirler (farzlar) genel olarak “otuz iki farz” ve “elli dört farz” adı altında sıralanmış ve bunlar bazen müstakil el kitabı şeklinde de hazırlanmıştır",
+      "turkce_aktarim": "",
+      "dogrulama": "PDF metninden betikle kopyalandı",
+      "notlar": "",
+      "dil": "tr"
+    },
+    {
+      "id": "kablander-hasan",
+      "eser": "kablander-elli-dort-farz-2024",
+      "yer": "s. 384",
+      "url": "https://dergipark.org.tr/tr/download/article-file/3890692",
+      "ozgun_metin": "Hasan-ı Basrî’den rivayetle oluşturulan Elli Dört Farz’ı onun kaleminden çıkmış telif bir eser olarak görmek yerine, talebelerine naklettiği ve onların da bunu tedvin etmek suretiyle oluşturdukları bir tasnif olarak değerlendirmenin daha doğru bir görüş olacağıdır",
+      "turkce_aktarim": "",
+      "dogrulama": "PDF metninden betikle kopyalandı",
+      "notlar": "",
+      "dil": "tr"
+    },
+    {
+      "id": "arpagus-kolay",
+      "eser": "arpagus-ilmihal-2002",
+      "yer": "s. 40",
+      "url": "https://dergipark.org.tr/tr/download/article-file/162631",
+      "ozgun_metin": "otuz iki farz ile elli dört farz isimleri altında öğrenmeyi kolaylaştıracak şekilde formüle etmiş",
+      "turkce_aktarim": "",
+      "dogrulama": "PDF metninden betikle kopyalandı",
+      "notlar": "",
+      "dil": "tr"
+    }
+  ],
+  "bulunamayanlar": [
+    "TDV İslâm Ansiklopedisi: site otomatik isteği engelliyor (403), açılmadı.",
+    "32’li sayımı ilk kimin yaptığı: Şengün 2018 bilinmediğini söylüyor."
+  ]
+}

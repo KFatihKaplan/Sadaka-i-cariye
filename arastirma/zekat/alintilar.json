@@ -1,0 +1,634 @@
+{
+ "kayitlar": [
+  {
+   "id": "hid-farz",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 95",
+   "url": "https://shamela.ws/book/11820/133",
+   "dil": "ar",
+   "ozgun_metin": "الزكاة واجبة على الحر العاقل البالغ المسلم إذا ملك نصابا ملكا تاما وحال عليه الحول\" أما الوجوب فلقوله تعالى: ﴿وَآتُوا الزَّكَاةَ﴾ [البقرة: ٤٣] ولقوله ﷺ \"أدوا زكاة أموالكم\" وعليه إجماع الأمة",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-havl",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 95",
+   "url": "https://shamela.ws/book/11820/133",
+   "dil": "ar",
+   "ozgun_metin": "ولا بد من الحول لأنه لا بد من مدة يتحقق فيها النماء وقدرها الشرع بالحول لقوله ﷺ \"لا زكاة في مال حتى يحول عليه الحول",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-borc",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 95",
+   "url": "https://shamela.ws/book/11820/133",
+   "dil": "ar",
+   "ozgun_metin": "ومن كان عليه دين يحيط بماله فلا زكاة عليه […] وإن كان ماله أكثر من دينه زكى الفاضل إذا بلغ نصابا\" لفراغه عن الحاجة",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-havaic",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 96",
+   "url": "https://shamela.ws/book/11820/134",
+   "dil": "ar",
+   "ozgun_metin": "وليس في دور السكنى وثياب البدن وأثاث المنازل ودواب الركوب وعبيد الخدمة وسلاح الاستعمال زكاة\" لأنها مشغولة بالحاجة الأصلية وليست بنامية أيضا وعلى هذا كتب العلم لأهلها وآلات المحترفين لما قلنا",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-alacak",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 96",
+   "url": "https://shamela.ws/book/11820/134",
+   "dil": "ar",
+   "ozgun_metin": "ولو كان الدين على مقر مليء أو معسر تجب الزكاة لإمكان الوصول إليه ابتداء أو بواسطة التحصيل",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-niyet",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 96",
+   "url": "https://shamela.ws/book/11820/134",
+   "dil": "ar",
+   "ozgun_metin": "ولا يجوز أداء الزكاة إلا بنية مقارنة للأداء أو مقارنة لعزل مقدار الواجب\" لأن الزكاة عبادة فكان من شرطها النية",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-mustefad",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 100",
+   "url": "https://shamela.ws/book/11820/143",
+   "dil": "ar",
+   "ozgun_metin": "ومن كان له نصاب فاستفاد في أثناء الحول من جنسه ضمه إليه وزكاه به",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-gumus",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 102",
+   "url": "https://shamela.ws/book/11820/145",
+   "dil": "ar",
+   "ozgun_metin": "ليس فيما دون مائتي درهم صدقة\" لقوله ﵊ \"ليس فيما دون خمس أواق صدقة\" والأوقية أربعون درهما \"فإذا كانت مائتين وحال عليها الحول ففيها خمسة دراهم\" لأنه ﵊ كتب إلى معاذ ﵁ \"أن خذ من كل مائتي درهم خمسة دراهم ومن كل عشرين مثقالا من ذهب نصف مثقال",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-altin",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 102",
+   "url": "https://shamela.ws/book/11820/146",
+   "dil": "ar",
+   "ozgun_metin": "ليس فيما دون عشرين مثقالا من الذهب صدقة فإذا كانت عشرين مثقالا ففيها نصف مثقال\" لما روينا",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-taki",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 103",
+   "url": "https://shamela.ws/book/11820/147",
+   "dil": "ar",
+   "ozgun_metin": "وفي تبر الذهب والفضة وحليهما وأوانيهما الزكاة\" وقال الشافعي ﵀ لا تجب في حلي النساء وخاتم الفضة للرجال لأنه مبتذل في مباح فشابه ثياب البذلة ولنا أن السبب مال نام ودليل النماء موجود وهو الإعداد للتجارة خلقة والدليل هو المعتبر بخلاف الثياب",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-ticaret",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 103",
+   "url": "https://shamela.ws/book/11820/148",
+   "dil": "ar",
+   "ozgun_metin": "الزكاة واجبة في عروض التجارة كائنة ما كانت إذا بلغت قيمتها نصابا من الورق أو الذهب",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-enfa",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 103",
+   "url": "https://shamela.ws/book/11820/148",
+   "dil": "ar",
+   "ozgun_metin": "يقومها بما هو أنفع للمساكين\" احتياطا لحق الفقراء قال ﵁ وهذا رواية عن أبي حنيفة ﵀ وفي الأصل خيره لأن الثمنين في تقدير قيم الأشياء بهما سواء وتفسير الأنفع أن يقومها بما يبلغ نصابا",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-ikiuc",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 103",
+   "url": "https://shamela.ws/book/11820/148",
+   "dil": "ar",
+   "ozgun_metin": "وإذا كان النصاب كاملا في طرفي الحول فنقصانه فيما بين ذلك لا يسقط الزكاة […] بخلاف ما لو هلك الكل حيث يبطل حكم الحول",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-ekle",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 103",
+   "url": "https://shamela.ws/book/11820/148",
+   "dil": "ar",
+   "ozgun_metin": "وتضم قيمة العروض إلى الذهب والفضة حتى يتم النصاب\" لأن الوجوب في الكل باعتبار التجارة وإن افترقت جهة الإعداد \"ويضم الذهب إلى الفضة\" للمجانسة من حيث الثمنية",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-sekiz",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 110",
+   "url": "https://shamela.ws/book/11820/159",
+   "dil": "ar",
+   "ozgun_metin": "الأصل فيه قوله تعالى: ﴿إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاءِ وَالْمَسَاكِينِ﴾ [التوبة: ٦٠] الآية فهذه ثمانية أصناف وقد سقط منها المؤلفة قلوبهم لأن الله تعالى أعز الإسلام وأغنى عنهم",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-cami",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 111",
+   "url": "https://shamela.ws/book/11820/160",
+   "dil": "ar",
+   "ozgun_metin": "ولا يبنى بها مسجد ولا يكفن بها ميت\" لانعدام التمليك وهو الركن",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-usul",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 111",
+   "url": "https://shamela.ws/book/11820/160",
+   "dil": "ar",
+   "ozgun_metin": "ولا يدفع المزكي زكاته إلى أبيه وجده وإن علا ولا إلى ولده وولد ولده وإن سفل\" لأن منافع الأملاك بينهم متصلة […] ولا إلى امرأته\" للاشتراك في المنافع عادة \"ولا تدفع المرأة إلى زوجها\" عند أبي حنيفة ﵀ لما ذكرنا. وقالا: تدفع إليه",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-tek-sinif",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 111",
+   "url": "https://shamela.ws/book/11820/160",
+   "dil": "ar",
+   "ozgun_metin": "فهذه جهات الزكاة فللمالك أن يدفع إلى كل واحد منهم وله أن يقتصر على صنف واحد",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-zengin",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 112",
+   "url": "https://shamela.ws/book/11820/161",
+   "dil": "ar",
+   "ozgun_metin": "ولا يجوز دفع الزكاة إلى من يملك نصابا من أي مال كان\" لأن الغني الشرعي مقدر به والشرط أن يكون فاضلا عن الحاجة الأصلية وإنما النماء شرط الوجوب",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-erken",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 101",
+   "url": "https://shamela.ws/book/11820/144",
+   "dil": "ar",
+   "ozgun_metin": "وإن قدم الزكاة على الحول وهو مالك للنصاب جاز\" لأنه أدى بعد سبب الوجوب",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-gayrimuslim",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 111",
+   "url": "https://shamela.ws/book/11820/160",
+   "dil": "ar",
+   "ozgun_metin": "ولا يجوز أن يدفع الزكاة إلى ذمي\" لقوله ﵊ لمعاذ ﵁ \"خذها من أغنيائهم وردها في فقرائهم\". قال: \"ويدفع\" إليه \"ما سوى ذلك من الصدقة",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-tek-kisi",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 112",
+   "url": "https://shamela.ws/book/11820/161",
+   "dil": "ar",
+   "ozgun_metin": "ويكره أن يدفع إلى واحد مائتي درهم فصاعدا وإن دفع جاز",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hid-akraba",
+   "eser": "el-hidaye",
+   "cilt_sayfa": "c. 1, s. 112-113",
+   "url": "https://shamela.ws/book/11820/161",
+   "dil": "ar",
+   "ozgun_metin": "ويكره نقل الزكاة من بلد إلى بلد\" وإنما يفرق صدقة كل فريق فيهم لما روينا من حديث معاذ رضي الله تعالى عنه وفيه رعاية حق الجوار \"إلا أن ينقلها الإنسان إلى قرابته",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-beden-sukru",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 11",
+   "url": "https://shamela.ws/book/8183/334",
+   "dil": "ar",
+   "ozgun_metin": "فَكَانَ شُكْرُهَا شُكْرَ نِعْمَةِ الْبَدَنِ وَهِيَ الْعِبَادَاتُ الْبَدَنِيَّةُ مِنْ الصَّلَاةِ وَالصَّوْمِ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-delil",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 2",
+   "url": "https://shamela.ws/book/8183/325",
+   "dil": "ar",
+   "ozgun_metin": "فَالدَّلِيلُ عَلَى فَرْضِيَّتِهَا الْكِتَابُ، وَالسُّنَّةُ، وَالْإِجْمَاعُ، وَالْمَعْقُولُ الْكِتَابُ فَقَوْلُهُ تَعَالَى ﴿وَآتُوا الزَّكَاةَ﴾ [البقرة: ٤٣] ، وَقَوْلُهُ ﷿ ﴿خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِمْ بِهَا﴾ [التوبة: ١٠٣] وَقَوْلُهُ ﷿ ﴿وَالَّذِينَ فِي أَمْوَالِهِمْ حَقٌّ مَعْلُومٌ﴾ [المعارج: ٢٤] ﴿لِلسَّائِلِ وَالْمَحْرُومِ﴾ [المعارج: ٢٥] وَالْحَقُّ الْمَعْلُومُ هُوَ الزَّكَاةُ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-kenz",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 2",
+   "url": "https://shamela.ws/book/8183/325",
+   "dil": "ar",
+   "ozgun_metin": "فَكُلُّ مَالٍ لَمْ تُؤَدَّ زَكَاتُهُ فَهُوَ كَنْزٌ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-icma",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 3",
+   "url": "https://shamela.ws/book/8183/326",
+   "dil": "ar",
+   "ozgun_metin": "وَأَمَّا الْإِجْمَاعُ فَلِأَنَّ الْأُمَّةَ أَجْمَعَتْ عَلَى فَرْضِيَّتِهَا",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-hikmet-zayif",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 3",
+   "url": "https://shamela.ws/book/8183/326",
+   "dil": "ar",
+   "ozgun_metin": "أَنَّ أَدَاءَ الزَّكَاةِ مِنْ بَابِ إعَانَةِ الضَّعِيفِ وَإِغَاثَةِ اللَّهِيفِ وَإِقْدَارِ الْعَاجِزِ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-hikmet-nefs",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 3",
+   "url": "https://shamela.ws/book/8183/326",
+   "dil": "ar",
+   "ozgun_metin": "أَنَّ الزَّكَاةَ تُطَهِّرُ نَفْسَ الْمُؤَدِّي عَنْ أَنْجَاسِ الذُّنُوبِ. وَتُزَكِّي أَخْلَاقَهُ بِتَخَلُّقِ الْجُودُ وَالْكَرَمِ وَتَرْكِ الشُّحِّ وَالضَّنِّ إذْ الْأَنْفُسُ مَجْبُولَةٌ عَلَى الضَّنِّ بِالْمَالِ فَتَتَعَوَّدُ السَّمَاحَةَ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-hikmet-sukur",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 3",
+   "url": "https://shamela.ws/book/8183/326",
+   "dil": "ar",
+   "ozgun_metin": "وَأَدَاءُ الزَّكَاةِ إلَى الْفَقِيرِ مِنْ بَابِ شُكْرِ النِّعْمَةِ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-borc",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 6",
+   "url": "https://shamela.ws/book/8183/329",
+   "dil": "ar",
+   "ozgun_metin": "أَنْ لَا يَكُونَ عَلَيْهِ دَيْنٌ مُطَالَبٌ بِهِ مِنْ جِهَةِ الْعِبَادِ عِنْدَنَا فَإِنْ كَانَ فَإِنَّهُ يَمْنَعُ وُجُوبَ الزَّكَاةِ بِقَدْرِهِ حَالًّا كَانَ أَوْ مُؤَجَّلًا",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-osman",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 6",
+   "url": "https://shamela.ws/book/8183/329",
+   "dil": "ar",
+   "ozgun_metin": "فَمَنْ كَانَ لَهُ مَالٌ وَعَلَيْهِ دَيْنٌ فَلْيَحْسِبْ مَالَهُ بِمَا عَلَيْهِ ثُمَّ لِيُزَكِّ بَقِيَّةَ مَالِهِ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-nami",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 11",
+   "url": "https://shamela.ws/book/8183/334",
+   "dil": "ar",
+   "ozgun_metin": "كَوْنُ الْمَالِ نَامِيًا؛ لِأَنَّ مَعْنَى الزَّكَاةِ وَهُوَ النَّمَاءُ لَا يَحْصُلُ إلَّا مِنْ الْمَالِ النَّامِي وَلَسْنَا نَعْنِي بِهِ حَقِيقَةَ النَّمَاءِ؛ لِأَنَّ ذَلِكَ غَيْرُ مُعْتَبَرٍ وَإِنَّمَا نَعْنِي بِهِ كَوْنَ الْمَالِ مُعَدًّا لِلِاسْتِنْمَاءِ بِالتِّجَارَةِ أَوْ بِالْإِسَامَةِ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-havaic",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 11",
+   "url": "https://shamela.ws/book/8183/334",
+   "dil": "ar",
+   "ozgun_metin": "كَوْنُ الْمَالِ فَاضِلًا عَنْ الْحَاجَةِ الْأَصْلِيَّةِ؛ لِأَنَّ بِهِ يَتَحَقَّقُ الْغِنَى وَمَعْنَى النَّعْمَةِ وَهُوَ التَّنَعُّمُ وَبِهِ يَحْصُلُ الْأَدَاءُ عَنْ طِيبِ النَّفْسِ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-para",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 11",
+   "url": "https://shamela.ws/book/8183/334",
+   "dil": "ar",
+   "ozgun_metin": "الْإِعْدَادَ لِلتِّجَارَةِ فِي الْأَثْمَانِ الْمُطْلَقَةِ مِنْ الذَّهَبِ وَالْفِضَّةِ ثَابِتٌ بِأَصْلِ الْخِلْقَةِ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-taki",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 17",
+   "url": "https://shamela.ws/book/8183/340",
+   "dil": "ar",
+   "ozgun_metin": "وَلِأَنَّ الْحُلِيَّ مَالٌ فَاضِلٌ عَنْ الْحَاجَةِ الْأَصْلِيَّةِ إذْ الْإِعْدَادُ لِلتَّجَمُّلِ وَالتَّزَيُّنِ دَلِيلُ الْفَضْلِ عَنْ الْحَاجَةِ الْأَصْلِيَّةِ فَكَانَ نِعْمَةً لِحُصُولِ التَّنَعُّمِ بِهِ فَيَلْزَمُهُ شُكْرُهَا بِإِخْرَاجِ جُزْءٍ مِنْهَا لِلْفُقَرَاءِ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-taki-karsi",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 17",
+   "url": "https://shamela.ws/book/8183/340",
+   "dil": "ar",
+   "ozgun_metin": "لَمْ يَصِحَّ لِأَحَدٍ شَيْءٌ فِي بَابِ الْحُلِيِّ عَنْ رَسُولِ اللَّهِ ﷺ وَالْمَرْوِيُّ عَنْ ابْنِ عُمَرَ مُعَارَضٌ بِالْمَرْوِيِّ عَنْهُ أَيْضًا أَنَّهُ زَكَّى حُلِيَّ بَنَاتِهِ وَنِسَائِهِ عَلَى أَنَّ الْمَسْأَلَةَ مُخْتَلِفَةٌ بَيْنَ الصَّحَابَةِ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-gumus-oran",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 18",
+   "url": "https://shamela.ws/book/8183/341",
+   "dil": "ar",
+   "ozgun_metin": "وَأَمَّا مِقْدَارُ الْوَاجِبِ فِيهَا فَرُبُعُ الْعُشْرِ وَهُوَ خَمْسَةٌ مِنْ مِائَتَيْنِ؛ لِلْأَحَادِيثِ الَّتِي رَوَيْنَا إذْ الْمَقَادِيرُ لَا تُعْرَفُ إلَّا تَوْقِيفًا",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-altin",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 18",
+   "url": "https://shamela.ws/book/8183/341",
+   "dil": "ar",
+   "ozgun_metin": "فَأَمَّا إذَا كَانَ لَهُ ذَهَبٌ مُفْرَدٌ فَلَا شَيْءَ فِيهِ حَتَّى يَبْلُغَ عِشْرِينَ مِثْقَالًا فَإِذَا بَلَغَ عِشْرِينَ مِثْقَالًا فَفِيهِ نِصْفُ مِثْقَالٍ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-ticaret",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 20",
+   "url": "https://shamela.ws/book/8183/343",
+   "dil": "ar",
+   "ozgun_metin": "وَأَمَّا أَمْوَالُ التِّجَارَةِ فَتَقْدِيرُ النِّصَابِ فِيهَا بِقِيمَتِهَا مِنْ الدَّنَانِيرِ وَالدَّرَاهِمِ فَلَا شَيْءَ فِيهَا مَا لَمْ تَبْلُغْ قِيمَتُهَا مِائَتَيْ دِرْهَمٍ أَوْ عِشْرِينَ مِثْقَالًا مِنْ ذَهَبٍ فَتَجِبُ فِيهَا الزَّكَاةُ، وَهَذَا قَوْلُ عَامَّةِ الْعُلَمَاءِ، وَقَالَ أَصْحَابُ الظَّوَاهِرِ: وَلَا زَكَاةَ فِيهَا أَصْلًا",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "bed-olcu",
+   "eser": "bedaius-sanai",
+   "cilt_sayfa": "c. 2, s. 21",
+   "url": "https://shamela.ws/book/8183/344",
+   "dil": "ar",
+   "ozgun_metin": "أَنَّهُ يُقَوِّمُهَا بِأَنْفَعِ النَّقْدَيْنِ لِلْفُقَرَاءِ […] وَعَنْ أَبِي يُوسُفَ أَنَّهُ يُقَوِّمُهَا بِمَا اشْتَرَاهَا بِهِ فَإِنْ اشْتَرَاهَا بِالدَّرَاهِمِ […] وَعِنْدَ مُحَمَّدٍ يُقَوِّمُهَا بِالنَّقْدِ الْغَالِبِ عَلَى كُلِّ حَالٍ وَذَكَرَ فِي كِتَابِ الزَّكَاةِ أَنَّهُ يُقَوِّمُهَا يَوْمَ حَالَ الْحَوْلُ إنْ شَاءَ بِالدَّرَاهِمِ وَإِنْ شَاءَ بِالدَّنَانِيرِ",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "icma-nisap",
+   "eser": "el-icma",
+   "cilt_sayfa": "s. 46, madde 98-99",
+   "url": "https://shamela.ws/book/12445/44",
+   "dil": "ar",
+   "ozgun_metin": "وأجمعوا أن في مائتي درهم خمسة دراهم (٦). ٩٩ - وأجمعوا على أن الذهب إذا كان عشرين مثقالا قيمتها مائتا درهم أن الزكاة تجب فيه",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "icma-havl",
+   "eser": "el-icma",
+   "cilt_sayfa": "s. 47, madde 103",
+   "url": "https://shamela.ws/book/12445/45",
+   "dil": "ar",
+   "ozgun_metin": "وأجمعوا على أن المال إذا حال عليه الحول أن الزكاة تجب فيه",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "icma-ticaret",
+   "eser": "el-icma",
+   "cilt_sayfa": "s. 48, madde 115",
+   "url": "https://shamela.ws/book/12445/46",
+   "dil": "ar",
+   "ozgun_metin": "وأجمعوا على أن في العروض التي تدار للتجارة الزكاة إذا حال عليها الحول",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "para-kisa",
+   "eser": "diyk-zekat-fetvalari",
+   "cilt_sayfa": "“Paraların ve ticaret mallarının nisabında ölçü alınacak altının ayarı ne olmalıdır?”, 31.08.2022",
+   "url": "https://kurul.diyanet.gov.tr/tr/fetva/paralarin-ve-ticaret-mallarinin-nisabinda-olcu-alinacak/0193c42d-a386-73f7-24dc-00d42e692045",
+   "dil": "tr",
+   "ozgun_metin": "Günümüzde tedavüldeki para, ticaret eşyası ve kıymetli evrak tek başına veya birlikte 24 ayardan 80,18 gram altın değerine ulaştığında kırkta bir (yüzde 2,5) oranında zekât verilmesi gerekir. Kurul, gümüşün aşırı değer kaybı sebebiyle nisapta yalnızca altını ölçü almaktadır.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "altin-ayar",
+   "eser": "diyk-zekat-fetvalari",
+   "cilt_sayfa": "“Altının nisabı ve birbirinden farklı ayarlardaki altınların zekâtında hangi ölçü esas alınır?”, 31.08.2022",
+   "url": "https://kurul.diyanet.gov.tr/tr/fetva/altinin-nisabi-ve-birbirinden-farkli-ayarlardaki-altinlarin/0193c42d-a374-7008-53e8-21cae4812f96",
+   "dil": "tr",
+   "ozgun_metin": "farklı ayarlardaki altınlar bir arada bulunduğunda bunların toplam değeri 24 ayardan 80,18 gram altın değerine ulaştığında kırkta bir (% 2,5) oranında zekât verilmesi gerekir.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "altin-hanefi",
+   "eser": "diyk-zekat-fetvalari",
+   "cilt_sayfa": "“Altının nisabı ve birbirinden farklı ayarlardaki altınların zekâtında hangi ölçü esas alınır?”, 31.08.2022",
+   "url": "https://kurul.diyanet.gov.tr/tr/fetva/altinin-nisabi-ve-birbirinden-farkli-ayarlardaki-altinlarin/0193c42d-a374-7008-53e8-21cae4812f96",
+   "dil": "tr",
+   "ozgun_metin": "Günümüzde Hanefî mezhebine uyarak hareket etmek isteyenlerin, sahip oldukları altınların ayarları ve kıymetlerine bakmaksızın toplam ağırlıkları 80,18 gram (20 miskal) ağırlığına ulaştığında zekât vermeleri mümkündür.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "gumus",
+   "eser": "diyk-zekat-fetvalari",
+   "cilt_sayfa": "“Gümüşün zekât nisabı nedir?”, 07.09.2022",
+   "url": "https://kurul.diyanet.gov.tr/tr/fetva/gumusun-zekat-nisabi-nedir/9c22f45d-4481-4f4b-0859-08dd1c135351",
+   "dil": "tr",
+   "ozgun_metin": "Gümüşün zekât nisabında da altın ve ticaret malı durumundaki tüm mallarda olduğu gibi 24 ayardan 80,18 gram altın değeri ölçü alınır.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "maas",
+   "eser": "diyk-zekat-fetvalari",
+   "cilt_sayfa": "“Maaş ve ücret gibi gelirlerin zekâtı nasıl hesaplanır ve ne zaman verilir?”, 26.11.2025",
+   "url": "https://kurul.diyanet.gov.tr/tr/fetva/maas-ve-ucret-gibi-gelirlerin-zekati-nasil-hesaplanir-ve-ne/019b7485-db53-7b9e-969c-c981d3fb6081",
+   "dil": "tr",
+   "ozgun_metin": "Nisaba ulaştığı gün zekât yılı başlar; bir kameri yıl sonunda nisap duruyorsa malın kırkta biri (% 2,5) verilir.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hikmet-toplum",
+   "eser": "diyk-zekat-fetvalari",
+   "cilt_sayfa": "“Zekâtın farz kılınmasındaki hikmetler nelerdir?”, 15.03.2023",
+   "url": "https://kurul.diyanet.gov.tr/tr/fetva/zekatin-farz-kilinmasindaki-hikmetler-nelerdir/0e93c1fb-33e9-460e-08a4-08dd1c135351",
+   "dil": "tr",
+   "ozgun_metin": "Zekât sayesinde, toplum olarak elde edilen ve üretilen maddî değerlerin belirli kişilerin ellerinde toplanmasına engel olunur.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-nisap",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 3, soru 1",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Nisap, zekâtla yükümlü olmak için esas alınan zenginlik ölçüsüdür. Bu ölçü, altında 20 miskal (80.18 gr), devede 5, sığırda 30, koyun ve keçide 40 adettir.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-sart",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 3, soru 2",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Bir kimseye zekâtın farz olması için o kimsenin müslüman, akıl sağlığı yerinde, ergenlik çağına gelmiş ve hür olması bir yıllık borcundan ve aslî ihtiyaçlarından fazla hakikaten ya da hükmen artıcı, yani kazanç sağlayıcı nitelikte “nisap miktarı” mala sahip olması gerekir.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-havl",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 3, soru 2",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "üzerinden bir kameri yılın geçmesi ve yılsonunda da nisap miktarını koruması gerekir. Yıl içerisindeki artış ve düşüşlere itibar edilmez.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-temlik",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 3, soru 2",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Yemek hazırlayıp yedirmek gibi ibâha denilen yollarla fakire zekât verilmiş olmaz.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-havaic",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 4, soru 5",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Bunlar, barınma, nafaka (yiyecek, giyecek ve sağlık giderleri), ulaşım, eğitim, ev eşyası, sanat ve mesleğe ait alet ve makineler, kitaplar, güvenlik amacıyla kullanılan aletler ve elektrik, su, yakıt, aidat vb. diğer cari giderler ve bu temel ihtiyaçları karşılamak için ayrılan paradır.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-ticaret",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 5, soru 7",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "satıldığı takdirde elde edilecek kâr dikkate alınmadan sanki malın aynından (bizzat kendisinden) zekât veriyormuş gibi zekâtın verileceği tarihteki maliyet değeri esas alınır.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-taki",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 5, soru 10",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Altın ve gümüşten yapılmış ziynet eşyaları, zekât için gerekli diğer şartları da taşıdığı takdirde Hanefîlere göre zekâta tâbidir.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-borc",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 7, soru 16",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "o zekât yılına ait olan birikmiş borçlar, vadesi o yıl içinde dolmuş veya dolacak olan ve dolayısıyla o zekât yılı içinde hemen ödenmesi gereken borçlar” düşülmelidir. Zira zekât, yıllık bir ibadettir.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-borc-vadeli",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 7, soru 16",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Ancak Hanefîlerden bir kısım âlimlerin görüşüne göre, sadece vadesi gelmiş olarak birikmiş ve alacaklısı tarafından talep edilen borçlar düşülür; henüz ödeme günü gelmemiş olan borçlar düşülmez.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-taki-diger",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 5, soru 10",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Altın ve gümüş dışındaki maden ve taşlardan mamul ziynet eşyası ise zekâta tâbi değildir.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-ayar",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 5, soru 11",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "farklı ayarda da olsa sahip olunan bütün altın çeşitlerinin toplam ağırlıkları 80.18 grama ulaştığında, diğer şartları da taşıması hâlinde zekâta tâbidir.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hi-81",
+   "eser": "hadislerle-islam",
+   "cilt_sayfa": "s. 466",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2025/2/21/48cbe41d-2e3e-41cb-898d-ce5e581f6e1f.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Yirmi dinarın (81 gr. altın)",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-alacak",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 7-8, soru 17",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "İnkâr edilen veya geri alınma ihtimali olmayan alacaklar için, alacaklının her yıl zekât vermesi gerekmez.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-kime",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 11, soru 25",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Fakir ve miskin, temel ihtiyaçları dışında herhangi bir maldan nisab miktarına sahip olmayan kimsedir.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-kurum",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 13, soru 32",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Buna göre hayır kurumu veya sivil toplum kuruluşu, toplayacağı zekâtları Kur’an’da belirlenen yerlere/fakir ve ihtiyaç sahiplerine ulaştırıyorsa aracı konumunda olan bu kuruluşlara zekât emanet edilebilir.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-vergi",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 14, soru 36",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Vergi bir vatandaşlık görevidir; zekât ise dinî bir yükümlülüktür.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-osur",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 9, soru 21",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Kural olarak, sulanması masrafsız olan arazilerden elde edilen ürünün onda biri, masraf edilerek ve emek sarf edilerek sulanan arazilerden elde edilen ürünün ise yirmide biri öşür olarak verilir.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "kit-ramazan",
+   "eser": "diyk-zekat-sss",
+   "cilt_sayfa": "s. 14, soru 38",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Bunun için belli bir kamerî ayı veya Ramazan’ı beklemeye gerek yoktur.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hi-gumus",
+   "eser": "hadislerle-islam",
+   "cilt_sayfa": "s. 465",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2025/2/21/48cbe41d-2e3e-41cb-898d-ce5e581f6e1f.pdf",
+   "dil": "tr",
+   "ozgun_metin": "Beş ukıyyeden (200 dirhem/561 gr.) az olan gümüşte",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  },
+  {
+   "id": "hi-esas",
+   "eser": "hadislerle-islam",
+   "cilt_sayfa": "s. 470",
+   "url": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2025/2/21/48cbe41d-2e3e-41cb-898d-ce5e581f6e1f.pdf",
+   "dil": "tr",
+   "ozgun_metin": "altının ekonomik değerini koruduğu dikkate alınırsa, zekât verilirken altının esas alınması daha isabetlidir.",
+   "dogrulama": "sayfadan betikle kopyalandı"
+  }
+ ]
+}

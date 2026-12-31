@@ -1,0 +1,10 @@
+# namaz-vakitleri konusunun raporundan arastirma/ibadet-sozluk.mjs ile üretildi.
+terim: "Asr-ı evvel"
+kisaAciklama: "İkindinin ilk başlangıcı: gölgenin, zevâl gölgesi dışında cismin bir boyu kadar uzadığı an. Diyanet takvimi bunu esas alır."
+ornek: "Bir metrelik çubuğun gölgesi, öğlenki kısa gölgesinden bir metre daha uzun olduğunda."
+nerede: "İkindi vakti fetvalarında ve takvim açıklamalarında"
+durum: "incelemede"
+atiflar:
+  - kaynak: "diyk-ikindi-vakti"
+    yer: "Fetva metni"
+    url: "https://fetva.diyanet.gov.tr/tr/fetva/ikindi-namazinin-vakti-ne-zaman-baslar-ve-ne-zaman-sona-erer-/0193c42d-4d7a-7845-4556-cee1e1d23dd6"

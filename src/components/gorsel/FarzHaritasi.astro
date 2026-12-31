@@ -1,6 +1,142 @@
 ---
-// FarzHaritasi: hazırlanıyor (geçici iskelet; asıl bileşen yazılıyor).
-interface Props { veri: unknown; konu: unknown }
-const { veri } = Astro.props;
+// FarzHaritasi: "32 farz"ı altı başlıkta gösterir; bir başlığa dokununca maddeleri ve her maddenin delili açılır.
+// Maddeler, açıklamalar ve deliller konu dosyasından gelir; ayet AyetBlogu, hadis HadisKarti ile gösterilir.
+import AyetBlogu from '../konu/AyetBlogu.astro';
+import HadisKarti from '../konu/HadisKarti.astro';
+import { hadisGetir, type Konu } from '../../lib/icerik';
+
+interface Kaynak { ad: string; url: string }
+interface Madde {
+  ad: string;
+  aciklama?: string;
+  altGrup?: string;
+  delil?: { tur: 'ayet' | 'hadis' | 'icma'; metin?: string; ayet?: string; hadis?: string; kaynak?: Kaynak };
+}
+interface Veri {
+  aciklama?: string;
+  sayimNotu?: string;
+  gruplar: { kimlik: string; ad: string; maddeler: Madde[] }[];
+}
+interface Props { veri: Veri; konu: Konu }
+const { veri, konu } = Astro.props;
+
+const TUR = { ayet: 'Ayet', hadis: 'Hadis', icma: 'İcma' } as const;
+const toplam = veri.gruplar.reduce((t, g) => t + g.maddeler.length, 0);
+const gruplar = await Promise.all(
+  veri.gruplar.map(async (g) => {
+    const maddeler = await Promise.all(
+      g.maddeler.map(async (m) => ({ ...m, hadisKaydi: m.delil?.hadis ? await hadisGetir({ collection: 'hadisler', id: m.delil.hadis }, konu) : undefined }))
+    );
+    // Alt gruplar (namazın dışındaki ve içindeki farzlar gibi) sırası bozulmadan ayrılır.
+    const altGruplar: { ad?: string; maddeler: typeof maddeler }[] = [];
+    for (const m of maddeler) {
+      const son = altGruplar[altGruplar.length - 1];
+      if (son && son.ad === m.altGrup) son.maddeler.push(m);
+      else altGruplar.push({ ad: m.altGrup, maddeler: [m] });
+    }
+    return { ...g, altGruplar };
+  })
+);
 ---
-<figure class="gorsel"><figcaption>Bu araç hazırlanıyor.</figcaption><pre hidden>{JSON.stringify(veri).length}</pre></figure>
+
+<figure class="gorsel" data-farz-haritasi>
+  <figcaption>{toplam} farz, {veri.gruplar.length} başlık</figcaption>
+  {veri.aciklama && <p class="giris">{veri.aciklama}</p>}
+
+  <ul class="harita">
+    {gruplar.map((g, i) => (
+      <li><a href={`#farz-${g.kimlik}`} data-sekme={g.kimlik} aria-current={i === 0 ? 'true' : undefined}><b>{g.maddeler.length}</b><span>{g.ad}</span></a></li>
+    ))}
+  </ul>
+
+  {gruplar.map((g) => (
+    <section class="grup" id={`farz-${g.kimlik}`} data-grup={g.kimlik} aria-labelledby={`farz-b-${g.kimlik}`} tabindex="-1">
+      <h3 id={`farz-b-${g.kimlik}`}>{g.ad} <small>{g.maddeler.length} madde</small></h3>
+      {g.altGruplar.map((alt) => (
+        <>
+          {alt.ad && <h4>{alt.ad}</h4>}
+          <ol>
+            {alt.maddeler.map((m) => (
+              <li>
+                <strong>{m.ad}</strong>
+                {m.aciklama && <p>{m.aciklama}</p>}
+                {m.delil && (
+                  <div class="delil" data-tur={m.delil.tur}>
+                    <p>
+                      <b>{TUR[m.delil.tur]}</b> {m.delil.metin}
+                      {m.delil.kaynak && <> <a href={m.delil.kaynak.url} rel="noopener external">{m.delil.kaynak.ad}</a></>}
+                    </p>
+                    {m.delil.ayet && (
+                      <details>
+                        <summary>Ayeti göster</summary>
+                        <AyetBlogu ref={m.delil.ayet} />
+                      </details>
+                    )}
+                    {m.hadisKaydi && (
+                      <details>
+                        <summary>Hadisi göster</summary>
+                        <HadisKarti hadis={m.hadisKaydi} />
+                      </details>
+                    )}
+                  </div>
+                )}
+              </li>
+            ))}
+          </ol>
+        </>
+      ))}
+    </section>
+  ))}
+  {veri.sayimNotu && <p class="not">{veri.sayimNotu}</p>}
+</figure>
+
+<style>
+  .gorsel { display: grid; gap: var(--b4); margin: 0; padding: var(--b4); min-width: 0; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge); font-family: var(--yazi-arayuz); }
+  @media (min-width: 640px) { .gorsel { padding: var(--b5); } }
+  figcaption { font: 700 1.15rem var(--yazi-baslik); }
+  .giris { color: var(--metin-soluk); }
+  a { color: var(--vurgu); text-underline-offset: 3px; }
+  .harita { display: grid; gap: var(--b2); grid-template-columns: repeat(auto-fit, minmax(min(100%, 132px), 1fr)); list-style: none; margin: 0; padding: 0; }
+  @media (max-width: 420px) { .harita { grid-template-columns: repeat(2, 1fr); } }
+  .harita a { display: grid; gap: 2px; align-content: center; height: 100%; padding: var(--b3) var(--b4); min-height: 72px; text-decoration: none; color: var(--metin); background: var(--yuzey); border: 1.5px solid var(--cizgi); border-radius: var(--yaricap); }
+  .harita b { font: 800 1.5rem/1 var(--yazi-arayuz); color: var(--vurgu); }
+  .harita span { font-size: .88rem; font-weight: 600; }
+  .harita a:hover { border-color: var(--vurgu); }
+  .gorsel[data-js] .harita a[aria-current="true"] { background: var(--vurgu); border-color: var(--vurgu); color: var(--vurgu-metin); }
+  .gorsel[data-js] .harita a[aria-current="true"] b { color: inherit; }
+  .grup { display: grid; gap: var(--b3); padding-top: var(--b4); border-top: 1px solid var(--cizgi); scroll-margin-top: var(--b7); outline: none; }
+  .gorsel[data-js] .grup:not([data-secili]) { display: none; }
+  h3 { font: var(--baslik-agirlik, 700) 1.2rem var(--yazi-baslik); }
+  h3 small { font: 600 .78rem var(--yazi-arayuz); color: var(--metin-soluk); margin-left: var(--b2); }
+  h4 { font: 700 .8rem var(--yazi-arayuz); letter-spacing: .05em; text-transform: uppercase; color: var(--ikincil); margin-top: var(--b2); }
+  ol { display: grid; gap: var(--b3); margin: 0; padding-left: 1.6em; }
+  ol li { padding-left: var(--b1); }
+  ol li::marker { font-weight: 700; color: var(--vurgu); }
+  ol li > * + * { margin-top: var(--b2); }
+  ol li p { font-size: .96rem; }
+  .delil { --d: var(--d-ayet); display: grid; gap: var(--b2); padding: var(--b3) var(--b4); border-left: 3px solid var(--d); background: var(--yuzey-2); border-radius: 0 var(--yaricap) var(--yaricap) 0; }
+  .delil[data-tur="hadis"] { --d: var(--d-hadis); }
+  .delil[data-tur="icma"] { --d: var(--d-icma); }
+  .delil b { margin-right: var(--b2); font-size: .74rem; letter-spacing: .05em; text-transform: uppercase; color: var(--d); }
+  .delil summary { min-height: 40px; display: flex; align-items: center; font-size: .88rem; font-weight: 650; color: var(--vurgu); cursor: pointer; }
+  .delil details[open] > summary { margin-bottom: var(--b2); }
+  .not { padding: var(--b3) var(--b4); border: 1px dashed var(--cizgi); border-radius: var(--yaricap); font-size: .9rem; color: var(--metin-soluk); }
+</style>
+
+<script>
+  // JS varsa yalnız seçilen başlığın maddeleri görünür; yoksa altı başlık alt alta okunur.
+  document.querySelectorAll<HTMLElement>('[data-farz-haritasi]').forEach((kok) => {
+    const sekmeler = [...kok.querySelectorAll<HTMLAnchorElement>('[data-sekme]')];
+    const sec = (kimlik: string, odakla = false) => {
+      for (const a of sekmeler) a.dataset.sekme === kimlik ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+      for (const g of kok.querySelectorAll<HTMLElement>('[data-grup]')) {
+        g.toggleAttribute('data-secili', g.dataset.grup === kimlik);
+        if (odakla && g.dataset.grup === kimlik) g.focus({ preventScroll: true });
+      }
+    };
+    kok.dataset.js = '';
+    const adresteki = sekmeler.find((a) => a.hash === location.hash);
+    sec(adresteki?.dataset.sekme ?? sekmeler[0]?.dataset.sekme ?? '');
+    for (const a of sekmeler) a.addEventListener('click', (e) => { e.preventDefault(); sec(a.dataset.sekme!, true); });
+  });
+</script>

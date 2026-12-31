@@ -1,0 +1,988 @@
+{
+  "kayitlar": [
+    {
+      "id": "ih-sartlar",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 45",
+      "url": "https://shamela.ws/book/1066/41",
+      "ozgun_metin": "وَهِيَ سِتُّ فَرَائِضَ: طَهَارَةُ الْبَدَنِ مِنَ النَّجَاسَتَيْنِ، وَطَهَارَةُ الثَّوْبِ، وَطَهَارَةُ الْمَكَانِ، وَسَتْرُ الْعَوْرَةِ، وَاسْتِقْبَالُ الْقِبْلَةِ، وَالنِّيَّةُ",
+      "turkce_aktarim": "Namazdan önceki altı farz: bedenin, elbisenin ve yerin temizliği, örtünme, kıbleye yönelme, niyet.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-niyet",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 47",
+      "url": "https://shamela.ws/book/1066/43",
+      "ozgun_metin": "وَيَنْوِي الصَّلَاةَ الَّتِي يَدْخُلُ فِيهَا نِيَّةً مُتَّصِلَةً بِالتَّحْرِيمَةِ، وَهِيَ أَنْ يَعْلَمَ بِقَلْبِهِ أَيَّ صَلَاةٍ هِيَ وَلَا مُعْتَبَرَ بِاللِّسَانِ",
+      "turkce_aktarim": "Hangi namazı kıldığını kalbiyle bilir; dille söylemek esas değildir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-niyet-dil",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 48",
+      "url": "https://shamela.ws/book/1066/44",
+      "ozgun_metin": "قَالَ مُحَمَّدُ بْنُ الْحَسَنِ: النِّيَّةُ بِالْقَلْبِ فَرْضٌ، وَذِكْرُهَا بِاللِّسَانِ سُنَّةٌ، وَالْجَمْعُ بَيْنَهُمَا أَفْضَلُ",
+      "turkce_aktarim": "Muhammed b. Hasan: kalple niyet farz, dille anmak sünnettir; ikisini birleştirmek daha iyidir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-niyet-dil",
+      "eser": "merakil-felah",
+      "yer": "s. 84",
+      "url": "https://shamela.ws/book/412/95",
+      "ozgun_metin": "فمن قال من مشايخنا إن التلفظ بالنية سنة لم يرد به سنة النبي صلى الله عليه وسلم بل سنة بعض المشايخ",
+      "turkce_aktarim": "Dille niyete “sünnet” diyenler, Hz. Peygamber'in değil bazı âlimlerin âdetini kasteder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-husu",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 48",
+      "url": "https://shamela.ws/book/1066/44",
+      "ozgun_metin": "وَيَنْبَغِي لِلْمُصَلِّي أَنْ يَخْشَعَ فِي صَلَاتِهِ وَيَكُونَ نَظَرُهُ إِلَى مَوْضِعِ سُجُودِهِ",
+      "turkce_aktarim": "Kılan kişi huşû içinde olmalı, secde edeceği yere bakmalıdır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-tekbir",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 49",
+      "url": "https://shamela.ws/book/1066/45",
+      "ozgun_metin": "وَيَرْفَعُ يَدَيْهِ لِيُحَاذِيَ إِبْهَامَاهُ شَحْمَتَيْ (ف) أُذُنَيْهِ، وَلَا يَرْفَعُهُمَا (ف) فِي تَكْبِيرَةٍ سِوَاهَا",
+      "turkce_aktarim": "Ellerini başparmakları kulak memelerine denk gelecek kadar kaldırır; başka tekbirde kaldırmaz.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-tekbir-anlam",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 48",
+      "url": "https://shamela.ws/book/11820/59",
+      "ozgun_metin": "والأصح أنه يرفع يديه أولا ثم يكبر لأن فعله نفي الكبرياء عن غير الله تعالى والنفي مقدم على الإثبات",
+      "turkce_aktarim": "Önce el kaldırıp sonra tekbir alır; el kaldırmak büyüklüğü Allah'tan başkasından reddetmektir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-farzlar",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 47",
+      "url": "https://shamela.ws/book/11820/58",
+      "ozgun_metin": "فرائض الصلاة ستة: التحريمة\" لقوله تعالى: ﴿وَرَبَّكَ فَكَبِّرْ﴾ [المدثر: ٣] والمراد تكبيرة الافتتاح \"والقيام\" لقوله تعالى: ﴿وَقُومُوا لِلَّهِ قَانِتِينَ﴾ [البقرة: ٢٣٨] \"والقراءة\" لقوله تعالى: ﴿فَاقْرَأُوا مَا تَيَسَّرَ مِنَ الْقُرْآنِ﴾ [المزمل: ٢٠] والركوع والسجود لقوله تعالى: ﴿ارْكَعُوا وَاسْجُدُوا﴾ [الحج: ٧٧] \"والقعدة في آخر الصلاة مقدار التشهد",
+      "turkce_aktarim": "Namazın farzları altıdır: tekbir, kıyam, kıraat, rükû, secde ve sonda teşehhüd kadar oturmak; delilleriyle.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-tekbir-sart",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 48",
+      "url": "https://shamela.ws/book/11820/59",
+      "ozgun_metin": "وهو شرط عندنا خلافا للشافعي",
+      "turkce_aktarim": "Açılış tekbiri bizde (Hanefîlerde) şarttır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-el-baglama",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 49",
+      "url": "https://shamela.ws/book/1066/45",
+      "ozgun_metin": "ثُمَّ يَعْتَمِدُ بِيَمِينِهِ عَلَى رُسْغِ يَسَارِهِ تَحْتَ سُرَّتِهِ",
+      "turkce_aktarim": "Sonra sağ eliyle sol bileğini tutup göbeğinin altında bağlar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-subhaneke",
+      "eser": "merakil-felah",
+      "yer": "s. 105",
+      "url": "https://shamela.ws/book/412/121",
+      "ozgun_metin": "سبحانك اللهم وبحمدك وتبارك اسمك وتعالى جدك ولا إله غيرك",
+      "turkce_aktarim": "Sübhâneke'nin metni.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-subhaneke-anlam",
+      "eser": "merakil-felah",
+      "yer": "s. 105",
+      "url": "https://shamela.ws/book/412/121",
+      "ozgun_metin": "ومعنى سبحانك اللهم وبحمدك نزهتك عن صفات النقص بالتسبيح وأثبت صفات الكمال لذاتك بالتحميد وتبارك أي دام وثبت وتنزه اسمك وتعالى جدك أي ارتفع سلطانك وعظمتك وغناك بمكانتك ولا إله غيرك في الوجود معبود بحق",
+      "turkce_aktarim": "Sübhâneke'nin anlamı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-euzu-besmele",
+      "eser": "merakil-felah",
+      "yer": "s. 105",
+      "url": "https://shamela.ws/book/412/121",
+      "ozgun_metin": "ثم تعوذ للقراءة فيأتي به المسبوق لا المقتدي ويؤخر عن تكبيرات العيدين ثم يسمي سرا ويسمي في كل ركعة قبل الفاتحة فقط",
+      "turkce_aktarim": "Sonra okumak için eûzü çeker; ardından sessizce besmele; besmele her rekâtta yalnız Fâtiha'dan önce.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-kiraat",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 56",
+      "url": "https://shamela.ws/book/1066/52",
+      "ozgun_metin": "وَمِقْدَارُ الْفَرْضِ آيَةٌ فِي كُلِّ رَكْعَةٍ (سم ف) ، وَالْوَاجِبُ الْفَاتِحَةُ وَالسُّورَةُ أَوْ ثَلَاثُ آيَاتٍ",
+      "turkce_aktarim": "Farz olan her rekâtta bir ayettir; vâcip olan Fâtiha ile bir sûre veya üç ayettir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-kiraat-yerleri",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 56",
+      "url": "https://shamela.ws/book/1066/52",
+      "ozgun_metin": "الْقِرَاءَةُ فَرْضٌ فِي رَكْعَتَيْنِ سُنَّةٌ (ف) فِي الْأُخْرَيَيْنِ",
+      "turkce_aktarim": "Kıraat iki rekâtta farz, diğer ikisinde sünnettir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-uzunluk",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 56",
+      "url": "https://shamela.ws/book/1066/52",
+      "ozgun_metin": "وَالسُّنَّةُ أَنْ يُقْرَأَ فِي الْفَجْرِ وَالظُّهْرِ طِوَالُ الْمُفَصَّلِ، وَفِي الْعَصْرِ وَالْعِشَاءِ أَوْسَاطُهُ، وَفِي الْمَغْرِبِ قِصَارُهُ، وَفِي حَالَةِ الضَّرُورَةِ وَالسَّفَرِ يُقْرَأُ بِقَدْرِ الْحَالِ",
+      "turkce_aktarim": "Sünnet olan, sabah ve öğlede mufassalın uzun sûrelerini okumaktır; zorunlulukta ve yolda duruma göre okunur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-sesli",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 50",
+      "url": "https://shamela.ws/book/1066/46",
+      "ozgun_metin": "ثُمَّ إِنْ كَانَ إِمَامًا جَهَرَ بِالْقِرَاءَةِ فِي الْفَجْرِ وَالْأُولَيَيْنِ مِنَ الْمَغْرِبِ وَالْعِشَاءِ وَفِي الْجُمُعَةِ وَالْعِيدَيْنِ، وَإِنْ كَانَ مُنْفَرِدًا إِنْ شَاءَ جَهَرَ وَإِنْ شَاءَ خَافَتَ",
+      "turkce_aktarim": "İmam sabahta sesli okur; tek kılan isterse sesli, isterse sessiz okur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-imama-uyan",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 50",
+      "url": "https://shamela.ws/book/1066/46",
+      "ozgun_metin": "وَإِنْ كَانَ مَأْمُومًا لَا يَقْرَأُ (ف) ، وَإِذَا قَالَ الْإِمَامُ: وَلَا الضَّالِّينَ، قَالَ: آمِينَ، وَيَقُولُهَا الْمَأْمُومُ وَيُخْفِيهَا",
+      "turkce_aktarim": "İmama uyan okumaz; “veleddâllîn”den sonra sessizce âmin der.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-fatiha",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 50",
+      "url": "https://shamela.ws/book/11820/61",
+      "ozgun_metin": "ولنا قوله تعالى: ﴿فَاقْرَأُوا مَا تَيَسَّرَ مِنَ الْقُرْآنِ﴾ [المزمل: ٢٠] والزيادة عليه بخبر الواحد لا تجوز لكنه يوجب العمل فقلنا بوجوبهما",
+      "turkce_aktarim": "Ayet Kur'an'dan kolay geleni emreder; âhâd haber farz ekleyemez ama amel gerektirir. Bu yüzden Fâtiha ve sûre vâciptir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-ruku",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 51",
+      "url": "https://shamela.ws/book/1066/47",
+      "ozgun_metin": "فَإِذَا أَرَادَ الرُّكُوعَ كَبَّرَ وَرَكَعَ، وَوَضَعَ يَدَيْهِ عَلَى رُكْبَتَيْهِ، وَيُفَرِّجُ أَصَابِعَهُ وَيَبْسُطُ ظَهْرَهُ، وَلَا يَرْفَعُ رَأَسَهُ وَلَا يُنَكِّسُهُ، وَيَقُولُ: سُبْحَانَ رَبِّيَ الْعَظِيمِ ثَلَاثًا",
+      "turkce_aktarim": "Rükûda ellerini dizlerine koyar, parmaklarını açar, sırtını düz tutar, üç kez tesbih eder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-ruku-sunnet",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 52",
+      "url": "https://shamela.ws/book/11820/63",
+      "ozgun_metin": "ثم تسبيحات الركوع والسجود سنة",
+      "turkce_aktarim": "Rükû ve secde tesbihleri sünnettir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-dogrulma",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 51",
+      "url": "https://shamela.ws/book/1066/47",
+      "ozgun_metin": "ثُمَّ يَرْفَعُ رَأْسَهُ وَيَقُولُ: سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ، وَيَقُولُ الْمُؤْتَمُّ: رَبَّنَا لَكَ الْحَمْدُ",
+      "turkce_aktarim": "Başını kaldırır ve “semiallâhü limen hamideh” der; imama uyan “rabbenâ leke'l-hamd” der.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-munferid",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 51",
+      "url": "https://shamela.ws/book/11820/62",
+      "ozgun_metin": "والمنفرد يجمع بينهما في الأصح",
+      "turkce_aktarim": "Tek kılan, daha doğru görüşe göre ikisini de söyler.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-secde",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 52",
+      "url": "https://shamela.ws/book/1066/48",
+      "ozgun_metin": "وَيَضَعُ رُكْبَتَيْهِ قَبْلَ يَدَيْهِ، وَيَضَعُ يَدَيْهِ حِذَاءَ أُذُنَيْهِ (زف) ، وَيُبْدِي ضَبْعَيْهِ، وَيُجَافِي بَطْنَهُ عَنْ فَخِذَيْهِ، وَلَا يَفْتَرِشُ ذِرَاعَيْهِ، وَيَقُولُ: سُبْحَانَ رَبِّيَ الْأَعْلَى ثَلَاثًا",
+      "turkce_aktarim": "Secdeye önce dizlerini, sonra ellerini koyarak iner; kollarını yere sermez; üç kez tesbih eder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-secde-burun",
+      "eser": "merakil-felah",
+      "yer": "s. 94",
+      "url": "https://shamela.ws/book/412/107",
+      "ozgun_metin": "ضم الأنف \" أي ما صلب منه \" للجبهة في السجود \" للمواظبة عليه ولا تجوز الصلاة بالاقتصار على الأنف في السجود على الصحيح",
+      "turkce_aktarim": "Secdede burnu alna eklemek vâciptir; yalnız burunla yetinmek doğru görüşe göre caiz değildir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rm-ayak",
+      "eser": "reddul-muhtar",
+      "yer": "c. 1, s. 504",
+      "url": "https://shamela.ws/book/21613/499",
+      "ozgun_metin": "وَقَدَّمْنَا أَنَّ فِي وَضْعِ الْقَدَمِ ثَلَاثَ رِوَايَاتٍ: الْفَرْضِيَّةُ وَالْوُجُوبُ، وَالسُّنِّيَّةُ، وَأَنَّ الْمُرَادَ بِوَضْعِ الْقَدَمِ وَضْعُ أَصَابِعِهَا وَلَوْ وَاحِدَةً، وَأَنَّ الْمَشْهُورَ فِي كُتُبِ الْمَذْهَبِ الرِّوَايَةُ الْأُولَى",
+      "turkce_aktarim": "Secdede ayağı yere koymanın hükmünde üç rivayet vardır; mezhep kitaplarında meşhur olan farz oluşudur, bir parmak bile olsa.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rm-celse",
+      "eser": "reddul-muhtar",
+      "yer": "c. 1, s. 505",
+      "url": "https://shamela.ws/book/21613/500",
+      "ozgun_metin": "وَيَجْلِسُ بَيْنَ السَّجْدَتَيْنِ مُطْمَئِنًّا) لِمَا مَرَّ، وَيَضَعُ يَدَيْهِ عَلَى فَخِذَيْهِ كَالتَّشَهُّدِ مُنْيَةُ الْمُصَلِّي (وَلَيْسَ بَيْنَهُمَا ذِكْرٌ مَسْنُونٌ",
+      "turkce_aktarim": "İki secde arasında sükûnetle oturur, ellerini uyluklarına koyar; arada sünnet bir zikir yoktur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rm-celse-dua",
+      "eser": "reddul-muhtar",
+      "yer": "c. 1, s. 506",
+      "url": "https://shamela.ws/book/21613/501",
+      "ozgun_metin": "وَبَيْنَ السَّجْدَتَيْنِ «اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَعَافِنِي وَاهْدِنِي وَارْزُقْنِي» رَوَاهُ أَبُو دَاوُد، وَحَسَّنَهُ النَّوَوِيُّ وَصَحَّحَهُ الْحَاكِمُ",
+      "turkce_aktarim": "İki secde arasında okunan dua Ebû Dâvûd'da rivayet edilmiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-kalkis",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 52",
+      "url": "https://shamela.ws/book/1066/48",
+      "ozgun_metin": "ثُمَّ يُكَبِّرُ وَيَنْهَضُ (ف) قَائِمًا وَيَفْعَلُ كَذَلِكَ فِي الرَّكْعَةِ الثَّانِيَةِ إِلَّا الِاسْتِفْتَاحَ وَالتَّعَوُّذَ",
+      "turkce_aktarim": "Tekbirle ayağa kalkar; ikinci rekâtı aynı yapar, yalnız Sübhâneke ve eûzü yoktur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-oturus",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 53",
+      "url": "https://shamela.ws/book/1066/49",
+      "ozgun_metin": "فَإِذَا رَفَعَ رَأْسَهُ فِي الرَّكْعَةِ الثَّانِيَةِ مِنَ السَّجْدَةِ الثَّانِيَةِ افْتَرَشَ رِجْلَهُ الْيُسْرَى فَجَلَسَ عَلَيْهَا وَنَصَبَ الْيُمْنَى، وَوَجَّهَ أَصَابِعَهُ نَحْوَ الْقِبْلَةِ، وَوَضَعَ يَدَيْهِ عَلَى فَخِذَيْهِ، وَبَسَطَ أَصَابِعَهُ وَتَشَهَّدَ",
+      "turkce_aktarim": "İkinci rekâtın secdelerinden sonra sol ayağının üstüne oturur, sağını diker, ellerini uyluklarına koyar, teşehhüd okur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-son-oturus",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 54",
+      "url": "https://shamela.ws/book/1066/50",
+      "ozgun_metin": "وَالْقَعْدَةُ الْأَخِيرَةُ فَرْضٌ وَالتَّشَهُّدُ فِيهَا وَاجِبٌ",
+      "turkce_aktarim": "Son oturuş farz, içindeki teşehhüd vâciptir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-oturus-olcu",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 54",
+      "url": "https://shamela.ws/book/1066/50",
+      "ozgun_metin": "وَمِقْدَارُ الْفَرْضِ فِي الْقُعُودِ مِقْدَارُ التَّشَهُّدِ",
+      "turkce_aktarim": "Oturuşta farz olan süre, teşehhüd okuyacak kadardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-salavat",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 54",
+      "url": "https://shamela.ws/book/1066/50",
+      "ozgun_metin": "وَيُصَلِّي عَلَى النَّبِيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - وَيَدْعُو بِمَا شَاءَ مِمَّا يُشْبِهُ أَلْفَاظَ الْقُرْآنِ وَالْأَدْعِيَةِ الْمَأْثُورَةِ",
+      "turkce_aktarim": "Hz. Peygamber'e salavat okur ve Kur'an sözlerine, nakledilen dualara benzeyen dilediği duayı eder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-salavat-sunnet",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 54",
+      "url": "https://shamela.ws/book/1066/50",
+      "ozgun_metin": "(وَيُصَلِّي عَلَى النَّبِيِّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ -) وَهُوَ سُنَّةٌ",
+      "turkce_aktarim": "Salavat sünnettir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-dua",
+      "eser": "merakil-felah",
+      "yer": "s. 101",
+      "url": "https://shamela.ws/book/412/115",
+      "ozgun_metin": "فلا يدعو فيها إلا \"بما يشبه ألفاظ القرآن\" ربنا لا تزغ قلوبنا \"و\" بما يشبه ألفاظ \"السنة\"",
+      "turkce_aktarim": "Namazda yalnız Kur'an ve sünnet sözlerine benzeyen dualar edilir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-parmak",
+      "eser": "merakil-felah",
+      "yer": "s. 101",
+      "url": "https://shamela.ws/book/412/115",
+      "ozgun_metin": "والإشارة في الصحيح بالمسبحة عند الشهادة يرفعها عند النفي ويضعها عند الإثبات",
+      "turkce_aktarim": "Doğru görüşe göre şehadet cümlesinde işaret parmağıyla işaret edilir: “lâ”da kaldırılır, “illâ”da indirilir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-selam",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 54",
+      "url": "https://shamela.ws/book/1066/50",
+      "ozgun_metin": "ثُمَّ يُسَلِّمُ عَنْ يَمِينِهِ فَيَقُولُ: السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ، وَعَنْ يَسَارِهِ كَذَلِكَ",
+      "turkce_aktarim": "Sağına “es-selâmü aleyküm ve rahmetullâh” diye selam verir, soluna da öyle.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-selam-vacip",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 54",
+      "url": "https://shamela.ws/book/11820/65",
+      "ozgun_metin": "ثم إصابة لفظة السلام واجبة عندنا وليست بفرض",
+      "turkce_aktarim": "Selam lafzını söylemek bizde vâciptir, farz değildir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-selam-niyet",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 54",
+      "url": "https://shamela.ws/book/1066/50",
+      "ozgun_metin": "وَيَنْوِي بِالْأُولَى مِنْ عَنْ يَمِينِهِ مِنَ الْمَلَائِكَةِ وَالنَّاسِ، وَبِالْأُخْرَى كَذَلِكَ لِأَنَّهُ خِطَابُ الْحَاضِرِينَ",
+      "turkce_aktarim": "İlk selamda sağındaki melekleri ve insanları, ikincide solundakileri düşünür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-tadil",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 52",
+      "url": "https://shamela.ws/book/1066/48",
+      "ozgun_metin": "ثُمَّ تَعْدِيلُ الْأَرْكَانِ لَيْسَ بِفَرْضٍ. وَقَالَ أَبُو يُوسُفَ: فَرْضٌ، وَهُوَ الطُّمَأْنِينَةُ فِي الرُّكُوعِ وَالسُّجُودِ، وَإِتْمَامُ الْقِيَامِ مِنَ الرُّكُوعِ، وَالْقَعْدَةِ بَيْنَ السَّجْدَتَيْنِ",
+      "turkce_aktarim": "Ta'dîl-i erkân farz değildir; Ebû Yûsuf “farzdır” der. Rükû ve secdede sükûnet, tam doğrulmak ve iki secde arasında oturmaktır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-tadil-vacip",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 53",
+      "url": "https://shamela.ws/book/1066/49",
+      "ozgun_metin": "وَهِيَ وَاجِبَةٌ عِنْدَنَا حَتَّى يَجِبَ سُجُودُ السَّهْوِ بِتَرْكِهَا سَاهَيًا; وَقِيلَ: هِيَ سُنَّةٌ",
+      "turkce_aktarim": "Bizde vâciptir; unutulursa sehiv secdesi gerekir. “Sünnettir” de denmiştir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-tadil-tarif",
+      "eser": "merakil-felah",
+      "yer": "s. 94",
+      "url": "https://shamela.ws/book/412/107",
+      "ozgun_metin": "الاطمئنان \" وهو التعديل \" في الأركان \" بتسكين الجوارح في الركوع والسجود حتى تطمئن مفاصله في الصحيح لأنه لتكميل الركن لا سنة كما قاله الجرجاني ولا فرض كما قاله أبو يوسف",
+      "turkce_aktarim": "Ta'dîl, rükû ve secdede eklemler yatışıncaya kadar organları sakinleştirmektir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rm-tadil",
+      "eser": "reddul-muhtar",
+      "yer": "c. 1, s. 464",
+      "url": "https://shamela.ws/book/21613/459",
+      "ozgun_metin": "وَالْحَاصِلُ أَنَّ الْأَصَحَّ رِوَايَةً وَدِرَايَةً وُجُوبُ تَعْدِيلِ الْأَرْكَانِ، وَأَمَّا الْقَوْمَةُ وَالْجَلْسَةُ وَتَعْدِيلُهُمَا فَالْمَشْهُورُ فِي الْمَذْهَبِ السُّنِّيَّةُ، وَرُوِيَ وُجُوبُهَا، وَهُوَ الْمُوَافِقُ لِلْأَدِلَّةِ، وَعَلَيْهِ الْكَمَالُ وَمَنْ بَعْدَهُ مِنْ الْمُتَأَخِّرِينَ",
+      "turkce_aktarim": "En doğrusu ta'dîlin vâcip olmasıdır. Doğrulma ve ara oturuş için meşhur görüş sünnettir; vâcip olduğu da rivayet edilmiştir ve delillere uygun olan budur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-farz-sayi",
+      "eser": "merakil-felah",
+      "yer": "s. 81",
+      "url": "https://shamela.ws/book/412/92",
+      "ozgun_metin": "لابد لصحة الصلاة من سبعة وعشرين",
+      "turkce_aktarim": "Namazın geçerli olması için yirmi yedi şey gereklidir (şartlar ve rükünler).",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-vacip",
+      "eser": "merakil-felah",
+      "yer": "s. 93",
+      "url": "https://shamela.ws/book/412/106",
+      "ozgun_metin": "وحكم الواجب استحقاق العقاب بتركه عمدا وعدم إكفار جاحده والثواب بفعله ولزوم سجود السهو لنقض الصلاة بتركه سهوا وإعادتها بتركه عمد أو سقوط الفرض ناقصا إن لم يسجد ولم يعد",
+      "turkce_aktarim": "Vâcibi unutana sehiv secdesi, bile bile bırakana namazı yeniden kılmak gerekir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-sunnet",
+      "eser": "merakil-felah",
+      "yer": "s. 96",
+      "url": "https://shamela.ws/book/412/110",
+      "ozgun_metin": "أن تركها لا يفسد الصلاة ولا يوجب سجود السهو غير أنه يكون مسيئا إذا تركها عمدا والإساءة أخف من الكراهة ويثاب على فعلها ويلام على تركها",
+      "turkce_aktarim": "Sünnetin terki namazı bozmaz, sehiv secdesi gerektirmez; yapan sevap kazanır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-vacip-tamamlar",
+      "eser": "merakil-felah",
+      "yer": "s. 93",
+      "url": "https://shamela.ws/book/412/106",
+      "ozgun_metin": "وشرعت الواجبات لإكمال الفرائض والسنن لإكمال الواجبات. والأدب لإكمال السنة",
+      "turkce_aktarim": "Vâcipler farzları, sünnetler vâcipleri, edepler sünnetleri tamamlamak için konmuştur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-bakis",
+      "eser": "merakil-felah",
+      "yer": "s. 103",
+      "url": "https://shamela.ws/book/412/118",
+      "ozgun_metin": "ونظر المصلي إلى موضع سجوده قائما والى ظاهر القدم راكعا والى أرنبة أنفه ساجدا والى حجره جالسا والى المنكبين مسلما",
+      "turkce_aktarim": "Bakış yerleri: ayakta secde yeri, rükûda ayak üstü, secdede burun ucu, otururken kucak, selamda omuzlar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-zikirsiz",
+      "eser": "merakil-felah",
+      "yer": "s. 106",
+      "url": "https://shamela.ws/book/412/122",
+      "ozgun_metin": "فلا تخلو حالة من حالات الصلاة عن ذكر",
+      "turkce_aktarim": "Böylece namazın hiçbir hâli zikirsiz kalmaz.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-ayak-arasi",
+      "eser": "merakil-felah",
+      "yer": "s. 98",
+      "url": "https://shamela.ws/book/412/112",
+      "ozgun_metin": "\"تفريج القدمين في القيام قدر أربع أصابع\" لأنه أقرب إلى الخشوع",
+      "turkce_aktarim": "Ayakta iki ayağın arasını dört parmak kadar açmak huşûya daha yakındır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-ilk-oturus",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 53",
+      "url": "https://shamela.ws/book/1066/49",
+      "ozgun_metin": "وَلَا يَزِيدُ عَلَى التَّشَهُّدِ فِي الْقَعْدَةِ الْأُولَى، ثُمَّ يَنْهَضُ مُكَبِّرًا",
+      "turkce_aktarim": "İlk oturuşta teşehhüde bir şey eklemez, tekbirle kalkar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-son-iki",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 54",
+      "url": "https://shamela.ws/book/1066/50",
+      "ozgun_metin": "وَيَقْرَأُ فِيهِمَا فَاتِحَةَ الْكِتَابِ، وَيَجْلِسُ فِي آخِرِ الصَّلَاةِ",
+      "turkce_aktarim": "Son iki rekâtta Fâtiha okur ve sonda oturur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-ilk-oturus-vacip",
+      "eser": "merakil-felah",
+      "yer": "s. 94",
+      "url": "https://shamela.ws/book/412/107",
+      "ozgun_metin": "\" و \" يجب \" القعود الأول \" في الصحيح",
+      "turkce_aktarim": "İlk oturuş doğru görüşe göre vâciptir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-vitir",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 55",
+      "url": "https://shamela.ws/book/1066/51",
+      "ozgun_metin": "وَهِيَ ثَلَاثُ (ف) رَكَعَاتٍ كَالْمَغْرِبِ لَا يُسَلِّمُ بَيْنَهُنَّ، وَيَقْرَأُ فِي جَمِيعِهَا، وَيَقْنُتُ فِي الثَّالِثَةِ قَبْلَ الرُّكُوعِ (ف) ، وَيَرْفَعُ يَدَيْهِ وَيُكَبِّرُ، ثُمَّ يَقْنُتُ",
+      "turkce_aktarim": "Vitir akşam gibi üç rekâttır; üçünde de sûre okunur, üçüncüde rükûdan önce tekbir alınıp kunut okunur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-kadin-el",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 48",
+      "url": "https://shamela.ws/book/11820/59",
+      "ozgun_metin": "والمرأة ترفع يديها حذاء منكبيها\" هو الصحيح لأنه أستر لها",
+      "turkce_aktarim": "Kadın ellerini omuz hizasına kaldırır; bu onun için daha örtücüdür.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-kadin-baglama",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 49",
+      "url": "https://shamela.ws/book/1066/45",
+      "ozgun_metin": "وَالْمَرْأَةُ تَضَعُ يَدَهَا عَلَى صَدْرِهَا لِأَنَّهُ أَسْتَرُ لَهَا",
+      "turkce_aktarim": "Kadın elini göğsünün üstüne koyar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rm-kadin-ruku",
+      "eser": "reddul-muhtar",
+      "yer": "c. 1, s. 504",
+      "url": "https://shamela.ws/book/21613/499",
+      "ozgun_metin": "وَتَنْحَنِي فِي الرُّكُوعِ قَلِيلًا، وَلَا تَعْقِدُ وَلَا تُفَرِّجُ فِيهِ أَصَابِعَهَا بَلْ تَضُمُّهَا",
+      "turkce_aktarim": "Kadın rükûda az eğilir, parmaklarını açmaz.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-kadin-secde",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 52",
+      "url": "https://shamela.ws/book/11820/63",
+      "ozgun_metin": "والمرأة تنخفض في سجودها وتلزق بطنها بفخذيها \" لأن ذلك استر لها",
+      "turkce_aktarim": "Kadın secdede toplanır, karnını uyluklarına yaklaştırır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-kadin-oturus",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 53",
+      "url": "https://shamela.ws/book/11820/64",
+      "ozgun_metin": "فإن كانت امرأة جلست على أليتها اليسرى وأخرجت رجليها من الجانب الأيمن \" لأنه أستر لها",
+      "turkce_aktarim": "Kadın sol kalçası üzerine oturur, iki ayağını sağ yana çıkarır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "be-kadin-munkati",
+      "eser": "es-sunenul-kubra-beyhaki",
+      "yer": "c. 2, s. 315",
+      "url": "https://shamela.ws/book/7861/3629",
+      "ozgun_metin": "وَرُوِي فِيهِ حَدِيثٌ مُنْقَطِعٌ وَهُوَ أَحْسَنُ مِنَ الْمَوْصُولَيْنِ قَبْلَهُ",
+      "turkce_aktarim": "Beyhakî: bu konuda munkatı bir hadis de vardır; önceki iki bitişik rivayetten iyidir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "be-kadin-metin",
+      "eser": "es-sunenul-kubra-beyhaki",
+      "yer": "c. 2, s. 315",
+      "url": "https://shamela.ws/book/7861/3630",
+      "ozgun_metin": "مَرَّ عَلَى امْرَأَتَيْنِ تُصَلِّيَانِ فَقَالَ: \" إِذَا سَجَدْتُمَا فَضُمَّا بَعْضَ اللَّحْمِ إِلَى الْأَرْضِ فَإِنَّ الْمَرْأَةَ لَيْسَتْ فِي ذَلِكَ كَالرَّجُلِ",
+      "turkce_aktarim": "Namaz kılan iki kadına uğrayıp secdede toplanmalarını söylediği rivayeti.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ku-beyan",
+      "eser": "kurtubi",
+      "yer": "c. 1, s. 38",
+      "url": "https://shamela.ws/book/20855/44",
+      "ozgun_metin": "ثُمَّ الْبَيَانُ مِنْهُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى ضَرْبَيْنِ: بَيَانٌ لِمُجْمَلٍ فِي الْكِتَابِ، كَبَيَانِهِ لِلصَّلَوَاتِ الْخَمْسِ فِي مَوَاقِيتِهَا وَسُجُودِهَا وَرُكُوعِهَا وَسَائِرِ أَحْكَامِهَا",
+      "turkce_aktarim": "Hz. Peygamber'in açıklaması iki türlüdür; biri Kitap'taki kapalı ifadeyi açmaktır: beş vaktin vakitleri, secdesi, rükûu ve diğer hükümleri gibi.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ku-imran",
+      "eser": "kurtubi",
+      "yer": "c. 1, s. 39",
+      "url": "https://shamela.ws/book/20855/45",
+      "ozgun_metin": "أتجد الظهر في الكتاب اللَّهِ أَرْبَعًا لَا يُجْهَرُ فِيهَا بِالْقِرَاءَةِ! ثُمَّ عدد عليه الصلاة الزكاة وَنَحْوَ هَذَا، ثُمَّ قَالَ: أَتَجِدُ هَذَا فِي كِتَابِ اللَّهِ مُفَسَّرًا! إِنَّ كِتَابَ اللَّهِ تَعَالَى أَبْهَمَ هَذَا، وَإِنَّ السُّنَّةَ تُفَسِّرُ هَذَا",
+      "turkce_aktarim": "İmrân b. Husayn: Öğlenin dört rekât olduğunu, sessiz okunduğunu Allah'ın Kitabı'nda buluyor musun? Kitap bunu kapalı bıraktı, sünnet açıklıyor.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ik-husu",
+      "eser": "ibn-kesir",
+      "yer": "c. 5, s. 461",
+      "url": "https://shamela.ws/book/8473/2869",
+      "ozgun_metin": "خائفون ساكنون. وكذا روي عن مجاهد، والحسن، وقتادة، والزهري",
+      "turkce_aktarim": "İbn Abbas: huşû içinde olanlar, korkan ve sakin duranlardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ik-husu-ali",
+      "eser": "ibn-kesir",
+      "yer": "c. 5, s. 461",
+      "url": "https://shamela.ws/book/8473/2869",
+      "ozgun_metin": "الخشوعُ: خشوعُ القلبِ. وكذا قال إبراهيم النخعي",
+      "turkce_aktarim": "Hz. Ali: Huşû, kalbin huşûudur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ik-husu-nasil",
+      "eser": "ibn-kesir",
+      "yer": "c. 5, s. 461",
+      "url": "https://shamela.ws/book/8473/2869",
+      "ozgun_metin": "والخشوع في الصلاة إنما يحصل بمن فَرَّغ قلبه لها، واشتغل بها عما عداها، وآثرها على غيرها، وحينئذ تكون راحة له وقُرَّة عين",
+      "turkce_aktarim": "Huşû, kalbini namaza ayıran ve onu başka şeylere tercih eden kimsede oluşur; o zaman namaz ona rahatlık olur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-kible",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 47",
+      "url": "https://shamela.ws/book/11820/57",
+      "ozgun_metin": "ويستقبل القبلة\" لقوله تعالى: ﴿فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ﴾ [البقرة: ١٤٤] ثم من كان بمكة ففرضه إصابة عينها ومن كان غائبا ففرضه إصابة جهتها هو الصحيح لأن التكليف بحسب الوسع",
+      "turkce_aktarim": "Kıbleye döner; uzakta olanın farzı o yöne dönmektir, çünkü yükümlülük güce göredir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-husu-ayet",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 48",
+      "url": "https://shamela.ws/book/1066/44",
+      "ozgun_metin": "(وَيَنْبَغِي لِلْمُصَلِّي أَنْ يَخْشَعَ فِي صَلَاتِهِ) لِقَوْلِهِ تَعَالَى: {قَدْ أَفْلَحَ الْمُؤْمِنُونَ} [المؤمنون: ١] {الَّذِينَ هُمْ فِي صَلاتِهِمْ خَاشِعُونَ} [المؤمنون: ٢] «وَكَانَ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - إِذَا صَلَّى كَانَ لِجَوْفِهِ أَزِيزٌ كَأَزِيزِ الْمِرْجَلِ",
+      "turkce_aktarim": "Müellif, huşû için Mü'minûn 1-2'yi delil getirir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-fars-donus",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 49",
+      "url": "https://shamela.ws/book/11820/60",
+      "ozgun_metin": "ويروى رجوعه في أصل المسألة إلى قولهما وعليه الاعتماد",
+      "turkce_aktarim": "Ebû Hanîfe'nin iki öğrencisinin görüşüne döndüğü rivayet edilir; esas alınan da budur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-aciz",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 48",
+      "url": "https://shamela.ws/book/11820/59",
+      "ozgun_metin": "إلا أن عند العجز يكتفى بالمعنى كالإيماء",
+      "turkce_aktarim": "Güç yetmediğinde anlamla yetinilir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-raf",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 52",
+      "url": "https://shamela.ws/book/11820/63",
+      "ozgun_metin": "ولا يرفع يديه إلا في التكبيرة الأولى \" خلافا للشافعي ﵀ في الركوع وفي الرفع منه",
+      "turkce_aktarim": "Eller yalnız ilk tekbirde kaldırılır; Şâfiî rükûda ve doğrulurken de kaldırır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "rm-yalniz-tesbih",
+      "eser": "reddul-muhtar",
+      "yer": "c. 1, s. 505",
+      "url": "https://shamela.ws/book/21613/500",
+      "ozgun_metin": "وَكَذَا لَا يَأْتِي فِي رُكُوعِهِ وَسُجُودِهِ بِغَيْرِ التَّسْبِيحِ (عَلَى الْمَذْهَبِ",
+      "turkce_aktarim": "Mezhebe göre rükû ve secdede tesbihten başkası okunmaz; başka dua rivayetleri nafileye yorulur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "bu-ummudderda",
+      "eser": "buhari",
+      "yer": "c. 1, s. 165",
+      "url": "https://shamela.ws/book/1681/1358",
+      "ozgun_metin": "وَكَانَتْ أُمُّ الدَّرْدَاءِ تَجْلِسُ فِي صَلَاتِهَا جِلْسَةَ الرَّجُلِ وَكَانَتْ فَقِيهَةً",
+      "turkce_aktarim": "Ümmü'd-Derdâ namazda erkek gibi otururdu; fıkıh bilen bir kadındı.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-amin",
+      "eser": "merakil-felah",
+      "yer": "s. 97",
+      "url": "https://shamela.ws/book/412/111",
+      "ozgun_metin": "\"التأمين\" للإمام والمأموم والمنفرد والقارئ خارج الصلاة للأمر به في الصلاة وقال صلى الله عليه وسلم: \"لقنني جبريل عليه السلام عند فراغي من الفاتحة آمين\" وقال أنه كالختم على الكتاب وليس من القرآن وأفصح لغاته المد والتخفيف والمعنى \"استجب دعاءنا",
+      "turkce_aktarim": "Âmin demek imama, imama uyana ve tek kılana sünnettir; anlamı “duamızı kabul et”tir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-avuc",
+      "eser": "merakil-felah",
+      "yer": "s. 104",
+      "url": "https://shamela.ws/book/412/120",
+      "ozgun_metin": "ويجعل باطن كفيه نحو القبلة ولا يفرج أصابعه ولا يضمها",
+      "turkce_aktarim": "Avuç içlerini kıbleye çevirir; parmaklarını ne açar ne birleştirir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-euzu",
+      "eser": "merakil-felah",
+      "yer": "s. 97",
+      "url": "https://shamela.ws/book/412/111",
+      "ozgun_metin": "\"التعوذ\" فيقول أعوذ بالله من الشيطان الرجيم",
+      "turkce_aktarim": "Eûzü sünnettir: “Eûzü billâhi mine'ş-şeytâni'r-racîm” der.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-tesbih-tek",
+      "eser": "merakil-felah",
+      "yer": "s. 99",
+      "url": "https://shamela.ws/book/412/113",
+      "ozgun_metin": "وكلما زاد المنفرد فهو أفضل بعد الختم على وتر",
+      "turkce_aktarim": "Tek başına kılan artırdıkça daha iyidir; tek sayıda bitirir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-ilk-uzun",
+      "eser": "merakil-felah",
+      "yer": "s. 98",
+      "url": "https://shamela.ws/book/412/112",
+      "ozgun_metin": "إطالة الأولى في الفجر \" اتفاقا للتوارث من لدن رسول الله صلى الله عليه وسلم إلى يومنا هذا بالثلثين في الأولى والثلث في الثانية",
+      "turkce_aktarim": "Sabah namazında ilk rekâtı uzatmak sünnettir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-dayanmadan",
+      "eser": "merakil-felah",
+      "yer": "s. 107",
+      "url": "https://shamela.ws/book/412/123",
+      "ozgun_metin": "للنهوض بلا اعتماد على الأرض بيديه وبلا قعود",
+      "turkce_aktarim": "Elleriyle yere dayanmadan ve ara oturuş yapmadan kalkar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-selam-vacip",
+      "eser": "merakil-felah",
+      "yer": "s. 95",
+      "url": "https://shamela.ws/book/412/108",
+      "ozgun_metin": "لفظ السلام\" مرتين في اليمين واليسار للمواظبة ولم يكن فرضا لحديث ابن مسعود \"دون عليكم\" لحصول المقصود بلفظ السلام",
+      "turkce_aktarim": "Vâcip olan, sağa ve sola iki kez “es-selâm” demektir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-selam-donus",
+      "eser": "merakil-felah",
+      "yer": "s. 102",
+      "url": "https://shamela.ws/book/412/116",
+      "ozgun_metin": "الالتفات يمينا ثم يسارا بالتسليمتين\" لأنه صلى الله عليه وسلم كان يسلم عن يمينه",
+      "turkce_aktarim": "Selamlarda sağa ve sola dönmek sünnettir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-selam-eksik",
+      "eser": "merakil-felah",
+      "yer": "s. 102",
+      "url": "https://shamela.ws/book/412/116",
+      "ozgun_metin": "فإن نقص فقال السلام عليكم أو سلام عليكم أساء بتركه السنة وصح فرضه",
+      "turkce_aktarim": "Yalnız “es-selâmü aleyküm” diyen sünneti bırakmış olur, farzı geçerlidir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-konusma",
+      "eser": "merakil-felah",
+      "yer": "s. 101",
+      "url": "https://shamela.ws/book/412/115",
+      "ozgun_metin": "إن صلاتنا هذه لا يصلح فيها شيء من كلام الناس",
+      "turkce_aktarim": "Namazımızda insan konuşması olmaz (hadis).",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-uyan-subhaneke",
+      "eser": "merakil-felah",
+      "yer": "s. 105",
+      "url": "https://shamela.ws/book/412/121",
+      "ozgun_metin": "ويستفتح كل مصل\" سواء المقتدي وغيره ما لم يبدأ الإمام بالقراءة",
+      "turkce_aktarim": "Sübhâneke'yi imama uyan da okur; imam okumaya başlamadıysa.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-uyan-tahiyyat",
+      "eser": "merakil-felah",
+      "yer": "s. 108",
+      "url": "https://shamela.ws/book/412/124",
+      "ozgun_metin": "\"وقرأ\" المصلي ولو مقتديا \"تشهد ابن مسعود رضي الله عنه",
+      "turkce_aktarim": "İmama uyan da Tahiyyât okur.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-vakit",
+      "eser": "merakil-felah",
+      "yer": "s. 83",
+      "url": "https://shamela.ws/book/412/94",
+      "ozgun_metin": "والوقت واعتقاد دخوله والنية",
+      "turkce_aktarim": "Vakit, vaktin girdiğine inanmak ve niyet de şartlardandır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-secde-inis",
+      "eser": "merakil-felah",
+      "yer": "s. 106",
+      "url": "https://shamela.ws/book/412/122",
+      "ozgun_metin": "ثم وضع ركبتيه ثم يديه ثم وجهه بين كفيه",
+      "turkce_aktarim": "Önce dizlerini, sonra ellerini, sonra yüzünü iki elinin arasına koyar.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "me-mufassal",
+      "eser": "merakil-felah",
+      "yer": "s. 98",
+      "url": "https://shamela.ws/book/412/112",
+      "ozgun_metin": "والمفصل هو السبع السابع قيل أوله عند الأكثرين من سورة الحجرات وقيل من سورة محمد صلى الله عليه وسلم أو من الفتح أو من ق والطوال من مبدئه إلى البروج",
+      "turkce_aktarim": "Mufassal, Kur'an'ın son yedide biridir; çoğunluğa göre Hucurât'tan başlar, uzunları Bürûc'a kadardır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "hi-salma",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 49",
+      "url": "https://shamela.ws/book/11820/60",
+      "ozgun_metin": "ويرسل في القومة وبين تكبيرات الأعياد",
+      "turkce_aktarim": "Rükûdan doğrulunca eller salınır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-cemaat-niyet",
+      "eser": "el-ihtiyar",
+      "yer": "c. 1, s. 48",
+      "url": "https://shamela.ws/book/1066/44",
+      "ozgun_metin": "وَإِنْ كَانَ مَأْمُومًا يَنْوِي فَرْضَ الْوَقْتِ وَالْمُتَابَعَةَ",
+      "turkce_aktarim": "İmama uyan, vaktin farzına ve uymaya niyet eder.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "be-rekatlar",
+      "eser": "bedaius-sanai",
+      "yer": "c. 1, s. 91",
+      "url": "https://shamela.ws/book/8183/90",
+      "ozgun_metin": "فَإِنْ كَانَ مُقِيمًا فَعَدَدُ رَكَعَاتِهَا سَبْعَةَ عَشَرَ: رَكْعَتَانِ، وَأَرْبَعٌ، وَأَرْبَعٌ وَثَلَاثٌ، وَأَرْبَعٌ",
+      "turkce_aktarim": "Yolcu olmayan için günlük farz on yedi rekâttır: iki, dört, dört, üç, dört.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "be-mucmel",
+      "eser": "bedaius-sanai",
+      "yer": "c. 1, s. 91",
+      "url": "https://shamela.ws/book/8183/90",
+      "ozgun_metin": "عَرَفْنَا ذَلِكَ بِفِعْلِ النَّبِيِّ ﷺ وَقَوْلُهُ: «صَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي» ، وَهَذَا لِأَنَّهُ لَيْسَ فِي كِتَابِ اللَّهِ عَدَدُ رَكَعَاتِ هَذِهِ الصَّلَوَاتِ فَكَانَتْ نُصُوصُ الْكِتَابِ الْعَزِيزِ مُجْمَلَةً فِي حَقِّ الْمِقْدَارِ. ثُمَّ زَالَ الْإِجْمَالُ بِبَيَانِ النَّبِيِّ ﷺ قَوْلًا وَفِعْلًا",
+      "turkce_aktarim": "Bunu Hz. Peygamber'in uygulamasından ve “beni gördüğünüz gibi kılın” sözünden biliyoruz. Kur'an'da rekât sayıları yoktur; kapalı kalan yer onun sözü ve fiiliyle açıklanmıştır.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ih-dayanak-el",
+      "eser": "el-hidaye",
+      "yer": "c. 1, s. 49",
+      "url": "https://shamela.ws/book/11820/60",
+      "ozgun_metin": "إن من السنة وضع اليمين على الشمال تحت السرة",
+      "turkce_aktarim": "Hanefî metninin göbek altı için gösterdiği rivayet.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ed-756-dipnot",
+      "eser": "ebu-davud",
+      "yer": "no. 756 dipnotu (Arnaût)",
+      "url": "https://shamela.ws/book/117359/691",
+      "ozgun_metin": "إسناده ضعيف، عبد الرحمن بن إسحاق ضعيف، وزياد بن زيد السوائي مجهول",
+      "turkce_aktarim": "Arnaût: isnadı zayıf.",
+      "dogrulama": "Dipnottan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ed-776-dipnot",
+      "eser": "ebu-davud",
+      "yer": "no. 775-776 dipnotu (Arnaût)",
+      "url": "https://shamela.ws/book/117359/704",
+      "ozgun_metin": "صحيح لغيره، وهذا إسناد رجاله ثقات",
+      "turkce_aktarim": "Arnaût: sahih li-gayrihî.",
+      "dogrulama": "Dipnottan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ed-omer-dipnot",
+      "eser": "ebu-davud",
+      "yer": "no. 775-776 dipnotu (Arnaût)",
+      "url": "https://shamela.ws/book/117359/704",
+      "ozgun_metin": "وثالث عن عمر موقوفاً عند ابن أبي شيبة ١/ ٢٣٢، ومسلم (٣٩٩) (٥٢)، والطحاوي١/ ١٩٨ وإسناده صحيح",
+      "turkce_aktarim": "Arnaût: Hz. Ömer'in okuduğu rivayetin isnadı sahih.",
+      "dogrulama": "Dipnottan betikle kopyalandı.",
+      "notlar": ""
+    },
+    {
+      "id": "ed-870",
+      "eser": "ebu-davud",
+      "yer": "no. 870",
+      "url": "https://shamela.ws/book/117359/773",
+      "ozgun_metin": "إذا ركعَ قال: \"سبحانَ ربيَ العظيمِ وبحَمْدِه\" ثلاثاً، وإذا سجد قال: \"سبحانَ ربَّيَ الأعلى وبحَمدِه\" ثلاثًا (١) . قال أبو داود: وهذه الزيادةُ نخاف أن لا تكونَ محفوظةً",
+      "turkce_aktarim": "Rükûda ve secdede tesbihi üçer kez söylerdi; Ebû Dâvûd “ve bi-hamdih” ekinin mahfuz olmamasından çekinir.",
+      "dogrulama": "Sayfadan betikle kopyalandı.",
+      "notlar": ""
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "konu": "sunnah.com hadis sayfaları ve Elbânî hükümleri",
+      "neden": "Site 403 döndürdü; metinler shamela.ws nüshalarından, hükümler Arnaût dipnotlarından ve Tirmizî'den alındı."
+    },
+    {
+      "konu": "TDV İslâm Ansiklopedisi “Namaz”, “Ta'dîl-i erkân” maddeleri",
+      "neden": "Site 403 döndürdü; kullanılmadı."
+    },
+    {
+      "konu": "Kadın secdesi rivayeti için Ebû Dâvûd'un Merâsîl'i",
+      "neden": "Eser ayrıca açılmadı; rivayet Beyhakî'nin Ebû Dâvûd senediyle aktarımından alındı."
+    }
+  ]
+}

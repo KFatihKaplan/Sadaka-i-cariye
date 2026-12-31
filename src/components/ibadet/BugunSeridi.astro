@@ -1,0 +1,108 @@
+---
+// BUGÜN ŞERİDİ (ana sayfa ve İbadet girişi): sıradaki namaz vakti, bugünün hicrî tarihi, sıradaki özel gün.
+// Veriyi ilgili konu dosyalarından alır (ölçüler ve tarihler orada kaynaklıdır); konular yayında değilse şerit çıkmaz.
+// Değerler tarayıcıda, okurun gününe ve seçtiği şehre göre doldurulur.
+import Ikon from '../ortak/Ikon.astro';
+import { konulariGetir, konuYolu } from '../../lib/icerik';
+import { yol } from '../../lib/yollar';
+
+const konular = await konulariGetir('ibadet');
+const vakitKonusu = konular.find((k) => k.id === 'namaz-vakitleri');
+const gunKonusu = konular.find((k) => k.id === 'kandiller-ve-ozel-gunler');
+type Kayit = Record<string, any>;
+const vakitVerisi = (vakitKonusu?.data.gorsel.tur === 'ozel' ? vakitKonusu.data.gorsel.veri : null) as Kayit | null;
+const gunVerisi = (gunKonusu?.data.gorsel.tur === 'ozel' ? gunKonusu.data.gorsel.veri : null) as Kayit | null;
+
+const ayar = {
+  hesap: vakitVerisi?.hesap ?? null,
+  adlar: Object.fromEntries(((vakitVerisi?.vakitler ?? []) as Kayit[]).map((v) => [v.kimlik, v.ad])),
+  aylar: (gunVerisi?.hicriAylar ?? []) as string[],
+  ayBaslangiclari: gunVerisi?.ayBaslangiclari ?? [],
+  gunler: ((gunVerisi?.gunler ?? []) as Kayit[]).map((g) => ({
+    ad: g.ad as string,
+    tarihler: ((gunVerisi?.tarihler ?? []) as Kayit[]).map((y) => y.gunler?.[g.kimlik] as string | undefined).filter(Boolean).sort(),
+  })),
+};
+const vakitYolu = vakitKonusu ? yol(konuYolu(vakitKonusu)) : null;
+const gunYolu = gunKonusu ? yol(konuYolu(gunKonusu)) : null;
+---
+
+{
+  (vakitYolu || gunYolu) && (
+    <div class="bugun" data-bugun-seridi>
+      {vakitYolu && (
+        <a href={vakitYolu}>
+          <span class="ust-etiket"><Ikon ad="saat" /><span data-v-etiket>Namaz vakitleri</span></span>
+          <strong data-v-ad>Şehrini seç</strong>
+          <span class="kucuk" data-v-kalan>Bugünün vakitlerini gör</span>
+        </a>
+      )}
+      {gunYolu && (
+        <a href={gunYolu}>
+          <span class="ust-etiket"><Ikon ad="takvim" />Bugün</span>
+          <strong data-h-tarih>Hicrî takvim</strong>
+          <span class="kucuk" data-m-tarih>Kandiller ve özel günler</span>
+        </a>
+      )}
+      {gunYolu && (
+        <a href={gunYolu}>
+          <span class="ust-etiket"><Ikon ad="yildiz" />Sıradaki özel gün</span>
+          <strong data-g-ad>Takvimi aç</strong>
+          <span class="kucuk" data-g-kalan>Kaç gün kaldı, ne anlama gelir?</span>
+        </a>
+      )}
+      <script type="application/json" data-ayar set:html={JSON.stringify(ayar)} />
+    </div>
+  )
+}
+
+<style>
+  .bugun { display: grid; gap: 1px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); background: var(--cizgi); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); overflow: hidden; box-shadow: var(--golge); font-family: var(--yazi-arayuz); }
+  a { display: grid; gap: 2px; align-content: center; min-height: 96px; padding: var(--b4) var(--b5); background: var(--yuzey); color: var(--metin); text-decoration: none; }
+  a:hover strong { color: var(--vurgu); }
+  .ust-etiket { display: inline-flex; gap: 6px; align-items: center; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--metin-soluk); }
+  .ust-etiket :global(svg) { width: 16px; height: 16px; flex: none; }
+  strong { font: var(--baslik-agirlik, 700) 1.4rem var(--yazi-baslik); letter-spacing: var(--baslik-aralik); }
+  .kucuk { font-size: .85rem; color: var(--metin-soluk); font-variant-numeric: tabular-nums; }
+</style>
+
+<script>
+  import { gunFarki, hicriTarih, kalanGunYaz, kalanYaz, konumOku, olcuHazirla, saatYaz, vakitDurumu, type AyBaslangici } from '../../scripts/ibadet';
+
+  document.querySelectorAll<HTMLElement>('[data-bugun-seridi]').forEach((kok) => {
+    const ayar = JSON.parse(kok.querySelector('[data-ayar]')!.textContent!) as {
+      hesap: Record<string, unknown> | null; adlar: Record<string, string>; aylar: string[]; ayBaslangiclari: AyBaslangici[]; gunler: { ad: string; tarihler: string[] }[];
+    };
+    const yaz = (s: string, metin: string) => { const el = kok.querySelector(s); if (el) el.textContent = metin; };
+    const olcu = olcuHazirla(ayar.hesap);
+
+    function vakitCiz() {
+      const konum = konumOku();
+      if (!konum || !olcu) return;
+      const simdi = new Date();
+      const { siradaki } = vakitDurumu(simdi, konum, olcu);
+      if (!siradaki?.zaman) return;
+      yaz('[data-v-etiket]', `Sıradaki vakit · ${konum.ad}`);
+      yaz('[data-v-ad]', `${ayar.adlar[siradaki.kimlik] ?? siradaki.kimlik} ${saatYaz(siradaki.zaman, konum.dilim)}`);
+      yaz('[data-v-kalan]', `${kalanYaz(siradaki.zaman.getTime() - simdi.getTime())} kaldı`);
+    }
+    vakitCiz();
+    setInterval(vakitCiz, 30000);
+    document.addEventListener('ibadet-konum-degisti', vakitCiz);
+
+    const simdi = new Date();
+    const hicri = hicriTarih(ayar.ayBaslangiclari, ayar.aylar, simdi);
+    if (hicri) {
+      yaz('[data-h-tarih]', hicri.metin);
+      yaz('[data-m-tarih]', new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', weekday: 'long' }).format(simdi));
+    }
+    const siradaki = ayar.gunler
+      .flatMap((g) => g.tarihler.map((t) => ({ ad: g.ad, fark: gunFarki(t, simdi) })))
+      .filter((g) => g.fark >= 0)
+      .sort((a, b) => a.fark - b.fark)[0];
+    if (siradaki) {
+      yaz('[data-g-ad]', siradaki.ad);
+      yaz('[data-g-kalan]', kalanGunYaz(siradaki.fark));
+    }
+  });
+</script>

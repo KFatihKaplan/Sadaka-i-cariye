@@ -1,5 +1,6 @@
 ---
-// BU SAYFADAKİ TERİMLER: terime dokununca ortak sözlükteki kısa açıklama açılır.
+// BU SAYFADAKİ TERİMLER: terime dokununca açıklayıcı kutu açılır: kısaca ne demek, bir örnek, nerede karşına çıkar.
+// Metinler ortak sözlükten gelir (src/content/sozluk/); örnek ve yer alanı olmayan terimde yalnız kısa açıklama görünür.
 // Tarayıcının yerleşik Popover özelliği kullanılır (Esc ile kapanır, klavyeyle erişilir); JS gerekmez.
 import ArapcaMetin from '../ortak/ArapcaMetin.astro';
 import Metin from '../ortak/Metin.astro';
@@ -23,10 +24,14 @@ const terimler = Astro.props.kimlikler.map((kimlik) => sozluk.find((t) => t.id =
           <li>
             <button type="button" popovertarget={`terim-${t.id}`}>{t.data.terim}</button>
             <div class="kutu" popover id={`terim-${t.id}`}>
-              <strong>{t.data.terim}</strong>
-              {t.data.arapca && <ArapcaMetin boyut="alinti" etiket="span">{t.data.arapca}</ArapcaMetin>}
-              <p><Metin metin={t.data.kisaAciklama} /></p>
-              <a href={yol(`/sozluk/#${t.id}`)}>Sözlükte gör</a>
+              <header>
+                <strong>{t.data.terim}</strong>
+                {t.data.arapca && <ArapcaMetin boyut="alinti" etiket="span">{t.data.arapca}</ArapcaMetin>}
+              </header>
+              <div class="satir"><b>Kısaca</b><p><Metin metin={t.data.kisaAciklama} /></p></div>
+              {t.data.ornek && <div class="satir"><b>Bir örnekle</b><p>{t.data.ornek}</p></div>}
+              {t.data.nerede && <div class="satir"><b>Nerede karşına çıkar?</b><p>{t.data.nerede}</p></div>}
+              <a href={yol(`/sozluk/#${t.id}`)}>Kaynağıyla birlikte gör</a>
             </div>
           </li>
         ))}
@@ -46,13 +51,16 @@ const terimler = Astro.props.kimlikler.map((kimlik) => sozluk.find((t) => t.id =
   }
   button:hover { background: var(--vurgu-yumusak); }
   .kutu {
-    width: min(92vw, 360px); padding: var(--b4) var(--b5); margin: auto;
-    color: var(--metin); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
+    width: min(92vw, 400px); max-height: 86vh; overflow: auto; padding: var(--b4) var(--b5); margin: auto;
+    color: var(--metin); background: var(--yuzey); border: 1.5px solid var(--vurgu); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge);
   }
-  .kutu:popover-open { display: grid; gap: var(--b2); }
+  .kutu:popover-open { display: grid; gap: var(--b3); }
+  .kutu header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--b2) var(--b3); }
+  .satir { display: grid; gap: 2px; }
+  .satir b { font: 700 .72rem var(--yazi-arayuz); letter-spacing: .06em; text-transform: uppercase; color: var(--ikincil); }
   .kutu::backdrop { background: color-mix(in srgb, var(--metin) 25%, transparent); }
   .kutu strong { font: 700 1.1rem var(--yazi-baslik); }
-  .kutu p { font: 1rem/1.6 var(--yazi-okuma); }
+  .kutu p { font: .98rem/1.55 var(--yazi-okuma); }
   .kutu a { font: 600 .85rem var(--yazi-arayuz); color: var(--vurgu); text-underline-offset: 3px; }
   .kutu :global(.arapca) { font-size: 1.3rem; line-height: 1.9; }
 </style>

@@ -41,11 +41,13 @@ Kullanıcıyla Türkçe konuş; kıdemli geliştirici değil, önemli teknik kar
 ## Nerede ne var
 - `src/content/konular/*.md` konu · `hadisler/*.yaml` hadis · `kaynaklar/*.yaml` eser künyesi (dosya adı = kimlik) · `sozluk/*.yaml` terim · şema `src/content.config.ts`
 - `src/components/gorsel/*.astro`: konuya özel etkileşimli görseller. Konu dosyasında `gorsel: { tur: ozel, bilesen: Ad, ad, veri }`; bileşen `{ veri, konu }` alır, dinî/olgusal metin bileşene gömülmez, `veri`den gelir.
+- İbadet bölümü: `src/pages/ibadet/` (giriş + konu şablonu) · araçlar `src/components/gorsel/{NamazVakitleri,RamazanKaymasi,DiniGunler,ZekatHesabi,FarzHaritasi,NamazAdimlari}.astro` · “Bugün” şeridi `src/components/ibadet/BugunSeridi.astro` (ana sayfada da durur; veriyi namaz-vakitleri ve kandiller konularının `gorsel.veri`sinden alır) · tarayıcı betikleri `src/scripts/vakit-hesabi.ts` (güneş konumundan vakit; dış kitaplık yok) ve `src/scripts/ibadet.ts` (konum, sıradaki vakit, hicrî tarih) · il koordinatları `src/data/sehirler.json` (GeoNames, CC BY 4.0) · `gorsel.yer: ust` bileşeni başlığın hemen altına koyar · veri sözleşmeleri `arastirma/IBADET-TARIFI.md`
+- Sözlük kaydında `ornek` ve `nerede` alanları açıklayıcı kutuyu doldurur (“Kısaca / Bir örnekle / Nerede karşına çıkar?”); `ornek` yalnız tanımı somutlaştırır, yeni hüküm içermez.
 - `src/data/kuran/`: `quran-uthmani.txt` (Tanzil), `sayfalar.json` (Tanzil metadata: sayfa, cüz, sure), `meal-tam/<meal>.json` (betik üretir; site bunu okur), `meal-ayarlari.json` (elle: seçili meal, durum, düzeltmeler, notlar), `meal.json` (eski, ayet ayet alınan; site artık okumaz)
 - `src/pages/kitaplik/`: `kuran/[sayfa].astro` okuyucu · `kuran/index.astro` sure fihristi · `kelime-testi.astro` · tarayıcı betiği `src/scripts/okuyucu.ts` · veri `src/lib/kuran.ts` (mushaf), `ayet-notlari.ts`, `kelime-verisi.ts`
 - `KULLANILAN-KAYNAKLAR.md`: telif açısından “kimden ne kadar yararlandık” dökümü (betik üretir)
 - `arastirma/<konu>/`: ajanların kaynaklardan kopyaladığı JSON'lar + içerik dosyalarını üreten `uret.mjs` (`indirilen/` ve `goruntuler/` depoya girmez)
-- `arastirma/AJAN-TARIFI.md`: konu ajanlarının ortak tarifi · `RAPORLAR.json`: ajan raporları · `RAPORLAR-USLUP.json`: üslup düzeltmesi raporları (`uslup-raporlari-al.mjs` workflow günlüğünden çıkarır) · `sozluk-uret.mjs`, `dogrulama-listesi.mjs`: raporlardan sözlüğü ve `DOGRULAMA.md`'yi üretir
+- `arastirma/AJAN-TARIFI.md`: konu ajanlarının ortak tarifi · `RAPORLAR.json`: ajan raporları · `RAPORLAR-IBADET.json`: ibadet konularının raporları · `IBADET-TARIFI.md`: ibadet ajanlarının ek tarifi ve araçların veri sözleşmeleri · `sozluk-ornekleri.json`: eski terimlerin örnek cümleleri · `RAPORLAR-USLUP.json`: üslup düzeltmesi raporları (`uslup-raporlari-al.mjs` workflow günlüğünden çıkarır) · `sozluk-uret.mjs`, `dogrulama-listesi.mjs`: raporlardan sözlüğü ve `DOGRULAMA.md`'yi üretir
 - `DOGRULAMA.md`: onaylayacak kişi için konu konu bakılacaklar listesi (betik üretir)
 - `tasarim-onizleme/`: maketler ve ekran görüntüleri (yayına girmez)
 
@@ -60,8 +62,8 @@ Kullanıcıyla Türkçe konuş; kıdemli geliştirici değil, önemli teknik kar
 ## Komutlar
 - `npm run dev` taslaklar görünür · `npm run build` yalnız onaylı · `npm run denetle` içerik durumu · `npm run kontrol` tür denetimi
 - `node scripts/meal-tam-al.mjs` iki mealin tamamını alır/yeniden üretir (indirilenler `arastirma/meal/indirilen/` içinde saklanır) · `node scripts/kuran-metni-al.mjs` Tanzil metnini, `node scripts/sayfa-verisi-al.mjs` sayfa verisini yeniler
-- `node scripts/kaynak-ozeti.mjs` `KULLANILAN-KAYNAKLAR.md`'yi yeniler
-- `node arastirma/sozluk-uret.mjs --yaz` sözlüğü raporlardan üretir (**üzerine yazar**) · `node arastirma/dogrulama-listesi.mjs` `DOGRULAMA.md`'yi yeniler
+- `node scripts/kaynak-ozeti.mjs` `KULLANILAN-KAYNAKLAR.md`'yi yeniler · `node scripts/sehir-verisi-al.mjs` il koordinatlarını GeoNames'ten yeniler · `node scripts/vakit-sinama.mjs` vakit hesabını konu dosyasındaki Diyanet saatleriyle karşılaştırır (1.1.2027: 48 vakitte en büyük fark 1 dk)
+- `node arastirma/sozluk-uret.mjs --yaz` sözlüğü raporlardan üretir (**üzerine yazar**; ardından `node arastirma/ibadet-sozluk.mjs --yaz` çalıştır: ibadet terimlerini ekler, `ornek`/`nerede` alanlarını geri koyar, var olan tanıma dokunmaz) · `node arastirma/dogrulama-listesi.mjs` `DOGRULAMA.md`'yi yeniler
 - `node arastirma/<konu>/uret.mjs --yaz` içerik dosyalarını üretir (**üzerine yazar**; elle düzeltme yapıldıktan sonra çalıştırma)
 - `node scripts/ekran-goruntusu.mjs <isler.json>` Edge ile ekran görüntüsü (ek paket gerekmez)
 - Git Bash'te alt yol denemesi yaparken `MSYS_NO_PATHCONV=1` kullan (yoksa `/depo-adi` Windows yoluna çevrilir).

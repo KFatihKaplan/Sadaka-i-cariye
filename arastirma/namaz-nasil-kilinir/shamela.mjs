@@ -26,7 +26,7 @@ export async function sayfa(kitap, s) {
   g = g.split(/تحميل الصفحة/)[0]; const son = g.search(/<div class="(?:row|panel|text-center|hamesh-end)|<nav|<footer|<script/); if (son > 0) g = g.slice(0, son);
   return { cilt: Number(cilt), no: Number(no), baslik: h.match(/"@type":"Chapter","name":"([^"]*)/)?.[1], metin: coz(g.replace(/<p class="hamesh[\s\S]*?<\/p>/g, '')) };
 }
-if (process.argv[1].endsWith('shamela.mjs')) {
+if (process.argv[1]?.endsWith('shamela.mjs')) {
   const [kitap, a, b, c] = process.argv.slice(2);
   if (a === 'icindekiler') {
     const h = await indir(kitap, 0) ?? ''; for (const m of h.matchAll(/href="https:\/\/shamela\.ws\/book\/\d+\/(\d+)[^>]*>([^<]*)/g)) if (new RegExp(b).test(m[2])) console.log(m[1], m[2]);

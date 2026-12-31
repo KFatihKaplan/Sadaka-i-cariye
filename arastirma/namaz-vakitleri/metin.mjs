@@ -1,0 +1,4 @@
+// indirilen HTML'i düz metne çevirir: node metin.mjs dosya...
+import {readFileSync,writeFileSync} from 'node:fs';
+export const duz=(h)=>h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g,'').replace(/<[^>]*>/g,' ').replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16))).replace(/&nbsp;/g,' ').replace(/&quot;/g,'"').replace(/&amp;/g,'&').replace(/&rsquo;/g,'’').replace(/&lsquo;/g,'‘').replace(/&ldquo;/g,'“').replace(/&rdquo;/g,'”').replace(/&([A-Za-z])(uml|circ|cedil|acute);/g,(_,a,b)=>(a+{uml:'\u0308',circ:'\u0302',cedil:'\u0327',acute:'\u0301'}[b]).normalize('NFC')).replace(/\s+/g,' ').trim();
+if(process.argv[1]?.endsWith('metin.mjs'))for(const f of process.argv.slice(2)){const t=duz(readFileSync(f,'utf8'));writeFileSync(f.replace(/\.html$/,'.txt'),t);console.log('=====',f,t.length)}

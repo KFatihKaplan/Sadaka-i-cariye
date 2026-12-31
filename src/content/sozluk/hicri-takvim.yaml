@@ -1,0 +1,10 @@
+# ramazan-neden-geri-gider konusunun raporundan arastirma/ibadet-sozluk.mjs ile üretildi.
+terim: "Hicrî takvim"
+kisaAciklama: "Hz. Peygamber'in hicret yılını başlangıç alan ve ayın evrelerine göre işleyen on iki aylık takvim. Yılı miladî yıldan yaklaşık on bir gün kısadır."
+ornek: "Takvim yaprağındaki '1 Ramazan 1448' yazısı, miladî 8 Şubat 2027'nin hicrî karşılığıdır."
+nerede: "Dinî gün listelerinde ve takvim yapraklarında"
+durum: "incelemede"
+atiflar:
+  - kaynak: "usno-islam-takvimi"
+    yer: "The Islamic Calendar"
+    url: "https://aa.usno.navy.mil/faq/islamic"

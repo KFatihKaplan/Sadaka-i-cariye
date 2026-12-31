@@ -1,19 +1,23 @@
 ---
-// SÖZLÜK: bütün konuların ortak terim listesi. Terimler src/content/sozluk/ içindedir.
+// ZOR KELİMELER (sözlük): bütün konuların ortak terim listesi, açıklayıcı kartlar hâlinde. Terimler src/content/sozluk/ içindedir.
 import Temel from '../layouts/Temel.astro';
 import Atif from '../components/konu/Atif.astro';
 import ArapcaMetin from '../components/ortak/ArapcaMetin.astro';
 import DurumRozeti from '../components/ortak/DurumRozeti.astro';
 import Metin from '../components/ortak/Metin.astro';
-import { sozluguGetir, taslaklarGorunur } from '../lib/icerik';
+import { konulariGetir, konuYolu, sozluguGetir, taslaklarGorunur } from '../lib/icerik';
+import { yol } from '../lib/yollar';
 
-const terimler = await sozluguGetir();
+const terimler = (await sozluguGetir()).sort((a, b) => a.data.terim.localeCompare(b.data.terim, 'tr'));
+const konular = await konulariGetir();
+/** Terimin geçtiği konu sayfaları (konu dosyasındaki `terimler` listesine göre). */
+const gectigiYerler = (kimlik: string) => konular.filter((k) => k.data.terimler.includes(kimlik));
 ---
 
-<Temel baslik="Sözlük" aciklama="Sitede geçen terimlerin kısa açıklamaları.">
+<Temel baslik="Zor kelimeler" aciklama="Sitede geçen terimler: kısaca ne demek, bir örnek, nerede karşına çıkar.">
   <header class="sayfa-basligi">
-    <h1>Sözlük</h1>
-    <p>Sitede geçen terimlerin kısa açıklamaları.</p>
+    <h1>Zor kelimeler</h1>
+    <p>Sitede geçen terimler; sözlük maddesi gibi değil, anlatır gibi: kısaca ne demek, bir örnek, nerede karşına çıkar. Tanımların kaynağı her kartın altında.</p>
   </header>
   {
     terimler.length > 0 ? (
@@ -26,7 +30,12 @@ const terimler = await sozluguGetir();
               {taslaklarGorunur && <DurumRozeti durum={t.data.durum} />}
             </dt>
             <dd>
-              <p><Metin metin={t.data.kisaAciklama} /></p>
+              <div class="satir"><b>Kısaca</b><p><Metin metin={t.data.kisaAciklama} /></p></div>
+              {t.data.ornek && <div class="satir"><b>Bir örnekle</b><p>{t.data.ornek}</p></div>}
+              {t.data.nerede && <div class="satir"><b>Nerede karşına çıkar?</b><p>{t.data.nerede}</p></div>}
+              {gectigiYerler(t.id).length > 0 && (
+                <p class="sayfalar">Bu sitede: {gectigiYerler(t.id).map((k, i) => <>{i > 0 && ' · '}<a href={yol(konuYolu(k))}>{k.data.baslik}</a></>)}</p>
+              )}
               {t.data.atiflar.map((atif) => <Atif atif={atif} nerede={`sozluk/${t.id}`} />)}
             </dd>
           </div>
@@ -47,6 +56,10 @@ const terimler = await sozluguGetir();
   .sozluk > div:target { border-color: var(--vurgu); outline: 2px solid var(--vurgu); outline-offset: 2px; }
   dt { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--b3); font: 700 1.15rem var(--yazi-baslik); }
   dt :global(.arapca) { font-size: 1.3rem; line-height: 1.6; font-weight: 400; }
-  dd { margin: 0; display: grid; gap: var(--b2); }
+  dd { margin: 0; display: grid; gap: var(--b3); }
   dd p { font: 1rem/1.65 var(--yazi-okuma); }
+  .satir { display: grid; gap: 2px; }
+  .satir b { font: 700 .72rem var(--yazi-arayuz); letter-spacing: .06em; text-transform: uppercase; color: var(--ikincil); }
+  dd .sayfalar { font: .88rem/1.6 var(--yazi-arayuz); color: var(--metin-soluk); }
+  .sayfalar a { color: var(--vurgu); text-underline-offset: 3px; }
 </style>

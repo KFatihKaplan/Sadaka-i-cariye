@@ -1,6 +1,200 @@
 ---
-// DiniGunler: hazırlanıyor (geçici iskelet; asıl bileşen yazılıyor).
-interface Props { veri: unknown; konu: unknown }
+// DiniGunler: kandiller, bayramlar ve özel günler. Sayfa okurun bugününe göre kendini düzenler: sıradaki gün
+// en üstte geri sayımla durur, liste yaklaşan güne göre sıralanır. Adlar, tarihler ve açıklamalar konu dosyasından gelir.
+import { bolumCapasi } from '../../lib/yollar';
+
+interface Kaynak { ad: string; url: string }
+interface Gun {
+  kimlik: string;
+  ad: string;
+  tur: 'kandil' | 'bayram' | 'gun';
+  hicri: { ay: number; gun: number | null; gece?: boolean; not?: string };
+  kisaca: string;
+  sabitlik?: string;
+  bolum?: string;
+}
+interface Veri {
+  aciklama?: string;
+  hicriAylar: string[];
+  gunler: Gun[];
+  tarihler: { yil: number; kaynak?: Kaynak; gunler: Record<string, string> }[];
+  ayBaslangiclari?: { hicriYil: number; ay: number; tarih: string }[];
+}
+interface Props { veri: Veri; konu: unknown }
 const { veri } = Astro.props;
+
+const TUR = { kandil: 'Kandil', bayram: 'Bayram', gun: 'Özel gün' } as const;
+const yillar = [...veri.tarihler].sort((a, b) => a.yil - b.yil);
+const kaynaklar = yillar.flatMap((y) => (y.kaynak ? [y.kaynak] : [])).filter((k, i, hepsi) => hepsi.findIndex((x) => x.url === k.url) === i);
+const tarihYaz = (t: string, yilli = true) =>
+  new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', ...(yilli ? { year: 'numeric' } : {}), weekday: 'long', timeZone: 'UTC' }).format(new Date(t + 'T12:00:00Z'));
+const hicriYazi = (g: Gun) => g.hicri.not ?? `${g.hicri.gun ?? ''} ${veri.hicriAylar[g.hicri.ay - 1] ?? ''}${g.hicri.gece ? ' gecesi' : ''}`.trim();
+const gunler = veri.gunler
+  .map((g) => ({ ...g, tarihleri: yillar.map((y) => y.gunler[g.kimlik]).filter((t): t is string => Boolean(t)).sort() }))
+  .sort((a, b) => (a.tarihleri[0] ?? '9').localeCompare(b.tarihleri[0] ?? '9'));
+
+// Hicrî yıl halkası: on iki dilim ve günlerin yeri
+const M = 130, R = 96, CEVRE = 2 * Math.PI * R, DILIM = CEVRE / 12, BOSLUK = 3;
+const nokta = (ay: number, gun: number, yaricap: number) => {
+  const a = ((ay - 1 + (gun - 0.5) / 30) / 12) * 2 * Math.PI - Math.PI / 2;
+  return { x: (M + yaricap * Math.cos(a)).toFixed(1), y: (M + yaricap * Math.sin(a)).toFixed(1) };
+};
+const kisaAy = (ad: string) => (ad.length > 8 ? ad.slice(0, 7) + '.' : ad);
 ---
-<figure class="gorsel"><figcaption>Bu araç hazırlanıyor.</figcaption><pre hidden>{JSON.stringify(veri).length}</pre></figure>
+
+<div class="gunler" data-dini-gunler>
+  {veri.aciklama && <p class="giris">{veri.aciklama}</p>}
+
+  <section class="siradaki" hidden data-siradaki aria-label="Sıradaki özel gün">
+    <p class="etiket">Sıradaki <span data-s-tur></span></p>
+    <h2 data-s-ad></h2>
+    <div class="geri-sayim"><b data-s-sayi></b><span data-s-yazi></span></div>
+    <p data-s-kisaca></p>
+    <a class="git" data-s-git hidden>Bu gün neden önemli? →</a>
+  </section>
+
+  <figure class="halka-kutusu">
+    <figcaption>Hicrî yıl bir bakışta</figcaption>
+    <svg class="halka" viewBox="0 0 260 260" role="img" aria-label="Hicrî yılın on iki ayı ve özel günlerin yıl içindeki yeri">
+      <circle class="dilim" cx={M} cy={M} r={R} stroke-dasharray={`${DILIM - BOSLUK} ${BOSLUK}`} transform={`rotate(-90 ${M} ${M})`}></circle>
+      <circle class="dilim simdi" cx={M} cy={M} r={R} stroke-dasharray={`${DILIM - BOSLUK} ${CEVRE}`} transform={`rotate(-90 ${M} ${M})`} data-gizli data-simdiki-ay data-dilim={DILIM}></circle>
+      {veri.hicriAylar.map((ad, i) => { const p = nokta(i + 1, 15.5, R); return <text x={p.x} y={p.y}>{kisaAy(ad)}</text>; })}
+      {veri.gunler.filter((g) => g.hicri.gun != null).map((g) => { const p = nokta(g.hicri.ay, g.hicri.gun!, R + 17); return <circle class="isaret" cx={p.x} cy={p.y} r="5" data-isaret={g.kimlik}><title>{g.ad}</title></circle>; })}
+      <text class="orta" x={M} y={M - 8} data-bugun-hicri></text>
+      <text class="orta-alt" x={M} y={M + 12} data-bugun-notu></text>
+    </svg>
+    <p class="kucuk">Noktalar özel günlerin hicrî yıldaki yeridir; dolu nokta sıradaki gün, koyu dilim içinde bulunduğumuz ay.</p>
+  </figure>
+
+  <section class="liste-bolumu">
+    <h2>Günler ve tarihleri</h2>
+    <div class="liste" data-liste>
+      {gunler.map((g) => (
+        <details class="gun" data-gun={g.kimlik} data-ad={g.ad} data-tur={TUR[g.tur]} data-gece={g.hicri.gece ? '1' : undefined} data-tarihler={g.tarihleri.join(',')} data-hicri={hicriYazi(g)} data-kisaca={g.kisaca} data-capa={g.bolum ? bolumCapasi(g.bolum) : undefined}>
+          <summary>
+            <span class="tarih"><b data-kutu-gun>{g.tarihleri[0] ? Number(g.tarihleri[0].slice(8, 10)) : '–'}</b><span data-kutu-ay>{g.tarihleri[0] ? new Intl.DateTimeFormat('tr-TR', { month: 'short', timeZone: 'UTC' }).format(new Date(g.tarihleri[0] + 'T12:00:00Z')) : ''}</span></span>
+            <span class="ad"><strong>{g.ad}</strong><span class="kucuk">{hicriYazi(g)} · {TUR[g.tur]}</span></span>
+            <span class="kalan" data-kalan></span>
+          </summary>
+          <div class="ic">
+            <p>{g.kisaca}</p>
+            {g.sabitlik && <p class="sabitlik"><b>Ne sabit, ne değil?</b> {g.sabitlik}</p>}
+            {g.tarihleri.length > 0 && (
+              <ul class="tarihler">
+                {g.tarihleri.map((t) => <li data-t={t}>{tarihYaz(t)}{g.hicri.gece ? ' akşamı' : ''}</li>)}
+              </ul>
+            )}
+            {g.bolum && <a class="git" href={`#${bolumCapasi(g.bolum)}`}>Anlamı, ayet ve hadisleri →</a>}
+          </div>
+        </details>
+      ))}
+    </div>
+    <p class="kucuk">
+      Tarihlerin kaynağı: {kaynaklar.map((k, i) => <>{i > 0 && ' · '}<a href={k.url} rel="noopener external">{k.ad}</a></>)}. Kandil gecesi, yazılı günün akşamında başlar.
+    </p>
+  </section>
+  <script type="application/json" data-ayar set:html={JSON.stringify({ aylar: veri.hicriAylar, ayBaslangiclari: veri.ayBaslangiclari ?? [] })} />
+</div>
+
+<style>
+  .gunler { display: grid; gap: var(--b5); min-width: 0; font-family: var(--yazi-arayuz); }
+  [hidden] { display: none !important; }
+  .giris { color: var(--metin-soluk); }
+  .kucuk { font-size: .82rem; color: var(--metin-soluk); }
+  .kucuk a { color: var(--vurgu); text-underline-offset: 3px; }
+  h2, figcaption { font: var(--baslik-agirlik, 700) 1.25rem var(--yazi-baslik); }
+  .siradaki { display: grid; gap: var(--b3); padding: var(--b5); border-radius: var(--yaricap-buyuk); background: var(--vurgu); color: var(--vurgu-metin); box-shadow: var(--golge); }
+  .siradaki .etiket { font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
+  .siradaki h2 { font-size: 1.7rem; color: inherit; }
+  .geri-sayim { display: flex; gap: var(--b2) var(--b4); align-items: baseline; flex-wrap: wrap; }
+  .geri-sayim b { font: 800 2.6rem/1 var(--yazi-arayuz); font-variant-numeric: tabular-nums; }
+  .siradaki .git { width: fit-content; min-height: var(--dokunma, 44px); display: inline-flex; align-items: center; padding: 0 var(--b4); border-radius: var(--yaricap-dugme); background: var(--vurgu-metin); color: var(--vurgu); font-weight: 650; text-decoration: none; }
+  .halka-kutusu { display: grid; gap: var(--b3); margin: 0; padding: var(--b4); background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge); }
+  .halka { width: min(100%, 320px); height: auto; margin-inline: auto; display: block; overflow: visible; }
+  .halka .dilim { fill: none; stroke: var(--yuzey-2); stroke-width: 22; }
+  .halka .dilim.simdi { stroke: color-mix(in srgb, var(--vurgu) 35%, var(--yuzey-2)); }
+  .halka .dilim[data-gizli] { display: none; }
+  .halka .isaret { fill: var(--yuzey); stroke: var(--sus); stroke-width: 2.5; }
+  .halka .isaret[data-siradaki] { fill: var(--vurgu); stroke: var(--vurgu); r: 7px; }
+  .halka text { font: 600 8.5px var(--yazi-arayuz); fill: var(--metin-soluk); text-anchor: middle; dominant-baseline: middle; }
+  .halka text.orta { font: var(--baslik-agirlik, 700) 15px var(--yazi-baslik); fill: var(--metin); }
+  .halka text.orta-alt { font-size: 9px; }
+  .liste-bolumu { display: grid; gap: var(--b3); }
+  .liste { display: grid; gap: var(--b2); }
+  .gun { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap); }
+  .gun[open] { border-color: var(--vurgu); }
+  .gun[data-gecti] summary { opacity: .65; }
+  summary { display: grid; grid-template-columns: auto 1fr auto; gap: var(--b3); align-items: center; padding: var(--b3) var(--b4); min-height: 64px; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  .tarih { display: grid; place-items: center; align-content: center; width: 52px; height: 52px; border-radius: var(--yaricap); background: var(--yuzey-2); font: 700 .7rem/1.2 var(--yazi-arayuz); text-align: center; color: var(--metin-soluk); }
+  .tarih b { font-size: 1.15rem; color: var(--metin); }
+  .ad { display: grid; min-width: 0; }
+  .ad strong { font: var(--baslik-agirlik, 700) 1.05rem var(--yazi-baslik); }
+  .kalan { font: 700 .8rem var(--yazi-arayuz); color: var(--vurgu); white-space: nowrap; }
+  .ic { display: grid; gap: var(--b3); padding: 0 var(--b4) var(--b4); font-size: .97rem; }
+  .sabitlik { padding: var(--b3) var(--b4); border-left: 3px solid var(--d-hadis); background: var(--yuzey-2); border-radius: 0 var(--yaricap) var(--yaricap) 0; }
+  .sabitlik b { display: block; font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--d-hadis); }
+  .tarihler { margin: 0; padding-left: 1.2em; color: var(--metin-soluk); font-size: .9rem; }
+  .tarihler li[data-secili] { color: var(--metin); font-weight: 600; }
+  .ic .git { color: var(--vurgu); font-weight: 650; text-underline-offset: 3px; }
+</style>
+
+<script>
+  import { gunFarki, hicriTarih, tarihYaz, type AyBaslangici } from '../../scripts/ibadet';
+
+  document.querySelectorAll<HTMLElement>('[data-dini-gunler]').forEach((kok) => {
+    const ayar = JSON.parse(kok.querySelector('[data-ayar]')!.textContent!) as { aylar: string[]; ayBaslangiclari: AyBaslangici[] };
+    const simdi = new Date();
+    const liste = kok.querySelector<HTMLElement>('[data-liste]')!;
+    const kartlar = [...liste.querySelectorAll<HTMLDetailsElement>('[data-gun]')].map((el) => {
+      const tarihler = (el.dataset.tarihler ?? '').split(',').filter(Boolean);
+      // Bayram ve günler o gün boyunca, kandil gecesi ertesi sabaha kadar "bugün" sayılır.
+      const gelecek = tarihler.find((t) => gunFarki(t, simdi) >= 0);
+      return { el, tarih: gelecek ?? tarihler[tarihler.length - 1] ?? null, gecti: !gelecek };
+    });
+    kartlar.sort((a, b) => Number(a.gecti) - Number(b.gecti) || (a.tarih ?? '9').localeCompare(b.tarih ?? '9'));
+    const kisaAy = (t: string) => new Intl.DateTimeFormat('tr-TR', { month: 'short', timeZone: 'UTC' }).format(new Date(t + 'T12:00:00Z'));
+    for (const k of kartlar) {
+      liste.append(k.el);
+      if (!k.tarih) continue;
+      const fark = gunFarki(k.tarih, simdi);
+      k.el.querySelector('[data-kalan]')!.textContent = k.gecti ? 'geçti' : fark === 0 ? 'bugün' : fark === 1 ? 'yarın' : `${fark} gün`;
+      k.el.querySelector('[data-kutu-gun]')!.textContent = String(Number(k.tarih.slice(8, 10)));
+      k.el.querySelector('[data-kutu-ay]')!.textContent = kisaAy(k.tarih);
+      k.el.querySelector(`[data-t="${k.tarih}"]`)?.setAttribute('data-secili', '');
+      k.el.toggleAttribute('data-gecti', k.gecti);
+    }
+    const ilk = kartlar.find((k) => !k.gecti && k.tarih);
+    if (ilk?.tarih) {
+      const d = ilk.el.dataset;
+      const fark = gunFarki(ilk.tarih, simdi);
+      const sec = (s: string) => kok.querySelector<HTMLElement>(s)!;
+      sec('[data-s-tur]').textContent = (d.tur ?? '').toLocaleLowerCase('tr');
+      sec('[data-s-ad]').textContent = d.ad ?? '';
+      sec('[data-s-sayi]').textContent = fark === 0 ? 'Bugün' : fark === 1 ? 'Yarın' : String(fark);
+      sec('[data-s-yazi]').textContent = `${fark > 1 ? 'gün sonra · ' : ''}${tarihYaz(ilk.tarih)}${d.gece ? ' akşamı' : ''} · ${d.hicri ?? ''}`;
+      sec('[data-s-kisaca]').textContent = d.kisaca ?? '';
+      if (d.capa) { const git = sec('[data-s-git]') as HTMLAnchorElement; git.href = `#${d.capa}`; git.hidden = false; }
+      sec('[data-siradaki]').hidden = false;
+      kok.querySelector(`[data-isaret="${d.gun}"]`)?.setAttribute('data-siradaki', '');
+    }
+    // Bugünün hicrî tarihi: önce kaynaktan alınan ay başlangıçları; liste bugünü kapsamıyorsa tarayıcının takvimi ("yaklaşık").
+    let hicri = hicriTarih(ayar.ayBaslangiclari, ayar.aylar, simdi);
+    let yaklasik = false;
+    if (!hicri) {
+      try {
+        const p = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn', { day: 'numeric', month: 'numeric', year: 'numeric' }).formatToParts(simdi);
+        const al = (tur: string) => Number(p.find((x) => x.type === tur)?.value);
+        const [gun, ay, yil] = [al('day'), al('month'), al('year')];
+        if (gun && ay && yil) { hicri = { gun, ay, yil, metin: `${gun} ${ayar.aylar[ay - 1] ?? ''} ${yil}` }; yaklasik = true; }
+      } catch { /* tarayıcı hicrî takvimi bilmiyor: orta boş kalır */ }
+    }
+    if (hicri) {
+      kok.querySelector('[data-bugun-hicri]')!.textContent = hicri.metin;
+      kok.querySelector('[data-bugun-notu]')!.textContent = yaklasik ? 'bugün (yaklaşık)' : 'bugün';
+      const dilim = kok.querySelector<SVGCircleElement>('[data-simdiki-ay]')!;
+      dilim.setAttribute('stroke-dashoffset', String(-(hicri.ay - 1) * Number(dilim.dataset.dilim)));
+      dilim.removeAttribute("data-gizli");
+    }
+  });
+</script>

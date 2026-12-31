@@ -15,6 +15,8 @@ Konuları yazan araştırma ajanlarının raporlarından betikle üretilir (`nod
 - Hadislerin sıhhat derecesi ve hükmü veren âlim her kartta yazılıdır; çoğu sunnah.com kaydından ya da tahkik notundan alınmıştır.
 - Sözlükteki kısa tanımların bir kısmı hazır bir sözlük tanımı değil, kaynağın kullanımından çıkarılmıştır; böyle olanlar tanımda belirtilmiştir.
 - İki meal de (İzmirli, Elmalılı) tam metin olarak alındı ve `taslak` durumunda; onayı `src/data/kuran/meal-ayarlari.json` içinden verilir (ayrıntı `LISANSLAR.md`).
+- **İbadet bölümü (1.1.2027):** altı sayfa Hanefî mezhebine göre yazıldı; dört mezhep ayrı ayrı anlatılmadı. Araçlardaki (vakit, takvim, zekât hesabı, farz haritası, namaz adımları) her bilgi sayfanın metninde de atıflı olarak geçer. Namazda okunanların Latin harfli okunuşu ve Türkçe anlamı sitenin kendi yazımıdır; Arapçasıyla karşılaştırılmalıdır. Vakitler Diyanet'in ilan ettiği saatlerle sınandı (48 vakitte en büyük fark 1 dakika) ama resmî takvimin yerini tutmaz; temkin dakikaları resmî belgeden değildir (ayrıntı `LISANSLAR.md`). Zekât hesabı Din İşleri Yüksek Kurulu'nun ölçüsünü (24 ayar 80,18 gram altın) esas alır; klasik Hanefî kaynaklardaki farklar sayfanın Derin katmanındadır.
+- **Zor kelimeler:** sözlükteki `ornek` (bir örnekle) ve `nerede` alanları kaynaktan alıntı değil, tanımı somutlaştıran editör cümleleridir; her biri tanımla birlikte okunup onaylanmalıdır.
 - **Üslup düzeltmesi (31.12.2026):** Özet ve Açıklama en güçlü delille, kendinden emin bir dille başlayacak biçimde yeniden sıralandı; çekinceler ve görüş ayrılıkları silinmedi, “İtirazlar ve cevaplar”a ya da Derin'e taşındı. Her konunun altındaki “Üslup düzeltmesinden sonra” başlığı, istenen vurgunun kaynakla desteklenmediği ve bu yüzden yazılmayan yerleri gösterir. Bu yerlere özellikle bakılmalıdır.
 
 ## 1. İçki neden aşama aşama yasaklandı?
@@ -848,4 +850,174 @@ Sayfa: `/hadis-usulu/hadis-cesitleri/` · Dosya: `src/content/konular/hadis-cesi
 - Özet'teki sahih, hasen, zayıf tanımları kısaltılmış hâldedir; tanım olarak yeterli mi bakılmalı.
 - Delil adımındaki 'amel etmenin âlimlerin çoğuna göre vacip olması' İbn Hacer'in Nüzhe s. 51'deki 'inde'l-cumhûr' ifadesine dayanır.
 - 2. itirazın cevabındaki 'ölçüler sonuca göre değil önceden bellidir' savunması Serahsî'nin ölçü tarifinden (c. 1, s. 368) çıkarılmıştır; ifade olarak onun sözü değildir. Taslakta önceden de vardı.
+
+## İbadet 1. Namaz vakitleri
+
+Sayfa: `/ibadet/namaz-vakitleri/` · Dosya: `src/content/konular/namaz-vakitleri.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
+
+### Kaynaklar, istenen açıdan farklı ne söylüyor?
+- İkindi: Diyanet takvimi iki imamın görüşünü (gölge bir misli) alıyor. İbn Âbidîn ise iki misli görüşünü zâhirü'r-rivâye ve sahih sayıyor, bir misliyle fetva verildiği sözüne ikindi için katılmıyor. Derin'de iki taraf da yazıldı, ayrıca İbn Âbidîn'in aktardığı ihtiyat yolu eklendi.
+- Temkin: dakikaları tek tek veren resmî belge bulunamadı. İkinci elden bir metin 1981 kararıyla temkinin 4 dakikaya indirildiğini yazıyor; 2027 takviminde ise öğlede 5 dakika ölçülüyor. Metinde bu uyuşmazlık yazıldı.
+- Diyanet kaynakları kendi içinde tam örtüşmüyor. Vakit Hesaplama sözlüğünün “Temkin Vakti” maddesi imsaktan pay çıkarıldığını, yatsıya eklendiğini söylüyor. 2013 basın açıklaması imsakta temkinin 1982'de kaldırıldığını yazıyor. 2027 tablolarında ikisinde de pay 0 çıkıyor. Bu çelişki sayfada yazmıyor, yalnız burada.
+- Cibrîl hadisi: açtığım Tirmizî baskısında (Şâkir) hüküm “hasen”; aynı yerde Buhârî'nin Câbir rivayetini bu konuda en sahih saydığı aktarılıyor. Bir arama özetinde “hasen sahih” denildiğini gördüm ama kaynağını açmadım; açtığım metne uydum.
+- Yatsının sonu: Müslim 612 gece yarısını söylüyor, Hanefî kaynakları vaktin tan yerine kadar sürdüğünü yazıyor. İkisi de belirtildi.
+
+### Bulunamayanlar ve kaynağı eksik yerler
+- Sayfa metninde [KAYNAK GEREKLİ] kalmadı.
+- gorsel.veri.hesap.ufukAcisi = null: güneş doğuşu ve batışı için ufuk açısını yazan resmî Diyanet belgesi bulunamadı. 0,833° ile yapılan hesap 1460 resmî günü yuvarlama payı içinde tutuyor; bileşende bu değer kullanılabilir ama kaynağı resmî değildir.
+- temkinDakika resmî belgeden değildir. Güneş −7, öğle +5, ikindi +4, akşam +7 değerleri açık kaynaklı Adhan 4.4.4 kitaplığındandır; ben de Diyanet'in 2027 tablolarıyla sınadım. Yalnız imsaktaki 0 resmî açıklamaya dayanıyor; yatsıdaki 0 ise Adhan'da pay verilmemesine ve ölçüme dayanıyor. “Yalnız resmî belge” kuralı kesin uygulanacaksa bu alan null yapılmalı.
+- Din İşleri Yüksek Kurulu'nun 21.01.1981 tarihli ve 6 sayılı kararının aslı bulunamadı; sorularlaislamiyet.com üzerinden ikinci elden aktarıldı ve metinde böyle yazıldı.
+- TDV İslâm Ansiklopedisi'nin “vakit” ve “mîkat” sayfaları 403 döndü, kullanılmadı. sunnah.com birkaç istekten sonra 403 verdi; yeni hadisler shamela.ws baskılarından alındı.
+
+### Özellikle bakılması gerekenler
+- İkindide Ebû Hanîfe ile iki öğrencisinin farkı ve mezhepte hangisiyle fetva verildiği: ed-Dürrü'l-muhtâr'daki Feyz nakli ile İbn Âbidîn'in itirazı doğru yansıtılmış mı? “Diyanet takvimine göre ikindi kılanın namazı iki imamın görüşüne göre vaktindedir” cümlesi benim çıkarımımdır.
+- Kâsânî'nin, Cibrîl hadisindeki “ikinci gün öğleyi dünkü ikindi vaktinde kıldı” ayrıntısını mensuh sayması.
+- Yatsı vaktinin oluşmadığı yerler: mezhepte sahih sayılan iki görüş ve “ilkinin ek desteği var” ifadesi (Reddü'l-muhtâr, c. 1, s. 362-365).
+- Müslim 2937 Deccâl hadisidir; yalnız vakitle ilgili bölümü alındı. Kartta bu not duruyor.
+- Mekruh vakitler çok kısa anlatıldı. Hidâye'deki kaza, cenaze namazı ve tilavet secdesi ayrıntıları yazılmadı.
+- “Güvendiğin tek bir takvimi seç ve ona uy” tavsiyesi editör cümlesidir, kaynaklı değildir.
+- Üçüncü hikmet (“saati ve aleti olmayan da vaktini gökten okuyabilir”) sitenin çıkarımıdır; metinde çıkarım olarak yazıldı.
+- Hadislerin Türkçesi kendi anlam aktarımımızdır; Müslim 614 ve Tirmizî 149 Arapçasıyla karşılaştırılmalı.
+- İmsakta 18°/19° ve temkin tartışması canlıdır. Bazı takvim kuruluşları Diyanet'in 1983 sonrası vakitlerini yanlış sayar. İtirazlarda bu yalnız Diyanet'in anlatımıyla ve kısaca geçiyor.
+
+## İbadet 2. Ramazan neden geri gider?
+
+Sayfa: `/ibadet/ramazan-neden-geri-gider/` · Dosya: `src/content/konular/ramazan-neden-geri-gider.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
+
+### Kaynaklar, istenen açıdan farklı ne söylüyor?
+- Nesî yalnız 'ay ekleme' diye anlatılamaz. Taberî'nin İbn Abbas'tan aktardığı rivayet ve Kurtubî, Muharrem'in dokunulmazlığının Safer'e kaydırılmasından söz eder. Yıla on üçüncü ay eklenmesini Râzî açıkça anlatır; Cessâs bu eklemeyi (kebîse) Farslara nispet eder. İki açıklama da 'Görüş ayrılığı' bölümünde yazıldı.
+- Kayma tam 11 gün değil. Diyanet listelerinde yıldan yıla 10, 11 veya 12 gün çıkıyor; metinde böyle yazıldı.
+- 'Ay takvimi mevsimlere uymuyor' itirazının haklı yanı kaynakta var: Râzî, ibadeti ay yılına bağlamanın dünya işlerini zorlaştırdığını söyler. İtirazın cevabında bu kabul edildi.
+- Hikmet tahmin değil, Hanefî kaynakta açıkça geçiyor (Cessâs, c. 3, s. 142). 'Adalet, yani kimseye hep uzun yaz günleri düşmemesi' gerekçesi okunan metinlerde bulunmadığı için yazılmadı.
+
+### Bulunamayanlar ve kaynağı eksik yerler
+- Metinde [KAYNAK GEREKLİ] yok, görsel verisinde null değer yok.
+- 2015-2021 Ramazan başlangıçları alınamadı: Diyanet'in yıl sayfaları boş geldi, 1900-2027 sorgu formu da sonuç vermedi. Dizi bu yüzden 2022'de başlıyor; en az 12 yıl koşulu karşılanıyor.
+- TDV İslâm Ansiklopedisi (takvim, nesî, ramazan), Britannica ve sunnah.com 403 döndürdü. Bu eserlere atıf verilmedi.
+
+### Özellikle bakılması gerekenler
+- Hilalin hesapla belirlenmesi: İbn Âbidîn'in şerh ettiği metinde hesapçıların sözüne itibar edilmez, Diyanet ise görülebilirliği hesaplayarak takvim yapar. Derin katmanda ikisi de yazıldı; ifadenin dengesine bakılmalı.
+- 'Diyanet görmeyi ölçü alıp nerede görülebileceğini hesapla belirler' cümlesi Diyanet açıklamasının bizim özetimizdir.
+- İhtilâf-ı metâli' alıntısı (Dürrü'l-muhtâr metni, Reddü'l-muhtâr c. 2, s. 393) aynı cümlede hilalin gündüz görülmesini de anıyor. Sayfada yalnız doğuş yerleri kısmı kullanıldı.
+- 'Hesap yapmayız' hadisini (Buhârî 1913) hesaba karşı delil sayan söz, İbn Âbidîn'in aktardığı Şâfiî Remlî fetvasındandır; metinde böyle belirtildi.
+- Ashâb-ı Kehf'in 300/309 yılını güneş ve ay yılıyla açıklamak İbn Kesîr'in yorumudur; Katâde'nin farklı görüşü de yazıldı.
+- Tevbe 37 nesîyi 'küfürde ileri gitmek' diye niteler; açıklamada bu sertlik işlenmedi, yalnız ayetin nesîyi reddettiği söylendi.
+- Kurtubî'nin 'şehr' kelimesi açıklaması 'Herkesin görebildiği takvim' hikmetine dayanak yapıldı. Kurtubî burada kelimenin kökünü anlatıyor; hikmet cümlesi ve 'başını kaldırman yeter' ifadesi bize ait.
+- Taberî'deki İbn Abbas rivayetinin (nesî) ve Katâde haberinin (hilaller) senetleri ayrıca incelenmedi.
+- Buhârî 4406'da Arapça metin yalnız 'Cumâdâ' der; çeviride Cemâziyelâhir yazıldı ve notta belirtildi.
+
+## İbadet 3. Kandiller ve özel günler
+
+Sayfa: `/ibadet/kandiller-ve-ozel-gunler/` · Dosya: `src/content/konular/kandiller-ve-ozel-gunler.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
+
+### Kaynaklar, istenen açıdan farklı ne söylüyor?
+- Verilen adres (dinigunler.php?yil=2027) boş sayfa döndürüyor. Diyanet'in 2027 listesi icerik.php?icerik=154, 2028 listesi icerik.php?icerik=185 adresinde.
+- 2027'de Miraç (4 Ocak ve 24 Aralık), 2028'de Berat (11 Ocak ve 30 Aralık) iki kez geliyor; sayfada yazıldı.
+- 'Berat hadisi zayıf' ya da 'sahih' demek yerine kaynağa göre ayrıldı: İbn Mâce 1390 şahitleriyle hasen (bu isnadı zayıf), 1388 (gecesini namazla, gündüzünü oruçla geçirin) isnadı çok çürük.
+- Duhân 3-4'teki mübarek gece Berat değil Kadir Gecesi olarak yazıldı (İbn Kesîr; İbn Receb çoğunluğun görüşü der). Merâkı'l-felâh'ın farklı ifadesi de verildi.
+- Mevlidi ilk kutlayan konusunda kaynaklar çelişiyor: Süyûtî Erbil hükümdarını (Gökbörü) ilk sayar, Makrîzî Fâtımîlerin mevlid törenini anlatır. İkisi de yazıldı.
+- Miraç'ın 27 Recep'e yerleştirilmesini İbn Kesîr ve İbn Receb sahih bulmaz; 27 Recep 'anma günü' olarak yazıldı.
+- Hicrî yılbaşı hicretin yıl dönümü değildir; Muharrem'in seçilme gerekçesi ayrıca açıklandı.
+
+### Bulunamayanlar ve kaynağı eksik yerler
+- Metinde [KAYNAK GEREKLİ] bırakılmadı.
+- Aşure tatlısının Hz. Nuh'un gemisine dayandırılması için kökeni gösteren bir kaynak açamadım; sayfaya yazmadım. (Geminin o gün Cûdî'ye oturduğu rivayeti Letâif s. 103'te Müsned'den nakledilir; sıhhat hükmünü bulamadığım için o da alınmadı.)
+- TDV İslâm Ansiklopedisi 403 verdi, açılamadı ve kaynak gösterilmedi. 'Kandil' adının tarihi için Din İşleri Yüksek Kurulu fetvası ve Halide Aslan'ın makalesi kullanıldı.
+- sunnah.com 403 verdi; yeni hadislerin metni ve numaraları shamela.ws nüshalarından alındı. Elbânî hükümlerine bakılamadı; Ebû Dâvûd ve İbn Mâce hükümleri Arnaût tahkikinden.
+- Regaib için veride hicri.gun null: gün her yıl değişir, 'not' alanında ilk cuma gecesi olduğu yazılı.
+
+### Özellikle bakılması gerekenler
+- İbn Mâce 1388: Din İşleri Yüksek Kurulu'nun kandil fetvası bu hadisi zayıflığını belirtmeden delil gösteriyor; Arnaût isnadını 'son derece çürük' sayıyor. Sayfa zayıf diye yazdı. Bu ifade uygun mu?
+- Hanefî metni bu gecelerde mescitte toplanıp nafile kılmayı mekruh sayıyor (Reddü'l-muhtâr c. 2, s. 26). Bugünkü camilerdeki kandil programlarıyla ilişkisi hassas; Derin katmanda duruyor.
+- Berat: 'mendup' hükmü, Hicaz âlimlerinin itirazı ve 'kader o gece yazılır' inancının ele alınışı.
+- Mevlid ve Regaib için 'sonradan benimsenen gelenek' dili ve bid'at itirazına verilen cevap.
+- Aşure: dokuzuncu ya da on birinci günle birlikte tutmak 'sünnet', tek başına tutmak 'tenzîhen mekruh' yazıldı. Tevsia (aileye bol harcama) rivayetinde İbnü'l-İz ile Süyûtî/İbn Âbidîn ihtilafı var.
+- Aşure günü ile Kerbelâ'nın birlikte anılışı ve Makrîzî'nin iki tarafı da eleştiren ifadesi.
+- Müslim 1348 ve İbn Mâce 1388/1390'daki 'yaklaşır', 'iner', 'bakar' ifadelerinin çevirisi. Metne '(rahmetiyle)' ve 'rahmetle' eklendi; Arapçasında yok.
+- Teşrik tekbiri 'vacip' ve fetvanın iki öğrencinin görüşüne göre olduğu; bayram orucunun tahrîmen mekruh oluşu.
+- Ramazan'ın başlangıcında hesap ve hilal konusu kısa geçildi; ayrıntı ramazan-neden-geri-gider sayfasına bırakıldı.
+- Hadis Türkçeleri benim anlam aktarımımdır; tek tek bakılmalı.
+
+## İbadet 4. Zekât hesabı
+
+Sayfa: `/ibadet/zekat/` · Dosya: `src/content/konular/zekat.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
+
+### Kaynaklar, istenen açıdan farklı ne söylüyor?
+- Klasik Hanefî kaynaklarda nakit ve ticaret malının ölçüsü tek değil: Ebû Hanîfe'den gelen bir rivayet yoksula yararlı olanı (bugün gümüşü) esas alır, el-Asl rivayeti seçim hakkı tanır, Ebû Yûsuf ve İmam Muhammed'in ölçüleri farklıdır. Kurul yalnız altını alır. Hesapta esas: altin; ayrılık Derin'de.
+- 24 ayar şartı klasik Hanefî görüş değildir: klasik görüş ayara bakmadan toplam ağırlığı sayar. Kurul'un 2022 fetvası 24 ayar değerini esas alır, 2017 kitapçığı ağırlığı. Yeni fetva esas alındı, fark Derin'de yazıldı.
+- Borç: Kâsânî'ye göre vadeli borç da düşülür; Kurul yalnız o zekât yılında ödenecek borçları düşürür. Hesapta Kurul'un ölçüsü, farkı Derin'de.
+- Gümüş için 561,2 yerine 561 gram yazıldı: açtığım Diyanet metni (Hadislerle İslâm, s. 465) 561 diyor. 561,2 rakamını yalnız ikinci elden bir sitenin arama özetinde gördüm.
+- Kurul, gümüşün kendi nisabında bile altın değerini ölçü alır (07.09.2022). gumusGram bu yüzden hesapta sınır olarak değil, bilgi olarak kullanılmalı.
+
+### Bulunamayanlar ve kaynağı eksik yerler
+- (yok)
+
+### Özellikle bakılması gerekenler
+- Nakit ve ticaret malında yalnız altının esas alınması; Derin'deki 'gümüş ölçüsünü geçen ihtiyaten verebilir, dayanağı vardır' cümlesi benim çıkarımımdır.
+- Takı: bilezik hadisini Arnaût hasen, İbnü'l-Kattân sahih sayar; Tirmizî bu konuda sahih rivayet olmadığını söyler. İtirazda Kâsânî'nin aynı yöndeki aktarımı da yazıldı.
+- Ebû Dâvûd 1573 (20 dinar ve bir yıl şartı): Arnaût isnadı hasen sayar, Ebû Dâvûd bazı râvilerin Hz. Ali'nin sözü olarak aktardığını belirtir.
+- Ebû Dâvûd 1562 (ticaret malı) senedi zayıf; hüküm İbnü'l-Münzir'in icmâ aktarımıyla desteklendi.
+- Ticaret malının değeri: kitapçık 7. ve 13. soruda 'zekâtın verileceği tarihteki maliyet değeri', yatırımlık taşınmazda (12. soru) 'piyasa değeri' der. Hesapta 'satınca kazanacağın kârı eklemeden bugünkü değeri' yazıldı.
+- Ayetteki sekiz sınıfın Türkçe karşılıkları ve müellefe-i kulûb payının Hanefîlerce kalktığı bilgisi (el-Hidâye).
+- Zekât verilmeyenler: el-Hidâye'nin Hâşimoğulları (seyyidler) hükmü metne alınmadı; eklenip eklenmeyeceğine karar verilmeli.
+- Kadının yoksul kocasına zekâtı: Ebû Hanîfe ile iki öğrencisinin ayrılığı yazıldı; Diyanet kitapçığı eşe verilmeyeceğini söyler.
+- Yoksul akrabaya (kardeş vb.) zekât, el-Hidâye'nin akrabaya nakil cümlesinden çıkarıldı; kardeşi adıyla anan bir kaynak alıntısı yok.
+- Vergi itirazının cevabındaki 'ödenen vergi artık elinde değildir, zekâtı istenmez' cümlesi benim açıklamamdır, doğrudan kaynağı yok.
+- Hadislerin Türkçesi bana ait anlam aktarımıdır. Buhârî 1403'teki yılan tasvirinin çevirisine bakılmalı.
+
+## İbadet 5. 32 farz
+
+Sayfa: `/ibadet/otuz-iki-farz/` · Dosya: `src/content/konular/otuz-iki-farz.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
+
+### Kaynaklar, istenen açıdan farklı ne söylüyor?
+- Klasik Hanefî kitapları listedeki sayıları hep aynı vermiyor. el-Hidâye namazda altı farz sayar; Nûru'l-îzâh namazın geçerliliği için 27 şey, gusülde 11 farz sayar. “12” ve toplam “32” ilmihal düzenlemesidir; sayfada böyle yazıldı.
+- “6 rükün” de tek biçim değil. İftitah tekbiri el-Hidâye'de altı farzın içinde sayılır ama Hanefîlere göre şarttır. Kâsânî'nin altı rüknünde tekbir yok, yerine rükünden rükne geçiş var. Nûru'l-îzâh dört rükün sayar, son oturuşu “denilmiştir” diye ekler. Harita ilmihal sırasını izler, ayrıntı Derin'dedir.
+- Teyemmümün “iki farzı” el-Hidâye'deki iki ayrı cümlenin özetidir. Nûru'l-îzâh niyeti ve iki vuruşu şart, yüz ve kol meshini rükün sayar. Derin'de yazıldı.
+- “32”nin bir hadiste geçmediğini aynen söyleyen bir kaynak cümlesi bulmadım. Kaynak (Şengün 2018, s. 10), listeyi kimin ve nasıl sistemleştirdiğinin bilinmediğini söylüyor. “Ayette ya da hadiste geçmez” cümlesi bana ait bir çıkarımdır.
+- Bakara 285 ve Nisâ 136 kaderi saymaz; kader maddesinin delili olarak yalnız Cibrîl hadisi gösterildi.
+
+### Bulunamayanlar ve kaynağı eksik yerler
+- Metinde [KAYNAK GEREKLİ] bırakılan yer yok.
+- TDV İslâm Ansiklopedisi otomatik isteği engelledi (403), kullanılmadı. Diyanet İlmihali'nde 32 farz listesi doğrulanmadı; listenin dağılımı Şengün 2018 ve Kablander 2024 makalelerinden alındı.
+- Haritada dört maddenin delil.kaynak alanı boş: Meleklere iman, Kadere iman, Kelime-i şehadet (doğrudan ayet ya da hadisle verildi). İlk üç dışında her maddede eser adı ve adres var.
+
+### Özellikle bakılması gerekenler
+- Son oturuşun delili: Ebû Dâvûd 970'teki son cümlenin Hz. Peygamber'e mi İbn Mes'ûd'a mı ait olduğu tartışmalı. Derin'de ve hadis kartında yazılı; anlatım uygun mu?
+- Farzı inkâr edenin dinden çıkacağı, terk edenin günahkâr olacağı cümlesi Serahsî'den alındı; genç okur için tonuna bakılmalı.
+- “Farz namazda gücü yetenin ayakta durması” ve “Kıraat: Kur'an'dan bir miktar okumak” gibi madde açıklamaları sadeleştirilmiş özettir; miktar ve istisnalar namaz sayfasına bırakıldı.
+- Örtünme maddesinde erkek ve kadın için sınırlar yazılmadı, yalnız “örtülmesi gereken yerler” dendi.
+- Ağzı çalkalama ve burna su çekmenin gusülde farz oluşu el-Hidâye'nin Mâide 6 yorumuna dayandırıldı. el-Hidâye'nin zikrettiği “ikisi cünüplükte farzdır” rivayetinin sıhhatini araştırmadım, delil olarak kullanmadım. Buhârî 259 uygulamayı gösterir, tek başına farzlığı değil.
+- el-Fıkhu'l-ekber'in Ebû Hanîfe'ye aidiyeti “nispet edilen” diye yazıldı.
+- Müslim 8 kısaltıldı; çevirinin başındaki parantez hadisin girişinin özetidir.
+- Hadislerin Türkçesi ve alıntı aktarımları editör aktarımıdır; Ebû Dâvûd 61 için “hasen li-gayrihî” hükmü Arnaût'undur (senedi tek başına zayıf bulur).
+- “İslam'ın şartları: söz, namaz, mal, beden ve yolculukla yapılan ibadet” benzetmesi editöre aittir.
+
+## İbadet 6. Namaz nasıl kılınır?
+
+Sayfa: `/ibadet/namaz-nasil-kilinir/` · Dosya: `src/content/konular/namaz-nasil-kilinir.md` · Sayfadaki `[KAYNAK GEREKLİ]` işareti: 0
+
+### Kaynaklar, istenen açıdan farklı ne söylüyor?
+- Ta'dîl-i erkân mezhep içinde tek hükümle geçmiyor. Rükû ve secdedeki sükûnet için en doğru görüş vâcip (İbn Âbidîn, el-İhtiyâr), Ebû Yûsuf'a göre farz. Rükûdan doğrulma ve iki secde arası oturuş için mezhepte meşhur olan ise sünnet; İbnü'l-Hümâm ve sonrakiler vâcip der. Görselde bu iki adım 'vacip' işaretlendi, ayrılık adımda ve gorusAyriligi'nda yazıldı.
+- 'En az üç tesbih' sayısını veren Tirmizî 261'in senedi kopuk (Tirmizî söylüyor); zayıf diye işaretlendi, uygulamanın yerleşik olduğu ayrıca yazıldı.
+- Elleri göbek altında bağlama hükmünün dayandığı Hz. Ali rivayetinin isnadı Arnaût'a göre zayıf; Derin katmanda açıkça yazıldı.
+- Kadın-erkek kılınış farkları için gösterilen hadisi Beyhakî kopuk (munkatı) sayıyor, iki bitişik rivayeti de zayıf. Buhârî de Ümmü'd-Derdâ'nın erkek gibi oturduğunu not ediyor. Hüküm kesin bir hadise değil, örtünme gerekçesine ve mezhep uygulamasına bağlanarak anlatıldı.
+- Dille niyet: İmam Muhammed'den 'sünnet' diye aktarılıyor, ama Merâkı'l-felâh bunun Hz. Peygamber'in sünneti olmadığını söylüyor; 'şart değil, yardım ediyorsa söylenebilir' diye yazıldı.
+
+### Bulunamayanlar ve kaynağı eksik yerler
+- Metinde [KAYNAK GEREKLİ] bırakılan yer yok.
+- Açılamayan kaynaklar: sunnah.com ve TDV İslâm Ansiklopedisi 403 döndürdü. Elbânî hükümleri ve TDV maddeleri kullanılmadı; hükümler Tirmizî'den ve Arnaût dipnotlarından alındı.
+- Kadın secdesi rivayeti Ebû Dâvûd'un Merâsîl'inden değil, Beyhakî'nin aynı senetle aktarımından alındı; Merâsîl ayrıca açılmadı.
+
+### Özellikle bakılması gerekenler
+- Bütün okunuşlar (Latin harfli) ve Türkçe anlamlar benim yazımım; Sübhâneke, Fâtiha, Kevser, İhlâs, Tahiyyât, Salli-Bârik ve Rabbenâ harf harf kontrol edilmeli.
+- Rükûdan doğrulma ve iki secde arası oturuşun 'vâcip' işaretlenmesi uygun mu, yoksa meşhur görüşe göre 'sünnet' mi denmeli?
+- İkinci rekâtın 'Rükû ve doğrulmak' ile 'İki secde' adımları birleşik; tek hüküm (farz) taşıyorlar, doğrulma ve oturuşun ayrı hükmü yalnız birinci rekâtta görünüyor.
+- Besmele ayrı (1:1, sünnet), Fâtiha 1:2-7 (vâcip) olarak ayrıldı.
+- Tek başına kılanın 'Semiallâhü' ile 'Rabbenâ'nın ikisini de söylemesi el-Hidâye'nin 'en doğru' dediği görüşe göre yazıldı; el-İhtiyâr başka rivayetlere daha çok âlimin uyduğunu söylüyor.
+- Secdede ayağın yere değmesinin farz oluşu İbn Âbidîn'in 'meşhur' dediği rivayet; vâcip ve sünnet rivayetleri de var.
+- İki secde arasında sünnet bir zikir olmadığı ve secdede tesbihten başka duanın nafileye bırakıldığı yazıldı; bugünkü öğretimle uyumuna bakılmalı.
+- Selam: vâcip olan yalnız 'es-selâm' sözü, devamı ve iki yana dönmek sünnet diye yazıldı (Merâkı'l-felâh).
+- Başka dilde kılma itirazının cevabı: Ebû Hanîfe'nin iki öğrencisinin görüşüne döndüğü rivayeti el-Hidâye'den aktarıldı.
+- İbn Mes'ûd'un 'yalnız ilk tekbirde el kaldırdı' rivayeti: Tirmizî hasen diyor, zayıf sayanlar var; kartta 'hasen' yazıldı.
+- Sübhâneke rivayeti (Ebû Dâvûd 776) Arnaût'a göre 'sahih li-gayrihî'; kartta 'sahih' seçildi, tartışma notta.
 

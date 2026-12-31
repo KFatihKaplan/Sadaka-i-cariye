@@ -55,3 +55,10 @@ Ajan yalnız kendi konu dosyalarını yazar; şunlar tek elden yapılır:
 - Sınır: kaynakta olmayan yazılmaz; zayıf rivayet sahih gibi sunulmaz; çoğunluk/azınlık görüşü olduğundan farklı gösterilmez; kesinlik kaynağın desteklediği kadardır. İstenen vurgu kaynakla desteklenmiyorsa kaynağa göre yazılır ve raporlanır.
 - Var olan bir konunun üslubunu düzeltirken: metin `arastirma/<konu>/uret.mjs` içinde değiştirilir ve `--yaz` ile yeniden üretilir; önce `git diff` ile konu dosyasında elle düzeltme olup olmadığına bakılır.
 - Konuda geçen ayetler Kitaplık okuyucusunda kendiliğinden “konu” notu olarak görünür (`src/lib/ayet-notlari.ts`): `ayetler[].ozet` ve `inisOlayi.metin` oraya aynen taşınır; bu yüzden ikisi de tek başına okunduğunda anlaşılır olmalı.
+
+## İbadet bölümüne konu eklerken
+
+- Ajan tarifi `arastirma/AJAN-TARIFI.md` + `arastirma/IBADET-TARIFI.md` (Hanefî esası, `bolum: ibadet`, araçların `gorsel.veri` sözleşmeleri). Araç bileşenini ajan yazmaz; veriyi sözleşmeye göre doldurur.
+- Rapor `arastirma/RAPORLAR-IBADET.json` dizisine eklenir; terimlerde `ornek` ve `nerede` de istenir. Sonra: `node arastirma/ibadet-sozluk.mjs --yaz`, `node arastirma/dogrulama-listesi.mjs`, `node scripts/kaynak-ozeti.mjs`.
+- Giriş sayfasındaki kartın simgesi `src/pages/ibadet/index.astro` içindeki `SIMGE` eşlemesinden gelir.
+- Ajanların kaynaktan indirdiği düz metinler (`arastirma/<konu>/*.txt`) depoya girmez.

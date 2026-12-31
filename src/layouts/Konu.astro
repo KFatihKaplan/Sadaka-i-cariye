@@ -17,7 +17,7 @@ import Ikon from '../components/ortak/Ikon.astro';
 import Metin from '../components/ortak/Metin.astro';
 import { hadisGetir, ilgiliSorular, kaynakGetir, konulariGetir, type Konu } from '../lib/icerik';
 import { ayetAdi } from '../lib/kuran';
-import { yol } from '../lib/yollar';
+import { bolumCapasi, yol } from '../lib/yollar';
 import { BOLUMLER, MEZHEP_ADLARI } from '../site';
 
 interface Props {
@@ -46,9 +46,7 @@ const itirazlar = await hadisli(v.itirazlar);
 const bolumler = await hadisli(v.bolumler);
 const aciklamaBolumleri = bolumler.filter((b) => b.katman === 'aciklama');
 const derinBolumler = bolumler.filter((b) => b.katman === 'derin');
-/** Bölüm başlığından çapa kimliği: "Miraç Kandili" → "b-mirac-kandili" (görseller bölüme bağlantı verir). */
-const capa = (baslik: string) =>
-  'b-' + baslik.toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const capa = bolumCapasi;
 const paragraflar = (metin: string) => metin.split(/\n+/).map((p) => p.trim()).filter(Boolean);
 
 // Konuya özel görsel: src/components/gorsel/<bilesen>.astro (dosyayı eklemek yeterli, burası değişmez)

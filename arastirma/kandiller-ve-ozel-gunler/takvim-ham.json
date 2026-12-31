@@ -497,7 +497,251 @@
  },
  "2028": {
   "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=185",
-  "satirlar": []
+  "satirlar": [
+   [
+    "14/15",
+    "ŞABAN",
+    "1449",
+    "11/12",
+    "OCAK -2028",
+    "SALI/ÇARŞAMBA",
+    "BERAT KANDİLİ"
+   ],
+   [
+    "01",
+    "RAMAZAN",
+    "1449",
+    "28",
+    "OCAK -2028",
+    "CUMA",
+    "RAMAZAN BAŞLANGICI"
+   ],
+   [
+    "26/27",
+    "RAMAZAN",
+    "1449",
+    "22/23",
+    "ŞUBAT -2028",
+    "SALI/ÇARŞ",
+    "KADİR GECESİ"
+   ],
+   [
+    "29",
+    "RAMAZAN",
+    "1449",
+    "25",
+    "ŞUBAT-2028",
+    "CUMA",
+    "RAMAZAN BAY. AREFESİ"
+   ],
+   [
+    "01",
+    "ŞEVVAL",
+    "1449",
+    "26",
+    "ŞUBAT-2028",
+    "CUMARTESİ",
+    "RAMAZAN BAYRAMI 1. Gün"
+   ],
+   [
+    "02",
+    "ŞEVVAL",
+    "1449",
+    "27",
+    "ŞUBAT-2028",
+    "PAZAR",
+    "RAMAZAN BAYRAMI 2. Gün"
+   ],
+   [
+    "03",
+    "ŞEVVAL",
+    "1449",
+    "28",
+    "ŞUBAT-2028",
+    "PAZARTESİ",
+    "RAMAZAN BAYRAMI 3. Gün"
+   ],
+   [
+    "01",
+    "ZİLKADE",
+    "1449",
+    "27",
+    "MART-2028",
+    "PAZARTESİ",
+    ""
+   ],
+   [
+    "01",
+    "ZİLHİCCE",
+    "1449",
+    "26",
+    "NİSAN-2028",
+    "ÇARŞAMBA",
+    ""
+   ],
+   [
+    "09",
+    "ZİLHİCCE",
+    "1449",
+    "04",
+    "MAYIS-2028",
+    "PERŞEMBE",
+    "KURBAN BAY. AREFESİ"
+   ],
+   [
+    "10",
+    "ZİLHİCCE",
+    "1449",
+    "05",
+    "MAYIS -2028",
+    "CUMA",
+    "KURBAN BAYRAMI 1. Gün"
+   ],
+   [
+    "11",
+    "ZİLHİCCE",
+    "1449",
+    "06",
+    "MAYIS -2028",
+    "CUMARTESİ",
+    "KURBAN BAYRAMI 2. Gün"
+   ],
+   [
+    "12",
+    "ZİLHİCCE",
+    "1449",
+    "07",
+    "MAYIS -2028",
+    "PAZAR",
+    "KURBAN BAYRAMI 3. Gün"
+   ],
+   [
+    "13",
+    "ZİLHİCCE",
+    "1449",
+    "08",
+    "MAYIS -2028",
+    "PAZARTESİ",
+    "KURBAN BAYRAMI 4. Gün"
+   ],
+   [
+    "01",
+    "MUHARREM",
+    "1450",
+    "25",
+    "MAYIS-2028",
+    "PERŞEMBE",
+    "HİCRİ YILBAŞI"
+   ],
+   [
+    "10",
+    "MUHARREM",
+    "1450",
+    "03",
+    "HAZİRAN -2028",
+    "CUMARTESİ",
+    "AŞURE GÜNÜ"
+   ],
+   [
+    "01",
+    "SAFER",
+    "1450",
+    "24",
+    "HAZİRAN -2028",
+    "CUMARTESİ",
+    ""
+   ],
+   [
+    "01",
+    "REBİÜLEVVEL",
+    "1450",
+    "23",
+    "TEMMUZ-2028",
+    "PAZAR",
+    ""
+   ],
+   [
+    "11/12",
+    "REBİÜLEVVEL",
+    "1450",
+    "02/03",
+    "AĞUSTOS-2028",
+    "ÇARŞ/PERŞ",
+    "MEVLİT KANDİLİ"
+   ],
+   [
+    "01",
+    "REBİÜLAHİR",
+    "1450",
+    "21",
+    "AĞUSTOS -2028",
+    "PAZARTESİ",
+    ""
+   ],
+   [
+    "01",
+    "CEMAZİYELEVVEL",
+    "1450",
+    "20",
+    "EYLÜL-2028",
+    "ÇARŞAMBA",
+    ""
+   ],
+   [
+    "01",
+    "CEMAZİYELAHİR",
+    "1450",
+    "19",
+    "EKİM -2028",
+    "PERŞEMBE",
+    ""
+   ],
+   [
+    "01",
+    "RECEB",
+    "1450",
+    "18",
+    "KASIM-2028",
+    "CUMARTESİ",
+    "ÜÇ AYLARIN BAŞLANGICI"
+   ],
+   [
+    "06/07",
+    "RECEB",
+    "1450",
+    "23/24",
+    "KASIM -2028",
+    "PERŞ/CUMA",
+    "REGAİB KANDİLİ"
+   ],
+   [
+    "26/27",
+    "RECEB",
+    "1450",
+    "13/14",
+    "ARALIK -2028",
+    "ÇARŞ/PERŞ",
+    "MİRAC KANDİLİ"
+   ],
+   [
+    "01",
+    "ŞABAN",
+    "1450",
+    "17",
+    "ARALIK -2028",
+    "PAZAR",
+    ""
+   ],
+   [
+    "14/15",
+    "ŞABAN",
+    "1450",
+    "30/31",
+    "ARALIK -2028",
+    "C.TESİ/PAZAR",
+    "BERAT KANDİLİ"
+   ]
+  ]
  },
  "2029": {
   "url": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=186",

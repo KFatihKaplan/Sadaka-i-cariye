@@ -1,6 +1,212 @@
 ---
-// NamazVakitleri: hazırlanıyor (geçici iskelet; asıl bileşen yazılıyor).
-interface Props { veri: unknown; konu: unknown }
+// NamazVakitleri: seçilen şehir ya da cihaz konumu için bugünün altı vaktini tarayıcıda hesaplar, sıradaki vakte
+// geri sayar ve her vaktin güneşin hangi durumuna bağlı olduğunu gösterir. Ölçüler ve tanımlar konu dosyasından gelir.
+import sehirVerisi from '../../data/sehirler.json';
+import { olcuHazirla } from '../../scripts/ibadet';
+import { VAKIT_SIRASI, vakitTarihi, vakitleriHesapla } from '../../scripts/vakit-hesabi';
+
+interface Kaynak { ad: string; url: string }
+interface VakitTanimi { kimlik: string; ad: string; tanim: string; kaynak?: Kaynak }
+interface Veri {
+  aciklama?: string;
+  vakitler: VakitTanimi[];
+  hesap?: Record<string, unknown> & { not?: string; kaynak?: Kaynak };
+  resmiAdres?: string;
+  karsilastirma?: { sehir: string; tarih: string; vakitler: Record<string, string> }[];
+}
+interface Props { veri: Veri; konu: unknown }
 const { veri } = Astro.props;
+const resmi = veri.resmiAdres ?? 'https://namazvakitleri.diyanet.gov.tr/';
+// Hesabın sınaması: konu dosyasındaki ilan edilmiş saatlerle bu sayfadaki hesabın farkı (her derlemede yeniden ölçülür).
+const olcu = olcuHazirla(veri.hesap);
+const farklar: number[] = [];
+if (olcu) {
+  const saat = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Istanbul', hour: '2-digit', minute: '2-digit', hour12: false });
+  for (const k of veri.karsilastirma ?? []) {
+    const il = sehirVerisi.iller.find((i) => i.ad === k.sehir);
+    if (!il) continue;
+    const [yil, ay, gun] = k.tarih.split('-').map(Number) as [number, number, number];
+    const hesap = vakitleriHesapla(yil, ay, gun, il.enlem, il.boylam, olcu);
+    for (const kimlik of VAKIT_SIRASI) {
+      const ilan = k.vakitler[kimlik];
+      const bizim = hesap[kimlik];
+      if (!ilan || bizim === null) continue;
+      const [s, d] = saat.format(vakitTarihi(yil, ay, gun, bizim)).split(':').map(Number) as [number, number];
+      const [is, id] = ilan.split(':').map(Number) as [number, number];
+      farklar.push(Math.abs(s * 60 + d - (is * 60 + id)));
+    }
+  }
+}
+const sinama = farklar.length > 0 ? { adet: farklar.length, enBuyuk: Math.max(...farklar) } : null;
+// Güneş yayı üzerinde vakitlerin yeri (şematik; gerçek saatler yukarıdaki listededir)
+const YER: Record<string, { x: number; y: number; ex: number; ey: number }> = {
+  imsak: { x: 40, y: 117, ex: 40, ey: 140 },
+  gunes: { x: 70, y: 100, ex: 96, ey: 92 },
+  ogle: { x: 182, y: 10, ex: 158, ey: 34 },
+  ikindi: { x: 235, y: 32.5, ex: 264, ey: 34 },
+  aksam: { x: 290, y: 100, ex: 262, ey: 92 },
+  yatsi: { x: 320, y: 117, ex: 320, ey: 140 },
+};
 ---
-<figure class="gorsel"><figcaption>Bu araç hazırlanıyor.</figcaption><pre hidden>{JSON.stringify(veri).length}</pre></figure>
+
+<figure class="gorsel" data-namaz-vakitleri>
+  <figcaption>Bugünün vakitleri</figcaption>
+  {veri.aciklama && <p class="giris">{veri.aciklama}</p>}
+
+  <div class="secici" hidden data-yalniz-js>
+    <label>Şehir
+      <select data-sehir>
+        <option value="">Şehir seç…</option>
+        {sehirVerisi.iller.map((il) => <option value={il.ad}>{il.ad}</option>)}
+      </select>
+    </label>
+    <button type="button" data-konum-dugmesi>Konumumu kullan</button>
+  </div>
+  <p class="kucuk" hidden data-yalniz-js>Konumun cihazından çıkmaz; hesap tarayıcında yapılır. <span data-konum-durumu role="status"></span></p>
+
+  <div class="sonuc" hidden data-sonuc>
+    <div class="siradaki"><strong data-siradaki-ad></strong><span class="sayac" data-sayac aria-hidden="true"></span></div>
+    <p class="gizli" role="status" aria-live="polite" data-duyuru></p>
+    <ol class="vakitler">
+      {veri.vakitler.map((v) => <li data-vakit={v.kimlik}><span>{v.ad}</span><b>–</b></li>)}
+    </ol>
+    <p class="kucuk"><span data-tarih></span> · Hesaplanan vakittir; resmî vakit için <a href={resmi} rel="noopener external">Diyanet'in sayfasına</a> bak.</p>
+  </div>
+  <p class="uyari" hidden data-yuksek-enlem>Bu enlemde imsak ve yatsı için resmî takvim ayrı bir yöntem kullanır; buradaki hesap ondan ayrılabilir. Resmî vakitler: <a href={resmi} rel="noopener external">Diyanet</a>.</p>
+  <p class="uyari" hidden data-hesap-yok>Bu konum için bazı vakitler hesaplanamadı. Resmî vakitler: <a href={resmi} rel="noopener external">Diyanet</a>.</p>
+  <noscript><p class="kucuk">Vakitler tarayıcıda hesaplanır; JavaScript kapalıyken resmî vakitler için <a href={resmi}>Diyanet'in sayfasına</a> bak.</p></noscript>
+
+  <div class="tanimlar">
+    <p class="alt-baslik">Her vakit güneşin bir durumuna bağlıdır</p>
+    <svg class="yay" viewBox="0 0 360 150" aria-hidden="true">
+      <path class="gece" d="M10 128 Q45 122 70 100"></path>
+      <path class="gece" d="M290 100 Q315 122 350 128"></path>
+      <path class="gunduz" d="M70 100 Q180 -80 290 100"></path>
+      <line class="ufuk" x1="6" y1="100" x2="354" y2="100"></line>
+      <text x="24" y="96">ufuk</text>
+      {veri.vakitler.filter((v) => YER[v.kimlik]).map((v) => (
+        <>
+          <circle class="nokta" data-nokta={v.kimlik} cx={YER[v.kimlik]!.x} cy={YER[v.kimlik]!.y} r="5"></circle>
+          <text x={YER[v.kimlik]!.ex} y={YER[v.kimlik]!.ey}>{v.ad}</text>
+        </>
+      ))}
+    </svg>
+    <dl>
+      {veri.vakitler.map((v) => (
+        <div data-tanim={v.kimlik}>
+          <dt>{v.ad}</dt>
+          <dd>{v.tanim}{v.kaynak && <> <a href={v.kaynak.url} rel="noopener external">{v.kaynak.ad}</a></>}</dd>
+        </div>
+      ))}
+    </dl>
+    {sinama && <p class="kucuk">Bu hesap, Diyanet'in ilan ettiği {sinama.adet} vakitle karşılaştırıldı: {sinama.enBuyuk === 0 ? 'hepsi dakikası dakikasına aynı' : `en büyük fark ${sinama.enBuyuk} dakika`}.</p>}
+    {veri.hesap?.not && <p class="kucuk">{veri.hesap.not}{veri.hesap.kaynak && <> <a href={veri.hesap.kaynak.url} rel="noopener external">{veri.hesap.kaynak.ad}</a></>}</p>}
+  </div>
+  <script type="application/json" data-ayar set:html={JSON.stringify({ hesap: veri.hesap ?? null, iller: sehirVerisi.iller, adlar: Object.fromEntries(veri.vakitler.map((v) => [v.kimlik, v.ad])) })} />
+</figure>
+
+<style>
+  .gorsel { display: grid; gap: var(--b4); margin: 0; padding: var(--b4); min-width: 0; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge); font-family: var(--yazi-arayuz); }
+  @media (min-width: 640px) { .gorsel { padding: var(--b5); } }
+  [hidden] { display: none !important; }
+  figcaption { font: 700 1.15rem var(--yazi-baslik); }
+  .giris { color: var(--metin-soluk); }
+  .kucuk { font-size: .82rem; color: var(--metin-soluk); }
+  .kucuk a, dd a { color: var(--vurgu); text-underline-offset: 3px; }
+  .gizli { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .secici { display: flex; flex-wrap: wrap; gap: var(--b3); align-items: end; }
+  .secici label { display: grid; gap: 4px; flex: 1 1 180px; font-size: .82rem; font-weight: 600; color: var(--metin-soluk); }
+  select { min-height: 48px; width: 100%; padding: 0 var(--b3); font: 1rem var(--yazi-arayuz); color: var(--metin); background: var(--yuzey); border: 1.5px solid var(--cizgi); border-radius: var(--yaricap); }
+  button { min-height: 48px; padding: 0 var(--b4); font: 600 .95rem var(--yazi-arayuz); cursor: pointer; color: var(--vurgu); background: transparent; border: 1.5px solid var(--vurgu); border-radius: var(--yaricap-dugme); }
+  button:hover { background: var(--vurgu-yumusak); }
+  .sonuc { display: grid; gap: var(--b3); }
+  .siradaki { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--b2) var(--b4); }
+  .siradaki strong { font: var(--baslik-agirlik, 700) 1.25rem var(--yazi-baslik); }
+  .sayac { font: 700 1.3rem var(--yazi-arayuz); font-variant-numeric: tabular-nums; color: var(--vurgu); }
+  .vakitler { display: grid; gap: var(--b2); grid-template-columns: repeat(3, 1fr); list-style: none; margin: 0; padding: 0; }
+  @media (min-width: 700px) { .vakitler { grid-template-columns: repeat(6, 1fr); } }
+  .vakitler li { display: grid; gap: 2px; padding: var(--b3) var(--b2); text-align: center; background: var(--yuzey-2); border-radius: var(--yaricap); }
+  .vakitler span { font-size: .8rem; font-weight: 600; color: var(--metin-soluk); }
+  .vakitler b { font: 700 1.25rem var(--yazi-arayuz); font-variant-numeric: tabular-nums; }
+  .vakitler li[data-durum="siradaki"] { background: var(--vurgu); color: var(--vurgu-metin); }
+  .vakitler li[data-durum="siradaki"] span { color: inherit; }
+  .vakitler li[data-durum="gecti"] { opacity: .6; }
+  .uyari { padding: var(--b3); border-radius: var(--yaricap); font-size: .9rem; background: var(--yuzey-2); }
+  .tanimlar { display: grid; gap: var(--b3); padding-top: var(--b4); border-top: 1px solid var(--cizgi); }
+  .alt-baslik { font: 700 1rem var(--yazi-baslik); }
+  .yay { width: 100%; max-width: 520px; height: auto; margin-inline: auto; display: block; }
+  .yay .ufuk { stroke: var(--cizgi); stroke-width: 1.5; }
+  .yay .gunduz { fill: none; stroke: var(--ikincil); stroke-width: 2; stroke-dasharray: 3 5; }
+  .yay .gece { fill: none; stroke: var(--metin-soluk); stroke-width: 2; stroke-dasharray: 2 6; opacity: .55; }
+  .yay .nokta { fill: var(--yuzey); stroke: var(--vurgu); stroke-width: 2; }
+  .yay .nokta[data-durum="siradaki"] { fill: var(--vurgu); }
+  .yay text { font: 600 11px var(--yazi-arayuz); fill: var(--metin-soluk); text-anchor: middle; }
+  dl { display: grid; margin: 0; }
+  dl div { display: grid; grid-template-columns: 4.6em 1fr; gap: var(--b3); padding: var(--b2) 0; border-top: 1px solid var(--cizgi); font-size: .95rem; }
+  dl div[data-durum="siradaki"] dt { color: var(--vurgu); }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--metin-soluk); }
+</style>
+
+<script>
+  import { TURKIYE, konumOku, konumYaz, olcuHazirla, saatYaz, sayacYaz, takvimGunu, vakitDurumu, type Konum } from '../../scripts/ibadet';
+
+  document.querySelectorAll<HTMLElement>('[data-namaz-vakitleri]').forEach((kok) => {
+    const ayar = JSON.parse(kok.querySelector('[data-ayar]')!.textContent!) as { hesap: Record<string, unknown> | null; iller: { ad: string; enlem: number; boylam: number }[]; adlar: Record<string, string> };
+    const olcu = olcuHazirla(ayar.hesap);
+    const sec = <T extends HTMLElement>(s: string) => kok.querySelector<T>(s)!;
+    const sehir = sec<HTMLSelectElement>('[data-sehir]');
+    const durum = sec('[data-konum-durumu]');
+    kok.querySelectorAll<HTMLElement>('[data-yalniz-js]').forEach((el) => (el.hidden = false));
+    if (!olcu) { sec('[data-hesap-yok]').hidden = false; return; }
+
+    let konum: Konum | null = konumOku();
+    let sonDuyuru = '';
+    function ciz() {
+      if (!konum) return;
+      const simdi = new Date();
+      const { bugun, siradaki } = vakitDurumu(simdi, konum, olcu!);
+      sec('[data-sonuc]').hidden = false;
+      sec('[data-hesap-yok]').hidden = bugun.every((v) => v.zaman);
+      // 45. enlemin ötesinde bu ölçüler geçmez (konu dosyasındaki hesap notu); okur resmî sayfaya yönlendirilir.
+      sec('[data-yuksek-enlem]').hidden = Math.abs(konum.enlem) <= 45;
+      for (const v of bugun) {
+        const li = sec(`[data-vakit="${v.kimlik}"]`);
+        li.querySelector('b')!.textContent = saatYaz(v.zaman, konum.dilim);
+        const d = siradaki && v.kimlik === siradaki.kimlik && v.zaman?.getTime() === siradaki.zaman?.getTime() ? 'siradaki' : v.zaman && v.zaman < simdi ? 'gecti' : '';
+        for (const el of kok.querySelectorAll<HTMLElement>(`[data-vakit="${v.kimlik}"], [data-nokta="${v.kimlik}"], [data-tanim="${v.kimlik}"]`)) el.dataset.durum = d;
+      }
+      if (siradaki?.zaman) {
+        const ad = ayar.adlar[siradaki.kimlik] ?? siradaki.kimlik;
+        sec('[data-siradaki-ad]').textContent = `${ad} vaktine kalan`;
+        sec('[data-sayac]').textContent = sayacYaz(siradaki.zaman.getTime() - simdi.getTime());
+        const duyuru = `${konum.ad}: sıradaki vakit ${ad}, ${saatYaz(siradaki.zaman, konum.dilim)}`;
+        if (duyuru !== sonDuyuru) sec('[data-duyuru]').textContent = sonDuyuru = duyuru;
+      }
+      const g = takvimGunu(simdi, konum.dilim);
+      sec('[data-tarih]').textContent = `${konum.ad} · ${new Intl.DateTimeFormat('tr-TR', { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric', weekday: 'long' }).format(new Date(Date.UTC(g.yil, g.ay - 1, g.gun, 12)))}`;
+    }
+    function konumSec(yeni: Konum) {
+      konum = yeni;
+      konumYaz(yeni);
+      sehir.value = ayar.iller.some((il) => il.ad === yeni.ad) ? yeni.ad : '';
+      ciz();
+      document.dispatchEvent(new CustomEvent('ibadet-konum-degisti'));
+    }
+    sehir.addEventListener('change', () => {
+      const il = ayar.iller.find((x) => x.ad === sehir.value);
+      if (il) konumSec({ ...il, dilim: TURKIYE });
+    });
+    sec('[data-konum-dugmesi]').addEventListener('click', () => {
+      if (!navigator.geolocation) { durum.textContent = 'Bu tarayıcı konum vermiyor; şehir seç.'; return; }
+      durum.textContent = 'Konum alınıyor…';
+      navigator.geolocation.getCurrentPosition(
+        (p) => { durum.textContent = ''; konumSec({ ad: 'Konumun', enlem: p.coords.latitude, boylam: p.coords.longitude }); },
+        () => { durum.textContent = 'Konum alınamadı; şehir seç.'; },
+        { maximumAge: 600000, timeout: 15000 }
+      );
+    });
+    if (konum) { sehir.value = ayar.iller.some((il) => il.ad === konum!.ad) ? konum.ad : ''; ciz(); }
+    setInterval(ciz, 1000);
+  });
+</script>

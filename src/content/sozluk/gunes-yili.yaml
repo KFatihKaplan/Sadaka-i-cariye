@@ -1,0 +1,10 @@
+# ramazan-neden-geri-gider konusunun raporundan arastirma/ibadet-sozluk.mjs ile üretildi.
+terim: "Güneş yılı"
+kisaAciklama: "Mevsimlerin bir turunu tamamladığı süre; yaklaşık 365,24 gün. Duvardaki miladî takvim buna göre ayarlanır."
+ornek: "Doğum gününün her yıl aynı mevsime denk gelmesi, güneş yılına göre sayıldığı içindir."
+nerede: "Ramazan'ın neden öne geldiği açıklanırken"
+durum: "incelemede"
+atiflar:
+  - kaynak: "doggett-takvimler"
+    yer: "böl. 1.1"
+    url: "https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html"

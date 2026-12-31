@@ -35,3 +35,10 @@ Sırayla çalıştır; biri kırmızıysa devam etme.
 - 360 px'te taşma ölçümü: `/kitaplik/kuran/48/` (en uzun ayet), `/kitaplik/kuran/604/`, `/kitaplik/kuran/`, `/kitaplik/kelime-testi/`.
 - Ekran görüntüsü betiğinde art arda okuyucu sayfaları tek iş dosyasında “Inspected target navigated or closed” hatası verebiliyor; her sayfayı ayrı iş dosyasıyla çek.
 - `node scripts/meal-tam-al.mjs` çıktısında `SORUN` satırı 0 olmalı; `NOT` satırları kaynağın tutarsız olduğu ve kuralla çözülen yerlerdir (LISANSLAR.md'de yazılı).
+
+## İbadet bölümü için ek kontroller
+
+- `node scripts/vakit-sinama.mjs`: tarayıcıdaki vakit hesabını konu dosyasındaki Diyanet saatleriyle karşılaştırır; en büyük fark 1 dakikayı geçmemeli (1.1.2027: 48 vakitte en büyük 1 dk, ortalama 0,25 dk). Ölçü ya da formül değişirse yeniden çalıştır; sayfadaki “N vakitle karşılaştırıldı” notu derlemede kendiliğinden güncellenir.
+- Yayına giden derlemeyi alt yoluyla dene: `MSYS_NO_PATHCONV=1 ALT_YOL=/Sadaka-i-cariye PUBLIC_ICERIK_MODU=onizleme npx astro build --outDir dist-onizleme`, sonra aynı ortam değişkenleriyle `npx astro preview --outDir dist-onizleme --port 4322`. Kontrol: her sayfada `noindex`, alt yolsuz `href`/`src` yok, kırık bağlantı ve çapa 0; “Bugün” şeridi ve araçlar dolu geliyor. İş bitince `dist-onizleme/` silinir (depoya girmez).
+- Araçlar JS'siz de okunmalı: `FarzHaritasi` ve `NamazAdimlari` JS yokken bütün başlıkları alt alta gösterir; `ZekatHesabi` elle hesap yolunu yazar.
+- Şema ya da sözlük dosyaları değiştiyse geliştirme sunucusunu yeniden başlat; eski sunucu yeni terimleri göstermeyebilir. Önizleme sunucusuyla aynı anda başlatma: içerik ayarı zaman aşımına uğruyor (“Content config not loaded”) ve sayfalar eski veriyle geliyor.

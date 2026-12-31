@@ -1,0 +1,11 @@
+# zekat konusunun raporundan arastirma/ibadet-sozluk.mjs ile üretildi.
+terim: "Nâmî mal (artıcı mal)"
+kisaAciklama: "Çoğalmaya elverişli mal: para, altın, gümüş, ticaret malı, otlatılan hayvan. Fiilen artmış olması gerekmez."
+arapca: "المال النامي"
+ornek: "Çekmecede duran altın da artıcı sayılır, giydiğin palto sayılmaz."
+nerede: "Hangi malın zekâta girdiği anlatılırken"
+durum: "incelemede"
+atiflar:
+  - kaynak: "bedaius-sanai"
+    yer: "c. 2, s. 11"
+    url: "https://shamela.ws/book/8183/334"

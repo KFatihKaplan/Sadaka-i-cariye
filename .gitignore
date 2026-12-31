@@ -9,3 +9,5 @@ Thumbs.db
 .claude/settings.local.json
 arastirma/*/goruntuler/
 arastirma/*/indirilen/
+dist-onizleme/
+arastirma/*/*.txt

@@ -1,0 +1,134 @@
+{
+ "İstanbul": {
+  "gun": 365,
+  "imsak": {
+   "ort": 0.02,
+   "enAz": -0.59,
+   "enCok": 0.67
+  },
+  "gunes": {
+   "ort": -7.01,
+   "enAz": -7.69,
+   "enCok": -6.21
+  },
+  "ogle": {
+   "ort": 5.03,
+   "enAz": 4.36,
+   "enCok": 5.65
+  },
+  "ikindi": {
+   "ort": 4.02,
+   "enAz": 3.01,
+   "enCok": 5.12
+  },
+  "aksam": {
+   "ort": 7.02,
+   "enAz": 5.74,
+   "enCok": 8.63
+  },
+  "yatsi": {
+   "ort": 0.02,
+   "enAz": -1.63,
+   "enCok": 1.94
+  }
+ },
+ "Ankara": {
+  "gun": 365,
+  "imsak": {
+   "ort": -0.03,
+   "enAz": -0.57,
+   "enCok": 0.67
+  },
+  "gunes": {
+   "ort": -7,
+   "enAz": -7.63,
+   "enCok": -6.24
+  },
+  "ogle": {
+   "ort": 5.02,
+   "enAz": 4.39,
+   "enCok": 5.65
+  },
+  "ikindi": {
+   "ort": 4.04,
+   "enAz": 3.08,
+   "enCok": 5.12
+  },
+  "aksam": {
+   "ort": 7.02,
+   "enAz": 5.78,
+   "enCok": 8.6
+  },
+  "yatsi": {
+   "ort": 0.02,
+   "enAz": -1.55,
+   "enCok": 1.84
+  }
+ },
+ "Erzurum": {
+  "gun": 365,
+  "imsak": {
+   "ort": 0.08,
+   "enAz": -0.55,
+   "enCok": 0.61
+  },
+  "gunes": {
+   "ort": -6.94,
+   "enAz": -7.65,
+   "enCok": -6.28
+  },
+  "ogle": {
+   "ort": 5.04,
+   "enAz": 4.36,
+   "enCok": 5.66
+  },
+  "ikindi": {
+   "ort": 4.01,
+   "enAz": 3.15,
+   "enCok": 5.05
+  },
+  "aksam": {
+   "ort": 7.01,
+   "enAz": 5.85,
+   "enCok": 8.57
+  },
+  "yatsi": {
+   "ort": -0.01,
+   "enAz": -1.54,
+   "enCok": 1.8
+  }
+ },
+ "İzmir": {
+  "gun": 365,
+  "imsak": {
+   "ort": 0,
+   "enAz": -0.6,
+   "enCok": 0.66
+  },
+  "gunes": {
+   "ort": -6.99,
+   "enAz": -7.67,
+   "enCok": -6.25
+  },
+  "ogle": {
+   "ort": 5,
+   "enAz": 4.33,
+   "enCok": 5.63
+  },
+  "ikindi": {
+   "ort": 4,
+   "enAz": 2.99,
+   "enCok": 5.07
+  },
+  "aksam": {
+   "ort": 7.01,
+   "enAz": 5.78,
+   "enCok": 8.55
+  },
+  "yatsi": {
+   "ort": -0.04,
+   "enAz": -1.44,
+   "enCok": 1.78
+  }
+ }
+}

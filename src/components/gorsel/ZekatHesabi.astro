@@ -1,6 +1,212 @@
 ---
-// ZekatHesabi: hazırlanıyor (geçici iskelet; asıl bileşen yazılıyor).
-interface Props { veri: unknown; konu: unknown }
+// ZekatHesabi: okurun yazdığı tutarlardan zekâta esas toplamı bulur, nisapla karşılaştırır ve oranı uygular.
+// Nisap, oran, kalemlerin açıklaması ve şartlar konu dosyasından gelir. Yazılan hiçbir şey saklanmaz, hiçbir yere gönderilmez.
+interface Kaynak { ad: string; url: string }
+interface Kalem { kimlik: string; ad: string; aciklama?: string; kaynak?: Kaynak }
+interface Veri {
+  aciklama?: string;
+  nisap: { altinGram: number | null; gumusGram: number | null; esas: 'altin' | 'gumus'; metin?: string; kaynak?: Kaynak };
+  oran: { pay: number; payda: number; metin?: string; kaynak?: Kaynak };
+  kalemler: Kalem[];
+  haricler?: { metin?: string; maddeler?: string[]; kaynak?: Kaynak };
+  sartlar?: { metin: string; kaynak?: Kaynak }[];
+  uyari?: string;
+}
+interface Props { veri: Veri; konu: unknown }
 const { veri } = Astro.props;
+const sayi = (n: number) => n.toLocaleString('tr-TR', { maximumFractionDigits: 2 });
+// Kalemin birimi: altın ve gümüş gram olarak yazılır, fiyatla çarpılır; ötekiler doğrudan TL'dir.
+const BIRIM: Record<string, string> = { altin: 'gram', gumus: 'gram' };
+const esasAdi = veri.nisap.esas === 'gumus' ? 'gümüş' : 'altın';
+const esasGram = veri.nisap.esas === 'gumus' ? veri.nisap.gumusGram : veri.nisap.altinGram;
 ---
-<figure class="gorsel"><figcaption>Bu araç hazırlanıyor.</figcaption><pre hidden>{JSON.stringify(veri).length}</pre></figure>
+
+<figure class="gorsel" data-zekat-hesabi>
+  <figcaption>Zekât hesabı</figcaption>
+  {veri.aciklama && <p class="giris">{veri.aciklama}</p>}
+
+  <div class="olcu">
+    <p>
+      <strong>Nisap: </strong>
+      {veri.nisap.altinGram != null && <>{sayi(veri.nisap.altinGram)} gram altın</>}
+      {veri.nisap.altinGram != null && veri.nisap.gumusGram != null && ' ya da '}
+      {veri.nisap.gumusGram != null && <>{sayi(veri.nisap.gumusGram)} gram gümüş</>}.{' '}
+      {veri.nisap.metin} {veri.nisap.kaynak && <a href={veri.nisap.kaynak.url} rel="noopener external">{veri.nisap.kaynak.ad}</a>}
+    </p>
+    <p>
+      <strong>Oran: </strong>{veri.oran.pay}/{veri.oran.payda}. {veri.oran.metin} {veri.oran.kaynak && <a href={veri.oran.kaynak.url} rel="noopener external">{veri.oran.kaynak.ad}</a>}
+    </p>
+  </div>
+
+  <form class="hesap" hidden data-yalniz-js novalidate>
+    <fieldset>
+      <legend>1 · Bugünkü fiyatlar</legend>
+      <p class="kucuk">Fiyatı sen yaz: site fiyat çekmez. Bu hesapta nisap {esasAdi} üzerinden alınır{esasGram != null && <> ({sayi(esasGram)} gram)</>}.</p>
+      <div class="alanlar">
+        <label><span>Gram altın fiyatı <small>24 ayar, TL</small></span><input type="text" inputmode="decimal" autocomplete="off" data-fiyat="altin" /></label>
+        <label><span>Gram gümüş fiyatı <small>TL</small></span><input type="text" inputmode="decimal" autocomplete="off" data-fiyat="gumus" /></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>2 · Elindekiler</legend>
+      <div class="alanlar">
+        {veri.kalemler.map((k) => (
+          <label class:list={{ eksi: k.kimlik === 'borc' }}>
+            <span>{k.kimlik === 'borc' && '− '}{k.ad} <small>{BIRIM[k.kimlik] ?? 'TL'}</small></span>
+            <input type="text" inputmode="decimal" autocomplete="off" data-kalem={k.kimlik} aria-describedby={k.aciklama ? `zk-${k.kimlik}` : undefined} />
+            {k.kimlik === 'altin' && (
+              <select data-ayar-secimi aria-label="Altının ayarı">
+                {[24, 22, 18, 14].map((a) => <option value={a}>{a} ayar</option>)}
+              </select>
+            )}
+            {k.aciklama && <small id={`zk-${k.kimlik}`}>{k.aciklama} {k.kaynak && <a href={k.kaynak.url} rel="noopener external">{k.kaynak.ad}</a>}</small>}
+          </label>
+        ))}
+      </div>
+    </fieldset>
+
+    <div class="terazi" aria-hidden="true">
+      <div class="serit"><div class="dolgu" data-dolgu></div><div class="esik"><span>nisap</span></div></div>
+    </div>
+    <output class="sonuc" data-sonuc aria-live="polite">
+      <span class="durum" data-durum>Fiyatı ve elindekileri yaz; sonuç burada görünür.</span>
+      <span class="tutar" data-tutar></span>
+      <span class="kucuk" data-ayrinti></span>
+    </output>
+
+    {veri.sartlar && veri.sartlar.length > 0 && (
+      <fieldset>
+        <legend>3 · Şartlar</legend>
+        <p class="kucuk">Sonuç ancak bu şartların hepsi sağlanıyorsa geçerlidir.</p>
+        <ul class="sartlar">
+          {veri.sartlar.map((s) => (
+            <li><label><input type="checkbox" data-sart /><span>{s.metin} {s.kaynak && <a href={s.kaynak.url} rel="noopener external">{s.kaynak.ad}</a>}</span></label></li>
+          ))}
+        </ul>
+      </fieldset>
+    )}
+    <p class="kucuk">Yazdıkların yalnız bu sayfada, tarayıcında durur; saklanmaz ve hiçbir yere gönderilmez.</p>
+  </form>
+  <noscript>
+    <p class="kucuk">Hesap aracı JavaScript ister. Elle hesap: zekâta giren malların toplamından borçlarını çıkar; kalan nisabı buluyorsa {veri.oran.pay}/{veri.oran.payda} oranını uygula.</p>
+    <ul>{veri.kalemler.map((k) => <li><strong>{k.ad}:</strong> {k.aciklama}</li>)}</ul>
+    {veri.sartlar && <ul>{veri.sartlar.map((s) => <li>{s.metin}</li>)}</ul>}
+  </noscript>
+
+  {veri.haricler && (
+    <details class="haricler">
+      <summary>Hesaba girmeyenler</summary>
+      <div>
+        {veri.haricler.metin && <p>{veri.haricler.metin} {veri.haricler.kaynak && <a href={veri.haricler.kaynak.url} rel="noopener external">{veri.haricler.kaynak.ad}</a>}</p>}
+        {veri.haricler.maddeler && <ul>{veri.haricler.maddeler.map((m) => <li>{m}</li>)}</ul>}
+      </div>
+    </details>
+  )}
+  {veri.uyari && <p class="uyari">{veri.uyari}</p>}
+  <script type="application/json" data-ayar set:html={JSON.stringify({ nisap: veri.nisap, oran: { pay: veri.oran.pay, payda: veri.oran.payda } })} />
+</figure>
+
+<style>
+  .gorsel { display: grid; gap: var(--b4); margin: 0; padding: var(--b4); min-width: 0; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge); font-family: var(--yazi-arayuz); }
+  @media (min-width: 640px) { .gorsel { padding: var(--b5); } }
+  [hidden] { display: none !important; }
+  figcaption { font: 700 1.15rem var(--yazi-baslik); }
+  .giris { color: var(--metin-soluk); }
+  .kucuk { font-size: .82rem; color: var(--metin-soluk); }
+  a { color: var(--vurgu); text-underline-offset: 3px; }
+  .olcu { display: grid; gap: var(--b2); padding: var(--b3) var(--b4); border-left: 3px solid var(--ikincil); background: var(--yuzey-2); border-radius: 0 var(--yaricap) var(--yaricap) 0; font-size: .95rem; }
+  .hesap { display: grid; gap: var(--b5); }
+  fieldset { display: grid; gap: var(--b3); margin: 0; padding: 0; border: 0; min-width: 0; }
+  legend { padding: 0; margin-bottom: var(--b2); font: 700 1rem var(--yazi-baslik); }
+  .alanlar { display: grid; gap: var(--b3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); align-items: start; }
+  .alanlar label { display: grid; gap: 4px; font-size: .88rem; font-weight: 600; }
+  .alanlar small { font-weight: 400; color: var(--metin-soluk); }
+  input[type="text"] { min-height: 48px; width: 100%; padding: 0 var(--b3); font: 1rem var(--yazi-arayuz); font-variant-numeric: tabular-nums; color: var(--metin); background: var(--yuzey); border: 1.5px solid var(--cizgi); border-radius: var(--yaricap); }
+  select { min-height: 44px; width: 100%; padding: 0 var(--b3); font: .95rem var(--yazi-arayuz); color: var(--metin); background: var(--yuzey); border: 1.5px solid var(--cizgi); border-radius: var(--yaricap); }
+  input[aria-invalid="true"] { border-color: var(--sus); }
+  .eksi input { border-color: color-mix(in srgb, var(--sus) 55%, var(--cizgi)); }
+  .terazi { padding-top: var(--b5); }
+  .serit { position: relative; height: 30px; border-radius: 999px; background: var(--yuzey-2); }
+  .dolgu { position: absolute; inset: 0 auto 0 0; width: 0; max-width: 100%; border-radius: 999px; background: var(--vurgu); transition: width var(--gecis, .3s); }
+  .esik { position: absolute; left: 50%; top: -8px; bottom: -8px; border-left: 2.5px dashed var(--sus); }
+  .esik span { position: absolute; bottom: 100%; left: 0; transform: translateX(-50%); padding-bottom: 2px; font: 700 .75rem var(--yazi-arayuz); color: var(--sus); }
+  .sonuc { display: grid; gap: var(--b2); padding: var(--b4); border-radius: var(--yaricap-buyuk); background: var(--yuzey-2); border: 1.5px solid var(--cizgi); }
+  .sonuc[data-hal="ustunde"] { background: var(--vurgu-yumusak); border-color: var(--vurgu); }
+  .durum { font: var(--baslik-agirlik, 700) 1.2rem var(--yazi-baslik); }
+  .tutar { font: 800 2rem/1.1 var(--yazi-arayuz); font-variant-numeric: tabular-nums; color: var(--vurgu); overflow-wrap: anywhere; }
+  .tutar:empty, .sonuc .kucuk:empty { display: none; }
+  .sartlar { display: grid; gap: var(--b2); list-style: none; margin: 0; padding: 0; }
+  .sartlar label { display: flex; gap: var(--b3); align-items: flex-start; padding: var(--b3); min-height: 48px; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap); font-size: .95rem; cursor: pointer; }
+  .sartlar input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--vurgu); flex: none; }
+  .sartlar span { flex: 1; min-width: 0; }
+  .haricler { border: 1px solid var(--cizgi); border-radius: var(--yaricap); }
+  .haricler summary { padding: var(--b3) var(--b4); min-height: 48px; font-weight: 650; cursor: pointer; }
+  .haricler > div { display: grid; gap: var(--b2); padding: 0 var(--b4) var(--b4); font-size: .95rem; }
+  .haricler ul { margin: 0; padding-left: 1.2em; }
+  .uyari { padding: var(--b3) var(--b4); border-radius: var(--yaricap); font-size: .88rem; color: var(--metin-soluk); border: 1px dashed var(--cizgi); }
+  @media (prefers-reduced-motion: reduce) { .dolgu { transition: none; } }
+</style>
+
+<script>
+  /** "1.250,50", "1250,5", "1250.5", "12 500" → sayı; boş ya da anlaşılmayan → null */
+  function sayiOku(ham: string): number | null {
+    let s = ham.replace(/[\s₺]|TL/gi, '');
+    if (!s) return 0;
+    if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.');
+    else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, '');
+    return /^\d+(\.\d+)?$/.test(s) ? Number(s) : null;
+  }
+  const tl = (n: number) => n.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' TL';
+
+  document.querySelectorAll<HTMLElement>('[data-zekat-hesabi]').forEach((kok) => {
+    const ayar = JSON.parse(kok.querySelector('[data-ayar]')!.textContent!) as { nisap: { altinGram: number | null; gumusGram: number | null; esas: 'altin' | 'gumus' }; oran: { pay: number; payda: number } };
+    const form = kok.querySelector<HTMLFormElement>('form')!;
+    form.hidden = false;
+    form.addEventListener('submit', (e) => e.preventDefault());
+    const sec = (s: string) => kok.querySelector<HTMLElement>(s)!;
+    const oku = (el: HTMLInputElement | null) => {
+      if (!el) return 0;
+      const n = sayiOku(el.value);
+      el.setAttribute('aria-invalid', String(n === null));
+      return n;
+    };
+    function hesapla() {
+      const fiyat = { altin: oku(form.querySelector('[data-fiyat="altin"]')), gumus: oku(form.querySelector('[data-fiyat="gumus"]')) };
+      const kalem = (k: string) => oku(form.querySelector(`[data-kalem="${k}"]`));
+      const deger = { nakit: kalem('nakit'), altin: kalem('altin'), gumus: kalem('gumus'), ticaret: kalem('ticaret-mali'), alacak: kalem('alacak'), borc: kalem('borc') };
+      const sonuc = sec('[data-sonuc]'), durum = sec('[data-durum]'), tutar = sec('[data-tutar]'), ayrinti = sec('[data-ayrinti]'), dolgu = sec('[data-dolgu]');
+      const bos = (metin: string) => { sonuc.dataset.hal = ''; durum.textContent = metin; tutar.textContent = ''; ayrinti.textContent = ''; dolgu.style.width = '0'; };
+      if ([...Object.values(fiyat), ...Object.values(deger)].some((x) => x === null)) return bos('Yalnız sayı yaz (ör. 12.500 ya da 12500,50).');
+      const esasGram = ayar.nisap.esas === 'gumus' ? ayar.nisap.gumusGram : ayar.nisap.altinGram;
+      const esasFiyat = fiyat[ayar.nisap.esas]!;
+      const esasAdi = ayar.nisap.esas === 'gumus' ? 'gümüş' : 'altın';
+      if (esasGram == null) return bos('Nisap ölçüsü kaynakta bulunamadığı için hesap yapılamıyor.');
+      if (!esasFiyat) return bos(`Önce gram ${esasAdi} fiyatını yaz.`);
+      if (deger.altin! > 0 && !fiyat.altin) return bos('Altının değerini bulmak için gram altın fiyatını yaz.');
+      if (deger.gumus! > 0 && !fiyat.gumus) return bos('Gümüşün değerini bulmak için gram gümüş fiyatını yaz.');
+      // Ayarı 24'ten düşük altın, saf altın karşılığına çevrilir: gram × ayar / 24
+      const ayarKati = Number(form.querySelector<HTMLSelectElement>('[data-ayar-secimi]')?.value ?? 24) / 24;
+      deger.altin = deger.altin! * ayarKati;
+      const varlik = deger.nakit! + deger.altin! * fiyat.altin! + deger.gumus! * fiyat.gumus! + deger.ticaret! + deger.alacak!;
+      const toplam = Math.max(0, varlik - deger.borc!);
+      const nisap = esasGram * esasFiyat;
+      dolgu.style.width = `${Math.min(100, (toplam / (2 * nisap)) * 100)}%`;
+      if (varlik === 0) return bos('Elindekileri yaz; sonuç burada görünür.');
+      const sartlar = [...form.querySelectorAll<HTMLInputElement>('[data-sart]')];
+      const sartTamam = sartlar.every((s) => s.checked);
+      ayrinti.textContent = `Toplam ${tl(varlik)} − borç ${tl(deger.borc!)} = ${tl(toplam)} · Nisap (${esasGram.toLocaleString('tr-TR')} gram ${esasAdi}) = ${tl(nisap)}`;
+      if (toplam >= nisap) {
+        sonuc.dataset.hal = 'ustunde';
+        durum.textContent = sartTamam ? `Nisabın üstünde: ${ayar.oran.pay}/${ayar.oran.payda} zekât` : `Nisabın üstünde. Şartların hepsi sağlanıyorsa ${ayar.oran.pay}/${ayar.oran.payda} zekât:`;
+        tutar.textContent = tl((toplam * ayar.oran.pay) / ayar.oran.payda);
+      } else {
+        sonuc.dataset.hal = 'altinda';
+        durum.textContent = 'Nisabın altında';
+        tutar.textContent = '';
+        ayrinti.textContent += ` · Nisaba ${tl(nisap - toplam)} var.`;
+      }
+    }
+    form.addEventListener('input', hesapla);
+    form.addEventListener('change', hesapla);
+  });
+</script>

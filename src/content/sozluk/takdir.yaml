@@ -1,0 +1,10 @@
+# namaz-vakitleri konusunun raporundan arastirma/ibadet-sozluk.mjs ile üretildi.
+terim: "Vakit takdiri"
+kisaAciklama: "Vaktin gökteki işareti oluşmayan yerlerde namaz vaktini ölçüp belirlemek."
+ornek: "Yazın gecenin hiç kararmadığı bir kuzey şehrinde yatsının saati gökten okunamaz, belirlenmesi gerekir."
+nerede: "Kuzey ülkelerinin namaz takvimlerinde ve fetvalarında"
+durum: "incelemede"
+atiflar:
+  - kaynak: "diyk-45-enlem"
+    yer: "2. ve 3. madde"
+    url: "https://kurul.diyanet.gov.tr/tr/fetva/45-enlemin-otesinde-namaz-vakitleri/d681fdc5-924c-4f02-bb74-08dd1c135350"

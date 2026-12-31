@@ -1,0 +1,1361 @@
+[
+  {
+    "konu": "namaz-vakitleri",
+    "tamamlandi": true,
+    "dosyalar": [
+      "src/content/konular/namaz-vakitleri.md",
+      "src/content/hadisler/cibril-imamlik-tirmizi-149.yaml",
+      "src/content/hadisler/vakti-soran-kisi-muslim-614.yaml",
+      "src/content/hadisler/vakti-takdir-edin-muslim-2937.yaml",
+      "src/content/hadisler/ogleyi-serinlige-birakin-buhari-535.yaml",
+      "src/content/kaynaklar/diyanet-imsak-2013.yaml",
+      "src/content/kaynaklar/diyk-ikindi-vakti.yaml",
+      "src/content/kaynaklar/diyk-45-enlem.yaml",
+      "src/content/kaynaklar/diyk-takvim-calismalari.yaml",
+      "src/content/kaynaklar/diyk-aksam-temkin.yaml",
+      "src/content/kaynaklar/diyanet-namaz-vakitleri.yaml",
+      "src/content/kaynaklar/sorularla-temkin.yaml",
+      "src/content/kaynaklar/adhan-js.yaml",
+      "arastirma/namaz-vakitleri/uret.mjs",
+      "arastirma/namaz-vakitleri/alinti-al.mjs",
+      "arastirma/namaz-vakitleri/alintilar.json",
+      "arastirma/namaz-vakitleri/hesap-denetimi.mjs",
+      "arastirma/namaz-vakitleri/hesap-denetimi.json",
+      "arastirma/namaz-vakitleri/referans-saati.mjs",
+      "arastirma/namaz-vakitleri/referans-saati.txt",
+      "arastirma/namaz-vakitleri/shamela.mjs",
+      "arastirma/namaz-vakitleri/metin.mjs",
+      "arastirma/namaz-vakitleri/hadis-sayfa.txt"
+    ],
+    "ozet": "Sayfa, beş vaktin güneşin beş durumuna bağlı olduğunu anlatır: fecr-i sâdık, zevâl, gölge boyu, gün batımı ve şafağın kaybolması. Delil sırası şöyledir: vakte işaret eden ayetler (Nisâ 103, İsrâ 78, Hûd 114, Rûm 17-18), iki gün uygulamalı gösterim hadisi (Müslim 614), Cibrîl'in imamlığı (Tirmizî 149, hasen), Müslim 612 ve Hanefî kaynakları (Hidâye, Bedâi‘, Reddü'l-muhtâr). Ardından Diyanet'in takvimi nasıl hesapladığı gelir: imsak 18°, yatsı 17°, ikindide asr-ı evvel ve temkin. Sayfada şehir ve mevsim farkı, sabah ezanının saati, namaz kılınmayan anlar ve dört itiraz da var: Kur'an'da beş vakit, hesapla vakit, takvimlerin farkı, güneşin batmadığı yerler. Sonuç: vakti güneş belirler; takvimdeki saat, aynı gök olayının o yer için hesaplanmış hâlidir. Özet 62 kelime.",
+    "aciFarklari": [
+      "İkindi: Diyanet takvimi iki imamın görüşünü (gölge bir misli) alıyor. İbn Âbidîn ise iki misli görüşünü zâhirü'r-rivâye ve sahih sayıyor, bir misliyle fetva verildiği sözüne ikindi için katılmıyor. Derin'de iki taraf da yazıldı, ayrıca İbn Âbidîn'in aktardığı ihtiyat yolu eklendi.",
+      "Temkin: dakikaları tek tek veren resmî belge bulunamadı. İkinci elden bir metin 1981 kararıyla temkinin 4 dakikaya indirildiğini yazıyor; 2027 takviminde ise öğlede 5 dakika ölçülüyor. Metinde bu uyuşmazlık yazıldı.",
+      "Diyanet kaynakları kendi içinde tam örtüşmüyor. Vakit Hesaplama sözlüğünün “Temkin Vakti” maddesi imsaktan pay çıkarıldığını, yatsıya eklendiğini söylüyor. 2013 basın açıklaması imsakta temkinin 1982'de kaldırıldığını yazıyor. 2027 tablolarında ikisinde de pay 0 çıkıyor. Bu çelişki sayfada yazmıyor, yalnız burada.",
+      "Cibrîl hadisi: açtığım Tirmizî baskısında (Şâkir) hüküm “hasen”; aynı yerde Buhârî'nin Câbir rivayetini bu konuda en sahih saydığı aktarılıyor. Bir arama özetinde “hasen sahih” denildiğini gördüm ama kaynağını açmadım; açtığım metne uydum.",
+      "Yatsının sonu: Müslim 612 gece yarısını söylüyor, Hanefî kaynakları vaktin tan yerine kadar sürdüğünü yazıyor. İkisi de belirtildi."
+    ],
+    "kaynakGerekli": [
+      "Sayfa metninde [KAYNAK GEREKLİ] kalmadı.",
+      "gorsel.veri.hesap.ufukAcisi = null: güneş doğuşu ve batışı için ufuk açısını yazan resmî Diyanet belgesi bulunamadı. 0,833° ile yapılan hesap 1460 resmî günü yuvarlama payı içinde tutuyor; bileşende bu değer kullanılabilir ama kaynağı resmî değildir.",
+      "temkinDakika resmî belgeden değildir. Güneş −7, öğle +5, ikindi +4, akşam +7 değerleri açık kaynaklı Adhan 4.4.4 kitaplığındandır; ben de Diyanet'in 2027 tablolarıyla sınadım. Yalnız imsaktaki 0 resmî açıklamaya dayanıyor; yatsıdaki 0 ise Adhan'da pay verilmemesine ve ölçüme dayanıyor. “Yalnız resmî belge” kuralı kesin uygulanacaksa bu alan null yapılmalı.",
+      "Din İşleri Yüksek Kurulu'nun 21.01.1981 tarihli ve 6 sayılı kararının aslı bulunamadı; sorularlaislamiyet.com üzerinden ikinci elden aktarıldı ve metinde böyle yazıldı.",
+      "TDV İslâm Ansiklopedisi'nin “vakit” ve “mîkat” sayfaları 403 döndü, kullanılmadı. sunnah.com birkaç istekten sonra 403 verdi; yeni hadisler shamela.ws baskılarından alındı."
+    ],
+    "ilahiyatciDikkat": [
+      "İkindide Ebû Hanîfe ile iki öğrencisinin farkı ve mezhepte hangisiyle fetva verildiği: ed-Dürrü'l-muhtâr'daki Feyz nakli ile İbn Âbidîn'in itirazı doğru yansıtılmış mı? “Diyanet takvimine göre ikindi kılanın namazı iki imamın görüşüne göre vaktindedir” cümlesi benim çıkarımımdır.",
+      "Kâsânî'nin, Cibrîl hadisindeki “ikinci gün öğleyi dünkü ikindi vaktinde kıldı” ayrıntısını mensuh sayması.",
+      "Yatsı vaktinin oluşmadığı yerler: mezhepte sahih sayılan iki görüş ve “ilkinin ek desteği var” ifadesi (Reddü'l-muhtâr, c. 1, s. 362-365).",
+      "Müslim 2937 Deccâl hadisidir; yalnız vakitle ilgili bölümü alındı. Kartta bu not duruyor.",
+      "Mekruh vakitler çok kısa anlatıldı. Hidâye'deki kaza, cenaze namazı ve tilavet secdesi ayrıntıları yazılmadı.",
+      "“Güvendiğin tek bir takvimi seç ve ona uy” tavsiyesi editör cümlesidir, kaynaklı değildir.",
+      "Üçüncü hikmet (“saati ve aleti olmayan da vaktini gökten okuyabilir”) sitenin çıkarımıdır; metinde çıkarım olarak yazıldı.",
+      "Hadislerin Türkçesi kendi anlam aktarımımızdır; Müslim 614 ve Tirmizî 149 Arapçasıyla karşılaştırılmalı.",
+      "İmsakta 18°/19° ve temkin tartışması canlıdır. Bazı takvim kuruluşları Diyanet'in 1983 sonrası vakitlerini yanlış sayar. İtirazlarda bu yalnız Diyanet'in anlatımıyla ve kısaca geçiyor."
+    ],
+    "terimler": [
+      {
+        "kimlik": "imsak",
+        "terim": "İmsak",
+        "kisaAciklama": "Tan yerinin ağardığı an. Sabah namazının vakti girer, yatsınınki çıkar ve oruç başlar.",
+        "kaynakKimlik": "diyanet-vakit-hesaplama",
+        "kaynakYer": "“İmsak Vakti”",
+        "kaynakUrl": "https://vakithesaplama.diyanet.gov.tr/imsak.php",
+        "ornek": "Ramazan'da sahuru bitirdiğin son an, takvimdeki imsak saatidir.",
+        "nerede": "Takvimlerin ilk sütununda ve Ramazan imsakiyelerinde"
+      },
+      {
+        "kimlik": "fecr-i-kazib",
+        "terim": "Fecr-i kâzib (yalancı tan)",
+        "kisaAciklama": "Gecenin sonunda dikine beliren, sonra kaybolan ışık. Namaz ve oruç vakti onunla başlamaz.",
+        "kaynakKimlik": "bedaius-sanai",
+        "kaynakYer": "c. 1, s. 122",
+        "kaynakUrl": "https://shamela.ws/book/8183/121",
+        "ornek": "Gökte dikine bir aydınlık görüp “sabah oldu” dersin, az sonra ortalık yine kararır.",
+        "nerede": "İmsak ve sahur vaktiyle ilgili açıklamalarda"
+      },
+      {
+        "kimlik": "fey-i-zeval",
+        "terim": "Fey-i zevâl (zevâl gölgesi)",
+        "kisaAciklama": "Güneş en tepedeyken cisimlerin sahip olduğu en kısa gölge. İkindi hesabında bu pay ayrı tutulur.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 40",
+        "kaynakUrl": "https://shamela.ws/book/11820/46",
+        "ornek": "Öğle vakti yere dikili bir çubuğun dibinde kalan kısa gölge budur.",
+        "nerede": "İkindi vaktinin tarifinde ve ilmihallerde"
+      },
+      {
+        "kimlik": "asr-i-evvel",
+        "terim": "Asr-ı evvel",
+        "kisaAciklama": "İkindinin ilk başlangıcı: gölgenin, zevâl gölgesi dışında cismin bir boyu kadar uzadığı an. Diyanet takvimi bunu esas alır.",
+        "kaynakKimlik": "diyk-ikindi-vakti",
+        "kaynakYer": "Fetva metni",
+        "kaynakUrl": "https://fetva.diyanet.gov.tr/tr/fetva/ikindi-namazinin-vakti-ne-zaman-baslar-ve-ne-zaman-sona-erer-/0193c42d-4d7a-7845-4556-cee1e1d23dd6",
+        "ornek": "Bir metrelik çubuğun gölgesi, öğlenki kısa gölgesinden bir metre daha uzun olduğunda.",
+        "nerede": "İkindi vakti fetvalarında ve takvim açıklamalarında"
+      },
+      {
+        "kimlik": "asr-i-sani",
+        "terim": "Asr-ı sânî",
+        "kisaAciklama": "Ebû Hanîfe'ye göre ikindinin başlangıcı: gölgenin, zevâl gölgesi dışında cismin iki boyu kadar uzadığı an.",
+        "kaynakKimlik": "diyk-ikindi-vakti",
+        "kaynakYer": "Fetva metni",
+        "kaynakUrl": "https://fetva.diyanet.gov.tr/tr/fetva/ikindi-namazinin-vakti-ne-zaman-baslar-ve-ne-zaman-sona-erer-/0193c42d-4d7a-7845-4556-cee1e1d23dd6",
+        "ornek": "Bir metrelik çubuğun gölgesi, öğlenki kısa gölgesinden iki metre daha uzun olduğunda.",
+        "nerede": "Hanefî ilmihallerinde ve bazı vakit uygulamalarının ikindi ayarında"
+      },
+      {
+        "kimlik": "temkin",
+        "terim": "Temkin",
+        "kisaAciklama": "Hesapla bulunan vakte eklenen ya da ondan çıkarılan birkaç dakikalık pay. Yerin yüksekliği ve genişliği gibi farkları karşılar.",
+        "kaynakKimlik": "diyanet-vakit-hesaplama",
+        "kaynakYer": "Sözlük, “Temkin Vakti”",
+        "kaynakUrl": "https://vakithesaplama.diyanet.gov.tr/sozluk.php",
+        "ornek": "Aynı ilçede tepedeki ev güneşin batışını ovadakinden biraz geç görür; birkaç dakikalık pay bu farkı kapatır.",
+        "nerede": "Takvimlerin açıklama sayfalarında ve imsak tartışmalarında"
+      },
+      {
+        "kimlik": "takdir",
+        "terim": "Vakit takdiri",
+        "kisaAciklama": "Vaktin gökteki işareti oluşmayan yerlerde namaz vaktini ölçüp belirlemek.",
+        "kaynakKimlik": "diyk-45-enlem",
+        "kaynakYer": "2. ve 3. madde",
+        "kaynakUrl": "https://kurul.diyanet.gov.tr/tr/fetva/45-enlemin-otesinde-namaz-vakitleri/d681fdc5-924c-4f02-bb74-08dd1c135350",
+        "ornek": "Yazın gecenin hiç kararmadığı bir kuzey şehrinde yatsının saati gökten okunamaz, belirlenmesi gerekir.",
+        "nerede": "Kuzey ülkelerinin namaz takvimlerinde ve fetvalarında"
+      }
+    ],
+    "dogrulama": [
+      "node arastirma/namaz-vakitleri/uret.mjs --yaz çalıştı. Özet 62 kelime.",
+      "npm run denetle çalıştı. Bu sayfayla ilgili uyarılar: 7 terim henüz sözlükte yok, ilgili konu namaz-nasil-kilinir o sırada yazılmamıştı.",
+      "http://localhost:4321/ibadet/namaz-vakitleri/ 200 döndü. Arada bir süre 500 (ReferenceError) aldım; aynı anda /sorular/namaz/ de 500 veriyordu. O sırada başka oturum Konu.astro ve yollar.ts dosyalarını değiştirmişti. Son denemede 200.",
+      "Hesap sınaması: Diyanet'in 2027 yıllık tabloları (İstanbul, Ankara, Erzurum, İzmir; 365'er gün, 6 vakit) bağımsız hesapla karşılaştırıldı. 18°, 17°, 0,833°, gölge bir misli ve temkin 0/−7/+5/+4/+7/0 ile en büyük fark 0,56 dakika, yani yuvarlama payı.",
+      "Bu sınamada İstanbul ve Ankara koordinatları Diyanet'in kendi sayfasından alındı. Erzurum ve İzmir için kaynaksız yaklaşık koordinat kullandım; siteye girmedi.",
+      "Karşılaştırma verisi (4 şehir, 15.01.2027 ve 21.06.2027) resmî tablodan betikle alındı.",
+      "Yeni Arapça alıntılar shamela.ws sayfalarından betikle kesildi. Dört ayetin tefsir alıntıları, Râzî hikmetleri ve icmâ alıntısı arastirma/namaz/alintilar.json dosyasından yeniden kullanıldı, sayfaları yeniden açılmadı.",
+      "Sayfaya gözle bakılmadı, ekran görüntüsü alınmadı (tarif gereği). npm run kontrol çalıştırılmadı."
+    ],
+    "ortakIhtiyaclar": [
+      "NamazVakitleri bileşeni: ufukAcisi null geliyor; bileşen 0,833 varsayılanını kullanabilir, bunun resmî belgeden olmadığı bilinerek.",
+      "NamazVakitleri bileşeni: Diyanet tablosunu dakikasına yakın tutmak için güneşin deklinasyonunu ve zaman denklemini o günün 00:00 UT anına göre al. Olayın kendi anı kullanılınca akşam ve yatsıda fark 1,5-1,9 dakikaya çıkıyor. Çalışan örnek: arastirma/namaz-vakitleri/referans-saati.mjs. Dakikaya normal yuvarlama yeterli.",
+      "NamazVakitleri bileşeni: 45. enlemin ötesinde bu ölçüler Diyanet'inkiyle aynı sonucu vermez; orada uyarı gösterip resmî sayfaya yönlendirmeli.",
+      "Şehir koordinatları listesi gerekirse kaynağı ve lisansı ayrıca belirlenmeli; Erzurum ve İzmir için kullandığım değerler kaynaklı değildir.",
+      "Sözlüğe 7 yeni terim eklenecek: imsak, fecr-i-kazib, fey-i-zeval, asr-i-evvel, asr-i-sani, temkin, takdir. fecr-i-sadik, zeval, safak ve mucmel zaten var.",
+      "“Müstehap” ve “mekruh” metinde geçiyor ama tanımlarına kaynak açmadığım için terimler alanına koymadım; ortak sözlükte tanımlanmaları iyi olur.",
+      "Bileşen Diyanet takvimindeki imsak ile okunan sabah ezanının farklı saatler olduğunu belirtmeli; açıklaması sayfada var."
+    ],
+    "telifNotlari": [
+      "Diyanet ve Din İşleri Yüksek Kurulu metinlerinden atıflarda bir iki cümlelik kısa alıntı yapıldı; anlatım kendi cümlelerimizle.",
+      "Diyanet vakit tablolarından yalnız 8 günlük örnek (4 şehir, 2 tarih) içerik dosyasına girdi. Yıllık tablolar arastirma/namaz-vakitleri/indirilen/ altında duruyor. Bu verinin kullanım şartlarını ayrıca araştırmadım.",
+      "Adhan kitaplığının kodu siteye alınmadı; yalnız dört ayar sayısı kaynak gösterilerek anıldı. Lisansını doğrulamadım.",
+      "sorularlaislamiyet.com'dan bir cümlelik alıntı var, ikinci el bilgi olarak işaretli.",
+      "Klasik Arapça eserlerden kısa alıntılar shamela.ws üzerinden alındı. Ebû Dâvûd tahkikinden Arnaût'un bir cümlelik isnat hükmü alıntılandı (çağdaş, telifli neşir)."
+    ]
+  },
+  {
+    "konu": "ramazan-neden-geri-gider",
+    "tamamlandi": true,
+    "dosyalar": [
+      "src/content/konular/ramazan-neden-geri-gider.md",
+      "src/content/hadisler/hilali-gorunce-buhari-1909.yaml",
+      "src/content/hadisler/ay-yirmi-dokuz-buhari-1907.yaml",
+      "src/content/hadisler/ummi-ummet-ay-buhari-1913.yaml",
+      "src/content/hadisler/zaman-dondu-buhari-4406.yaml",
+      "src/content/kaynaklar/doggett-takvimler.yaml",
+      "src/content/kaynaklar/usno-islam-takvimi.yaml",
+      "src/content/kaynaklar/diyanet-vakit-hesaplama.yaml",
+      "arastirma/ramazan-neden-geri-gider/uret.mjs",
+      "arastirma/ramazan-neden-geri-gider/topla.mjs",
+      "arastirma/ramazan-neden-geri-gider/shamela.mjs",
+      "arastirma/ramazan-neden-geri-gider/ara.mjs",
+      "arastirma/ramazan-neden-geri-gider/metin.mjs",
+      "arastirma/ramazan-neden-geri-gider/alintilar.json",
+      "arastirma/ramazan-neden-geri-gider/hadisler.json",
+      "arastirma/ramazan-neden-geri-gider/tarihler.json"
+    ],
+    "ozet": "Sayfa, Ramazan'ın kamerî takvime bağlı olduğu için her yıl yaklaşık on bir gün öne geldiğini anlatır (güneş yılı 365,24; ay yılı 354,37 gün; devir yaklaşık 33 yıl). Delil Bakara 185 ve 189, Yûnus 5, Tevbe 36-37 ile Buhârî'nin hilal ve Vedâ hutbesi rivayetlerine dayanır. Hikmet ayrı başlıktadır: Hanefî âlim Cessâs orucun dört mevsimi dolaşmasını bu düzenin faydasına bağlar. Görsel verisinde Diyanet listelerinden alınmış, ardışık 15 yıllık Ramazan başlangıcı var (1443-1457, miladî 2022-2035; 2030'da iki Ramazan). Üç itiraz cevaplanır: ay takvimi ilkel mi, \"ramazan\" adı sıcaktan geliyorsa yaz ayı mıydı, ülkeler neden farklı günde başlıyor. Özet 58 kelime.",
+    "aciFarklari": [
+      "Nesî yalnız 'ay ekleme' diye anlatılamaz. Taberî'nin İbn Abbas'tan aktardığı rivayet ve Kurtubî, Muharrem'in dokunulmazlığının Safer'e kaydırılmasından söz eder. Yıla on üçüncü ay eklenmesini Râzî açıkça anlatır; Cessâs bu eklemeyi (kebîse) Farslara nispet eder. İki açıklama da 'Görüş ayrılığı' bölümünde yazıldı.",
+      "Kayma tam 11 gün değil. Diyanet listelerinde yıldan yıla 10, 11 veya 12 gün çıkıyor; metinde böyle yazıldı.",
+      "'Ay takvimi mevsimlere uymuyor' itirazının haklı yanı kaynakta var: Râzî, ibadeti ay yılına bağlamanın dünya işlerini zorlaştırdığını söyler. İtirazın cevabında bu kabul edildi.",
+      "Hikmet tahmin değil, Hanefî kaynakta açıkça geçiyor (Cessâs, c. 3, s. 142). 'Adalet, yani kimseye hep uzun yaz günleri düşmemesi' gerekçesi okunan metinlerde bulunmadığı için yazılmadı."
+    ],
+    "kaynakGerekli": [
+      "Metinde [KAYNAK GEREKLİ] yok, görsel verisinde null değer yok.",
+      "2015-2021 Ramazan başlangıçları alınamadı: Diyanet'in yıl sayfaları boş geldi, 1900-2027 sorgu formu da sonuç vermedi. Dizi bu yüzden 2022'de başlıyor; en az 12 yıl koşulu karşılanıyor.",
+      "TDV İslâm Ansiklopedisi (takvim, nesî, ramazan), Britannica ve sunnah.com 403 döndürdü. Bu eserlere atıf verilmedi."
+    ],
+    "ilahiyatciDikkat": [
+      "Hilalin hesapla belirlenmesi: İbn Âbidîn'in şerh ettiği metinde hesapçıların sözüne itibar edilmez, Diyanet ise görülebilirliği hesaplayarak takvim yapar. Derin katmanda ikisi de yazıldı; ifadenin dengesine bakılmalı.",
+      "'Diyanet görmeyi ölçü alıp nerede görülebileceğini hesapla belirler' cümlesi Diyanet açıklamasının bizim özetimizdir.",
+      "İhtilâf-ı metâli' alıntısı (Dürrü'l-muhtâr metni, Reddü'l-muhtâr c. 2, s. 393) aynı cümlede hilalin gündüz görülmesini de anıyor. Sayfada yalnız doğuş yerleri kısmı kullanıldı.",
+      "'Hesap yapmayız' hadisini (Buhârî 1913) hesaba karşı delil sayan söz, İbn Âbidîn'in aktardığı Şâfiî Remlî fetvasındandır; metinde böyle belirtildi.",
+      "Ashâb-ı Kehf'in 300/309 yılını güneş ve ay yılıyla açıklamak İbn Kesîr'in yorumudur; Katâde'nin farklı görüşü de yazıldı.",
+      "Tevbe 37 nesîyi 'küfürde ileri gitmek' diye niteler; açıklamada bu sertlik işlenmedi, yalnız ayetin nesîyi reddettiği söylendi.",
+      "Kurtubî'nin 'şehr' kelimesi açıklaması 'Herkesin görebildiği takvim' hikmetine dayanak yapıldı. Kurtubî burada kelimenin kökünü anlatıyor; hikmet cümlesi ve 'başını kaldırman yeter' ifadesi bize ait.",
+      "Taberî'deki İbn Abbas rivayetinin (nesî) ve Katâde haberinin (hilaller) senetleri ayrıca incelenmedi.",
+      "Buhârî 4406'da Arapça metin yalnız 'Cumâdâ' der; çeviride Cemâziyelâhir yazıldı ve notta belirtildi."
+    ],
+    "terimler": [
+      {
+        "kimlik": "kameri-ay",
+        "terim": "Kamerî ay",
+        "arapca": "الشهر القمري",
+        "kisaAciklama": "Hilalin görülmesiyle başlayan, 29 ya da 30 gün süren ay. On iki kamerî ay bir ay yılını oluşturur.",
+        "kaynakKimlik": "cessas",
+        "kaynakYer": "c. 3, s. 142",
+        "kaynakUrl": "https://shamela.ws/book/7370/2284",
+        "ornek": "Ramazan'ın bir yıl 29, başka bir yıl 30 gün sürmesi, onun kamerî ay olmasındandır.",
+        "nerede": "Ramazan, bayram ve kandil tarihleri anlatılırken"
+      },
+      {
+        "kimlik": "gunes-yili",
+        "terim": "Güneş yılı",
+        "kisaAciklama": "Mevsimlerin bir turunu tamamladığı süre; yaklaşık 365,24 gün. Duvardaki miladî takvim buna göre ayarlanır.",
+        "kaynakKimlik": "doggett-takvimler",
+        "kaynakYer": "böl. 1.1",
+        "kaynakUrl": "https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html",
+        "ornek": "Doğum gününün her yıl aynı mevsime denk gelmesi, güneş yılına göre sayıldığı içindir.",
+        "nerede": "Ramazan'ın neden öne geldiği açıklanırken"
+      },
+      {
+        "kimlik": "hicri-takvim",
+        "terim": "Hicrî takvim",
+        "kisaAciklama": "Hz. Peygamber'in hicret yılını başlangıç alan ve ayın evrelerine göre işleyen on iki aylık takvim. Yılı miladî yıldan yaklaşık on bir gün kısadır.",
+        "kaynakKimlik": "usno-islam-takvimi",
+        "kaynakYer": "The Islamic Calendar",
+        "kaynakUrl": "https://aa.usno.navy.mil/faq/islamic",
+        "ornek": "Takvim yaprağındaki '1 Ramazan 1448' yazısı, miladî 8 Şubat 2027'nin hicrî karşılığıdır.",
+        "nerede": "Dinî gün listelerinde ve takvim yapraklarında"
+      },
+      {
+        "kimlik": "hilal",
+        "terim": "Hilal",
+        "arapca": "الهلال",
+        "kisaAciklama": "Ayın, ay başında insanların gördüğü ilk ince hâli. Kamerî ay bununla başlar.",
+        "kaynakKimlik": "razi",
+        "kaynakYer": "c. 5, s. 281",
+        "kaynakUrl": "https://shamela.ws/book/23635/902",
+        "ornek": "Güneş battıktan sonra batı ufkunda ince bir yay gibi gördüğün ay hilaldir.",
+        "nerede": "Bakara 189'da ve Ramazan'ın başlangıcı konuşulurken"
+      },
+      {
+        "kimlik": "nesi",
+        "terim": "Nesî",
+        "arapca": "النسيء",
+        "kisaAciklama": "İslam'dan önce Arapların ayları geciktirmesi, yani ayların yerini ya da dokunulmazlığını kaydırması. Tevbe 37 bunu reddeder.",
+        "kaynakKimlik": "cessas",
+        "kaynakYer": "c. 3, s. 144",
+        "kaynakUrl": "https://shamela.ws/book/7370/2286",
+        "ornek": "Birinin 'bu yıl Muharrem'in yasağı Safer'de geçerli olsun' diye ilan etmesi nesîdir.",
+        "nerede": "Tevbe 37'nin tefsirinde ve Vedâ hutbesi anlatımlarında"
+      },
+      {
+        "kimlik": "kebise",
+        "terim": "Kebîse",
+        "arapca": "الكبيسة",
+        "kisaAciklama": "Ay yılını güneş yılına yetiştirmek için bazı yıllara ek ay koyma; o yıl on üç ay olur.",
+        "kaynakKimlik": "razi",
+        "kaynakYer": "c. 16, s. 40",
+        "kaynakUrl": "https://shamela.ws/book/23635/2769",
+        "ornek": "Üç yılda biriken yaklaşık otuz üç günü fazladan bir ay sayıp yıla eklemek kebîsedir.",
+        "nerede": "Tefsirlerde nesî açıklanırken ve takvim tarihinde"
+      },
+      {
+        "kimlik": "ruyet-i-hilal",
+        "terim": "Rü'yet-i hilal",
+        "arapca": "رؤية الهلال",
+        "kisaAciklama": "Ayın başladığını anlamak için hilali gözlemek ve görmek. Hava kapalıysa önceki ay otuz güne tamamlanır.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 117",
+        "kaynakUrl": "https://shamela.ws/book/11820/169",
+        "ornek": "Şaban'ın yirmi dokuzuncu akşamı ufka bakıp hilali aramak rü'yet-i hilaldir.",
+        "nerede": "Ramazan ve bayram günü tartışmalarında, Diyanet açıklamalarında"
+      },
+      {
+        "kimlik": "ihtilaf-i-metali",
+        "terim": "İhtilâf-ı metâli'",
+        "arapca": "اختلاف المطالع",
+        "kisaAciklama": "Hilalin doğduğu yerin ve görüldüğü günün bölgeden bölgeye değişmesi. Hanefî mezhebinde asıl kabul edilen görüş bu farkı dikkate almaz.",
+        "kaynakKimlik": "reddul-muhtar",
+        "kaynakYer": "c. 2, s. 393",
+        "kaynakUrl": "https://shamela.ws/book/21613/1049",
+        "ornek": "Hilalin bir ülkede bu akşam, uzaktaki bir başka ülkede ertesi akşam görülebilmesi buna örnektir.",
+        "nerede": "Ülkelerin bayrama neden farklı gün başladığı anlatılırken"
+      },
+      {
+        "kimlik": "haram-aylar",
+        "terim": "Haram aylar",
+        "arapca": "الأشهر الحرم",
+        "kisaAciklama": "Dokunulmazlığı olan dört ay: Zilkade, Zilhicce, Muharrem ve Receb. 'Haram' burada 'saygın, dokunulmaz' demektir.",
+        "kaynakKimlik": "kurtubi",
+        "kaynakYer": "c. 8, s. 133",
+        "kaynakUrl": "https://shamela.ws/book/20855/3075",
+        "ornek": "Hac yolcularının Zilkade ve Zilhicce'de güvenle yol alabilmesi bu dokunulmazlık sayesindeydi.",
+        "nerede": "Tevbe 36'da, Vedâ hutbesinde ve hac konusunda"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Dokuz yeni terim sözlüğe eklenmeli (denetim uyarısı bundan): kameri-ay, gunes-yili, hicri-takvim, hilal, nesi, kebise, ruyet-i-hilal, ihtilaf-i-metali, haram-aylar.",
+      "RamazanKaymasi bileşeni şu an geçici iskelet; sayfada 'Bu araç hazırlanıyor' yazıyor.",
+      "gorsel.veri sözleşmesine alan eklenmedi. 2030 yılında iki kayıt var (1451: 2030-01-05 ve 1452: 2030-12-26); bileşen miladî yılı anahtar yaparsa biri kaybolur, hicrî yılı kullanmalı.",
+      "'namaz-vakitleri' ve 'kandiller-ve-ozel-gunler' konuları yazılınca 'ilgili' uyarıları kalkar.",
+      "Diyanet'in 2027-2035 dinî gün listeleri şu adreslerde (kandiller konusu da kullanabilir): vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154 (2027) ve 185-192 (2028-2035). dinigunler.php?yil=2027 boş dönüyor.",
+      "KULLANILAN-KAYNAKLAR.md ve DOGRULAMA.md yeniden üretilmeli."
+    ],
+    "dogrulama": [
+      "node arastirma/ramazan-neden-geri-gider/uret.mjs --yaz çalıştı; özet 58 kelime.",
+      "npm run denetle çalıştı. Görülen uyarılar: sözlükte olmayan 9 terim ve henüz yazılmamış 2 ilgili konu. Çıktının son 40 satırına bakıldı.",
+      "http://localhost:4321/ibadet/ramazan-neden-geri-gider/ 200 döndü. Metin çıktısının yalnız başına bakıldı; ekran görüntüsü alınmadı (tarif gereği).",
+      "Ramazan tarihleri Diyanet sayfalarından betikle ayıklandı. Her tarihin haftanın günü listede yazan günle örtüştü; hicrî yıllar ardışık, araları 354 ya da 355 gün.",
+      "Arapça alıntılar indirilen shamela.ws sayfalarından betikle kesildi. Basılı nüshayla karşılaştırılmadı.",
+      "Hadisler shamela'daki Sultâniyye nüshasından alındı; sunnah.com ile karşılaştırılamadı (403). Müslim'deki paralel numaralar doğrulanmadığı için yazılmadı.",
+      "npm run kontrol çalıştırılmadı (tarif gerekli saymıyor)."
+    ],
+    "telifNotlari": [
+      "Doggett, 'Calendars': telifli eser; NASA sayfasında yayınevinin (University Science Books) izniyle duruyor. Yalnız sayılar ve bir iki cümlelik kısa alıntılar kullanıldı.",
+      "USNO sayfası: ABD resmî kurum sitesi; bir cümle alıntılandı. Lisans koşulu ayrıca incelenmedi.",
+      "Diyanet Vakit Hesaplama: site 'her hakkı saklıdır' diyor. Tarihler olgu olarak alındı, açıklamadan üç kısa cümle alıntılandı. Emin olunmayan nokta: 15 yıllık tarih dizisinin kullanımı; her kayıtta kaynak adresi var.",
+      "Klasik eserler (Cessâs, Râzî, Kurtubî, Taberî, İbn Kesîr, el-Hidâye, Reddü'l-muhtâr, Buhârî) telifsizdir; tahkikli neşirlerden kısa alıntı yapıldı."
+    ]
+  },
+  {
+    "konu": "kandiller-ve-ozel-gunler",
+    "tamamlandi": true,
+    "dosyalar": [
+      "src/content/konular/kandiller-ve-ozel-gunler.md",
+      "arastirma/kandiller-ve-ozel-gunler/uret.mjs",
+      "arastirma/kandiller-ve-ozel-gunler/topla.mjs",
+      "arastirma/kandiller-ve-ozel-gunler/takvim.mjs",
+      "arastirma/kandiller-ve-ozel-gunler/al.mjs",
+      "arastirma/kandiller-ve-ozel-gunler/ara.mjs",
+      "arastirma/kandiller-ve-ozel-gunler/bul.mjs",
+      "arastirma/kandiller-ve-ozel-gunler/no.mjs",
+      "arastirma/kandiller-ve-ozel-gunler/msl.mjs",
+      "arastirma/kandiller-ve-ozel-gunler/hadisler.json",
+      "arastirma/kandiller-ve-ozel-gunler/alintilar.json",
+      "arastirma/kandiller-ve-ozel-gunler/takvim-ham.json",
+      "arastirma/kandiller-ve-ozel-gunler/takvim.json",
+      "src/content/kaynaklar/letaiful-mearif.yaml",
+      "src/content/kaynaklar/tahtavi-merakil-felah.yaml",
+      "src/content/kaynaklar/el-havi.yaml",
+      "src/content/kaynaklar/makrizi-hitat.yaml",
+      "src/content/kaynaklar/diyk-kandil-fetvalari.yaml",
+      "src/content/kaynaklar/aslan-osmanli-kandiller-2009.yaml",
+      "src/content/hadisler/kadir-gecesi-bagislanma-buhari-1901.yaml",
+      "src/content/hadisler/kadir-gecesi-tek-geceler-buhari-2017.yaml",
+      "src/content/hadisler/kadir-gecesi-yirmi-yedi-muslim-762.yaml",
+      "src/content/hadisler/ramazan-gelince-buhari-1899.yaml",
+      "src/content/hadisler/iki-bayram-ebu-davud-1134.yaml",
+      "src/content/hadisler/bu-bizim-bayramimiz-buhari-952.yaml",
+      "src/content/hadisler/kurban-gunu-once-namaz-buhari-951.yaml",
+      "src/content/hadisler/arefe-asure-orucu-muslim-1162.yaml",
+      "src/content/hadisler/arefe-gunu-muslim-1348.yaml",
+      "src/content/hadisler/asure-musa-buhari-2004.yaml",
+      "src/content/hadisler/asure-dokuzuncu-gun-muslim-1134.yaml",
+      "src/content/hadisler/sabanda-oruc-buhari-1969.yaml",
+      "src/content/hadisler/berat-bagislanma-ibn-mace-1390.yaml",
+      "src/content/hadisler/berat-ibadet-ibn-mace-1388.yaml",
+      "src/content/hadisler/pazartesi-dogum-muslim-1162.yaml",
+      "src/content/hadisler/takvim-baslangici-buhari-3934.yaml"
+    ],
+    "ozet": "Sayfa 11 özel günü 10 bölümde anlatır. En sağlam delilli olanla başlar: Kadir Gecesi, Ramazan, iki bayram, arefe ve aşure orucu, miraç olayı Kur'an ya da sahih/isnadı sahih hadisle sabittir. Berat'taki bağışlanma rivayeti şahitleriyle hasen sayılmıştır; Hanefî kitapları o geceyi ibadetle geçirmeyi mendup görür. Regaib ve Mevlid kutlaması sonradan yerleşmiş gelenektir. Kandillere özel namaz rivayetleri asılsızdır. \"Kandil\" adı Osmanlı'da camilerin aydınlatılmasından gelir. Tarihler Diyanet'in kendi sitesindeki yıllık listelerden betikle alındı: 2027-2030 yayımlandı, ay başlangıçları 1 Muharrem 1448'den itibaren var. Derin katmanda kandil adının tarihi, miraç ve mevlid tarihindeki belirsizlik, aşure rivayetleri ve tarihlerin kaynağı anlatılır.",
+    "aciFarklari": [
+      "Verilen adres (dinigunler.php?yil=2027) boş sayfa döndürüyor. Diyanet'in 2027 listesi icerik.php?icerik=154, 2028 listesi icerik.php?icerik=185 adresinde.",
+      "2027'de Miraç (4 Ocak ve 24 Aralık), 2028'de Berat (11 Ocak ve 30 Aralık) iki kez geliyor; sayfada yazıldı.",
+      "'Berat hadisi zayıf' ya da 'sahih' demek yerine kaynağa göre ayrıldı: İbn Mâce 1390 şahitleriyle hasen (bu isnadı zayıf), 1388 (gecesini namazla, gündüzünü oruçla geçirin) isnadı çok çürük.",
+      "Duhân 3-4'teki mübarek gece Berat değil Kadir Gecesi olarak yazıldı (İbn Kesîr; İbn Receb çoğunluğun görüşü der). Merâkı'l-felâh'ın farklı ifadesi de verildi.",
+      "Mevlidi ilk kutlayan konusunda kaynaklar çelişiyor: Süyûtî Erbil hükümdarını (Gökbörü) ilk sayar, Makrîzî Fâtımîlerin mevlid törenini anlatır. İkisi de yazıldı.",
+      "Miraç'ın 27 Recep'e yerleştirilmesini İbn Kesîr ve İbn Receb sahih bulmaz; 27 Recep 'anma günü' olarak yazıldı.",
+      "Hicrî yılbaşı hicretin yıl dönümü değildir; Muharrem'in seçilme gerekçesi ayrıca açıklandı."
+    ],
+    "kaynakGerekli": [
+      "Metinde [KAYNAK GEREKLİ] bırakılmadı.",
+      "Aşure tatlısının Hz. Nuh'un gemisine dayandırılması için kökeni gösteren bir kaynak açamadım; sayfaya yazmadım. (Geminin o gün Cûdî'ye oturduğu rivayeti Letâif s. 103'te Müsned'den nakledilir; sıhhat hükmünü bulamadığım için o da alınmadı.)",
+      "TDV İslâm Ansiklopedisi 403 verdi, açılamadı ve kaynak gösterilmedi. 'Kandil' adının tarihi için Din İşleri Yüksek Kurulu fetvası ve Halide Aslan'ın makalesi kullanıldı.",
+      "sunnah.com 403 verdi; yeni hadislerin metni ve numaraları shamela.ws nüshalarından alındı. Elbânî hükümlerine bakılamadı; Ebû Dâvûd ve İbn Mâce hükümleri Arnaût tahkikinden.",
+      "Regaib için veride hicri.gun null: gün her yıl değişir, 'not' alanında ilk cuma gecesi olduğu yazılı."
+    ],
+    "ilahiyatciDikkat": [
+      "İbn Mâce 1388: Din İşleri Yüksek Kurulu'nun kandil fetvası bu hadisi zayıflığını belirtmeden delil gösteriyor; Arnaût isnadını 'son derece çürük' sayıyor. Sayfa zayıf diye yazdı. Bu ifade uygun mu?",
+      "Hanefî metni bu gecelerde mescitte toplanıp nafile kılmayı mekruh sayıyor (Reddü'l-muhtâr c. 2, s. 26). Bugünkü camilerdeki kandil programlarıyla ilişkisi hassas; Derin katmanda duruyor.",
+      "Berat: 'mendup' hükmü, Hicaz âlimlerinin itirazı ve 'kader o gece yazılır' inancının ele alınışı.",
+      "Mevlid ve Regaib için 'sonradan benimsenen gelenek' dili ve bid'at itirazına verilen cevap.",
+      "Aşure: dokuzuncu ya da on birinci günle birlikte tutmak 'sünnet', tek başına tutmak 'tenzîhen mekruh' yazıldı. Tevsia (aileye bol harcama) rivayetinde İbnü'l-İz ile Süyûtî/İbn Âbidîn ihtilafı var.",
+      "Aşure günü ile Kerbelâ'nın birlikte anılışı ve Makrîzî'nin iki tarafı da eleştiren ifadesi.",
+      "Müslim 1348 ve İbn Mâce 1388/1390'daki 'yaklaşır', 'iner', 'bakar' ifadelerinin çevirisi. Metne '(rahmetiyle)' ve 'rahmetle' eklendi; Arapçasında yok.",
+      "Teşrik tekbiri 'vacip' ve fetvanın iki öğrencinin görüşüne göre olduğu; bayram orucunun tahrîmen mekruh oluşu.",
+      "Ramazan'ın başlangıcında hesap ve hilal konusu kısa geçildi; ayrıntı ramazan-neden-geri-gider sayfasına bırakıldı.",
+      "Hadis Türkçeleri benim anlam aktarımımdır; tek tek bakılmalı."
+    ],
+    "terimler": [
+      {
+        "kimlik": "kandil",
+        "terim": "Kandil gecesi",
+        "kisaAciklama": "Müslümanların ibadet, şükür ve anmayla değerlendirdiği özel geceler. Adı, Osmanlı'da bu gecelerde camilerin kandillerle aydınlatılmasından gelir.",
+        "kaynakKimlik": "diyk-kandil-fetvalari",
+        "kaynakYer": "Mübârek gün ve geceler ile kandillerin İslam'daki yeri nedir?",
+        "kaynakUrl": "https://kurul.diyanet.gov.tr/tr/fetva/mubarek-gun-ve-geceler-ile-kandillerin-islamdaki-yeri-nedir/a43ec845-60e3-439a-08f5-08dd1c135351",
+        "ornek": "Akşam minarelerin ışıklandığını görüp büyüklerini aradığın gece büyük ihtimalle bir kandildir.",
+        "nerede": "Takvimlerde, cami duyurularında, kutlama mesajlarında"
+      },
+      {
+        "kimlik": "hicri-takvim",
+        "terim": "Hicrî takvim",
+        "arapca": "",
+        "kisaAciklama": "Yılları Hz. Peygamber'in Medine'ye hicretinden başlatan, aylarını Ay'ın hareketine göre sayan takvim. İlk ayı Muharrem'dir.",
+        "kaynakKimlik": "diyanet-vakit-hesaplama",
+        "kaynakYer": "Hicriden Miladiye sayfasındaki açıklama",
+        "kaynakUrl": "https://vakithesaplama.diyanet.gov.tr/hicriden_miladiye.php",
+        "ornek": "Duvar takviminde 4 Ocak 2027'nin yanında yazan 26 Recep 1448, hicrî tarihtir.",
+        "nerede": "Dinî günlerin tarihlerinde, eski kitap ve mezar taşlarında"
+      },
+      {
+        "kimlik": "uc-aylar",
+        "terim": "Üç aylar",
+        "kisaAciklama": "Hicrî takvimin art arda gelen Recep, Şaban ve Ramazan ayları. Ramazan'a hazırlık dönemi olarak bilinir.",
+        "kaynakKimlik": "diyanet-vakit-hesaplama",
+        "kaynakYer": "2027 Yılı Dinî Günler Listesi (1 Recep satırı)",
+        "kaynakUrl": "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154",
+        "ornek": "Sınavdan önce çalışma programı yapmak gibi, Ramazan'a iki ay önceden hazırlanmaktır.",
+        "nerede": "Dinî günler listesinde, Regaib Kandili konuşmalarında"
+      },
+      {
+        "kimlik": "regaib",
+        "terim": "Regaib",
+        "kisaAciklama": "Recep ayının ilk cuma gecesine verilen ad. Üç ayların başladığını hatırlatır.",
+        "kaynakKimlik": "diyk-kandil-fetvalari",
+        "kaynakYer": "Mübârek gün ve geceler ile kandillerin İslam'daki yeri nedir?",
+        "kaynakUrl": "https://kurul.diyanet.gov.tr/tr/fetva/mubarek-gun-ve-geceler-ile-kandillerin-islamdaki-yeri-nedir/a43ec845-60e3-439a-08f5-08dd1c135351",
+        "ornek": "2027'nin sonundaki Regaib, 2 Aralık Perşembe akşamı başlar.",
+        "nerede": "Kandil takviminde"
+      },
+      {
+        "kimlik": "isra",
+        "terim": "İsrâ",
+        "kisaAciklama": "Hz. Peygamber'in bir gece Mekke'deki Mescid-i Harâm'dan Kudüs'teki Mescid-i Aksâ'ya götürülmesi. Kur'an'da anlatılır.",
+        "kaynakKimlik": "ibn-kesir",
+        "kaynakYer": "c. 5, s. 5 (İsrâ 1)",
+        "kaynakUrl": "https://shamela.ws/book/8473/2416",
+        "ornek": "Yolculuğun Mekke'den Kudüs'e olan ilk bölümü isrâ, göklere yükselen bölümü miraçtır.",
+        "nerede": "Kur'an'ın 17. sûresinin adında, Miraç Kandili'nde"
+      },
+      {
+        "kimlik": "mirac",
+        "terim": "Miraç",
+        "kisaAciklama": "Hz. Peygamber'in isrâ gecesinde göklere yükseltilmesi. Beş vakit namazın bu yolculukta farz kılındığı bildirilir.",
+        "kaynakKimlik": "diyk-kandil-fetvalari",
+        "kaynakYer": "Mübârek gün ve geceler ile kandillerin İslam'daki yeri nedir?",
+        "kaynakUrl": "https://kurul.diyanet.gov.tr/tr/fetva/mubarek-gun-ve-geceler-ile-kandillerin-islamdaki-yeri-nedir/a43ec845-60e3-439a-08f5-08dd1c135351",
+        "ornek": "Her gün kılınan beş vakit namaz, bu gecenin günlük hayattaki hatırasıdır.",
+        "nerede": "Miraç Kandili'nde, namazın farz oluşu anlatılırken"
+      },
+      {
+        "kimlik": "berat",
+        "terim": "Berat",
+        "kisaAciklama": "Şaban ayının on beşinci gecesinin adı; günahların affedilmesi anlamında kullanılır.",
+        "kaynakKimlik": "diyk-kandil-fetvalari",
+        "kaynakYer": "Mübârek gün ve geceler ile kandillerin İslam'daki yeri nedir?",
+        "kaynakUrl": "https://kurul.diyanet.gov.tr/tr/fetva/mubarek-gun-ve-geceler-ile-kandillerin-islamdaki-yeri-nedir/a43ec845-60e3-439a-08f5-08dd1c135351",
+        "ornek": "Borcu silinen birinin rahatlaması gibi, affedilip hafiflemeyi anlatır.",
+        "nerede": "Kandil takviminde"
+      },
+      {
+        "kimlik": "mevlid",
+        "terim": "Mevlid",
+        "kisaAciklama": "Hz. Peygamber'in doğumu ve bu doğumun anılması. Rebiülevvel ayının on ikinci gecesinde kutlanır.",
+        "kaynakKimlik": "diyk-kandil-fetvalari",
+        "kaynakYer": "Mübârek gün ve geceler ile kandillerin İslam'daki yeri nedir?",
+        "kaynakUrl": "https://kurul.diyanet.gov.tr/tr/fetva/mubarek-gun-ve-geceler-ile-kandillerin-islamdaki-yeri-nedir/a43ec845-60e3-439a-08f5-08dd1c135351",
+        "ornek": "Bir programda Hz. Peygamber'in doğumunu anlatan şiirler okunuyorsa ona da mevlid denir.",
+        "nerede": "Mevlid Kandili'nde, mevlid okutulan toplantılarda"
+      },
+      {
+        "kimlik": "haram-aylar",
+        "terim": "Haram aylar",
+        "kisaAciklama": "Saygı gösterilmesi istenen ve savaşın yasaklandığı dört ay. Üçü art ardadır, dördüncüsü Recep'tir.",
+        "kaynakKimlik": "ibn-kesir",
+        "kaynakYer": "c. 4, s. 145 (Tevbe 36)",
+        "kaynakUrl": "https://shamela.ws/book/8473/1944",
+        "ornek": "Herkesin silah bıraktığı bir ateşkes dönemi gibi düşünebilirsin.",
+        "nerede": "Tevbe 36. ayette, Recep ve Muharrem anlatılırken"
+      },
+      {
+        "kimlik": "arefe",
+        "terim": "Arefe",
+        "kisaAciklama": "Zilhicce ayının dokuzuncu günü, Kurban Bayramı'ndan önceki gün. Hacılar o gün Arafat'ta vakfe yapar.",
+        "kaynakKimlik": "diyk-kandil-fetvalari",
+        "kaynakYer": "Mübârek gün ve geceler ile kandillerin İslam'daki yeri nedir?",
+        "kaynakUrl": "https://kurul.diyanet.gov.tr/tr/fetva/mubarek-gun-ve-geceler-ile-kandillerin-islamdaki-yeri-nedir/a43ec845-60e3-439a-08f5-08dd1c135351",
+        "ornek": "Türkçede Ramazan Bayramı'ndan önceki güne de arefe denir; oruç hadisindeki arefe ise Kurban Bayramı'nınkidir.",
+        "nerede": "Takvimlerde, hac anlatımında"
+      },
+      {
+        "kimlik": "tesrik-tekbiri",
+        "terim": "Teşrik tekbiri",
+        "kisaAciklama": "Kurban Bayramı günlerinde farz namazlardan sonra getirilen, Allah'ın büyüklüğünü ve hamdi dile getiren tekbir.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 86",
+        "kaynakUrl": "https://shamela.ws/book/11820/114",
+        "ornek": "Kurban Bayramı'nda namaz biter bitmez cemaatin hep birlikte söylediği tekbirdir.",
+        "nerede": "Arefe sabahından itibaren camilerde"
+      },
+      {
+        "kimlik": "fitre",
+        "terim": "Fitre (fıtır sadakası)",
+        "kisaAciklama": "Ramazan Bayramı'nda, yoksulun bayrama gönül rahatlığıyla katılması için bayram namazından önce verilen sadaka.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 84",
+        "kaynakUrl": "https://shamela.ws/book/11820/111",
+        "ornek": "Bayramdan birkaç gün önce ailenin her üyesi için bir yoksula verilen para fitredir.",
+        "nerede": "Ramazan'ın son günlerinde, cami duyurularında"
+      },
+      {
+        "kimlik": "asure",
+        "terim": "Aşure",
+        "kisaAciklama": "Muharrem ayının onuncu günü. Hz. Mûsâ'nın kurtuluşunun hatırlandığı ve oruç tutulan gün.",
+        "kaynakKimlik": "buhari",
+        "kaynakYer": "2004 (c. 3, s. 44)",
+        "kaynakUrl": "https://shamela.ws/book/1681/3194",
+        "ornek": "Komşunun kapına bir kâse aşure getirdiği günler bu günün çevresindedir.",
+        "nerede": "Muharrem ayında, takvimlerde (sözlükte kaydı zaten var)"
+      },
+      {
+        "kimlik": "ihya",
+        "terim": "Geceyi ihya etmek",
+        "kisaAciklama": "Bir geceyi, bütününü ya da çoğunu ibadetle geçirerek değerlendirmek: namaz, Kur'an, tesbih, salavat.",
+        "kaynakKimlik": "reddul-muhtar",
+        "kaynakYer": "c. 2, s. 25-26",
+        "kaynakUrl": "https://shamela.ws/book/21613/681",
+        "ornek": "Gecenin bir bölümünü dizi yerine Kur'an ve duaya ayırmak o geceyi değerlendirmektir.",
+        "nerede": "Kadir Gecesi ve Berat anlatımında"
+      },
+      {
+        "kimlik": "mendup",
+        "terim": "Mendup",
+        "kisaAciklama": "Yapılması güzel ve sevap olan, yapılmaması günah olmayan iş.",
+        "kaynakKimlik": "tahtavi-merakil-felah",
+        "kaynakYer": "s. 400-401 (kelimenin kullanıldığı yer; tanım ayrıca doğrulanmalı)",
+        "kaynakUrl": "https://shamela.ws/book/11993/430",
+        "ornek": "Berat gecesinde nafile namaz kılmak böyledir: kılan kazanır, kılmayan günaha girmez.",
+        "nerede": "İlmihal kitaplarında, hüküm anlatan cümlelerde"
+      },
+      {
+        "kimlik": "vacip",
+        "terim": "Vacip",
+        "kisaAciklama": "Hanefî mezhebinde yapılması gerekli olan, kesinlik bakımından farzdan bir basamak aşağıda duran görev.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 84 (kelimenin kullanıldığı yer; tanım ayrıca doğrulanmalı)",
+        "kaynakUrl": "https://shamela.ws/book/11820/111",
+        "ornek": "Bayram namazı ve durumu iyi olanın kurban kesmesi Hanefî mezhebinde vaciptir.",
+        "nerede": "Bayram, kurban ve vitir namazı anlatımında"
+      },
+      {
+        "kimlik": "bidat",
+        "terim": "Bid'at",
+        "kisaAciklama": "Hz. Peygamber'den sonra ortaya çıkıp dinî bir delile dayanmadığı hâlde dinin emri sanılarak yapılan uygulama.",
+        "kaynakKimlik": "diyk-kandil-fetvalari",
+        "kaynakYer": "Mübârek gün ve geceler ile kandillerin İslam'daki yeri nedir?",
+        "kaynakUrl": "https://kurul.diyanet.gov.tr/tr/fetva/mubarek-gun-ve-geceler-ile-kandillerin-islamdaki-yeri-nedir/a43ec845-60e3-439a-08f5-08dd1c135351",
+        "ornek": "Birinin delilsiz bir namaz uydurup 'bu gece bunu kılmak dinin emridir' demesi buna örnektir.",
+        "nerede": "Kandil ve mevlid tartışmalarında"
+      },
+      {
+        "kimlik": "mevzu",
+        "terim": "Mevzû (uydurma) rivayet",
+        "kisaAciklama": "Hz. Peygamber'in söylemediği hâlde onun sözüymüş gibi uydurulan rivayet.",
+        "kaynakKimlik": "el-mevduat",
+        "kaynakYer": "c. 2, s. 125 (kelimenin kullanıldığı yer)",
+        "kaynakUrl": "https://shamela.ws/book/882/546",
+        "ornek": "Birinin hiç söylemediği bir sözün, altına adı yazılarak internette dolaşması gibi.",
+        "nerede": "Hadis kartlarındaki sıhhat notlarında (sözlükte kaydı zaten var)"
+      },
+      {
+        "kimlik": "hasen-hadis",
+        "terim": "Hasen hadis",
+        "kisaAciklama": "Sahih hadisten bir derece aşağıda olan ama yine delil kabul edilen hadis.",
+        "kaynakKimlik": "nuzhetun-nazar",
+        "kaynakYer": "s. 58 (hadis-cesitleri konusundaki atıf; bu konuda ayrıca açılmadı)",
+        "kaynakUrl": "",
+        "ornek": "Dürüst ama hafızası biraz daha zayıf bir tanığın sözüne de güvenmek gibi.",
+        "nerede": "Hadis kartlarındaki sıhhat satırında"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "DiniGunler bileşeni: veri.tarihler içinde 2027 ve 2028 ikişer kayıt hâlinde (yılda iki kez gelen Miraç ve Berat için); 2030'da ikinci bir Ramazan başlangıcı nedeniyle aynı durum var. Bileşen bütün kayıtları düz listeye çevirmeli, yılı anahtar yapmamalı. Alttaki kaynak listesinde aynı yılın bağlantısı iki kez görünebilir; tekrarı ayıklamak gerekir.",
+      "DiniGunler: regaib-kandili için hicri.gun null; bu durumda 'not' gösterilmeli.",
+      "DiniGunler: arefe ve kurban-bayrami aynı bölüme (Arefe ve Kurban Bayramı) bağlanıyor.",
+      "Bu konudaki 17 terimin sözlük kaydı yok; denetle bunları bildiriyor. asure ve mevzu kayıtları zaten var.",
+      "Kaynak kimliği tahtavi-merakil-felah, Merâkı'l-felâh metnini de içeriyor; öteki ibadet konuları başka kimlikle aynı eseri eklediyse birleştirilmeli.",
+      "Buhârî 1909 için öteki ajanın hilali-gorunce-buhari-1909 kaydı kullanıldı.",
+      "2031-2035 için de Diyanet listesi var (icerik=188-192); istenirse takvim.mjs'e adres eklenerek alınır. 2030 sonrası indirilip sınanmadı."
+    ],
+    "dogrulama": [
+      "node arastirma/kandiller-ve-ozel-gunler/uret.mjs --yaz çalıştı; özet 60 kelime.",
+      "npm run denetle çıkış kodu 0; bu konu için yalnız eksik sözlük terimleri bildirildi.",
+      "http://localhost:4321/ibadet/kandiller-ve-ozel-gunler/ 200 döndü (geliştirme sunucusu). Ekran görüntüsü alınmadı, sayfaya gözle bakılmadı.",
+      "2026-2030 Diyanet listelerindeki her tarihin haftanın günü miladî tarihle uyuşuyor; art arda gelen ayların arası hep 29 ya da 30 gün. 2027 tarihlerini ayrıca islamveihsan.com listesiyle karşılaştırdım, uyuşuyor.",
+      "Arapça alıntılar shamela.ws sayfalarından betikle kesildi, elle yazılmadı; Arapça metinlerin her birini baskıyla karşılaştırmadım.",
+      "npm run kontrol çalıştırılmadı (IBADET-TARIFI gereği gerekmiyor)."
+    ],
+    "telifNotlari": [
+      "Diyanet dinî günler listeleri: yalnız tarih verisi alındı, kaynak ve bağlantı gösterildi. Sitede açık lisans görmedim ('Her hakkı saklıdır' yazıyor); LISANSLAR.md için ayrıca bakılmalı.",
+      "Din İşleri Yüksek Kurulu fetvaları: her biri en çok bir iki cümlelik, ama aynı fetvadan toplam 12 kısa alıntı kullanıldı; çok bulunursa azaltılabilir.",
+      "Halide Aslan makalesi (İstem, 2009): tek cümlelik alıntı.",
+      "Klasik eserlerin yazarları telif süresi dolmuş müelliflerdir; metinler shamela.ws nüshalarından kısa alıntı olarak alındı. Arnaût tahkikinden (çağdaş) yalnız hüküm özetlendi, metni alıntılanmadı; hadis metinleri bu baskının shamela nüshasındandır.",
+      "Hadislerin Türkçesi sitenin kendi anlam aktarımıdır."
+    ]
+  },
+  {
+    "konu": "zekat",
+    "tamamlandi": true,
+    "dosyalar": [
+      "src/content/konular/zekat.md",
+      "src/content/kaynaklar/diyk-zekat-fetvalari.yaml",
+      "src/content/kaynaklar/diyk-zekat-sss.yaml",
+      "src/content/kaynaklar/hadislerle-islam.yaml",
+      "src/content/hadisler/muaz-zekat-buhari-1395.yaml",
+      "src/content/hadisler/nisap-bes-ukiyye-buhari-1405.yaml",
+      "src/content/hadisler/ebu-bekir-zekat-mektubu-buhari-1454.yaml",
+      "src/content/hadisler/zekati-vermeyen-buhari-1403.yaml",
+      "src/content/hadisler/sadaka-eksiltmez-muslim-2588.yaml",
+      "src/content/hadisler/ticaret-mali-ebu-davud-1562.yaml",
+      "src/content/hadisler/bilezik-zekati-ebu-davud-1563.yaml",
+      "src/content/hadisler/yirmi-dinar-havl-ebu-davud-1573.yaml",
+      "arastirma/zekat/uret.mjs",
+      "arastirma/zekat/topla.mjs",
+      "arastirma/zekat/alintilar.json",
+      "arastirma/zekat/hadisler.json",
+      "arastirma/zekat/al.mjs, no.mjs, shamela.mjs, oku.mjs, ed.mjs, duz.mjs (indirme ve okuma yardımcıları)",
+      "arastirma/zekat/indirilen/ (depoya girmez)"
+    ],
+    "ozet": "Sayfa Hanefî mezhebine göre zekâtın delilini, nisabı, oranı, şartları, neyin hesaba girip girmediğini, takı altınını ve kimlere verilip verilmeyeceğini anlatır; hikmet ayrı başlıktadır ve dört itiraz cevaplanır. Sonuç: temel ihtiyaçlar ve borç çıktıktan sonra 24 ayar 80,18 gram altın değerinde para, altın, gümüş ya da ticaret malı olan ve üzerinden bir kamerî yıl geçen kişi kırkta birini verir. Nakit ve ticaret malında Din İşleri Yüksek Kurulu'nun altın ölçüsü esas alındı; klasik Hanefî kaynaklardaki \"yoksula yararlı olan\" ölçüsü Derin'de yazıldı. ZekatHesabi verisi sözleşmedeki alanlarla dolduruldu, null değer yok.",
+    "aciFarklari": [
+      "Klasik Hanefî kaynaklarda nakit ve ticaret malının ölçüsü tek değil: Ebû Hanîfe'den gelen bir rivayet yoksula yararlı olanı (bugün gümüşü) esas alır, el-Asl rivayeti seçim hakkı tanır, Ebû Yûsuf ve İmam Muhammed'in ölçüleri farklıdır. Kurul yalnız altını alır. Hesapta esas: altin; ayrılık Derin'de.",
+      "24 ayar şartı klasik Hanefî görüş değildir: klasik görüş ayara bakmadan toplam ağırlığı sayar. Kurul'un 2022 fetvası 24 ayar değerini esas alır, 2017 kitapçığı ağırlığı. Yeni fetva esas alındı, fark Derin'de yazıldı.",
+      "Borç: Kâsânî'ye göre vadeli borç da düşülür; Kurul yalnız o zekât yılında ödenecek borçları düşürür. Hesapta Kurul'un ölçüsü, farkı Derin'de.",
+      "Gümüş için 561,2 yerine 561 gram yazıldı: açtığım Diyanet metni (Hadislerle İslâm, s. 465) 561 diyor. 561,2 rakamını yalnız ikinci elden bir sitenin arama özetinde gördüm.",
+      "Kurul, gümüşün kendi nisabında bile altın değerini ölçü alır (07.09.2022). gumusGram bu yüzden hesapta sınır olarak değil, bilgi olarak kullanılmalı."
+    ],
+    "kaynakGerekli": [],
+    "ilahiyatciDikkat": [
+      "Nakit ve ticaret malında yalnız altının esas alınması; Derin'deki 'gümüş ölçüsünü geçen ihtiyaten verebilir, dayanağı vardır' cümlesi benim çıkarımımdır.",
+      "Takı: bilezik hadisini Arnaût hasen, İbnü'l-Kattân sahih sayar; Tirmizî bu konuda sahih rivayet olmadığını söyler. İtirazda Kâsânî'nin aynı yöndeki aktarımı da yazıldı.",
+      "Ebû Dâvûd 1573 (20 dinar ve bir yıl şartı): Arnaût isnadı hasen sayar, Ebû Dâvûd bazı râvilerin Hz. Ali'nin sözü olarak aktardığını belirtir.",
+      "Ebû Dâvûd 1562 (ticaret malı) senedi zayıf; hüküm İbnü'l-Münzir'in icmâ aktarımıyla desteklendi.",
+      "Ticaret malının değeri: kitapçık 7. ve 13. soruda 'zekâtın verileceği tarihteki maliyet değeri', yatırımlık taşınmazda (12. soru) 'piyasa değeri' der. Hesapta 'satınca kazanacağın kârı eklemeden bugünkü değeri' yazıldı.",
+      "Ayetteki sekiz sınıfın Türkçe karşılıkları ve müellefe-i kulûb payının Hanefîlerce kalktığı bilgisi (el-Hidâye).",
+      "Zekât verilmeyenler: el-Hidâye'nin Hâşimoğulları (seyyidler) hükmü metne alınmadı; eklenip eklenmeyeceğine karar verilmeli.",
+      "Kadının yoksul kocasına zekâtı: Ebû Hanîfe ile iki öğrencisinin ayrılığı yazıldı; Diyanet kitapçığı eşe verilmeyeceğini söyler.",
+      "Yoksul akrabaya (kardeş vb.) zekât, el-Hidâye'nin akrabaya nakil cümlesinden çıkarıldı; kardeşi adıyla anan bir kaynak alıntısı yok.",
+      "Vergi itirazının cevabındaki 'ödenen vergi artık elinde değildir, zekâtı istenmez' cümlesi benim açıklamamdır, doğrudan kaynağı yok.",
+      "Hadislerin Türkçesi bana ait anlam aktarımıdır. Buhârî 1403'teki yılan tasvirinin çevirisine bakılmalı."
+    ],
+    "terimler": [
+      {
+        "kimlik": "zekat",
+        "terim": "Zekât",
+        "kisaAciklama": "Dinen zengin sayılan Müslümanın, malının belirli bir kısmını Allah rızası için belirli kimselere vermesi; malla yapılan farz ibadet.",
+        "arapca": "الزكاة",
+        "kaynakKimlik": "diyk-zekat-sss",
+        "kaynakYer": "s. 3, soru 1",
+        "kaynakUrl": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+        "ornek": "Bir yıldır kenarda duran ve nisabı geçen 400.000 liranın 10.000 lirasını yoksula vermek zekâttır.",
+        "nerede": "Ramazan yardım çağrılarında, bu sayfadaki hesapta"
+      },
+      {
+        "kimlik": "nisap",
+        "terim": "Nisap",
+        "kisaAciklama": "Zekâtla yükümlü olmanın başladığı zenginlik sınırı. Altında 20 miskal, Diyanet'in hesabıyla 80,18 gramdır.",
+        "arapca": "النصاب",
+        "kaynakKimlik": "diyk-zekat-sss",
+        "kaynakYer": "s. 3, soru 1",
+        "kaynakUrl": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+        "ornek": "Bir baraj çizgisi gibi düşün: birikimin çizginin altındaysa zekât düşmez, üstündeyse düşer.",
+        "nerede": "Zekât, fitre ve kurban konularında"
+      },
+      {
+        "kimlik": "havl",
+        "terim": "Havl",
+        "kisaAciklama": "Zekât malının üzerinden geçmesi gereken bir kamerî yıl. Malın artmasına imkân veren süredir.",
+        "arapca": "الحول",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 95",
+        "kaynakUrl": "https://shamela.ws/book/11820/133",
+        "ornek": "Nisaba ilk kez 1 Receb'de ulaştıysan hesabı ertesi yılın 1 Receb'inde yaparsın.",
+        "nerede": "Zekâtın şartlarında"
+      },
+      {
+        "kimlik": "havaic-i-asliyye",
+        "terim": "Havâic-i asliyye (temel ihtiyaçlar)",
+        "kisaAciklama": "İnsanın yaşamak için muhtaç olduğu ev, giysi, ulaşım, ev eşyası, iş aletleri gibi şeyler. Zekât hesabına girmez.",
+        "arapca": "الحوائج الأصلية",
+        "kaynakKimlik": "diyk-zekat-sss",
+        "kaynakYer": "s. 4, soru 5",
+        "kaynakUrl": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+        "ornek": "Oturduğun ev ve bir terzinin dikiş makinesi temel ihtiyaçtır.",
+        "nerede": "Zekât ve fitre hesabında"
+      },
+      {
+        "kimlik": "nami-mal",
+        "terim": "Nâmî mal (artıcı mal)",
+        "kisaAciklama": "Çoğalmaya elverişli mal: para, altın, gümüş, ticaret malı, otlatılan hayvan. Fiilen artmış olması gerekmez.",
+        "arapca": "المال النامي",
+        "kaynakKimlik": "bedaius-sanai",
+        "kaynakYer": "c. 2, s. 11",
+        "kaynakUrl": "https://shamela.ws/book/8183/334",
+        "ornek": "Çekmecede duran altın da artıcı sayılır, giydiğin palto sayılmaz.",
+        "nerede": "Hangi malın zekâta girdiği anlatılırken"
+      },
+      {
+        "kimlik": "temlik",
+        "terim": "Temlik",
+        "kisaAciklama": "Malı karşıdakinin mülkiyetine geçirmek. Zekât, yoksulun eline geçip onun malı olmadıkça ödenmiş sayılmaz.",
+        "arapca": "التمليك",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 111",
+        "kaynakUrl": "https://shamela.ws/book/11820/160",
+        "ornek": "Yoksula parayı teslim etmek temliktir; onu sofrana çağırıp yedirmek değildir.",
+        "nerede": "Zekâtın kime ve nasıl verileceği anlatılırken"
+      },
+      {
+        "kimlik": "ziynet",
+        "terim": "Ziynet",
+        "kisaAciklama": "Süs için takılan eşya, takı. Altın ve gümüşten olanı Hanefî mezhebinde nisaba ulaşınca zekâta tabidir.",
+        "arapca": "الحلي",
+        "kaynakKimlik": "diyk-zekat-sss",
+        "kaynakYer": "s. 5, soru 10",
+        "kaynakUrl": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+        "ornek": "Düğünde takılan bilezik ve gerdanlık ziynettir.",
+        "nerede": "Zekât ve mehir konularında"
+      },
+      {
+        "kimlik": "ticaret-mali",
+        "terim": "Ticaret malı",
+        "kisaAciklama": "Kâr amacıyla alınıp satılan mal. Kullanmak için alınan eşya ticaret malı değildir.",
+        "arapca": "عروض التجارة",
+        "kaynakKimlik": "diyk-zekat-sss",
+        "kaynakYer": "s. 4, soru 7",
+        "kaynakUrl": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+        "ornek": "Mobilyacının satmak için tuttuğu koltuk ticaret malıdır, evindeki koltuk değildir.",
+        "nerede": "Zekât hesabında"
+      },
+      {
+        "kimlik": "miskal",
+        "terim": "Miskal",
+        "kisaAciklama": "Altın tartmakta kullanılan eski ağırlık birimi. Diyanet'in hesabıyla 20 miskal 80,18 gramdır.",
+        "arapca": "المثقال",
+        "kaynakKimlik": "diyk-zekat-sss",
+        "kaynakYer": "s. 3, soru 1",
+        "kaynakUrl": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+        "ornek": "Bu hesaba göre bir miskal yaklaşık dört gramdır.",
+        "nerede": "Fıkıh kitaplarında altın nisabı anlatılırken"
+      },
+      {
+        "kimlik": "dirhem",
+        "terim": "Dirhem",
+        "kisaAciklama": "Hz. Peygamber döneminde kullanılan gümüş para ve ağırlık birimi. Gümüşün nisabı 200 dirhemdir.",
+        "arapca": "الدرهم",
+        "kaynakKimlik": "hadislerle-islam",
+        "kaynakYer": "s. 465",
+        "kaynakUrl": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2025/2/21/48cbe41d-2e3e-41cb-898d-ce5e581f6e1f.pdf",
+        "ornek": "200 dirhemi olan, kırkta bir olarak 5 dirhem verirdi.",
+        "nerede": "Zekât hadislerinde"
+      },
+      {
+        "kimlik": "ukiyye",
+        "terim": "Ukıyye",
+        "kisaAciklama": "Kırk dirhemlik eski gümüş ağırlığı. Hadisteki beş ukıyye 200 dirhem eder.",
+        "arapca": "الأوقية",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 102",
+        "kaynakUrl": "https://shamela.ws/book/11820/145",
+        "ornek": "Beş ukıyye, kırkar dirhemlik beş kese gümüş gibidir.",
+        "nerede": "Gümüş nisabını bildiren hadiste"
+      },
+      {
+        "kimlik": "muellefe-i-kulub",
+        "terim": "Müellefe-i kulûb",
+        "kisaAciklama": "Kalpleri İslam'a ısındırılmak istenen kimseler. Tevbe 60'taki sınıflardandır; Hanefîlere göre payları sonradan kalkmıştır.",
+        "arapca": "المؤلفة قلوبهم",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 110",
+        "kaynakUrl": "https://shamela.ws/book/11820/159",
+        "ornek": "İslam'a yakınlaşması umulan bir kimseye yapılan yardım bu sınıfla ilgilidir.",
+        "nerede": "Tevbe 60'ın açıklamalarında"
+      },
+      {
+        "kimlik": "osur",
+        "terim": "Öşür",
+        "kisaAciklama": "Tarım ürünlerinden verilen zekât. Sulaması masrafsızsa onda bir, masraflıysa yirmide birdir.",
+        "arapca": "العشر",
+        "kaynakKimlik": "diyk-zekat-sss",
+        "kaynakYer": "s. 9, soru 20-21",
+        "kaynakUrl": "https://webdosya.diyanet.gov.tr/ramazan/UserFiles/00000000-0000-0000-0000-000000000000/2017/5/26/0de9ef51-1b0a-4602-bfda-ef68727b299b.pdf",
+        "ornek": "Yağmurla sulanan tarladan kalkan on çuval buğdayın bir çuvalı öşürdür.",
+        "nerede": "Çiftçinin zekâtı konuşulurken"
+      }
+    ],
+    "dogrulama": [
+      "node arastirma/zekat/topla.mjs: bütün alıntılar indirilen sayfalardan betikle kesildi, elle Arapça metin yazılmadı.",
+      "node arastirma/zekat/uret.mjs --yaz çalıştı; özet 64 kelime.",
+      "npm run denetle çalıştı; zekat için yalnız 'terim sözlükte yok' ve 'kandiller-ve-ozel-gunler bulunamadı' uyarıları kaldı (o sayfa henüz yazılmamıştı). İlk çalıştırma çıktısının yalnız son 40 satırını, ikincisinde zekat ve hata geçen satırları gördüm.",
+      "http://localhost:4321/ibadet/zekat/ 200 döndü, sayfa metninde 80,18 geçiyor; [KAYNAK GEREKLİ] ibaresi yalnız bir kod yorumunda çıktı.",
+      "Yapılmadı: ekran görüntüsü, npm run kontrol, hesap aracının denenmesi. Baktığımda ZekatHesabi.astro geçici iskeletti.",
+      "Açılamayan siteler: islamansiklopedisi.org.tr (403) ve sunnah.com (403). TDV kullanılmadı; hadis metinleri Şâmile'den alındı, Elbânî hükümleri alınamadı.",
+      "Buhârî numaraları Şâmile'deki Sultâniyye baskısına göredir; sunnah.com ile karşılaştırılamadı."
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlük: raporlanan 13 terim eklenmeli; icma zaten var.",
+      "kalemler içindeki altı kalemin hepsine kaynak { ad, url } eklendi (sözleşmede yalnız altında vardı); bileşen isterse gösterir.",
+      "ZekatHesabi: Din İşleri Yüksek Kurulu'na göre gümüşün kendi nisabında da altın değeri esas alınır; gumusGram ayrı bir sınır gibi çalıştırılmamalı, bütün kalemler toplanıp altinGram × 24 ayar gram fiyatıyla karşılaştırılmalı.",
+      "ZekatHesabi: altın girişi '24 ayar karşılığı gram' olarak istenmeli; ayar seçimi (24/22/18/14) eklenirse çevirme işi okurdan kalkar."
+    ],
+    "telifNotlari": [
+      "Din İşleri Yüksek Kurulu fetvaları, 2017 zekât kitapçığı ve Hadislerle İslâm (Diyanet) telifli çağdaş metinlerdir: her alıntı bir iki cümledir, anlatım özgündür. 2017 kitapçığından 16, fetvalardan 6, Hadislerle İslâm'dan 3 kısa alıntı var; toplam sayı çok bulunursa azaltılabilir.",
+      "Klasik eserler (el-Hidâye, Bedâi, el-İcmâ) telifsizdir; metinleri shamela.ws sayfalarından kısa alıntıyla kopyalandı.",
+      "Şuayb el-Arnaût'un Ebû Dâvûd tahkiki telifli çağdaş neşirdir: hadis metni bu neşirden alındı, hükümleri ve dipnot bilgisi kendi cümlelerimle aktarıldı.",
+      "KULLANILAN-KAYNAKLAR.md yenilenmeli (node scripts/kaynak-ozeti.mjs); ortak dosya olduğu için çalıştırmadım."
+    ]
+  },
+  {
+    "konu": "otuz-iki-farz",
+    "tamamlandi": true,
+    "dosyalar": [
+      "src/content/konular/otuz-iki-farz.md",
+      "src/content/hadisler/cibril-hadisi-muslim-8.yaml",
+      "src/content/hadisler/temizliksiz-namaz-muslim-224.yaml",
+      "src/content/hadisler/namazin-anahtari-ebu-davud-61.yaml",
+      "src/content/hadisler/peygamberin-guslu-buhari-259.yaml",
+      "src/content/kaynaklar/nurul-izah.yaml",
+      "src/content/kaynaklar/el-fikhul-ekber.yaml",
+      "src/content/kaynaklar/sengun-otuz-iki-farz-2018.yaml",
+      "src/content/kaynaklar/kablander-elli-dort-farz-2024.yaml",
+      "src/content/kaynaklar/arpagus-ilmihal-2002.yaml",
+      "arastirma/otuz-iki-farz/alintilar.json",
+      "arastirma/otuz-iki-farz/hadisler.json",
+      "arastirma/otuz-iki-farz/topla.mjs",
+      "arastirma/otuz-iki-farz/uret.mjs",
+      "arastirma/otuz-iki-farz/shamela.mjs",
+      "arastirma/otuz-iki-farz/bul.mjs"
+    ],
+    "ozet": "Sayfa, 32 farzın ilmihal geleneğinde akılda tutmak için yapılmış bir toplam olduğunu (6+5+4+3+2+12), maddelerin ise ayet ve hadislere dayandığını anlatır. Haritada 32 maddenin her birinin delili gösterilir. İman ve İslam'ın şartları Cibrîl hadisine (Müslim 8), Buhârî 8'e ve ayetlere; temizlik Mâide 6 ve Nisâ 43'e; namazın farzları el-Hidâye'nin gösterdiği ayetlere ve son oturuşta İbn Mes'ûd hadisine bağlanır. Farz, vacip, sünnet, nafile ayrımı Serahsî'nin Usûl'üne göre verilir. Üç itiraz cevaplanır: liste Kur'an'da yok; ahlak listede yok; kitaplar sayıda ayrılıyor. Sonuç: liste dinin tamamı değil, ilk basamağıdır; sayı değil içerik esastır.",
+    "aciFarklari": [
+      "Klasik Hanefî kitapları listedeki sayıları hep aynı vermiyor. el-Hidâye namazda altı farz sayar; Nûru'l-îzâh namazın geçerliliği için 27 şey, gusülde 11 farz sayar. “12” ve toplam “32” ilmihal düzenlemesidir; sayfada böyle yazıldı.",
+      "“6 rükün” de tek biçim değil. İftitah tekbiri el-Hidâye'de altı farzın içinde sayılır ama Hanefîlere göre şarttır. Kâsânî'nin altı rüknünde tekbir yok, yerine rükünden rükne geçiş var. Nûru'l-îzâh dört rükün sayar, son oturuşu “denilmiştir” diye ekler. Harita ilmihal sırasını izler, ayrıntı Derin'dedir.",
+      "Teyemmümün “iki farzı” el-Hidâye'deki iki ayrı cümlenin özetidir. Nûru'l-îzâh niyeti ve iki vuruşu şart, yüz ve kol meshini rükün sayar. Derin'de yazıldı.",
+      "“32”nin bir hadiste geçmediğini aynen söyleyen bir kaynak cümlesi bulmadım. Kaynak (Şengün 2018, s. 10), listeyi kimin ve nasıl sistemleştirdiğinin bilinmediğini söylüyor. “Ayette ya da hadiste geçmez” cümlesi bana ait bir çıkarımdır.",
+      "Bakara 285 ve Nisâ 136 kaderi saymaz; kader maddesinin delili olarak yalnız Cibrîl hadisi gösterildi."
+    ],
+    "kaynakGerekli": [
+      "Metinde [KAYNAK GEREKLİ] bırakılan yer yok.",
+      "TDV İslâm Ansiklopedisi otomatik isteği engelledi (403), kullanılmadı. Diyanet İlmihali'nde 32 farz listesi doğrulanmadı; listenin dağılımı Şengün 2018 ve Kablander 2024 makalelerinden alındı.",
+      "Haritada dört maddenin delil.kaynak alanı boş: Meleklere iman, Kadere iman, Kelime-i şehadet (doğrudan ayet ya da hadisle verildi). İlk üç dışında her maddede eser adı ve adres var."
+    ],
+    "ilahiyatciDikkat": [
+      "Son oturuşun delili: Ebû Dâvûd 970'teki son cümlenin Hz. Peygamber'e mi İbn Mes'ûd'a mı ait olduğu tartışmalı. Derin'de ve hadis kartında yazılı; anlatım uygun mu?",
+      "Farzı inkâr edenin dinden çıkacağı, terk edenin günahkâr olacağı cümlesi Serahsî'den alındı; genç okur için tonuna bakılmalı.",
+      "“Farz namazda gücü yetenin ayakta durması” ve “Kıraat: Kur'an'dan bir miktar okumak” gibi madde açıklamaları sadeleştirilmiş özettir; miktar ve istisnalar namaz sayfasına bırakıldı.",
+      "Örtünme maddesinde erkek ve kadın için sınırlar yazılmadı, yalnız “örtülmesi gereken yerler” dendi.",
+      "Ağzı çalkalama ve burna su çekmenin gusülde farz oluşu el-Hidâye'nin Mâide 6 yorumuna dayandırıldı. el-Hidâye'nin zikrettiği “ikisi cünüplükte farzdır” rivayetinin sıhhatini araştırmadım, delil olarak kullanmadım. Buhârî 259 uygulamayı gösterir, tek başına farzlığı değil.",
+      "el-Fıkhu'l-ekber'in Ebû Hanîfe'ye aidiyeti “nispet edilen” diye yazıldı.",
+      "Müslim 8 kısaltıldı; çevirinin başındaki parantez hadisin girişinin özetidir.",
+      "Hadislerin Türkçesi ve alıntı aktarımları editör aktarımıdır; Ebû Dâvûd 61 için “hasen li-gayrihî” hükmü Arnaût'undur (senedi tek başına zayıf bulur).",
+      "“İslam'ın şartları: söz, namaz, mal, beden ve yolculukla yapılan ibadet” benzetmesi editöre aittir."
+    ],
+    "terimler": [
+      {
+        "kimlik": "farz",
+        "terim": "Farz",
+        "kisaAciklama": "Allah'ın yapılmasını kesin olarak istediği, ayet, tevatürle gelen hadis ya da icmâ gibi kesin delille sabit olan görev.",
+        "kaynakKimlik": "usulus-serahsi",
+        "kaynakYer": "c. 1, s. 110",
+        "kaynakUrl": "https://shamela.ws/book/6301/102",
+        "ornek": "Ramazan orucu farzdır; ayetle bildirilmiştir.",
+        "nerede": "Bütün ibadet sayfalarında ve ilmihallerde"
+      },
+      {
+        "kimlik": "vacip",
+        "terim": "Vacip",
+        "kisaAciklama": "Hanefîlerde yapılması gereken, ama delili farzınki kadar kesin olmayan görev.",
+        "kaynakKimlik": "usulus-serahsi",
+        "kaynakYer": "c. 1, s. 112",
+        "kaynakUrl": "https://shamela.ws/book/6301/104",
+        "ornek": "Yatsıdan sonra kılınan vitir namazı Hanefîlere göre vaciptir.",
+        "nerede": "Namazda Fâtiha, vitir ve bayram namazı anlatılırken"
+      },
+      {
+        "kimlik": "sunnet",
+        "terim": "Sünnet",
+        "kisaAciklama": "Hz. Peygamber'in izlediği yol; ibadette farz ve vacip olmayan, uyulması istenen davranış.",
+        "kaynakKimlik": "usulus-serahsi",
+        "kaynakYer": "c. 1, s. 114",
+        "kaynakUrl": "https://shamela.ws/book/6301/106",
+        "ornek": "Namazı cemaatle kılmak kuvvetli sünnetlerdendir.",
+        "nerede": "Namaz ve abdest anlatımlarında"
+      },
+      {
+        "kimlik": "nafile",
+        "terim": "Nafile",
+        "kisaAciklama": "Farz ve vaciplerin dışında gönüllü yapılan ibadet; yapan sevap kazanır, yapmayan ceza görmez.",
+        "kaynakKimlik": "usulus-serahsi",
+        "kaynakYer": "c. 1, s. 115",
+        "kaynakUrl": "https://shamela.ws/book/6301/107",
+        "ornek": "Kimse istemediği hâlde boş vaktinde iki rekât namaz kılmak nafiledir.",
+        "nerede": "Kandil geceleri ve gönüllü ibadetler anlatılırken"
+      },
+      {
+        "kimlik": "ilmihal",
+        "terim": "İlmihal",
+        "kisaAciklama": "Her Müslümanın bilmesi gereken inanç, ibadet ve ahlak bilgisini kısaca anlatan el kitabı. (Tanım editöre ait; kaynak bu türü inceler.)",
+        "kaynakKimlik": "arpagus-ilmihal-2002",
+        "kaynakYer": "s. 40",
+        "kaynakUrl": "https://dergipark.org.tr/tr/download/article-file/162631",
+        "ornek": "Evdeki rafta duran, abdestin nasıl alınacağını anlatan küçük din kitabı bir ilmihaldir.",
+        "nerede": "Otuz iki farz listesinin kaynağı anlatılırken"
+      },
+      {
+        "kimlik": "sart-namaz",
+        "terim": "Şart",
+        "kisaAciklama": "Namazdan önce hazır olması ve namaz boyunca sürmesi gereken şey; temizlik ve kıble gibi.",
+        "kaynakKimlik": "bedaius-sanai",
+        "kaynakYer": "c. 1, s. 105",
+        "kaynakUrl": "https://shamela.ws/book/8183/104",
+        "ornek": "Abdest namazın şartıdır: başlamadan alınır, bitene kadar korunur.",
+        "nerede": "“Namazın dışındaki farzlar” listesinde"
+      },
+      {
+        "kimlik": "rukun",
+        "terim": "Rükün",
+        "kisaAciklama": "İbadeti oluşturan ana parça; bitince yerini öteki parçaya bırakır. Çoğulu erkândır.",
+        "kaynakKimlik": "bedaius-sanai",
+        "kaynakYer": "c. 1, s. 105",
+        "kaynakUrl": "https://shamela.ws/book/8183/104",
+        "ornek": "Bir evin duvarları nasıl evi ev yaparsa, kıyam ve secde de namazı namaz yapar.",
+        "nerede": "“Namazın içindeki farzlar” listesinde"
+      },
+      {
+        "kimlik": "necaset",
+        "terim": "Necaset",
+        "kisaAciklama": "Dinen pis sayılan ve namaza engel olan madde. Bedenden, elbiseden ve namaz yerinden temizlenmesi gerekir.",
+        "kaynakKimlik": "nurul-izah",
+        "kaynakYer": "s. 50",
+        "kaynakUrl": "https://shamela.ws/book/12117/58",
+        "ornek": "Pantolona sıçrayan idrar necasettir, namazdan önce yıkanır.",
+        "nerede": "Namazın şartlarında, “necasetten taharet” sözünde"
+      },
+      {
+        "kimlik": "setr-i-avret",
+        "terim": "Setr-i avret",
+        "kisaAciklama": "Namazda örtülmesi gereken yerleri örtmek.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 45",
+        "kaynakUrl": "https://shamela.ws/book/11820/55",
+        "ornek": "Namaza durmadan önce kıyafetinin örtülmesi gereken yerleri kapattığına bakmak.",
+        "nerede": "Namazın şartlarında"
+      },
+      {
+        "kimlik": "istikbal-i-kible",
+        "terim": "İstikbâl-i kıble",
+        "kisaAciklama": "Namazda kıbleye, yani Kâbe'nin bulunduğu yöne dönmek.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 47",
+        "kaynakUrl": "https://shamela.ws/book/11820/57",
+        "ornek": "Yeni taşındığın evde seccadeyi sermeden önce kıble yönünü öğrenmek.",
+        "nerede": "Namazın şartlarında"
+      },
+      {
+        "kimlik": "gusul",
+        "terim": "Gusül",
+        "kisaAciklama": "Boy abdesti: ağza ve burna su verip bütün bedeni yıkamak.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 19",
+        "kaynakUrl": "https://shamela.ws/book/11820/17",
+        "ornek": "Cünüp olan kişi namaz kılmadan önce gusleder.",
+        "nerede": "Temizlik bölümlerinde"
+      },
+      {
+        "kimlik": "mazmaza",
+        "terim": "Mazmaza",
+        "kisaAciklama": "Ağza su alıp çalkalamak. Hanefîlere göre gusülde farz, abdestte sünnettir.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 19",
+        "kaynakUrl": "https://shamela.ws/book/11820/17",
+        "ornek": "Dişini fırçaladıktan sonra ağzını çalkalamak gibi, ağzın içini suyla dolaştırmak.",
+        "nerede": "Abdest ve gusül anlatımlarında"
+      },
+      {
+        "kimlik": "istinsak",
+        "terim": "İstinşak",
+        "kisaAciklama": "Burna su çekmek. Hanefîlere göre gusülde farz, abdestte sünnettir.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 19",
+        "kaynakUrl": "https://shamela.ws/book/11820/17",
+        "ornek": "Avucundaki suyu hafifçe burnuna çekip temizlemek.",
+        "nerede": "Abdest ve gusül anlatımlarında"
+      },
+      {
+        "kimlik": "iftitah-tekbiri",
+        "terim": "İftitah tekbiri",
+        "kisaAciklama": "Namaza başlarken söylenen “Allahu ekber” sözü. Tahrîme de denir.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 47",
+        "kaynakUrl": "https://shamela.ws/book/11820/58",
+        "ornek": "Ellerini kaldırıp “Allahu ekber” dediğin an namaza girmiş olursun.",
+        "nerede": "Namazın farzlarında ve kılınışında"
+      },
+      {
+        "kimlik": "kiyam",
+        "terim": "Kıyam",
+        "kisaAciklama": "Namazda ayakta durmak.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 47",
+        "kaynakUrl": "https://shamela.ws/book/11820/58",
+        "ornek": "Fâtiha'yı ayakta okurken kıyamdasın.",
+        "nerede": "Namazın kılınışında"
+      },
+      {
+        "kimlik": "kiraat",
+        "terim": "Kıraat",
+        "kisaAciklama": "Namazda Kur'an'dan bir miktar okumak.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 47",
+        "kaynakUrl": "https://shamela.ws/book/11820/58",
+        "ornek": "Ayakta İhlâs sûresini okumak kıraattir.",
+        "nerede": "Namazın farzlarında"
+      },
+      {
+        "kimlik": "ruku",
+        "terim": "Rükû",
+        "kisaAciklama": "Namazda ayakta durduktan sonra eğilmek.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 47",
+        "kaynakUrl": "https://shamela.ws/book/11820/58",
+        "ornek": "Ellerini dizlerine koyup eğildiğinde rükûdasın.",
+        "nerede": "Namazın kılınışında"
+      },
+      {
+        "kimlik": "secde",
+        "terim": "Secde",
+        "kisaAciklama": "Namazda alnı ve burnu yere koyarak kapanmak.",
+        "kaynakKimlik": "nurul-izah",
+        "kaynakYer": "s. 51",
+        "kaynakUrl": "https://shamela.ws/book/12117/59",
+        "ornek": "Alnın seccadeye değdiğinde secdedesin.",
+        "nerede": "Namazın kılınışında"
+      },
+      {
+        "kimlik": "kade-i-ahire",
+        "terim": "Ka'de-i ahîre",
+        "kisaAciklama": "Namazın sonunda Tahiyyat okuyacak kadar oturmak; son oturuş.",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 47",
+        "kaynakUrl": "https://shamela.ws/book/11820/58",
+        "ornek": "Selam vermeden önce oturup Tahiyyat'ı okuduğun bölüm.",
+        "nerede": "Namazın farzlarında"
+      },
+      {
+        "kimlik": "tadil-i-erkan",
+        "terim": "Ta'dîl-i erkân",
+        "kisaAciklama": "Rükû ve secde gibi rükünlerin hakkını vermek; acele etmeden, beden yerine oturana kadar durmak.",
+        "kaynakKimlik": "usulus-serahsi",
+        "kaynakYer": "c. 1, s. 113",
+        "kaynakUrl": "https://shamela.ws/book/6301/105",
+        "ornek": "Rükûdan doğrulunca hemen secdeye atlamayıp bir an dik durmak.",
+        "nerede": "Namazı özenli kılma anlatımlarında"
+      },
+      {
+        "kimlik": "kader",
+        "terim": "Kader",
+        "kisaAciklama": "İyisiyle kötüsüyle her şeyin Allah'ın takdiriyle olduğu inancı; imanın altıncı şartı.",
+        "kaynakKimlik": "el-fikhul-ekber",
+        "kaynakYer": "s. 9",
+        "kaynakUrl": "https://shamela.ws/book/6388/3",
+        "ornek": "Elinden geleni yaptıktan sonra sonucu Allah'a bırakan kişi kadere inancını yaşar.",
+        "nerede": "İmanın şartlarında"
+      }
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlükte 21 yeni terim gerekiyor (terimler listesinde). hades, mesh, teyemmum, icma, haber-i-vahid zaten var; konu dosyasında onlara da bağlantı verildi.",
+      "farz, vacip, sunnet, rukun, tadil-i-erkan gibi kimlikler başka ibadet ajanlarının raporlarında da gelebilir; tek kayıtta birleştirilmeli.",
+      "FarzHaritasi bileşeni hâlâ iskelet. Veri sözleşmeye uygun; ek alan yok. delil.kaynak her maddede yok, isteğe bağlı ele alınmalı.",
+      "namaz-nasil-kilinir konu dosyası denetim sırasında yoktu, ilgili bağlantısı uyarı veriyor; dosya gelince düzelir.",
+      "nurul-izah.yaml, el-fikhul-ekber.yaml ve yeni hadis dosyaları ortak kullanıma açık. Dosyaların başındaki “# otuz-iki-farz” yorumu, uret.mjs'in kendi dosyasını tanıması içindir."
+    ],
+    "dogrulama": [
+      "node arastirma/otuz-iki-farz/uret.mjs --yaz çalıştı. Betik içi denetim: toplam 32, özet 61 kelime; görseldeki her ayet, hadis ve kaynak adresi sayfa metninde de var.",
+      "npm run denetle: hata yok. Uyarılar yalnız sözlükte olmayan terimler ve henüz yazılmamış ilgili konu.",
+      "http://localhost:4321/ibadet/otuz-iki-farz/ 200 döndü. İlk denemelerde 500 verdi; neden ortak dosyadaki (Konu.astro) “bolumCapasi is not defined” hatasıydı, o dosyaya dokunmadım, bir dakika sonra düzeldi.",
+      "Arapça alıntılar shamela sayfalarından, Türkçe makale alıntıları PDF metninden betikle kesildi; kesilen metinleri konsolda okudum.",
+      "Yapılmadı: ekran görüntüsü (tarif gereği), npm run kontrol, basılı nüshalarla karşılaştırma."
+    ],
+    "telifNotlari": [
+      "Şengün 2018 (DEÜİFD), Kablander 2024 (DEVDER) ve Arpaguş 2002 (MÜİFD) çağdaş makalelerdir; yalnız kısa alıntılar atıfla kullanıldı. Şengün'den beş, Kablander'den iki, Arpaguş'tan bir kısa alıntı var; Şengün alıntıları istenirse azaltılabilir. Makalelerin lisansını ayrıca doğrulamadım.",
+      "el-Hidâye, Bedâi', Usûlü's-Serahsî, Nûru'l-îzâh, el-Fıkhu'l-ekber ve İbn Kesîr metinleri klasik eserlerdir; dijital metin Shamela'dan kısa alıntılarla alındı, neşir dipnotu kullanılmadı.",
+      "Ebû Dâvûd 61'in sıhhat hükmü Arnaût dipnotundan özetlendi, metni kopyalanmadı."
+    ]
+  },
+  {
+    "konu": "namaz-nasil-kilinir",
+    "tamamlandi": true,
+    "dosyalar": [
+      "src/content/konular/namaz-nasil-kilinir.md",
+      "arastirma/namaz-nasil-kilinir/uret.mjs",
+      "arastirma/namaz-nasil-kilinir/topla.mjs",
+      "arastirma/namaz-nasil-kilinir/shamela.mjs",
+      "arastirma/namaz-nasil-kilinir/dipnot.mjs",
+      "arastirma/namaz-nasil-kilinir/hadis-ara.mjs",
+      "arastirma/namaz-nasil-kilinir/muslim-ara.mjs",
+      "arastirma/namaz-nasil-kilinir/alintilar.json",
+      "arastirma/namaz-nasil-kilinir/okunanlar.json",
+      "arastirma/namaz-nasil-kilinir/hadisler.json",
+      "src/content/hadisler/ (24 yeni): namazi-ogretme-buhari-757, benim-gibi-kilin-buhari-631, el-baglama-muslim-401, el-kaldirma-buhari-735, yalniz-ilk-tekbirde-tirmizi-257, subhaneke-ebu-davud-776, fatiha-buhari-756, namaz-tekbirleri-buhari-789, tesbihlerin-yeri-ebu-davud-869, uc-tesbih-tirmizi-261, huzeyfe-gece-namazi-muslim-772, yedi-aza-buhari-812, kollari-yaymamak-buhari-822, namazin-tarifi-muslim-498, ebu-humeyd-tarifi-buhari-828, tesehhud-buhari-831, salavat-buhari-3370, rabbena-atina-buhari-6389, ebu-bekir-duasi-buhari-834, secdede-yakinlik-muslim-482, iki-yana-selam-ebu-davud-996, goge-bakmak-buhari-750, saga-sola-bakmak-buhari-751, namaz-hirsizi-ahmed-22642",
+      "src/content/kaynaklar/ (4 yeni): el-ihtiyar, merakil-felah, es-sunenul-kubra-beyhaki, diyk-kadin-erkek-namaz"
+    ],
+    "ozet": "Sayfa, sabahın iki rekât farzını Hanefî mezhebine göre 15 adımda anlatır: hazırlık, niyet, tekbir, iki rekât, son oturuş, selam. Her adımda ne yapılacağı, hükmü, okunanların Arapçası, okunuşu ve anlamı ile hadislere dayanan özenli kılma ayrıntıları var. Açıklama katmanında Kur'an'daki dayanaklar, delil, farz-vâcip-sünnet farkı, ta'dîl-i erkân, huşû, üç ve dört rekâtlı namazlar, cemaat ve kadınların namazı işlenir. Derin katmanda rivayetlerin sıhhati ve mezhep içi ayrılıklar durur. Sonuç: Ana parçalar Kur'an'dan, birleşimi Hz. Peygamber'in gösterdiği namazdan bilinir; \"Kur'an'da yok\" itirazına Kâsânî ve İmrân b. Husayn'ın sözleriyle cevap verilir.",
+    "aciFarklari": [
+      "Ta'dîl-i erkân mezhep içinde tek hükümle geçmiyor. Rükû ve secdedeki sükûnet için en doğru görüş vâcip (İbn Âbidîn, el-İhtiyâr), Ebû Yûsuf'a göre farz. Rükûdan doğrulma ve iki secde arası oturuş için mezhepte meşhur olan ise sünnet; İbnü'l-Hümâm ve sonrakiler vâcip der. Görselde bu iki adım 'vacip' işaretlendi, ayrılık adımda ve gorusAyriligi'nda yazıldı.",
+      "'En az üç tesbih' sayısını veren Tirmizî 261'in senedi kopuk (Tirmizî söylüyor); zayıf diye işaretlendi, uygulamanın yerleşik olduğu ayrıca yazıldı.",
+      "Elleri göbek altında bağlama hükmünün dayandığı Hz. Ali rivayetinin isnadı Arnaût'a göre zayıf; Derin katmanda açıkça yazıldı.",
+      "Kadın-erkek kılınış farkları için gösterilen hadisi Beyhakî kopuk (munkatı) sayıyor, iki bitişik rivayeti de zayıf. Buhârî de Ümmü'd-Derdâ'nın erkek gibi oturduğunu not ediyor. Hüküm kesin bir hadise değil, örtünme gerekçesine ve mezhep uygulamasına bağlanarak anlatıldı.",
+      "Dille niyet: İmam Muhammed'den 'sünnet' diye aktarılıyor, ama Merâkı'l-felâh bunun Hz. Peygamber'in sünneti olmadığını söylüyor; 'şart değil, yardım ediyorsa söylenebilir' diye yazıldı."
+    ],
+    "kaynakGerekli": [
+      "Metinde [KAYNAK GEREKLİ] bırakılan yer yok.",
+      "Açılamayan kaynaklar: sunnah.com ve TDV İslâm Ansiklopedisi 403 döndürdü. Elbânî hükümleri ve TDV maddeleri kullanılmadı; hükümler Tirmizî'den ve Arnaût dipnotlarından alındı.",
+      "Kadın secdesi rivayeti Ebû Dâvûd'un Merâsîl'inden değil, Beyhakî'nin aynı senetle aktarımından alındı; Merâsîl ayrıca açılmadı."
+    ],
+    "ilahiyatciDikkat": [
+      "Bütün okunuşlar (Latin harfli) ve Türkçe anlamlar benim yazımım; Sübhâneke, Fâtiha, Kevser, İhlâs, Tahiyyât, Salli-Bârik ve Rabbenâ harf harf kontrol edilmeli.",
+      "Rükûdan doğrulma ve iki secde arası oturuşun 'vâcip' işaretlenmesi uygun mu, yoksa meşhur görüşe göre 'sünnet' mi denmeli?",
+      "İkinci rekâtın 'Rükû ve doğrulmak' ile 'İki secde' adımları birleşik; tek hüküm (farz) taşıyorlar, doğrulma ve oturuşun ayrı hükmü yalnız birinci rekâtta görünüyor.",
+      "Besmele ayrı (1:1, sünnet), Fâtiha 1:2-7 (vâcip) olarak ayrıldı.",
+      "Tek başına kılanın 'Semiallâhü' ile 'Rabbenâ'nın ikisini de söylemesi el-Hidâye'nin 'en doğru' dediği görüşe göre yazıldı; el-İhtiyâr başka rivayetlere daha çok âlimin uyduğunu söylüyor.",
+      "Secdede ayağın yere değmesinin farz oluşu İbn Âbidîn'in 'meşhur' dediği rivayet; vâcip ve sünnet rivayetleri de var.",
+      "İki secde arasında sünnet bir zikir olmadığı ve secdede tesbihten başka duanın nafileye bırakıldığı yazıldı; bugünkü öğretimle uyumuna bakılmalı.",
+      "Selam: vâcip olan yalnız 'es-selâm' sözü, devamı ve iki yana dönmek sünnet diye yazıldı (Merâkı'l-felâh).",
+      "Başka dilde kılma itirazının cevabı: Ebû Hanîfe'nin iki öğrencisinin görüşüne döndüğü rivayeti el-Hidâye'den aktarıldı.",
+      "İbn Mes'ûd'un 'yalnız ilk tekbirde el kaldırdı' rivayeti: Tirmizî hasen diyor, zayıf sayanlar var; kartta 'hasen' yazıldı.",
+      "Sübhâneke rivayeti (Ebû Dâvûd 776) Arnaût'a göre 'sahih li-gayrihî'; kartta 'sahih' seçildi, tartışma notta."
+    ],
+    "terimler": [
+      {
+        "kimlik": "tadil-i-erkan",
+        "terim": "Ta'dîl-i erkân",
+        "kisaAciklama": "Rükûda, secdede ve aralarındaki duruşlarda beden yatışıncaya kadar beklemek; namazı aceleye getirmemek.",
+        "arapca": "تعديل الأركان",
+        "kaynakKimlik": "merakil-felah",
+        "kaynakYer": "s. 94",
+        "kaynakUrl": "https://shamela.ws/book/412/107",
+        "ornek": "Rükûdan kalkınca dimdik durup bir nefes beklemeden secdeye inmemek gibi.",
+        "nerede": "Namazın vâciplerinde, 'namazını yanlış kılan kişi' hadisinde"
+      },
+      {
+        "kimlik": "iftitah-tekbiri",
+        "terim": "İftitah tekbiri",
+        "kisaAciklama": "Namaza başlarken söylenen ilk 'Allâhü ekber'; namaz onunla başlar. Tahrime de denir.",
+        "arapca": "التحريمة",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 47",
+        "kaynakUrl": "https://shamela.ws/book/11820/58",
+        "ornek": "Ellerini kaldırıp 'Allâhü ekber' dediğin ve artık konuşmadığın an.",
+        "nerede": "Namazın farzlarında, imama yetişme konusunda"
+      },
+      {
+        "kimlik": "kiyam",
+        "terim": "Kıyam",
+        "kisaAciklama": "Namazda ayakta durmak; gücü yeten için farz namazın farzlarından biridir.",
+        "arapca": "القيام",
+        "kaynakKimlik": "el-hidaye",
+        "kaynakYer": "c. 1, s. 47",
+        "kaynakUrl": "https://shamela.ws/book/11820/58",
+        "ornek": "Fâtiha'yı okurken ellerin bağlı ayakta durduğun bölüm.",
+        "nerede": "32 farz listesinde, hastanın namazında"
+      },
+      {
+        "kimlik": "kiraat",
+        "terim": "Kıraat",
+        "kisaAciklama": "Namazda Kur'an okumak. En az bir ayet okumak farz, Fâtiha ile bir sûre okumak vâciptir.",
+        "arapca": "القراءة",
+        "kaynakKimlik": "el-ihtiyar",
+        "kaynakYer": "c. 1, s. 56",
+        "kaynakUrl": "https://shamela.ws/book/1066/52",
+        "ornek": "Ayaktayken Fâtiha'dan sonra İhlâs sûresini okuman.",
+        "nerede": "Namazın farzlarında; Kur'an okuyuş çeşitleri için de aynı kelime kullanılır"
+      },
+      {
+        "kimlik": "zamm-i-sure",
+        "terim": "Zamm-ı sûre",
+        "kisaAciklama": "Fâtiha'dan sonra eklenen sûre ya da en az üç kısa ayet.",
+        "arapca": "ضم سورة",
+        "kaynakKimlik": "merakil-felah",
+        "kaynakYer": "s. 94",
+        "kaynakUrl": "https://shamela.ws/book/412/107",
+        "ornek": "'Âmin' dedikten sonra Kevser sûresini okuman.",
+        "nerede": "Namazın vâciplerinde, ilmihallerde"
+      },
+      {
+        "kimlik": "ruku",
+        "terim": "Rükû",
+        "kisaAciklama": "Namazda ellerini dizlerine koyup sırtın düz olacak biçimde eğilmek.",
+        "arapca": "الركوع",
+        "kaynakKimlik": "el-ihtiyar",
+        "kaynakYer": "c. 1, s. 51",
+        "kaynakUrl": "https://shamela.ws/book/1066/47",
+        "ornek": "Öne eğilip sırtını masa gibi düz tuttuğun duruş.",
+        "nerede": "Namazın farzlarında, Hac 77'de"
+      },
+      {
+        "kimlik": "secde",
+        "terim": "Secde",
+        "kisaAciklama": "Alnı, burnu, elleri, dizleri ve ayak uçlarını yere koyarak yere kapanmak.",
+        "arapca": "السجود",
+        "kaynakKimlik": "el-ihtiyar",
+        "kaynakYer": "c. 1, s. 51-52",
+        "kaynakUrl": "https://shamela.ws/book/1066/48",
+        "ornek": "Her rekâtta iki kez alnını yere koyduğun an.",
+        "nerede": "Namazın farzlarında; tilavet ve sehiv secdesinde"
+      },
+      {
+        "kimlik": "kavme",
+        "terim": "Kavme",
+        "kisaAciklama": "Rükûdan sonra doğrulup secdeye inmeden önce dimdik durmak.",
+        "arapca": "القومة",
+        "kaynakKimlik": "reddul-muhtar",
+        "kaynakYer": "c. 1, s. 464",
+        "kaynakUrl": "https://shamela.ws/book/21613/459",
+        "ornek": "'Rabbenâ leke'l-hamd' derken ellerin yanda, dik durduğun an.",
+        "nerede": "Ta'dîl-i erkân anlatılırken"
+      },
+      {
+        "kimlik": "celse",
+        "terim": "Celse",
+        "kisaAciklama": "İki secde arasındaki kısa oturuş.",
+        "arapca": "الجلسة",
+        "kaynakKimlik": "reddul-muhtar",
+        "kaynakYer": "c. 1, s. 505",
+        "kaynakUrl": "https://shamela.ws/book/21613/500",
+        "ornek": "Birinci secdeden kalkıp ellerini uyluklarına koyarak bir an durman.",
+        "nerede": "Ta'dîl-i erkân anlatılırken"
+      },
+      {
+        "kimlik": "kade",
+        "terim": "Ka'de",
+        "kisaAciklama": "Tahiyyât okumak için oturmak. İkinci rekâttaki ilk oturuş vâcip, sondaki oturuş farzdır.",
+        "arapca": "القعدة",
+        "kaynakKimlik": "el-ihtiyar",
+        "kaynakYer": "c. 1, s. 54",
+        "kaynakUrl": "https://shamela.ws/book/1066/50",
+        "ornek": "Selam vermeden önce Tahiyyât'ı okuduğun oturuş.",
+        "nerede": "32 farzda 'ka'de-i ahîre' (son oturuş) adıyla"
+      },
+      {
+        "kimlik": "tesehhud",
+        "terim": "Teşehhüd (Tahiyyât)",
+        "kisaAciklama": "Oturuşta okunan, selam ve şehadet içeren metin; 'et-Tehıyyâtü' diye başlar.",
+        "arapca": "التشهد",
+        "kaynakKimlik": "el-ihtiyar",
+        "kaynakYer": "c. 1, s. 53",
+        "kaynakUrl": "https://shamela.ws/book/1066/49",
+        "ornek": "Otururken 'et-Tehıyyâtü lillâhi…' diye okuduğun metin.",
+        "nerede": "Namazın vâciplerinde, oturuşlarda"
+      },
+      {
+        "kimlik": "salavat",
+        "terim": "Salavat",
+        "kisaAciklama": "Hz. Peygamber için rahmet ve bereket dilemek; namazda Allâhümme salli ve Allâhümme bârik ile yapılır.",
+        "arapca": "الصلاة على النبي",
+        "kaynakKimlik": "el-ihtiyar",
+        "kaynakYer": "c. 1, s. 54",
+        "kaynakUrl": "https://shamela.ws/book/1066/50",
+        "ornek": "Son oturuşta Tahiyyât'tan sonra okuduğun Allâhümme salli.",
+        "nerede": "Son oturuşta; Hz. Peygamber'in adı anılınca"
+      },
+      {
+        "kimlik": "tesbih",
+        "terim": "Tesbih",
+        "kisaAciklama": "Allah'ın bütün eksiklerden uzak olduğunu söylemek; rükûda ve secdede 'Sübhâne rabbiye…' denir.",
+        "arapca": "التسبيح",
+        "kaynakKimlik": "merakil-felah",
+        "kaynakYer": "s. 105",
+        "kaynakUrl": "https://shamela.ws/book/412/121",
+        "ornek": "Secdede üç kez 'Sübhâne rabbiye'l-a'lâ' demek.",
+        "nerede": "Rükû ve secdede; boncuk dizisinin adı olarak da"
+      },
+      {
+        "kimlik": "husu",
+        "terim": "Huşû",
+        "kisaAciklama": "Kalbin namazda, bedenin sakin olması; ne yaptığının farkında durmak.",
+        "arapca": "الخشوع",
+        "kaynakKimlik": "ibn-kesir",
+        "kaynakYer": "c. 5, s. 461",
+        "kaynakUrl": "https://shamela.ws/book/8473/2869",
+        "ornek": "Telefonu başka odaya bırakıp yalnız okuduğunu düşünerek kılman.",
+        "nerede": "Mü'minûn 2'de, namaz sohbetlerinde"
+      },
+      {
+        "kimlik": "vacip",
+        "terim": "Vâcip",
+        "kisaAciklama": "Hanefîlerde farzdan bir alt derece: yapılması gerekir; namazda unutulursa sehiv secdesiyle tamamlanır.",
+        "arapca": "الواجب",
+        "kaynakKimlik": "merakil-felah",
+        "kaynakYer": "s. 93",
+        "kaynakUrl": "https://shamela.ws/book/412/106",
+        "ornek": "Fâtiha'dan sonra sûre okumayı unutursan sonda sehiv secdesi yapman.",
+        "nerede": "Namaz, vitir, kurban ve bayram namazı hükümlerinde"
+      },
+      {
+        "kimlik": "sunnet",
+        "terim": "Sünnet (hüküm olarak)",
+        "kisaAciklama": "Hz. Peygamber'in yaptığı, yapılması sevap olan, bırakılınca namazı bozmayan iş.",
+        "arapca": "السنة",
+        "kaynakKimlik": "merakil-felah",
+        "kaynakYer": "s. 96",
+        "kaynakUrl": "https://shamela.ws/book/412/110",
+        "ornek": "Sübhâneke'yi okumayı unutsan namazın bozulmaz, secde de gerekmez.",
+        "nerede": "Farzların önündeki ve ardındaki namazlarda; hadis kaynaklarında daha geniş anlamıyla"
+      },
+      {
+        "kimlik": "sehiv-secdesi",
+        "terim": "Sehiv secdesi",
+        "kisaAciklama": "Namazda bir vâcip unutulunca sonda yapılan iki telafi secdesi.",
+        "arapca": "سجود السهو",
+        "kaynakKimlik": "merakil-felah",
+        "kaynakYer": "s. 93",
+        "kaynakUrl": "https://shamela.ws/book/412/106",
+        "ornek": "İlk oturuşu unutup üçüncü rekâta kalktığında namazın sonunda yaptığın ek secdeler.",
+        "nerede": "Namazda yanılma konularında"
+      },
+      {
+        "kimlik": "mufassal",
+        "terim": "Mufassal sûreler",
+        "kisaAciklama": "Kur'an'ın sonundaki kısa bölümlü sûreler; çoğunluğa göre Hucurât'tan sona kadar.",
+        "arapca": "المفصل",
+        "kaynakKimlik": "merakil-felah",
+        "kaynakYer": "s. 98",
+        "kaynakUrl": "https://shamela.ws/book/412/112",
+        "ornek": "Akşam namazında okunan kısa sûreler bu bölümün sonundandır.",
+        "nerede": "Hangi namazda ne kadar okunacağı anlatılırken"
+      }
+    ],
+    "dogrulama": [
+      "node arastirma/namaz-nasil-kilinir/uret.mjs --yaz çalıştı: özet 69 kelime, 15 adım. Görselde kullanılan her fıkıh kaydının sayfada atfı olduğunu betik denetliyor; hadis kartları için yalnız uyarı veriyor.",
+      "npm run denetle çıkış kodu 0. Bu konuya ait uyarılar yalnız 'terim sözlükte yok' türünden 18 satır; sözlük tek elden üretilince kapanmalı.",
+      "http://localhost:4321/ibadet/namaz-nasil-kilinir/ 200 döndü. İlk denemede 500 vermişti, sebebini incelemedim; birkaç saniye sonraki denemeler 200.",
+      "Arapça alıntılar shamela.ws sayfalarından betikle kesildi, elle yazılmadı. el-İhtiyâr'daki mezhep rumuzları ((ف), (سم ف) gibi) atıf alıntılarından betikle çıkarıldı.",
+      "Yapılmadı: ekran görüntüsü ve npm run kontrol (tarif gereği). Görsel bileşenin son hâliyle uyum denenmedi; ilk baktığımda bileşen geçici iskeletti.",
+      "Yapılmadı: ikinci bir gözle örnekleme denetimi; Türkçe aktarımlar ve okunuşlar ilahiyatçı kontrolü bekliyor."
+    ],
+    "ortakIhtiyaclar": [
+      "Sözlük: 18 yeni terim eklenmeli; 'vitir' zaten var. otuz-iki-farz konusu da iftitah-tekbiri, kiyam, kiraat, ruku, secde ve tadil-i-erkan kimliklerini kullanıyor, ayrıca 'kade-i-ahire' var. Benim 'kade' ile birleştirme kararı ana oturumda.",
+      "NamazAdimlari bileşeni: bazı adımlarda ozenli ya da okunanlar boş dizi; okunan öğesinde hem ayet hem okunus/anlam var. 2:201 ayetinin duası ayetin ortasında başlıyor, bileşen ayetin tamamını gösterecek.",
+      "ozenli maddelerinde hadis ile kaynak birlikte geliyor; kaynak çoğu yerde hadisin değil hükmün kaynağı, ikisi ayrı gösterilmeli.",
+      "KULLANILAN-KAYNAKLAR.md ve DOGRULAMA.md yenilenmeli."
+    ],
+    "telifNotlari": [
+      "Fıkıh ve hadis metinleri klasik eserlerdendir; shamela.ws'teki neşirlerden kısa alıntı yapıldı.",
+      "Çağdaş kaynak: Diyanet Din İşleri Yüksek Kurulu fetvasından bir cümle, atıflı. Şuayb el-Arnaût'un Ebû Dâvûd dipnotlarından üç kısa alıntı var; Müsned hükmü yalnız adıyla aktarıldı.",
+      "Hadislerin Türkçesi, anlamlar ve okunuşlar sitenin kendi yazımıdır; hazır çeviri kopyalanmadı. Kur'an metni ve meal yalnız referansla geliyor."
+    ]
+  }
+]

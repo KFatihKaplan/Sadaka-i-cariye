@@ -1,0 +1,441 @@
+{
+ "kayitlar": [
+  {
+   "id": "cessas-on-bir-gun",
+   "eser": "cessas",
+   "yer": "c. 3, s. 142",
+   "url": "https://shamela.ws/book/7370/2284",
+   "ozgun_metin": "وَاخْتَلَفَتْ السَّنَةُ الشَّمْسِيَّةُ وَالْقَمَرِيَّةُ فِي الْكَسْرِ الَّذِي بَيْنَهُمَا، وَهُوَ أَحَدَ عَشَرَ يَوْمًا بِالتَّقْرِيبِ",
+   "turkce_aktarim": "İki yıl arasındaki fark yaklaşık on bir gündür.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "cessas-on-iki-ay",
+   "eser": "cessas",
+   "yer": "c. 3, s. 142",
+   "url": "https://shamela.ws/book/7370/2284",
+   "ozgun_metin": "أَنَّ عِدَّةَ شُهُورِ السَّنَةِ اثْنَا عَشَرَ شَهْرًا لَا زِيَادَةَ فِيهَا وَلَا نُقْصَانَ، وَهِيَ الشُّهُورُ الْقَمَرِيَّةُ الَّتِي إمَّا أَنْ تَكُونَ تِسْعَةً وَعِشْرِينَ، وَإِمَّا أَنْ تَكُونَ ثَلَاثِينَ",
+   "turkce_aktarim": "Yılın ayları on ikidir; bunlar 29 ya da 30 günlük kamerî aylardır.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "cessas-kebise-iptal",
+   "eser": "cessas",
+   "yer": "c. 3, s. 142",
+   "url": "https://shamela.ws/book/7370/2284",
+   "ozgun_metin": "وَأَبْطَلَ بِهِ الْكَبِيسَةَ الَّتِي كَانَتْ تَكْبِسُهَا الْفُرْسُ فَتَجْعَلُهَا ثَلَاثَةَ عَشَرَ شَهْرًا فِي بَعْضِ السَّنَةِ",
+   "turkce_aktarim": "Ayet, bazı yılları on üç aya çıkaran eklemeyi geçersiz kıldı.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "cessas-mevsimler",
+   "eser": "cessas",
+   "yer": "c. 3, s. 142",
+   "url": "https://shamela.ws/book/7370/2284",
+   "ozgun_metin": "لِمَا عَلِمَ تَبَارَكَ وَتَعَالَى مِنْ تَعَلُّقِ مَصَالِحِ النَّاسِ فِي عِبَادَاتِهِمْ وَشَرَائِعِهِمْ بِكَوْنِ الشَّهْرِ وَالسِّنِينَ عَلَى هَذَا الْوَجْهِ، فَيَكُونُ الصَّوْمُ تَارَةً فِي الرَّبِيعِ، وَتَارَةً فِي الصَّيْفِ، وَأُخْرَى فِي الْخَرِيفِ وَأُخْرَى فِي الشِّتَاءِ، وَكَذَلِكَ الْحَجُّ; لِعِلْمِهِ بِالْمَصْلَحَةِ فِي ذَلِكَ",
+   "turkce_aktarim": "Oruç kâh baharda, kâh yazda, güzde ve kışta olur; Allah bundaki faydayı bildiği için.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "cessas-nesi",
+   "eser": "cessas",
+   "yer": "c. 3, s. 144",
+   "url": "https://shamela.ws/book/7370/2286",
+   "ozgun_metin": "وَمُرَادُ اللَّهِ تَعَالَى ذِكْرُهُ النَّسِيءَ فِي هَذَا الْمَوْضِعِ مَا كَانَتْ الْعَرَبُ تَفْعَلُهُ مِنْ تَأْخِيرِ الشُّهُورِ، فَكَانَ يَقَعُ الْحَجُّ فِي غَيْرِ وَقْتِهِ وَاعْتِقَادِ حُرْمَةِ الشُّهُورِ فِي غَيْرِ زَمَانِهِ",
+   "turkce_aktarim": "Nesî, Arapların ayları geciktirmesidir; hac vaktinin dışına düşüyordu.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "razi-fasildan-fasila",
+   "eser": "razi",
+   "yer": "c. 16, s. 40",
+   "url": "https://shamela.ws/book/23635/2769",
+   "ozgun_metin": "وَالسَّنَةُ الْقَمَرِيَّةُ أَقَلُّ مِنَ السَّنَةِ الشَّمْسِيَّةِ بِمِقْدَارٍ مَعْلُومٍ، وَبِسَبَبِ ذَلِكَ النُّقْصَانِ تَنْتَقِلُ الشُّهُورُ الْقَمَرِيَّةُ مِنْ فَصْلٍ إِلَى فَصْلٍ، فَيَكُونُ الْحَجُّ وَاقِعًا فِي الشِّتَاءِ مَرَّةً، وَفِي الصَّيْفِ أُخْرَى",
+   "turkce_aktarim": "Ay yılı güneş yılından kısadır; bu eksiklik yüzünden kamerî aylar mevsimden mevsime geçer.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "razi-kamer-yili",
+   "eser": "razi",
+   "yer": "c. 16, s. 40",
+   "url": "https://shamela.ws/book/23635/2769",
+   "ozgun_metin": "اعْلَمْ أَنَّ السَّنَةَ عِنْدَ الْعَرَبِ عِبَارَةٌ عَنِ اثْنَيْ عَشَرَ شَهْرًا مِنَ الشُّهُورِ الْقَمَرِيَّةِ، وَالدَّلِيلُ عَلَيْهِ هَذِهِ الْآيَةُ",
+   "turkce_aktarim": "Araplarda yıl on iki kamerî aydır; delili bu ayettir.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "razi-on-uc-ay",
+   "eser": "razi",
+   "yer": "c. 16, s. 40",
+   "url": "https://shamela.ws/book/23635/2769",
+   "ozgun_metin": "وَاعْلَمْ أَنَّ السَّنَةَ الشَّمْسِيَّةَ لَمَّا كَانَتْ زَائِدَةً عَلَى السَّنَةِ الْقَمَرِيَّةِ جَمَعُوا تِلْكَ الزِّيَادَةَ، فَإِذَا بَلَغَ مِقْدَارُهَا إِلَى شَهْرٍ جَعَلُوا تِلْكَ السَّنَةَ ثَلَاثَةَ عَشَرَ شَهْرًا، فَأَنْكَرَ اللَّهُ تَعَالَى ذَلِكَ عَلَيْهِمْ وَقَالَ: إِنَّ حُكْمَ اللَّهِ أَنْ تَكُونَ السَّنَةُ اثْنَيْ عَشَرَ شَهْرًا لَا أَقَلَّ وَلَا أَزْيَدَ",
+   "turkce_aktarim": "Farkı biriktirip bir yılı on üç ay yaptılar; Allah bunu reddetti.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "razi-ticaret",
+   "eser": "razi",
+   "yer": "c. 16, s. 40",
+   "url": "https://shamela.ws/book/23635/2769",
+   "ozgun_metin": "فَهَذَا النَّسِيءُ وَإِنْ كَانَ سَبَبًا لِحُصُولِ الْمَصَالِحِ الدُّنْيَوِيَّةِ، إِلَّا أَنَّهُ لَزِمَ مِنْهُ تَغَيُّرُ حُكْمِ اللَّهِ تَعَالَى",
+   "turkce_aktarim": "Nesî dünyevî fayda sağlasa da Allah’ın hükmünü değiştiriyordu.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "razi-dunya-maslahati",
+   "eser": "razi",
+   "yer": "c. 16, s. 45",
+   "url": "https://shamela.ws/book/23635/2774",
+   "ozgun_metin": "أَنَّ بِنَاءَ الْعِبَادَاتِ عَلَى السَّنَةِ القمرية يخل مصالح الدنيا، وبناؤها عَلَى السَّنَةِ الشَّمْسِيَّةِ يُفِيدُ رِعَايَةَ مَصَالِحِ الدُّنْيَا",
+   "turkce_aktarim": "İbadetleri ay yılına bağlamak dünya işlerini aksatır; güneş yılına bağlamak onları gözetir.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "kurtubi-aylar",
+   "eser": "kurtubi",
+   "yer": "c. 8, s. 133",
+   "url": "https://shamela.ws/book/20855/3075",
+   "ozgun_metin": "هَذِهِ الْآيَةُ تَدُلُّ عَلَى أَنَّ الْوَاجِبَ تَعْلِيقُ الْأَحْكَامِ مِنَ الْعِبَادَاتِ وَغَيْرِهَا إِنَّمَا يَكُونُ بِالشُّهُورِ وَالسِّنِينَ الَّتِي تَعْرِفُهَا الْعَرَبُ",
+   "turkce_aktarim": "İbadetler Arapların bildiği ay ve yıllara bağlanır.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "kurtubi-nesi-geciktirme",
+   "eser": "kurtubi",
+   "yer": "c. 8, s. 137",
+   "url": "https://shamela.ws/book/20855/3079",
+   "ozgun_metin": "فَيَقُولُونَ: أَنْسِئْنَا شَهْرًا، أَيْ أَخِّرْ عَنَّا حُرْمَةَ الْمُحَرَّمِ وَاجْعَلْهَا فِي صَفَرٍ، فَيُحِلُّ لَهُمُ الْمُحَرَّمَ",
+   "turkce_aktarim": "“Bize bir ay ertele” derlerdi; Muharrem’in haramlığı Safer’e kaydırılırdı.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "kurtubi-ramazan-adi",
+   "eser": "kurtubi",
+   "yer": "c. 2, s. 291",
+   "url": "https://shamela.ws/book/20855/763",
+   "ozgun_metin": "إِنَّهُمْ لَمَّا نَقَلُوا أَسْمَاءَ الشُّهُورِ عَنِ اللُّغَةِ الْقَدِيمَةِ سَمَّوْهَا بِالْأَزْمِنَةِ الَّتِي وَقَعَتْ فِيهَا، فَوَافَقَ هَذَا الشَّهْرُ أَيَّامَ رَمِضَ الْحَرُّ فَسُمِّيَ بِذَلِكَ",
+   "turkce_aktarim": "Ayların adlarını o sıradaki zamana göre koydular; bu ay sıcak günlere rastladı.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "kurtubi-ramazan-gunahlari-yakar",
+   "eser": "kurtubi",
+   "yer": "c. 2, s. 291",
+   "url": "https://shamela.ws/book/20855/763",
+   "ozgun_metin": "وَقِيلَ: إِنَّمَا سُمِّيَ رَمَضَانُ لِأَنَّهُ يَرْمِضُ الذُّنُوبَ أَيْ يُحْرِقُهَا بِالْأَعْمَالِ الصَّالِحَةِ",
+   "turkce_aktarim": "Günahları yaktığı için bu adı aldığı da söylenmiştir.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-kesir-ay-adlari",
+   "eser": "ibn-kesir",
+   "yer": "c. 4, s. 147",
+   "url": "https://shamela.ws/book/8473/1946",
+   "ozgun_metin": "إذ كانت شهورهم منوطة بالأهلة، ولا بد من دورانها، فلعلهم سموه بذلك، أول ما سمي عند جمود الماء في البرد",
+   "turkce_aktarim": "Ayları hilale bağlıydı ve dönmeleri kaçınılmazdı; adı ilk konduğunda soğuğa rastlamış olmalı.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-kesir-ramazan-adi",
+   "eser": "ibn-kesir",
+   "yer": "c. 4, s. 147",
+   "url": "https://shamela.ws/book/8473/1946",
+   "ozgun_metin": "ورمضان: من شدة الرمضاء، وهو الحر",
+   "turkce_aktarim": "Ramazan, şiddetli sıcak anlamındaki ramdâdandır.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-kesir-gunes-ay",
+   "eser": "ibn-kesir",
+   "yer": "c. 4, s. 248",
+   "url": "https://shamela.ws/book/8473/2047",
+   "ozgun_metin": "فبالشمس تعرف الأيام، وبسير القمر تعرف الشهور والأعوام",
+   "turkce_aktarim": "Günler güneşle, aylar ve yıllar ayın seyriyle bilinir.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-kesir-uc-yuz-dokuz",
+   "eser": "ibn-kesir",
+   "yer": "c. 5, s. 150",
+   "url": "https://shamela.ws/book/8473/2560",
+   "ozgun_metin": "وأنه كان مقداره ثلاثمائة [سنة] (٦) وتسع سنين بالهلالية، وهي ثلاثمائة سنة بالشمسية، فإن تفاوت ما بين كل مائة [سنة] (٧) بالقمرية إلى الشمسية ثلاث سنين",
+   "turkce_aktarim": "309 ay yılı, 300 güneş yılıdır; her yüz yılda fark üç yıldır.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-kesir-katade-itiraz",
+   "eser": "ibn-kesir",
+   "yer": "c. 5, s. 150",
+   "url": "https://shamela.ws/book/8473/2560",
+   "ozgun_metin": "وقال قتادة في قوله: (وَلَبِثُوا فِي كَهْفِهِمْ ثَلاثَ مِائَةٍ سِنِينَ وَازْدَادُوا تِسْعًا) هذا قول أهل الكتاب",
+   "turkce_aktarim": "Katâde bu sözü Ehl-i kitabın sözü sayar.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-kesir-istidare",
+   "eser": "ibn-kesir",
+   "yer": "c. 4, s. 146",
+   "url": "https://shamela.ws/book/8473/1945",
+   "ozgun_metin": "تقرير منه، صَلَوَات الله وسلامه عليه، وتثبيت للأمر على ما جعله الله تعالى في أول الأمر من غير تقديم ولا تأخير، ولا زيادة ولا نقص، ولا نسيء ولا تبديل",
+   "turkce_aktarim": "Hadis, işin başta konduğu hâl üzere, eklemesiz ve ertelemesiz sabitlenmesidir.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "taberi-hilal",
+   "eser": "taberi",
+   "yer": "c. 3, s. 280",
+   "url": "https://shamela.ws/book/7798/1931",
+   "ozgun_metin": "فجعَلها لصومِ المسلمِين ولإفطارِهم، ولمناسِكِهم وحَجِّهم، ولعِدَّةِ نسائِهم، ومحِلِّ دَينِهم",
+   "turkce_aktarim": "Hilalleri oruç, bayram, hac, iddet ve borç vadesi için kıldı.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "taberi-soru",
+   "eser": "taberi",
+   "yer": "c. 3, s. 280",
+   "url": "https://shamela.ws/book/7798/1931",
+   "ozgun_metin": "ذُكرَ أن رسولَ اللهِ ﷺ سُئلَ عن زيادةِ الأهلَّةِ ونُقصانِها، واختلافِ أحوالِها، فأَنْزَل اللهُ هذه الآيةَ جوابًا لهم فيما سألوا عنه",
+   "turkce_aktarim": "Hz. Peygamber’e hilallerin artıp eksilmesi soruldu, ayet buna cevap olarak indi.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "taberi-nesi-ibn-abbas",
+   "eser": "taberi",
+   "yer": "c. 11, s. 452",
+   "url": "https://shamela.ws/book/7798/7827",
+   "ozgun_metin": "قال: فهو المحرم، كان يُحَرَّمُ عامًا وصفرٌ عامًا، وزِيدَ صفرٌ آخَرُ في الأشهر الحُرُم. وكانوا يُحَرِّمون صفرًا مرةً، ويُحِلُّونه مرةً، فعابَ الله ذلك",
+   "turkce_aktarim": "Muharrem bir yıl haram sayılır, bir yıl sayılmazdı; Allah bunu ayıpladı.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "hidaye-hilal",
+   "eser": "el-hidaye",
+   "yer": "c. 1, s. 117",
+   "url": "https://shamela.ws/book/11820/169",
+   "ozgun_metin": "وينبغي للناس أن يلتمسوا الهلال في اليوم التاسع والعشرين من شعبان فإن رأوه صاموا وإن غم عليهم أكملوا عدة شعبان ثلاثين يوما ثم صاموا",
+   "turkce_aktarim": "Şaban’ın 29’unda hilale bakılır; görülürse oruç tutulur, görülmezse Şaban otuza tamamlanır.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-abidin-hesap",
+   "eser": "reddul-muhtar",
+   "yer": "c. 2, s. 387",
+   "url": "https://shamela.ws/book/21613/1043",
+   "ozgun_metin": "وَلَا عِبْرَةَ بِقَوْلِ الْمُؤَقِّتِينَ، وَلَوْ عُدُولًا عَلَى الْمَذْهَبِ",
+   "turkce_aktarim": "Mezhepte esas alınan görüşe göre hesapçıların sözüne itibar edilmez.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-abidin-subki",
+   "eser": "reddul-muhtar",
+   "yer": "c. 2, s. 387",
+   "url": "https://shamela.ws/book/21613/1043",
+   "ozgun_metin": "وَلِلْإِمَامِ السُّبْكِيّ الشَّافِعِيِّ تَأْلِيفٌ مَالَ فِيهِ إلَى اعْتِمَادِ قَوْلِهِمْ؛ لِأَنَّ الْحِسَابَ قَطْعِيٌّ",
+   "turkce_aktarim": "Sübkî, hesap kesin olduğu için hesapçıların sözüne dayanmaya meyletmiştir.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-abidin-subki-red",
+   "eser": "reddul-muhtar",
+   "yer": "c. 2, s. 387",
+   "url": "https://shamela.ws/book/21613/1043",
+   "ozgun_metin": "قُلْت مَا قَالَهُ السُّبْكِيُّ رَدَّهُ مُتَأَخِّرُو أَهْلِ مَذْهَبِهِ مِنْهُمْ ابْنُ حَجَرٍ وَالرَّمْلِيُّ فِي شَرْحَيْ الْمِنْهَاجِ",
+   "turkce_aktarim": "Sübkî’nin görüşünü kendi mezhebinin sonraki âlimleri reddetmiştir.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-abidin-hadis",
+   "eser": "reddul-muhtar",
+   "yer": "c. 2, s. 387",
+   "url": "https://shamela.ws/book/21613/1043",
+   "ozgun_metin": "أَنَّ الشَّارِعَ لَمْ يَعْتَمِدْ الْحِسَابَ، بَلْ أَلْغَاهُ بِالْكُلِّيَّةِ بِقَوْلِهِ «نَحْنُ أُمَّةٌ أُمِّيَّةٌ لَا نَكْتُبُ وَلَا نَحْسِبُ",
+   "turkce_aktarim": "Şâri hesaba dayanmamış, “hesap yapmayız” sözüyle onu bütünüyle geçersiz saymıştır.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-abidin-metali",
+   "eser": "reddul-muhtar",
+   "yer": "c. 2, s. 393",
+   "url": "https://shamela.ws/book/21613/1049",
+   "ozgun_metin": "(وَاخْتِلَافُ الْمَطَالِعِ) وَرُؤْيَتُهُ نَهَارًا قَبْلَ الزَّوَالِ وَبَعْدَهُ (غَيْرُ مُعْتَبَرٍ عَلَى) ظَاهِرِ (الْمَذْهَبِ)",
+   "turkce_aktarim": "Hilalin doğuş yerlerinin farklı olması mezhebin zahirine göre dikkate alınmaz.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "kurtubi-ay-herkese-acik",
+   "eser": "kurtubi",
+   "yer": "c. 2, s. 290",
+   "url": "https://shamela.ws/book/20855/762",
+   "ozgun_metin": "وَالشَّهْرُ مُشْتَقٌّ مِنَ الْإِشْهَارِ لِأَنَّهُ مُشْتَهِرٌ لَا يَتَعَذَّرُ عِلْمُهُ عَلَى أَحَدٍ يُرِيدُهُ",
+   "turkce_aktarim": "“Şehr” (ay), herkese açık olmaktan gelir; isteyen kimsenin onu bilmesi zor değildir.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "ibn-kesir-2-185",
+   "eser": "ibn-kesir",
+   "yer": "c. 1, s. 503",
+   "url": "https://shamela.ws/book/8473/552",
+   "ozgun_metin": "هذا إيجاب حَتْمٍ على من شهد استهلال الشهر -أي كان مقيما في البلد حين دخل شهر رمضان، وهو صحيح في بدنه -أن يصوم لا محالة",
+   "turkce_aktarim": "Ramazan hilaline mukim ve sağlıklı olarak yetişenin oruç tutması kesin olarak gerekir.",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "nasa-gunes-yili",
+   "eser": "doggett-takvimler",
+   "yer": "böl. 1.1 (Astronomical Bases of Calendars)",
+   "url": "https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html",
+   "ozgun_metin": "The tropical year is defined as the mean interval between vernal equinoxes; it corresponds to the cycle of the seasons.",
+   "dil": "en",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "nasa-gunes-yili-sayi",
+   "eser": "doggett-takvimler",
+   "yer": "böl. 1.1, denklem 1.1-1 (tropik yılın uzunluğu, gün)",
+   "url": "https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html",
+   "ozgun_metin": "365.2421896698",
+   "dil": "en",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "nasa-ay-yili",
+   "eser": "doggett-takvimler",
+   "yer": "böl. 1.1",
+   "url": "https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html",
+   "ozgun_metin": "For convenience it is common to speak of a lunar year of twelve synodic months, or 354.36707 days.",
+   "dil": "en",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "nasa-kayma",
+   "eser": "doggett-takvimler",
+   "yer": "böl. 1.1",
+   "url": "https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html",
+   "ozgun_metin": "A lunar calendar, such as the Islamic calendar, follows the lunar phase cycle without regard for the tropical year. Thus the months of the Islamic calendar systematically shift with respect to the months of the Gregorian calendar.",
+   "dil": "en",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "nasa-ay-gunes",
+   "eser": "doggett-takvimler",
+   "yer": "böl. 1.1",
+   "url": "https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html",
+   "ozgun_metin": "The third type of calendar, the lunisolar calendar, has a sequence of months based on the lunar phase cycle; but every few years a whole month is intercalated to bring the calendar back in phase with the tropical year.",
+   "dil": "en",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "nasa-otuz-uc",
+   "eser": "doggett-takvimler",
+   "yer": "böl. 4 (The Islamic Calendar)",
+   "url": "https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html",
+   "ozgun_metin": "The Islamic calendar is a purely lunar calendar in which months correspond to the lunar phase cycle. As a result, the cycle of twelve lunar months regresses through the seasons over a period of about 33 years.",
+   "dil": "en",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "nasa-iki-saniye",
+   "eser": "doggett-takvimler",
+   "yer": "böl. 4",
+   "url": "https://eclipse.gsfc.nasa.gov/SEhelp/calendars.html",
+   "ozgun_metin": "The mean length of the month of the thirty-year tabular calendar is about 2.9 seconds less than the synodic period of the Moon.",
+   "dil": "en",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "usno-on-bir",
+   "eser": "usno-islam-takvimi",
+   "yer": "The Islamic Calendar",
+   "url": "https://aa.usno.navy.mil/faq/islamic",
+   "ozgun_metin": "Since 12 lunar months are, on average, 11 days shorter than the (Gregorian) civil year, the Islamic year shifts earlier in each civil year by about this amount.",
+   "dil": "en",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "diyanet-gorulebilirlik",
+   "eser": "diyanet-vakit-hesaplama",
+   "yer": "Hicri Takvim Farkı, Soru-1",
+   "url": "https://vakithesaplama.diyanet.gov.tr/hicri_farki.php",
+   "ozgun_metin": "Diyanet İşleri Başkanlığı tarafından yapılan hesaplamalarda hilalin dünyanın herhangi bir yerinde görülebilir olması dikkate alınarak yapılmakta ve takvimler hilalin görülebilirlik esasına göre hazırlanmaktadır.",
+   "dil": "tr",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "diyanet-metali",
+   "eser": "diyanet-vakit-hesaplama",
+   "yer": "Hicri Takvim Farkı, Soru-1",
+   "url": "https://vakithesaplama.diyanet.gov.tr/hicri_farki.php",
+   "ozgun_metin": "Bazı İslam ülkeleri ise, kamerî aybaşlarının tespitinde ihtilâf-ı metâli’a itibar etmekte yani hilalin dünyanın herhangi bir yerinde görülmesini veya görülebilirliğini değil, kendi ülkelerinde görülebilirliğini dikkate almaktadırlar.",
+   "dil": "tr",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  },
+  {
+   "id": "diyanet-ulkeler",
+   "eser": "diyanet-vakit-hesaplama",
+   "yer": "Hicri Takvim Farkı, Soru-1",
+   "url": "https://vakithesaplama.diyanet.gov.tr/hicri_farki.php",
+   "ozgun_metin": "Bu tür ictihat farklılığından doğan farklı uygulamalar ibadetin sıhhatine zarar vermez.",
+   "dil": "tr",
+   "turkce_aktarim": "",
+   "dogrulama": "sayfadan betikle kesildi",
+   "notlar": ""
+  }
+ ],
+ "bulunamayanlar": [
+  "TDV İslâm Ansiklopedisi (takvim, nesî, ramazan maddeleri): site otomatik isteğe 403 döndü",
+  "Britannica: 403",
+  "sunnah.com: 403",
+  "Diyanet 2015-2021 Ramazan başlangıçları: yıl sayfaları boş geldi, sorgu formu sonuç vermedi"
+ ]
+}

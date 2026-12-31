@@ -1,0 +1,10 @@
+# kandiller-ve-ozel-gunler konusunun raporundan arastirma/ibadet-sozluk.mjs ile üretildi.
+terim: "Üç aylar"
+kisaAciklama: "Hicrî takvimin art arda gelen Recep, Şaban ve Ramazan ayları. Ramazan'a hazırlık dönemi olarak bilinir."
+ornek: "Sınavdan önce çalışma programı yapmak gibi, Ramazan'a iki ay önceden hazırlanmaktır."
+nerede: "Dinî günler listesinde, Regaib Kandili konuşmalarında"
+durum: "incelemede"
+atiflar:
+  - kaynak: "diyanet-vakit-hesaplama"
+    yer: "2027 Yılı Dinî Günler Listesi (1 Recep satırı)"
+    url: "https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=154"

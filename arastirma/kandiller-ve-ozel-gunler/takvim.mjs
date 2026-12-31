@@ -8,7 +8,7 @@ const yillar = { 2026: 'dinigunler.php?yil=2026', 2027: 'icerik.php?icerik=154',
 const cikti = {};
 for (const [y, yol] of Object.entries(yillar)) {
   let h = readFileSync(join(B, 'indirilen', `dg${y}.html`), 'utf8');
-  h = h.slice(h.search(/LER L[İI]STES[İI]\s*</));
+  h = h.slice(Math.max(0, h.search(/<table/)));
   const satirlar = [...h.matchAll(/<tr[\s\S]*?<\/tr>/g)].map((m) => [...m[0].matchAll(/<td[\s\S]*?<\/td>/g)].map((c) => duz(c[0]))).filter((s) => s.length >= 6 && /^\d/.test(s[0]));
   cikti[y] = { url: 'https://vakithesaplama.diyanet.gov.tr/' + yol, satirlar };
 }

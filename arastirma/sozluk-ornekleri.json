@@ -1,0 +1,366 @@
+{
+  "adalet-zabt": {
+    "ornek": "Bir haberi sana getiren arkadaşında iki şey ararsın: dürüst olması ve duyduğunu karıştırmadan aktarması.",
+    "nerede": "Hadis çeşitleri sayfasında; hadis usulü kitaplarında"
+  },
+  "arza": {
+    "ornek": "Ezberlediğin bir metni, doğru mu diye bir başkasıyla karşılıklı okumanı düşün; arza da böyle karşılıklı bir okumadır.",
+    "nerede": "Kur'an'ın Tevrat ve İncil'den farkı sayfasında"
+  },
+  "asabe": {
+    "ornek": "Bir pastadan dilimi belli olanlar payını alır, kalan kısım birine verilir ya; asabe o kalanı alan mirasçıdır.",
+    "nerede": "Mirasta paylar sayfasında; miras hukuku kitaplarında"
+  },
+  "asure": {
+    "ornek": "Takvimde muharrem ayının başından onuncu güne kadar say; vardığın gün Âşûrâ'dır.",
+    "nerede": "Oruç ile Kandiller ve özel günler sayfalarında"
+  },
+  "avl": {
+    "ornek": "Kasadaki para alacakların hepsine yetmeyince herkesin payını aynı oranda kısarsın ya; avl mirasta bunun karşılığıdır.",
+    "nerede": "Mirasta paylar sayfasında; miras hesaplarında"
+  },
+  "bid": {
+    "ornek": "“Birkaç yıla dönerim” dediğinde tam sayı vermezsin ama az bir süreyi anlatırsın; bıd' da böyle küçük bir aralıktır.",
+    "nerede": "Hz. Muhammed’in peygamberliğinin delilleri sayfasında"
+  },
+  "bilesik-faiz": {
+    "ornek": "Ödeyemediğin faiz borcuna eklenir, gelecek ay onun için de faiz istenirse bu bileşik faizdir.",
+    "nerede": "Faiz neden haram sayfasında; banka ve kredi hesaplarında"
+  },
+  "burhan-i-tatbik": {
+    "ornek": "İki ipi yan yana koyup hangisinin kısa kaldığına bakarsın ya; bu delil de iki zinciri zihinde böyle eşleştirir.",
+    "nerede": "Teselsül sayfasında; kelam kitaplarında"
+  },
+  "cahiliye": {
+    "ornek": "Bir ülkenin tarihini büyük bir dönüm noktasından önce ve sonra diye ayırırsın ya; câhiliye, İslam'dan önceki dönemin adıdır.",
+    "nerede": "Çok eşlilik ve faiz sayfalarında"
+  },
+  "determinizm": {
+    "ornek": "Aynı taşları aynı biçimde dizip ilkini aynı şekilde itersen hep aynı biçimde devrilirler; determinizm bunu anlatır.",
+    "nerede": "Evrende düzen mi var, kaos mu sayfasında"
+  },
+  "devir": {
+    "ornek": "İşe girmek için tecrübe, tecrübe için de işe girmiş olman isteniyorsa hiç başlayamazsın; devir böyle bir kısır döngüdür.",
+    "nerede": "Teselsül sayfasında; kelam kitaplarında"
+  },
+  "dogurganlik-hizi": {
+    "ornek": "Bugünkü doğum oranlarını sabit tutup “böyle giderse bir kadının ortalama kaç çocuğu olur?” diye sorarsın; cevap bu sayıdır.",
+    "nerede": "Müslüman nüfusu sayfasında; nüfus haberlerinde ve raporlarında"
+  },
+  "fazlalik-ribasi": {
+    "ornek": "Komşuna bir ölçek hurma verip karşılığında iki ölçek hurma alman gibi: mal aynı cins, miktar eşit değil.",
+    "nerede": "Faiz neden haram sayfasında; fıkıh kitaplarında"
+  },
+  "fecr-i-sadik": {
+    "ornek": "Sabaha karşı ufka bakarsın; ışık yukarı doğru değil de ufuk boyunca enine yayılıyorsa gerçek tan ağarmıştır.",
+    "nerede": "Namaz vakitleri ve namaz sayfalarında"
+  },
+  "feraiz": {
+    "ornek": "Bir mirasta kime ne kadar düşeceğini hesaplamak için başvurduğun bilgi dalı ferâizdir.",
+    "nerede": "Mirasta paylar sayfasında; miras hukuku kitaplarında"
+  },
+  "fidye": {
+    "ornek": "Yapamadığın bir işin yerine başka bir karşılık verirsin ya; oruçta bu karşılık, her gün için bir yoksulu doyurmaktır.",
+    "nerede": "Oruç neden farz sayfasında; ramazan sohbetlerinde"
+  },
+  "haber-i-vahid": {
+    "ornek": "Bir haberi bütün şehirden değil, güvendiğin birkaç kişiden duyup ona göre davranman gibi.",
+    "nerede": "Hadis çeşitleri ve 32 farz sayfalarında"
+  },
+  "had": {
+    "ornek": "Karşılığı kural kitabında baştan yazılı olan bir ceza düşün; had da miktarı önceden belirlenmiş cezadır.",
+    "nerede": "Zina ve mürted sayfalarında; fıkıh kitaplarında"
+  },
+  "hades": {
+    "ornek": "Ellerin tertemiz görünse de abdestin yoksa namaza duramazsın; bu gözle görülmeyen eksikliğe hades denir.",
+    "nerede": "Teyemmüm ve 32 farz sayfalarında; ilmihallerde"
+  },
+  "hadis-kelam": {
+    "ornek": "Oturduğun ev bir zamanlar yoktu, sonra yapıldı; yokken var olan her şey gibi o da hâdistir.",
+    "nerede": "Teselsül sayfasında; kelam kitaplarında"
+  },
+  "hamr": {
+    "ornek": "",
+    "nerede": "İçki neden aşama aşama yasaklandı sayfasında"
+  },
+  "hasais": {
+    "ornek": "Bazı görevlerin yalnız o görevdekini bağlayan izinleri ve yükleri olur; hasâis de yalnız Hz. Peygamber'e özgü hükümlerdir.",
+    "nerede": "Peygamberimizin evlilikleri sayfasında"
+  },
+  "hatra": {
+    "ornek": "Otururken aklına birden “şunu arasam mı?” diye bir düşünce düşer; daha karar değildir ama karar ondan doğabilir.",
+    "nerede": "Zina neden haram sayfasında"
+  },
+  "hissi-mucize": {
+    "ornek": "Bir olayı gözünle görmek başka, bir metni okuyup aklınla tartmak başkadır; hissî mucize birincisi gibi duyulara hitap eder.",
+    "nerede": "Peygamberimizin mucizeleri sayfasında"
+  },
+  "icaz": {
+    "ornek": "Bir eserin karşısında “bunun benzerini yapamam” deyip kalakalırsın ya; i'câz, Kur'an'ın muhataplarını böyle âciz bırakmasıdır.",
+    "nerede": "Kur'an'daki kelime sayıları sayfasında; tefsir kitaplarında"
+  },
+  "icma": {
+    "ornek": "Bir alanın bütün uzmanları aynı soruya aynı cevabı verir ya; icmâ, âlimlerin dinî bir hükümde böyle birleşmesidir.",
+    "nerede": "Çok eşlilik, içki, zekât ve teyemmüm gibi birçok sayfada"
+  },
+  "ictihad": {
+    "ornek": "Kitapta cevabı hazır olmayan bir vakada, uzman hekimin bütün bulguları tartıp bir sonuca varması gibi.",
+    "nerede": "Mezhepler neden çıktı sayfasında; fıkıh kitaplarında"
+  },
+  "iddet": {
+    "ornek": "Biten bir dönemle yeni bir başlangıç arasına konan bekleme süresi gibi düşün; burada biten evlilik, beklenen yeni nikâhtır.",
+    "nerede": "Çok eşlilik ve mezhepler sayfalarında"
+  },
+  "illet": {
+    "ornek": "“Kaygan zeminde koşma” kuralının sebebi kayganlıksa, aynı kural başka bir kaygan yer için de geçerli olur; illet o kayganlıktır.",
+    "nerede": "Faiz neden haram sayfasında; fıkıh usulü kitaplarında"
+  },
+  "inayet-delili": {
+    "ornek": "Girdiğin odada her şey ihtiyacına göre hazırlanmışsa “biri beni düşünmüş” dersin; bu delil de evrene böyle bakar.",
+    "nerede": "Evrende düzen mi var, kaos mu sayfasında"
+  },
+  "irtidat": {
+    "ornek": "Zorla attırılan imza nasıl senin kararın değilse, baskı altında söylenen söz de irtidat sayılmaz; bilerek ve isteyerek olması gerekir.",
+    "nerede": "Mürted öldürülür mü sayfasında; fıkıh kitaplarında"
+  },
+  "istitabe": {
+    "ornek": "Ayrılmaya karar veren birine kapıyı kapatmayıp “biraz düşün, geri dön” diyerek zaman tanımak gibi.",
+    "nerede": "Mürted öldürülür mü sayfasında; fıkıh kitaplarında"
+  },
+  "kadim": {
+    "ornek": "Çevrendeki her eşya için “bu yokken ne vardı?” diye sorabilirsin; kadîm, bu sorunun sorulamayacağı, başlangıcı olmayan varlıktır.",
+    "nerede": "Teselsül sayfasında; kelam kitaplarında"
+  },
+  "kaos": {
+    "ornek": "Tepeden bıraktığın topun yeri kıl payı değişince bambaşka bir yere yuvarlanması gibi: kural aynı, sonuç kestirilemez.",
+    "nerede": "Evrende düzen mi var, kaos mu sayfasında"
+  },
+  "karz-i-hasen": {
+    "ornek": "Sıkışan arkadaşına para verirsin ve yalnız verdiğin kadarını geri istersin; bu, karz-ı hasendir.",
+    "nerede": "Faiz neden haram sayfasında; borç ve yardımlaşma sohbetlerinde"
+  },
+  "kaza": {
+    "ornek": "Ramazanda tutamadığın bir günün orucunu, sonradan başka bir gün tutarak yerine getirmen gibi.",
+    "nerede": "Oruç neden farz sayfasında; ilmihallerde"
+  },
+  "kelale": {
+    "ornek": "Bir soy ağacında birinin üstündeki baba dalı da altındaki çocuk dalı da boşsa, o kişi kelâledir.",
+    "nerede": "Mirasta paylar sayfasında; tefsir kitaplarında"
+  },
+  "kisas": {
+    "ornek": "",
+    "nerede": "Deve idrarı meselesi sayfasında; fıkıh kitaplarında"
+  },
+  "kiyas": {
+    "ornek": "“Kütüphanede telefonla konuşma” kuralı gürültü yüzündense, yüksek sesle video izlemenin de uygun olmadığını anlarsın; kıyas böyle işler.",
+    "nerede": "Mezhepler, içki yasağı ve teyemmüm sayfalarında"
+  },
+  "mahrem": {
+    "ornek": "Kardeşini düşün: aranızdaki bağ yüzünden onunla evlenmen hiçbir zaman söz konusu olmaz, o senin mahremindir.",
+    "nerede": "Zina neden haram sayfasında; aile hukuku konularında"
+  },
+  "mehir": {
+    "ornek": "Nikâhta geline verilen altını düşün; mehir olarak verildiyse o artık gelinin kendi malıdır.",
+    "nerede": "Çok eşlilik ve miras sayfalarında; nikâh törenlerinde"
+  },
+  "mesh": {
+    "ornek": "Elini masanın üzerinde yavaşça gezdirdiğini düşün; aynı hareketi yüzünün üzerinde yaparsan ona mesh denir.",
+    "nerede": "Teyemmüm ve 32 farz sayfalarında; ilmihallerde"
+  },
+  "metin": {
+    "ornek": "“Ali'den duydum, ona da Veli söylemiş: Yarın okul yok” cümlesinde “Yarın okul yok” kısmı metindir.",
+    "nerede": "Hadis çeşitleri sayfasında; hadis usulü kitaplarında"
+  },
+  "mevzu": {
+    "ornek": "İnternette ünlü birinin adıyla dolaşan ama onun hiç söylemediği anlaşılan sözler gibi.",
+    "nerede": "Mucizeler ile Kandiller ve özel günler sayfalarında"
+  },
+  "mezhep": {
+    "ornek": "Aynı metni okuyan iki hukuk okulunun, kendi yöntemleriyle farklı yorumlara varması gibi düşünebilirsin.",
+    "nerede": "Mezhepler neden çıktı sayfasında ve birçok başka konuda"
+  },
+  "mucize": {
+    "ornek": "",
+    "nerede": "Peygamberimizin mucizeleri ve peygamberliğin delilleri sayfalarında"
+  },
+  "mucmel": {
+    "ornek": "“O işi hallet” diye bir mesaj alırsın; hangi iş olduğunu ancak ikinci bir mesaj açıklayınca anlarsın.",
+    "nerede": "Mezhepler ve namaz vakitleri sayfalarında; usul kitaplarında"
+  },
+  "mukatebe": {
+    "ornek": "Taksitle ödenen bir sözleşme gibi düşün; ama burada bedel ödenince kişinin eline geçen şey kendi özgürlüğüdür.",
+    "nerede": "Peygamberimizin evlilikleri sayfasında"
+  },
+  "mumkin": {
+    "ornek": "Elindeki bardak hiç yapılmamış da olabilirdi, var olması için bir yapana muhtaçtı; mümkin böyle bir şeydir.",
+    "nerede": "Teselsül sayfasında; kelam kitaplarında"
+  },
+  "munker": {
+    "ornek": "Hafızası zayıf bir arkadaşın, aynı olayı sağlam hatırlayan herkesten farklı anlatırsa sözüne temkinli yaklaşırsın.",
+    "nerede": "Peygamberimizin mucizeleri sayfasında; hadis değerlendirmelerinde"
+  },
+  "mursel": {
+    "ornek": "Arkadaşın, orada olmadığı bir konuşmayı “hoca şöyle dedi” diye anlatır ama kimden duyduğunu söylemez; mürselde de aradaki isim belirtilmez.",
+    "nerede": "Hadis çeşitleri ve mezhepler sayfalarında"
+  },
+  "murted": {
+    "ornek": "Bir topluluktan ayrılan kişiyle ona hiç katılmamış kişi aynı değildir; mürted yalnız birincisi için kullanılır.",
+    "nerede": "Mürted öldürülür mü sayfasında; fıkıh kitaplarında"
+  },
+  "mushaf": {
+    "ornek": "Kitaplığından alıp açtığın, iki kapak arasındaki yazılı Kur'an bir mushaftır.",
+    "nerede": "Kur'an'ın Tevrat ve İncil'den farkı sayfasında"
+  },
+  "musle": {
+    "ornek": "",
+    "nerede": "Deve idrarı meselesi sayfasında; hadis şerhlerinde"
+  },
+  "musterek-lafiz": {
+    "ornek": "Türkçedeki “yüz” gibi: hem çehre hem sayı demektir; hangisi olduğunu cümleden çıkarırsın.",
+    "nerede": "Mezhepler neden çıktı sayfasında; fıkıh usulü kitaplarında"
+  },
+  "mutevatir": {
+    "ornek": "Hiç gitmediğin bir şehrin varlığından kuşku duymazsın; çünkü onu gören sayısız insanın birleşip yalan söylemesi beklenmez.",
+    "nerede": "Hadis çeşitleri ve mucizeler sayfalarında"
+  },
+  "nafaka": {
+    "ornek": "Bakmakla yükümlü olduğun birinin mutfak ve giyim masrafını karşılaman nafakadır.",
+    "nerede": "Miras ve zekât sayfalarında; aile hukuku haberlerinde"
+  },
+  "necis": {
+    "ornek": "Namaza duracakken elbisene dinen kirli sayılan bir şey bulaştığını fark edersen, önce onu temizlersin.",
+    "nerede": "Deve idrarı meselesi sayfasında; ilmihallerin temizlik bölümünde"
+  },
+  "nesep": {
+    "ornek": "Soy ağacında adından annene ve babana uzanan çizgiyi düşün; nesep o bağdır.",
+    "nerede": "Çok eşlilik ve zina sayfalarında"
+  },
+  "nesie-ribasi": {
+    "ornek": "Borcunu gününde ödeyemezsin, alacaklı “süre veririm ama borcun artar” der; bu artış nesîe ribasıdır.",
+    "nerede": "Faiz neden haram sayfasında; fıkıh kitaplarında"
+  },
+  "nesih": {
+    "ornek": "Bir yönetmeliğin eski maddesi yeni maddeyle kaldırılır ya; ona benzer biçimde önceki hüküm yürürlükten kalkar.",
+    "nerede": "İçki yasağı ve oruç sayfalarında; tefsir kitaplarında"
+  },
+  "nizam-delili": {
+    "ornek": "Parçaları uyum içinde çalışan bir saate bakınca onu bilerek yapan birini düşünürsün; bu delil evrene de böyle bakar.",
+    "nerede": "Evrende düzen mi var, kaos mu sayfasında"
+  },
+  "nubuvvet": {
+    "ornek": "",
+    "nerede": "Hz. Muhammed’in peygamberliğinin delilleri sayfasında"
+  },
+  "ortanca-yas": {
+    "ornek": "Aileni en gençten en yaşlıya sıraya diz; tam ortada duran kişinin yaşı ailenin ortanca yaşıdır.",
+    "nerede": "Müslüman nüfusu sayfasında; nüfus haberlerinde"
+  },
+  "palimpsest": {
+    "ornek": "Kurşun kalemle doldurduğun bir sayfayı silip üzerine yeni bir yazı yazman gibi.",
+    "nerede": "Kur'an'ın Tevrat ve İncil'den farkı sayfasında"
+  },
+  "projeksiyon": {
+    "ornek": "“Her ay bu kadar biriktirirsem yıl sonunda şu kadar param olur” dersin; harcaman değişirse sonuç da değişir.",
+    "nerede": "Müslüman nüfusu sayfasında; nüfus ve ekonomi haberlerinde"
+  },
+  "radyokarbon": {
+    "ornek": "Eski bir defterin kâğıdının yaşını öğrenmek, içindeki notun ne zaman yazıldığını öğrenmek değildir; bu test malzemenin yaşını verir.",
+    "nerede": "Kur'an'ın Tevrat ve İncil'den farkı sayfasında; arkeoloji haberlerinde"
+  },
+  "red": {
+    "ornek": "Herkes payını aldıktan sonra kasada para kalırsa, onu payları oranında yeniden dağıtırsın ya; red buna benzer.",
+    "nerede": "Mirasta paylar sayfasında; miras hesaplarında"
+  },
+  "riba": {
+    "ornek": "Birine borç verip “geç ödersen fazlasını isterim” dersen, vade karşılığı istediğin o fazlalık ribadır.",
+    "nerede": "Faiz neden haram sayfasında; meal ve fıkıh kitaplarında"
+  },
+  "ruhsat": {
+    "ornek": "Ayağı kırılan öğrencinin beden dersinde koşmaktan muaf tutulması gibi: mazeret varsa kolaylık tanınır.",
+    "nerede": "Teyemmüm nereden geliyor sayfasında; fıkıh kitaplarında"
+  },
+  "safak": {
+    "ornek": "Güneş battıktan sonra gök hemen kararmaz, ufukta bir süre aydınlık kalır; işte o aydınlık şafaktır.",
+    "nerede": "Namaz vakitleri ve namaz sayfalarında"
+  },
+  "said": {
+    "ornek": "“Yere otur” dendiğinde kimi toprağı, kimi taşı ya da kumu da anlar; saîd kelimesi de böyle dar ve geniş anlaşılmıştır.",
+    "nerede": "Teyemmüm nereden geliyor sayfasında"
+  },
+  "sened": {
+    "ornek": "“Bunu bana Ali söyledi, ona da Veli anlatmış” dersin ya; sözün sana geliş yolunu gösteren bu zincir seneddir.",
+    "nerede": "Hadis çeşitleri sayfasında; hadislerin başındaki isim zincirinde"
+  },
+  "tahrif": {
+    "ornek": "Birinin mesajını kelimesini değiştirerek iletmek de, sözüne dokunmadan anlamını çarpıtmak da tahriftir.",
+    "nerede": "Kur'an'ın Tevrat ve İncil'den farkı sayfasında"
+  },
+  "tahyir": {
+    "ornek": "Birine “kalmak da gitmek de senin kararın” deyip seçimi gerçekten ona bırakmak gibi.",
+    "nerede": "Peygamberimizin evlilikleri sayfasında; tefsir kitaplarında"
+  },
+  "takva": {
+    "ornek": "Kimse görmese de fazla verilen para üstünü, Allah'a karşı sorumluluğunu düşünerek geri vermen gibi.",
+    "nerede": "Oruç neden farz sayfasında; meallerde ve sohbetlerde"
+  },
+  "tazir": {
+    "ornek": "Kuralda sabit bir ceza yazmaz da karar disiplin kuruluna bırakılır ya; ta'zîr de miktarı yetkiliye bırakılan cezadır.",
+    "nerede": "Mürted öldürülür mü sayfasında; fıkıh kitaplarında"
+  },
+  "tedric": {
+    "ornek": "Uzun zamandır spor yapmayan birinin ilk günden maraton koşmayıp adım adım ilerlemesi gibi.",
+    "nerede": "İçki neden aşama aşama yasaklandı sayfasında"
+  },
+  "tehaddi": {
+    "ornek": "“Bunu ben de yaparım” diyene “buyur, bir benzerini getir” dersin ya; tehaddî böyle bir meydan okumadır.",
+    "nerede": "Kur'an'daki kelime sayıları sayfasında; tefsir kitaplarında"
+  },
+  "teheccud": {
+    "ornek": "Gece uyuyup herkes uykudayken kalktığını ve namaz kıldığını düşün; bu namaz teheccüddür.",
+    "nerede": "Hz. Muhammed’in peygamberliğinin delilleri sayfasında; ilmihallerde"
+  },
+  "teselsul": {
+    "ornek": "“Bunu kim yaptı, onu kim yaptı?” diye geriye doğru sorarsın ve soruların sonu hiç gelmez; teselsül bu bitmeyen sıradır.",
+    "nerede": "Teselsül nedir ile Evrende düzen mi, kaos mu sayfalarında"
+  },
+  "teyemmum": {
+    "ornek": "Kırda namaz vakti girdi ve yanında hiç su yok; temiz toprakla yüzünü ve ellerini mesh edersin.",
+    "nerede": "Teyemmüm ve 32 farz sayfalarında; ilmihallerde"
+  },
+  "tibb-i-nebevi": {
+    "ornek": "",
+    "nerede": "Deve idrarı meselesi sayfasında; bu adı taşıyan kitaplarda"
+  },
+  "ummehatul-muminin": {
+    "ornek": "",
+    "nerede": "Peygamberimizin evlilikleri sayfasında; siyer kitaplarında"
+  },
+  "usul-i-fikih": {
+    "ornek": "Dil bilgisi cümlenin nasıl kurulacağını öğretir ya; usûl-i fıkıh da delilden hükmün nasıl çıkarılacağını öğretir.",
+    "nerede": "Mezhepler neden çıktı sayfasında; ilahiyat derslerinde"
+  },
+  "vacibul-vucud": {
+    "ornek": "Vagonlar birbirini çeker ama hepsi sonunda kendi gücüyle giden lokomotife dayanır; yalnız bir benzetme olarak böyle düşünebilirsin.",
+    "nerede": "Teselsül sayfasında; kelam kitaplarında"
+  },
+  "vitir": {
+    "ornek": "Yatsıyı kıldın, gün henüz ağarmadı; yatmadan önce bu arada kıldığın vitir, gecenin namazlarındandır.",
+    "nerede": "Namaz nasıl kılınır ve namaz sayfalarında; ilmihallerde"
+  },
+  "yedi-harf": {
+    "ornek": "",
+    "nerede": "Kur'an'ın Tevrat ve İncil'den farkı sayfasında"
+  },
+  "zeval": {
+    "ornek": "Öğleyin güneş en tepeye çıkar, sonra batıya doğru kaymaya başlar; işte o kayış zevâldir.",
+    "nerede": "Namaz vakitleri ve namaz sayfalarında; takvimlerde"
+  },
+  "zina": {
+    "ornek": "",
+    "nerede": "Zina neden haram ve çok eşlilik sayfalarında"
+  },
+  "zindik": {
+    "ornek": "Bir takımın formasını giyip içinden onu hiç desteklemediğini saklayan biri gibi: görünen başka, gizlenen başkadır.",
+    "nerede": "Mürted öldürülür mü sayfasında; fıkıh kitaplarında"
+  }
+}

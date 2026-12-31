@@ -33,7 +33,7 @@
   --yazi-baslik: var(--yazi-okuma); --baslik-agirlik: 600; --baslik-aralik: -0.01em;
   --yazi-govde: var(--yazi-okuma);
   --d-ayet: #1F6B4F; --d-hadis: #1E4F8F; --d-icma: #6B3FA0; --d-kiyas: #855600; --d-akil: #0F5F73; --d-veri: #565B66;
-  --bolum-sorular: var(--vurgu); --bolum-kitaplik: var(--vurgu); --bolum-kelam: var(--vurgu); --bolum-hadis-usulu: var(--vurgu);
+  --bolum-sorular: var(--vurgu); --bolum-ibadet: var(--vurgu); --bolum-kitaplik: var(--vurgu); --bolum-kelam: var(--vurgu); --bolum-hadis-usulu: var(--vurgu);
   --adim-1: var(--vurgu); --adim-2: var(--vurgu); --adim-3: var(--vurgu); --adim-4: var(--vurgu);
   --rozet-zemin: transparent; --rozet-metin: var(--vurgu);
   color-scheme: light;
@@ -64,7 +64,7 @@
   --yazi-baslik: var(--yazi-arayuz); --baslik-agirlik: 800; --baslik-aralik: -0.025em;
   --yazi-govde: var(--yazi-arayuz);
   --d-ayet: #116B4E; --d-hadis: #1E4FA3; --d-icma: #6B3FA0; --d-kiyas: #855600; --d-akil: #0F5F73; --d-veri: #565B66;
-  --bolum-sorular: #1E4FA3; --bolum-kitaplik: #0B7480; --bolum-kelam: #6B3FA0; --bolum-hadis-usulu: #B8431F;
+  --bolum-sorular: #1E4FA3; --bolum-ibadet: #1F7A4D; --bolum-kitaplik: #0B7480; --bolum-kelam: #6B3FA0; --bolum-hadis-usulu: #B8431F;
   --adim-1: var(--bolum-kitaplik); --adim-2: var(--bolum-sorular); --adim-3: var(--bolum-kelam); --adim-4: var(--bolum-hadis-usulu);
   --rozet-zemin: var(--adim-renk, var(--vurgu)); --rozet-metin: var(--yuzey);
   color-scheme: light;
@@ -79,6 +79,6 @@
   --golge: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
   --kart-kenar: var(--cizgi);
   --d-ayet: #7FD1AE; --d-hadis: #8FB8FF; --d-icma: #C4A5F0; --d-kiyas: #E5B85C; --d-akil: #7CCBE0; --d-veri: #C2C8D4;
-  --bolum-sorular: #7FB2FF; --bolum-kitaplik: #5FD0DB; --bolum-kelam: #C4A5F0; --bolum-hadis-usulu: #FF8A65;
+  --bolum-sorular: #7FB2FF; --bolum-ibadet: #6FD39A; --bolum-kitaplik: #5FD0DB; --bolum-kelam: #C4A5F0; --bolum-hadis-usulu: #FF8A65;
   color-scheme: dark;
 }

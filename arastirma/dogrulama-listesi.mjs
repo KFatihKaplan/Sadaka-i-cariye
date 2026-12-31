@@ -10,6 +10,9 @@ import { fileURLToPath } from 'node:url';
 
 const kok = join(dirname(fileURLToPath(import.meta.url)), '..');
 const raporlar = JSON.parse(readFileSync(join(kok, 'arastirma/RAPORLAR.json'), 'utf8'));
+// İbadet konularının raporları ayrı dosyada, dizi olarak durur.
+const ibadetYolu = join(kok, 'arastirma/RAPORLAR-IBADET.json');
+if (existsSync(ibadetYolu)) for (const r of JSON.parse(readFileSync(ibadetYolu, 'utf8'))) raporlar[r.konu] = r;
 const uslupYolu = join(kok, 'arastirma/RAPORLAR-USLUP.json');
 const uslup = existsSync(uslupYolu) ? JSON.parse(readFileSync(uslupYolu, 'utf8')) : {};
 
@@ -18,7 +21,9 @@ const konular = readdirSync(join(kok, 'src/content/konular')).filter((ad) => ad.
   const al = (alan) => new RegExp(`^${alan}:\\s*"?(.+?)"?\\s*$`, 'm').exec(md)?.[1] ?? '';
   return { kimlik, baslik: al('baslik'), bolum: al('bolum'), sira: Number(al('sira') || 999), isaret: (md.match(/\[KAYNAK GEREKLİ\]/g) ?? []).length, rapor: raporlar[kimlik], uslup: uslup[kimlik] };
 });
-konular.sort((a, b) => a.sira - b.sira);
+// İbadet bölümü kendi sırasıyla sonda durur (sıra numaraları öteki bölümlerle çakışır).
+konular.sort((a, b) => Number(a.bolum === 'ibadet') - Number(b.bolum === 'ibadet') || a.sira - b.sira);
+const no = (k) => (k.bolum === 'ibadet' ? `İbadet ${k.sira}` : String(k.sira));
 
 // Raporlar meal alınmadan önce yazıldı; "meal henüz yok" türü notlar artık geçerli olmadığı için listeye alınmaz.
 const eskimis = (o) => /meal/i.test(o) && /(henüz|eksik|toplu|alınınca|alınacak|bekliyor|alınmamış|eklenmedi)/i.test(o) && String(o).length < 260;
@@ -55,6 +60,8 @@ Konuları yazan araştırma ajanlarının raporlarından betikle üretilir (\`no
 - Hadislerin sıhhat derecesi ve hükmü veren âlim her kartta yazılıdır; çoğu sunnah.com kaydından ya da tahkik notundan alınmıştır.
 - Sözlükteki kısa tanımların bir kısmı hazır bir sözlük tanımı değil, kaynağın kullanımından çıkarılmıştır; böyle olanlar tanımda belirtilmiştir.
 - İki meal de (İzmirli, Elmalılı) tam metin olarak alındı ve \`taslak\` durumunda; onayı \`src/data/kuran/meal-ayarlari.json\` içinden verilir (ayrıntı \`LISANSLAR.md\`).
+- **İbadet bölümü (1.1.2027):** altı sayfa Hanefî mezhebine göre yazıldı; dört mezhep ayrı ayrı anlatılmadı. Araçlardaki (vakit, takvim, zekât hesabı, farz haritası, namaz adımları) her bilgi sayfanın metninde de atıflı olarak geçer. Namazda okunanların Latin harfli okunuşu ve Türkçe anlamı sitenin kendi yazımıdır; Arapçasıyla karşılaştırılmalıdır. Vakitler Diyanet'in ilan ettiği saatlerle sınandı (48 vakitte en büyük fark 1 dakika) ama resmî takvimin yerini tutmaz; temkin dakikaları resmî belgeden değildir (ayrıntı \`LISANSLAR.md\`). Zekât hesabı Din İşleri Yüksek Kurulu'nun ölçüsünü (24 ayar 80,18 gram altın) esas alır; klasik Hanefî kaynaklardaki farklar sayfanın Derin katmanındadır.
+- **Zor kelimeler:** sözlükteki \`ornek\` (bir örnekle) ve \`nerede\` alanları kaynaktan alıntı değil, tanımı somutlaştıran editör cümleleridir; her biri tanımla birlikte okunup onaylanmalıdır.
 - **Üslup düzeltmesi (31.12.2026):** Özet ve Açıklama en güçlü delille, kendinden emin bir dille başlayacak biçimde yeniden sıralandı; çekinceler ve görüş ayrılıkları silinmedi, “İtirazlar ve cevaplar”a ya da Derin'e taşındı. Her konunun altındaki “Üslup düzeltmesinden sonra” başlığı, istenen vurgunun kaynakla desteklenmediği ve bu yüzden yazılmayan yerleri gösterir. Bu yerlere özellikle bakılmalıdır.
 
 `;
@@ -62,10 +69,10 @@ Konuları yazan araştırma ajanlarının raporlarından betikle üretilir (\`no
 for (const k of konular) {
   const r = k.rapor;
   if (!r) {
-    cikti += `## ${k.sira}. ${k.baslik}\n\nSayfa: \`/${k.bolum}/${k.kimlik}/\` · Dosya: \`src/content/konular/${k.kimlik}.md\` · Sayfadaki \`[KAYNAK GEREKLİ]\` işareti: ${k.isaret}\n\nBu konu ilk örnek olarak ayrı yürütüldü; ajan raporu yoktur. Görüş ayrılıkları ve zayıf rivayetler sayfanın kendisinde işaretlidir.\n\n${uslupBolumu(k.uslup)}`;
+    cikti += `## ${no(k)}. ${k.baslik}\n\nSayfa: \`/${k.bolum}/${k.kimlik}/\` · Dosya: \`src/content/konular/${k.kimlik}.md\` · Sayfadaki \`[KAYNAK GEREKLİ]\` işareti: ${k.isaret}\n\nBu konu ilk örnek olarak ayrı yürütüldü; ajan raporu yoktur. Görüş ayrılıkları ve zayıf rivayetler sayfanın kendisinde işaretlidir.\n\n${uslupBolumu(k.uslup)}`;
     continue;
   }
-  cikti += `## ${k.sira}. ${k.baslik}
+  cikti += `## ${no(k)}. ${k.baslik}
 
 Sayfa: \`/${k.bolum}/${k.kimlik}/\` · Dosya: \`src/content/konular/${k.kimlik}.md\` · Sayfadaki \`[KAYNAK GEREKLİ]\` işareti: ${k.isaret}
 

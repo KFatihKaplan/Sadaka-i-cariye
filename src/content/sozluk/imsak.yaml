@@ -1,0 +1,10 @@
+# namaz-vakitleri konusunun raporundan arastirma/ibadet-sozluk.mjs ile üretildi.
+terim: "İmsak"
+kisaAciklama: "Tan yerinin ağardığı an. Sabah namazının vakti girer, yatsınınki çıkar ve oruç başlar."
+ornek: "Ramazan'da sahuru bitirdiğin son an, takvimdeki imsak saatidir."
+nerede: "Takvimlerin ilk sütununda ve Ramazan imsakiyelerinde"
+durum: "incelemede"
+atiflar:
+  - kaynak: "diyanet-vakit-hesaplama"
+    yer: "“İmsak Vakti”"
+    url: "https://vakithesaplama.diyanet.gov.tr/imsak.php"

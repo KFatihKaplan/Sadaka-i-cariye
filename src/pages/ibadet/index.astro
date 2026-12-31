@@ -1,5 +1,71 @@
 ---
-import BolumSayfasi from '../../components/konu/BolumSayfasi.astro';
+// İBADET GİRİŞİ: "Bugün" şeridi (sıradaki vakit, hicrî tarih, sıradaki özel gün) ve araç kartları.
+// Kartların başlığı ve sorusu konu dosyalarından gelir; yayında konu yoksa "hazırlanıyor" yazar.
+import Temel from '../../layouts/Temel.astro';
+import BugunSeridi from '../../components/ibadet/BugunSeridi.astro';
+import DurumRozeti from '../../components/ortak/DurumRozeti.astro';
+import Ikon, { type IkonAdi } from '../../components/ortak/Ikon.astro';
+import Kart from '../../components/ortak/Kart.astro';
+import { konulariGetir, konuYolu, taslaklarGorunur } from '../../lib/icerik';
+import { yol } from '../../lib/yollar';
+import { BOLUMLER } from '../../site';
+
+const bolum = BOLUMLER.find((b) => b.id === 'ibadet')!;
+const konular = await konulariGetir('ibadet');
+// Konuya göre simge; listede olmayan yeni konu bölümün simgesini alır.
+const SIMGE: Record<string, IkonAdi> = {
+  'namaz-vakitleri': 'saat',
+  'ramazan-neden-geri-gider': 'ay',
+  'kandiller-ve-ozel-gunler': 'takvim',
+  zekat: 'kiyas',
+  'otuz-iki-farz': 'sorular',
+  'namaz-nasil-kilinir': 'ibadet',
+};
 ---
 
-<BolumSayfasi bolum="ibadet" />
+<Temel baslik={bolum.ad} aciklama={bolum.aciklama}>
+  <header class="sayfa-basligi">
+    <h1>Günlük hayatta ibadet: vakit, hesap, uygulama</h1>
+    <p>{bolum.aciklama}</p>
+    <p class="mezhep-notu">Hanefî mezhebine göre</p>
+  </header>
+
+  {
+    konular.length > 0 ? (
+      <>
+        <BugunSeridi />
+        <div class="bolum-basligi"><h2>Ne yapmak istiyorsun?</h2></div>
+        <div class="izgara">
+          {konular.map((konu) => (
+            <Kart href={yol(konuYolu(konu))} bolum="ibadet" class="arac-karti">
+              <span class="simge"><Ikon ad={SIMGE[konu.id] ?? 'ibadet'} /></span>
+              <h3>{konu.data.baslik}</h3>
+              <p>{konu.data.soru}</p>
+              {taslaklarGorunur && konu.data.durum !== 'onayli' && <DurumRozeti durum={konu.data.durum} />}
+              <span class="git">{konu.data.gorsel.ad ?? 'Aç'} <Ikon ad="ok" /></span>
+            </Kart>
+          ))}
+          <Kart href={yol('/sozluk/')} bolum="ibadet" class="arac-karti">
+            <span class="simge"><Ikon ad="kelime" /></span>
+            <h3>Zor kelimeler</h3>
+            <p>Nisap, havl, ta‘dîl-i erkân… Metinde altı noktalı kelimeye dokun; kısaca ne demek, bir örnek ve nerede karşına çıkacağı açılır.</p>
+            <span class="git">Kelimeleri gör <Ikon ad="ok" /></span>
+          </Kart>
+        </div>
+      </>
+    ) : (
+      <p class="bos-durum">Bu bölüm hazırlanıyor. İçerikler ilahiyatçı onayından geçtikçe burada yayımlanacak.</p>
+    )
+  }
+</Temel>
+
+<style>
+  .mezhep-notu { width: fit-content; padding: 3px 10px; border-radius: 999px; font: 600 .78rem var(--yazi-arayuz); color: var(--ikincil); border: 1px solid color-mix(in srgb, var(--ikincil) 40%, transparent); }
+  .bolum-basligi { margin-top: var(--b6); }
+  .izgara :global(.arac-karti) { min-height: 168px; }
+  .izgara :global(.arac-karti .rozet) { align-self: flex-start; }
+  .simge { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: var(--yaricap); background: var(--vurgu-yumusak); color: var(--vurgu); }
+  .simge :global(svg) { width: 24px; height: 24px; }
+  .izgara p { color: var(--metin-soluk); font-size: .95rem; }
+  .git { margin-top: auto; display: inline-flex; gap: 6px; align-items: center; font-weight: 650; color: var(--vurgu); }
+</style>

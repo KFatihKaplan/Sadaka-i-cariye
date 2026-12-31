@@ -1,6 +1,177 @@
 ---
-// NamazAdimlari: hazırlanıyor (geçici iskelet; asıl bileşen yazılıyor).
-interface Props { veri: unknown; konu: unknown }
-const { veri } = Astro.props;
+// NamazAdimlari: örnek bir namazı niyetten selama adım adım gösterir. Her adımda ne yapılır, ne okunur ve
+// "daha özenli kılmak isteyene" hadislerden ayrıntı vardır. Bütün metinler konu dosyasından gelir.
+// Figürler kimseyi tasvir etmez: yalnız duruşu gösteren geometrik işaretlerdir.
+import AyetBlogu from '../konu/AyetBlogu.astro';
+import HadisKarti from '../konu/HadisKarti.astro';
+import ArapcaMetin from '../ortak/ArapcaMetin.astro';
+import { hadisGetir, type Konu } from '../../lib/icerik';
+
+interface Kaynak { ad: string; url: string }
+type Hukum = 'farz' | 'vacip' | 'sunnet';
+interface Adim {
+  kimlik: string;
+  ad: string;
+  rekat: number;
+  durus: string;
+  hukum?: Hukum;
+  neYapilir: string;
+  kaynak?: Kaynak;
+  okunanlar?: { ad: string; hukum?: Hukum; arapca?: string; ayet?: string; okunus?: string; anlam?: string; kaynak?: Kaynak }[];
+  ozenli?: { metin: string; hadis?: string; kaynak?: Kaynak }[];
+}
+interface Veri { aciklama?: string; ornekNamaz?: string; adimlar: Adim[] }
+interface Props { veri: Veri; konu: Konu }
+const { veri, konu } = Astro.props;
+
+const HUKUM: Record<string, string> = { farz: 'Farz', vacip: 'Vacip', sunnet: 'Sünnet' };
+const REKAT = (r: number) => (r === 0 ? 'Namazdan önce' : `${r}. rekât`);
+// Duruş işaretleri: baş bir daire, gövde birkaç çizgi (44×44)
+const DURUS: Record<string, { bas: [number, number]; yol: string }> = {
+  ayakta: { bas: [22, 7], yol: 'M22 13v28M16 23h12' },
+  tekbir: { bas: [22, 7], yol: 'M22 13v28M22 17l-7-8M22 17l7-8' },
+  ruku: { bas: [8, 19], yol: 'M13 21h17v20M19 22v10' },
+  dogrulma: { bas: [22, 7], yol: 'M22 13v28M17 16v14M27 16v14' },
+  secde: { bas: [8, 35], yol: 'M12 32l12-9 6 15h10M13 39h6' },
+  oturus: { bas: [20, 11], yol: 'M20 17v16h13l-9 6M20 24l8 6' },
+  selam: { bas: [20, 11], yol: 'M20 17v16h13l-9 6M20 24l8 6M30 6q5 5 0 10M33 13l-3 3-1-4' },
+};
+const durus = (ad: string) => DURUS[ad] ?? DURUS.ayakta!;
+const adimlar = await Promise.all(
+  veri.adimlar.map(async (a) => ({
+    ...a,
+    ozenli: await Promise.all((a.ozenli ?? []).map(async (o) => ({ ...o, hadisKaydi: o.hadis ? await hadisGetir({ collection: 'hadisler', id: o.hadis }, konu) : undefined }))),
+  }))
+);
 ---
-<figure class="gorsel"><figcaption>Bu araç hazırlanıyor.</figcaption><pre hidden>{JSON.stringify(veri).length}</pre></figure>
+
+<figure class="gorsel" data-namaz-adimlari>
+  <figcaption>Adım adım{veri.ornekNamaz && <>: {veri.ornekNamaz}</>}</figcaption>
+  {veri.aciklama && <p class="giris">{veri.aciklama}</p>}
+
+  <ol class="serit" aria-label="Namazın adımları">
+    {adimlar.map((a, i) => (
+      <li>
+        <a href={`#adim-${a.kimlik}`} data-adim-dugmesi={a.kimlik} aria-current={i === 0 ? 'step' : undefined}>
+          <svg class="durus" viewBox="0 0 44 44" aria-hidden="true"><circle class="bas" cx={durus(a.durus).bas[0]} cy={durus(a.durus).bas[1]} r="4.5"></circle><path d={durus(a.durus).yol}></path></svg>
+          <span><b>{i + 1}</b> {a.ad}</span>
+        </a>
+      </li>
+    ))}
+  </ol>
+
+  {adimlar.map((a, i) => (
+    <section class="adim" id={`adim-${a.kimlik}`} data-adim={a.kimlik} aria-labelledby={`adim-b-${a.kimlik}`} tabindex="-1">
+      <div class="buyuk" aria-hidden="true">
+        <svg class="durus" viewBox="0 0 44 44"><circle class="bas" cx={durus(a.durus).bas[0]} cy={durus(a.durus).bas[1]} r="4.5"></circle><path d={durus(a.durus).yol}></path></svg>
+      </div>
+      <div class="govde">
+        <p class="etiket">{REKAT(a.rekat)} · {i + 1}/{adimlar.length}</p>
+        <h3 id={`adim-b-${a.kimlik}`}>{a.ad} {a.hukum && <span class="rozet" data-hukum={a.hukum}>{HUKUM[a.hukum] ?? a.hukum}</span>}</h3>
+        <p class="ne">{a.neYapilir} {a.kaynak && <a class="kaynak" href={a.kaynak.url} rel="noopener external">{a.kaynak.ad}</a>}</p>
+
+        {(a.okunanlar ?? []).map((o) => (
+          <div class="okunan">
+            <p class="etiket">Ne okunur? <strong>{o.ad}</strong> {o.hukum && <span class="rozet" data-hukum={o.hukum}>{HUKUM[o.hukum] ?? o.hukum}</span>}</p>
+            {o.ayet ? <AyetBlogu ref={o.ayet} /> : o.arapca && <ArapcaMetin boyut="alinti">{o.arapca}</ArapcaMetin>}
+            {o.okunus && <p class="okunus"><span class="gorunmez">Okunuşu: </span>{o.okunus}</p>}
+            {o.anlam && <p class="anlam"><b>Anlamı: </b>{o.anlam}</p>}
+            {o.kaynak && <p class="kucuk"><a href={o.kaynak.url} rel="noopener external">{o.kaynak.ad}</a></p>}
+          </div>
+        ))}
+
+        {a.ozenli.length > 0 && (
+          <details class="ozenli">
+            <summary>Daha özenli kılmak isteyene</summary>
+            <div>
+              {a.ozenli.map((o) => (
+                <div class="ayrinti">
+                  <p>{o.metin} {o.kaynak && <a class="kaynak" href={o.kaynak.url} rel="noopener external">{o.kaynak.ad}</a>}</p>
+                  {o.hadisKaydi && <HadisKarti hadis={o.hadisKaydi} />}
+                </div>
+              ))}
+            </div>
+          </details>
+        )}
+
+        <div class="gezinme" hidden data-yalniz-js>
+          {i > 0 ? <button type="button" class="cizgili" data-git={adimlar[i - 1]!.kimlik}>‹ {adimlar[i - 1]!.ad}</button> : <span></span>}
+          {i < adimlar.length - 1 && <button type="button" data-git={adimlar[i + 1]!.kimlik}>{adimlar[i + 1]!.ad} ›</button>}
+        </div>
+      </div>
+    </section>
+  ))}
+  <p class="kucuk">Figürler kimseyi tasvir etmez; yalnız duruşu gösteren geometrik işaretlerdir.</p>
+</figure>
+
+<style>
+  .gorsel { display: grid; gap: var(--b4); margin: 0; padding: var(--b4); min-width: 0; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap-buyuk); box-shadow: var(--golge); font-family: var(--yazi-arayuz); }
+  @media (min-width: 640px) { .gorsel { padding: var(--b5); } }
+  [hidden] { display: none !important; }
+  figcaption { font: 700 1.15rem var(--yazi-baslik); }
+  .giris { color: var(--metin-soluk); }
+  .kucuk { font-size: .82rem; color: var(--metin-soluk); }
+  a { color: var(--vurgu); text-underline-offset: 3px; }
+  .kaynak { font-size: .82rem; }
+  .etiket { font-size: .78rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--metin-soluk); }
+  .etiket strong { color: var(--metin); letter-spacing: 0; text-transform: none; font-size: .95rem; margin-left: var(--b1); }
+  .rozet { --r: var(--d-ayet); display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px; font: 700 .7rem var(--yazi-arayuz); letter-spacing: .04em; text-transform: uppercase; vertical-align: middle; color: var(--r); background: color-mix(in srgb, var(--r) 12%, transparent); }
+  .rozet[data-hukum="vacip"] { --r: var(--d-hadis); }
+  .rozet[data-hukum="sunnet"] { --r: var(--d-icma); }
+  .durus { width: 44px; height: 44px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+  .durus .bas { fill: currentColor; stroke: none; }
+  .serit { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(78px, 1fr); gap: var(--b2); overflow-x: auto; margin: 0; padding: 2px 2px var(--b2); list-style: none; scrollbar-width: thin; }
+  .serit a { display: grid; justify-items: center; gap: 2px; height: 100%; padding: var(--b2); border-radius: var(--yaricap); border: 1.5px solid var(--cizgi); background: var(--yuzey); font: 600 .72rem var(--yazi-arayuz); color: var(--metin-soluk); text-align: center; text-decoration: none; }
+  .serit a:hover { border-color: var(--vurgu); }
+  .gorsel[data-js] .serit a[aria-current="step"] { border-color: var(--vurgu); background: var(--vurgu-yumusak); color: var(--metin); }
+  .adim { display: grid; gap: var(--b4); padding-top: var(--b4); border-top: 1px solid var(--cizgi); scroll-margin-top: var(--b7); outline: none; min-width: 0; }
+  .gorsel[data-js] .adim:not([data-secili]) { display: none; }
+  @media (min-width: 760px) { .adim { grid-template-columns: 150px minmax(0, 1fr); align-items: start; } }
+  .buyuk { display: grid; place-items: center; width: 112px; aspect-ratio: 1; border-radius: var(--yaricap-buyuk); background: var(--vurgu-yumusak); color: var(--vurgu); }
+  @media (min-width: 760px) { .buyuk { width: 150px; } }
+  .buyuk .durus { width: 62%; height: 62%; }
+  .govde { display: grid; gap: var(--b3); min-width: 0; }
+  h3 { display: flex; flex-wrap: wrap; gap: var(--b2) var(--b3); align-items: center; font: var(--baslik-agirlik, 700) 1.3rem var(--yazi-baslik); }
+  .ne { font-family: var(--yazi-okuma); font-size: 1.02rem; line-height: 1.65; }
+  .okunan { display: grid; gap: var(--b2); padding: var(--b4); background: var(--yuzey-2); border-radius: var(--yaricap); min-width: 0; }
+  .okunus { font-style: italic; }
+  .anlam { font-size: .96rem; }
+  .anlam b { font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; color: var(--ikincil); }
+  .ozenli { border: 1px solid var(--cizgi); border-radius: var(--yaricap); }
+  .ozenli[open] { border-color: var(--d-hadis); }
+  .ozenli summary { display: flex; align-items: center; min-height: 48px; padding: 0 var(--b4); font-weight: 650; cursor: pointer; }
+  .ozenli > div { display: grid; gap: var(--b4); padding: 0 var(--b4) var(--b4); }
+  .ayrinti { display: grid; gap: var(--b3); font-size: .97rem; }
+  .ayrinti + .ayrinti { padding-top: var(--b4); border-top: 1px solid var(--cizgi); }
+  .gezinme { display: flex; justify-content: space-between; gap: var(--b3); }
+  button { min-height: 48px; padding: 0 var(--b4); font: 650 .92rem var(--yazi-arayuz); cursor: pointer; color: var(--vurgu-metin); background: var(--vurgu); border: 1.5px solid var(--vurgu); border-radius: var(--yaricap-dugme); }
+  button.cizgili { color: var(--vurgu); background: transparent; }
+</style>
+
+<script>
+  // JS varsa adımlar tek tek gösterilir (şerit ve ileri/geri düğmeleriyle); yoksa hepsi alt alta okunur.
+  document.querySelectorAll<HTMLElement>('[data-namaz-adimlari]').forEach((kok) => {
+    const dugmeler = [...kok.querySelectorAll<HTMLAnchorElement>('[data-adim-dugmesi]')];
+    const sec = (kimlik: string, odakla = false) => {
+      for (const a of dugmeler) {
+        const secili = a.dataset.adimDugmesi === kimlik;
+        secili ? a.setAttribute('aria-current', 'step') : a.removeAttribute('aria-current');
+        if (secili && odakla) a.scrollIntoView({ block: 'nearest', inline: 'center' });
+      }
+      for (const b of kok.querySelectorAll<HTMLElement>('[data-adim]')) {
+        const secili = b.dataset.adim === kimlik;
+        b.toggleAttribute('data-secili', secili);
+        if (secili && odakla) b.focus({ preventScroll: true });
+      }
+    };
+    kok.dataset.js = '';
+    kok.querySelectorAll<HTMLElement>('[data-yalniz-js]').forEach((el) => (el.hidden = false));
+    const adresteki = dugmeler.find((a) => a.hash === location.hash);
+    sec(adresteki?.dataset.adimDugmesi ?? dugmeler[0]?.dataset.adimDugmesi ?? '');
+    for (const a of dugmeler) a.addEventListener('click', (e) => { e.preventDefault(); sec(a.dataset.adimDugmesi!, true); });
+    kok.addEventListener('click', (e) => {
+      const git = (e.target as HTMLElement).closest<HTMLElement>('[data-git]');
+      if (git) sec(git.dataset.git!, true);
+    });
+  });
+</script>
