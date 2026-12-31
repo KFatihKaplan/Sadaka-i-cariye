@@ -46,6 +46,9 @@ const itirazlar = await hadisli(v.itirazlar);
 const bolumler = await hadisli(v.bolumler);
 const aciklamaBolumleri = bolumler.filter((b) => b.katman === 'aciklama');
 const derinBolumler = bolumler.filter((b) => b.katman === 'derin');
+/** Bölüm başlığından çapa kimliği: "Miraç Kandili" → "b-mirac-kandili" (görseller bölüme bağlantı verir). */
+const capa = (baslik: string) =>
+  'b-' + baslik.toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const paragraflar = (metin: string) => metin.split(/\n+/).map((p) => p.trim()).filter(Boolean);
 
 // Konuya özel görsel: src/components/gorsel/<bilesen>.astro (dosyayı eklemek yeterli, burası değişmez)
@@ -85,8 +88,11 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
     <ul class="etiketler" aria-label="Dayanaklar">
       {v.dayanaklar.map((tur) => <li><DayanakEtiketi tur={tur} /></li>)}
     </ul>
+    {v.bolum === 'ibadet' && <p class="mezhep-notu">Hanefî mezhebine göre</p>}
     <Terimler kimlikler={v.terimler} />
   </header>
+
+  {OzelGorsel && v.gorsel.yer === 'ust' && <div class="ozel-gorsel ustte"><OzelGorsel veri={v.gorsel.veri} konu={konu} /></div>}
 
   <nav class="katmanlar" aria-label="Sayfa katmanları">
     <a href="#ozet"><strong>1 · Özet</strong><span>Kısa cevap</span></a>
@@ -102,7 +108,7 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
         <ZamanCizgisi adimlar={ayetler.map((a) => ({ baslik: ayetAdi(a.ref), ustYazi: a.asama, aciklama: a.ozet, hedef: `#${a.kimlik}` }))} />
       )
     }
-    {OzelGorsel && <div class="ozel-gorsel"><OzelGorsel veri={v.gorsel.veri} konu={konu} /></div>}
+    {OzelGorsel && v.gorsel.yer !== 'ust' && <div class="ozel-gorsel"><OzelGorsel veri={v.gorsel.veri} konu={konu} /></div>}
   </section>
 
   <section class="katman" id="aciklama" aria-labelledby="aciklama-baslik">
@@ -160,7 +166,7 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
     {
       aciklamaBolumleri.map((b) => (
         <>
-          <h3 class="ara-baslik">{b.baslik}</h3>
+          <h3 class="ara-baslik" id={capa(b.baslik)}>{b.baslik}</h3>
           <div class="serbest">
             <div class="duzyazi">{paragraflar(b.metin).map((p) => <p><Metin metin={p} /></p>)}</div>
             {b.ayetler.map((ref) => <AyetBlogu ref={ref} />)}
@@ -397,6 +403,8 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
   .adim-ici > :global(.hadis), .adim-ici > :global(.atif) { justify-self: stretch; }
 
   .ozel-gorsel { margin-top: var(--b5); }
+  .ozel-gorsel.ustte { margin: 0 0 var(--b6); }
+  .mezhep-notu { width: fit-content; padding: 3px 10px; border-radius: 999px; font: 600 .78rem var(--yazi-arayuz); color: var(--ikincil); border: 1px solid color-mix(in srgb, var(--ikincil) 40%, transparent); }
   .serbest { display: grid; gap: var(--b4); }
   .serbest .duzyazi, .hikmetler .duzyazi, .cevap .duzyazi, .kutu .duzyazi { display: grid; gap: var(--b3); }
   .aciklama-notu { font-size: .88rem; color: var(--metin-soluk); margin-bottom: var(--b3); }

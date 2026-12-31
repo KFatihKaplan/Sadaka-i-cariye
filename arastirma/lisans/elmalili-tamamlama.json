@@ -1,0 +1,614 @@
+{
+  "tarih": "2026-12-31",
+  "aciklama": "tamMetin yalnız kaynakUrl’deki kaynaktan kesildi. imla: ozgun = eski imlâ korunmuş; kismen-yenilestirilmis = kelimeler özgün, yazım yeni. ekYeri: düşen parçanın bizdeki metinde nereye gireceği. eskiBaskidaBulunanSozler: tırnaklı aramada eski baskının cildinde eşleşen sözler (metin görülmedi). YEK yalnız karşılaştırıldı.",
+  "kaynaklar": [
+    {
+      "kimlik": "google-uc",
+      "ad": "Hak Dini Kur’an Dili, eski baskılar (Google Books dizini; California Üniversitesi nüshaları, biri 1960 tarihli)",
+      "url": "https://books.google.com/books?id=PUsOAQAAIAAJ",
+      "digerUrl": [
+        "https://books.google.com/books?id=m0oOAQAAIAAJ",
+        "https://books.google.com/books?id=4EsOAQAAIAAJ",
+        "https://books.google.com/books?id=-_Yj1QZ6OAQC"
+      ],
+      "tur": "Basılı kitap taraması; yalnız arama sonucunda çıkan kısa metin parçaları (OCR) okunabildi, sayfa görüntüsü görülmedi. Erişim: https://www.google.com/books/feeds/volumes?q=…",
+      "ozgunlukKaniti": "Eski imlâ korunmuş (iyman, rabbının, hılkat, husrandasınızdır, ısyan/isyan, irebilesin); 28:6 parçası 1935 Matbaai Ebüzziya kaydıyla kelimesi kelimesine aynı. 2:219 bu ciltlerde metin parçası vermedi; yalnız “hamr-ü meysirden soruyorlar” araması O0kOAQAAIAAJ cildinde eşleşti.",
+      "lisansNotu": "Google kaydında lisans bilgisi yok, görünürlük “view_no_pages”. Metnin yazarı 1942’de öldü (ölümden sonra 70 yıl 2012 sonunda doldu); nihai hukukî değerlendirme değildir."
+    },
+    {
+      "kimlik": "yenda",
+      "ad": "Elmalılı M. Hamdi Yazır, Hak Dini Kur’ân Dili, 10 cilt, Yenda Yayın-Dağıtım, İstanbul (tarih görülmedi)",
+      "url": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay.",
+      "tur": "Basılı kitap taraması (archive.org); iki ayrı OCR karşılaştırıldı, OCR ayrılıkları sayfa görüntüsünden denetlendi",
+      "ozgunlukKaniti": "2:219 “Sana, hamr-ü meysirden soruyorlar” ve “nâsa ba’zı menfaatler”; kelimeler sadeleştirilmemiş. ANCAK imlâ kısmen yenileştirilmiş: iman (iyman), helâl (halâl), verip (verib), hür (hurr), noktalama ve büyük harf eklenmiş; birkaç dizgi hatası var.",
+      "lisansNotu": "Archive.org kaydında lisans yazmıyor (yükleyen bir kullanıcı). Mealin metni için yazar 1942’de öldü. Yayınevinin eklediği sözlük dipnotları, mukaddime ve noktalama yayınevine ait olabilir; dipnotlar alınmadı."
+    }
+  ],
+  "ayetler": [
+    {
+      "ayet": "2:286",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n828",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Allah, kimseye vüs'unden öte teklif yapmaz, herkesin kazandığı lehine, yüklendiği aleyhinedir. “Ya Rabbena, eğer unuttuk veya kasdımız olmayarak yaptıksa bizi muahaze buyurma. Ya Rabbena, hem bize bizden evvelkilere yüklediğin gibi ağır yük yükleme. Ya Rabbena, hem de bize takatımız olmayanı yükletme ve bizden günahlarımızı afiv buyur ve bizlere mağfiretini reva, rahmetini atâ kıl. Sensin Mevlâmız, bizi mansur buyur, artık seni tanımıyanlara karşı, kahrolsun kâfirler.",
+      "bizdekiEksikParca": "olmayarak yaptıksa bizi muahaze buyurma. Ya Rabbena, hem bize",
+      "ekYeri": [
+        {
+          "parca": "olmayarak yaptıksa bizi muahaze buyurma. Ya Rabbena, hem bize",
+          "bizdeOncesi": "kasdımız",
+          "bizdeSonrasi": "bize bizden",
+          "parcaKaynagi": "yenda"
+        }
+      ],
+      "eskiBaskidaBulunanSozler": [
+        "“kasdımız olmayarak yaptıksa bizi” → O0kOAQAAIAAJ",
+        "“muahaze buyurma Ya Rabbena” → O0kOAQAAIAAJ",
+        "“bizi muahaze buyurma” → O0kOAQAAIAAJ",
+        "“kasdımız olmayarak yaptıksa” → O0kOAQAAIAAJ",
+        "“yaptıksa bizi muahaze buyurma” → O0kOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": ""
+    },
+    {
+      "ayet": "4:109",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n1208",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Haydi siz öyle yapdınız, bu dünya hayatta tuttunuz taraflarından mücadele ediverdiniz, fakat kıyamet günü onlar tarafından kim mücadele edecek? Veya üzerlerine kim vekil olacak?",
+      "bizdekiEksikParca": "mücadele ediverdiniz, fakat kıyamet günü onlar tarafından",
+      "ekYeri": [
+        {
+          "parca": "mücadele ediverdiniz, fakat kıyamet günü onlar tarafından",
+          "bizdeOncesi": "taraflarından",
+          "bizdeSonrasi": "kim mücadele",
+          "parcaKaynagi": "yenda"
+        }
+      ],
+      "eskiBaskidaBulunanSozler": [
+        "“kıyamet günü onlar tarafından” → 0UkOAQAAIAAJ",
+        "“kim mücadele edecek Veya” → 0UkOAQAAIAAJ",
+        "“kıyamet günü onlar tarafından kim” → 0UkOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": ""
+    },
+    {
+      "ayet": "4:141",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n1239",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Onlar ki, sizi gözetiyorlar. Eğer Allah'dan size bir feth olursa: “Beraber değilmiydik?” diyecekler ve eğer kafirlere bir nasip düşerse “Biz sizden üstün gelmedik mi? Sizi mü'minlerden kurtarmadık mı?” diyecekler. Artık kıyamet günü Allah, beyninizde hukmünü verir, ve elbette kâfirler için mü'minler aleyhine bir yol verecek değil.",
+      "bizdekiEksikParca": "hukmünü verir, ve elbette kâfirler için mü'minler aleyhine",
+      "ekYeri": [
+        {
+          "parca": "hukmünü verir, ve elbette kâfirler için mü'minler aleyhine",
+          "bizdeOncesi": "beyninizde",
+          "bizdeSonrasi": "bir yol",
+          "parcaKaynagi": "yenda"
+        }
+      ],
+      "eskiBaskidaBulunanSozler": [
+        "“ve elbette kâfirler için” → 0UkOAQAAIAAJ",
+        "“mü’minler aleyhine bir yol” → 0UkOAQAAIAAJ",
+        "“beyninizde hukmünü verir” → 0UkOAQAAIAAJ",
+        "“hukmünü verir ve elbette” → 0UkOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": ""
+    },
+    {
+      "ayet": "5:5",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n1301",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Bugün pak ni'metler sizin için helâl kılındı, hem kendilerine kitab verilen ümmetlerin taamları size helal sizin taamlarınızda onlara helâl. Mü'min kadınların hür olanlariyle sizden evvel kitab verilen ümmetlerin hür kadınları da iffetlerinizi muhafaza ederek, zina etmeksizin, gizli dost tutmaksızın kendilerine mehirlerini verip nikâhladığınız takdirde size helâldır. Ve her kim, şeriatin ahkâmını tanımazsa her halde bütün işlediği hederdir ve âhirette o, hüsranda kalanlardandır.",
+      "bizdekiEksikParca": "kendilerine kitab verilen ümmetlerin taamları size helal sizin taamlarınızda onlara helâl.",
+      "ekYeri": [
+        {
+          "parca": "kendilerine kitab verilen ümmetlerin taamları size helal sizin taamlarınızda onlara helâl.",
+          "bizdeOncesi": "kılındı, hem",
+          "bizdeSonrasi": "mü'mîn kadınların",
+          "parcaKaynagi": "yenda"
+        }
+      ],
+      "eskiBaskidaBulunanSozler": [
+        "“verilen ümmetlerin taamları” → 0UkOAQAAIAAJ",
+        "“taamlarınızda onlara helâl Mü’min” → 0UkOAQAAIAAJ",
+        "“evvel kitab verilen ümmetlerin” → 0UkOAQAAIAAJ",
+        "“ümmetlerin hur kadınları da” → 0UkOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": "Yenda'da ‘taamlarınızda’ dizgi hatası; YEK ve anlam ‘taamlarınız da’."
+    },
+    {
+      "ayet": "5:48",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n1387",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Sana da, bu hak kitabı indirdik. Kitab cinsinden önünde olanı musaddık ve üzerine nigâhban hâkim olmak üzere. Onun için sen de, aralarında Allah'ın indirdiğiyle hükmet, bu sana gelen haktan ayrılıp da onların arzuları arkasından gitme. Her biriniz için bir şir'a yaptık, bir de minhac. Allah dilese idi, hepinizi bir tek ümmet kılardı. Lâkin sizi, her birinize verdiği şeyde imtihan edecek. O halde durmayın, hayırlara yarış edin, nihayet dönümünüz hep Allah'adır. O vakit O, sizlere nelerde ihtilâf ediyoridiğinizi haber verecektir.",
+      "bizdekiEksikParca": "yarış edin, nihayet dönümünüz hep Allah'adır. O vakit O, sizlere",
+      "ekYeri": [
+        {
+          "parca": "yarış edin, nihayet dönümünüz hep Allah'adır. O vakit O, sizlere",
+          "bizdeOncesi": "hayırlara",
+          "bizdeSonrasi": "nelerde",
+          "parcaKaynagi": "yenda"
+        }
+      ],
+      "eskiBaskidaBulunanSozler": [
+        "“hayırlara yarış edin” → 0UkOAQAAIAAJ",
+        "“nihayet dönümünüz hep” → 0UkOAQAAIAAJ",
+        "“hayırlara yarış edin nihayet” → 0UkOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": "‘hayırlara … nihayet dönümünüz’ iki kaynakta aynı."
+    },
+    {
+      "ayet": "5:49",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n1387",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Ve şu emri indirdik: Aralarında sırf Allah'ın indirdiği ile hükmet, keyiflerine tabi' olma ve onlardan sakın, Allah'ın indirdiği ahkâmın birinden seni şaşırtmasınlar. Yine yüz çevirirlerse bil ki, Allah, onların bâzı günâhları sebebiyle başlarına mutlaka bir musibet getirmek istiyor. Ve her halde insanlardan bir çoğu fasıktırlar.",
+      "bizdekiEksikParca": "mutlaka bir musibet getirmek istiyor. Ve her halde insanlardan",
+      "ekYeri": [
+        {
+          "parca": "mutlaka bir musibet getirmek istiyor. Ve her halde insanlardan",
+          "bizdeOncesi": "başlarına",
+          "bizdeSonrasi": "bir çoğu fasıktırlar",
+          "parcaKaynagi": "yenda"
+        }
+      ],
+      "eskiBaskidaBulunanSozler": [
+        "“başlarına mutlaka bir musibet” → 0UkOAQAAIAAJ",
+        "“getirmek istiyor Ve her” → 0UkOAQAAIAAJ",
+        "“halde insanlardan bir çoğu” → 0UkOAQAAIAAJ",
+        "“mutlaka bir musıbet getirmek istiyor” → 0UkOAQAAIAAJ",
+        "“mutlaka bir musibet getirmek istiyor” → 0UkOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": ""
+    },
+    {
+      "ayet": "5:64",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n1408",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Bir de Yehudîler, “Allah'ın eli bağlı” dediler ve dedikleriyle elleri bağlandı ve mel'un oldular. Hayır, onun iki eli de açık dilediği gibi bahşediyor. Celâlim hakkı için, sana Rabbın'dan indirilen, onlardan bir çoğunun tuğyanını ve küfrünü artıracaktır. Maamafih Biz, onların arasına kıyamete kadar sürecek buğz ve adavet bıraktık. Her ne zaman harb için bir yangın tutuşturdularsa Allah, onu söndürdü. Hep yeryüzünde fesad için koşarlar; Allah ise, müfsidleri sevmez.",
+      "bizdekiEksikParca": "elleri bağlandı ve mel'un oldular. Hayır, onun iki eli de açık",
+      "ekYeri": [
+        {
+          "parca": "elleri bağlandı ve mel'un oldular. Hayır, onun iki eli de açık",
+          "bizdeOncesi": "dedikleriyle",
+          "bizdeSonrasi": "dilediği gibi",
+          "parcaKaynagi": "yenda"
+        }
+      ],
+      "eskiBaskidaBulunanSozler": [
+        "“dedikleriyle elleri bağlandı ve” → 0UkOAQAAIAAJ",
+        "“mel’un oldular Hayır onun” → 0UkOAQAAIAAJ",
+        "“elleri bağlandı ve mel'un oldular” → 0UkOAQAAIAAJ",
+        "“iki eli de açık dilediği gibi” → 0UkOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": ""
+    },
+    {
+      "ayet": "6:4",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n1530",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Böyle iken onlara Rabblerinin âyetlerinden her hangi bir âyet gelmiyor ki, mutlak ondan yüz çevirmiş olmasınlar.",
+      "bizdekiEksikParca": "Rabblerinin âyetlerinden her hangi bir âyet gelmiyor ki, mutlak",
+      "ekYeri": [
+        {
+          "parca": "Rabblerinin âyetlerinden her hangi bir âyet gelmiyor ki, mutlak",
+          "bizdeOncesi": "onlara",
+          "bizdeSonrasi": "ondan yüz",
+          "parcaKaynagi": "yenda"
+        }
+      ],
+      "eskiBaskidaBulunanSozler": [
+        "“rablarının âyetlerinden her hangi bir âyet gelmiyor” → 2TOYvQEACAAJ (1979 baskısı)"
+      ],
+      "yekIleUyum": "imla",
+      "not": ""
+    },
+    {
+      "ayet": "8:60",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n1975",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Siz de, onlara karşı gücünüzün yettiği her kuvvetten ve cihad için beslenen atlardan hazırlık yapın. Onunla, hem Allah düşmanını korkutursunuz, hem sizin düşmanınızı, hem de onlardan bakşa diğerlerini ki, onları siz bilmezsiniz, Allah bilir. Ve Allah yolunda her ne masraf verseniz ecri size tamamen ödenir, hiç de ziyan etmezsiniz.",
+      "bizdekiEksikParca": "siz bilmezsiniz, Allah bilir. Ve Allah yolunda her ne masraf",
+      "ekYeri": [
+        {
+          "parca": "siz bilmezsiniz, Allah bilir. Ve Allah yolunda her ne masraf",
+          "bizdeOncesi": "ki onları",
+          "bizdeSonrasi": "verseniz",
+          "parcaKaynagi": "yenda"
+        }
+      ],
+      "eskiBaskidaBulunanSozler": [],
+      "yekIleUyum": "imla",
+      "not": "'temamen/tamamen' dışında kelimeler aynı; Yenda'da ‘bakşa’ dizgi hatası (doğrusu ‘başka’, bizdeki metinde doğru). Düşen parça yalnız Yenda’da görüldü; eski baskıda ayrıca doğrulanamadı (YEK ile aynı)."
+    },
+    {
+      "ayet": "9:64",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2104",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Münafıklar, bütün kalblerindekilerle kendilerini haber verecek bir Sûrenin tepelerine inmesinden çekinirler. De ki: “Eğlenin bakalım. Çünkü Allah, o sizin çekindiklerinizi meydana çıkaracak.”",
+      "bizdekiEksikParca": "bakalım. Çünkü Allah, o sizin çekindiklerinizi meydana çıkaracak.",
+      "ekYeri": [
+        {
+          "parca": "bakalım. Çünkü Allah, o sizin çekindiklerinizi meydana çıkaracak.",
+          "bizdeOncesi": "eğlenin",
+          "bizdeSonrasi": "",
+          "parcaKaynagi": "yenda"
+        }
+      ],
+      "eskiBaskidaBulunanSozler": [],
+      "yekIleUyum": "imla",
+      "not": "Düşen parça yalnız Yenda’da görüldü; eski baskıda ayrıca doğrulanamadı (YEK ile aynı)."
+    },
+    {
+      "ayet": "9:79",
+      "kaynakUrl": "https://books.google.com/books?id=m0oOAQAAIAAJ",
+      "kaynak": "google-uc",
+      "imla": "ozgun",
+      "tamMetin": "Sadakatta farz olan zekâttan fazla olarak kendi gönülleriyle teberruatta bulunanlara bir türlü, ve güçlerinin yetebildiğinden başkasını bulamıyanlara diğer türlü lâf atarak bunlarla eğlenenler, Allah onları maskaraya çevirdikten başka bir de kendileri için elîm bir azab var",
+      "bizdekiEksikParca": "farz olan zekâttan fazla olarak kendi gönülleriyle teberruatta",
+      "ekYeri": [
+        {
+          "parca": "farz olan zekâttan fazla olarak kendi gönülleriyle teberruatta",
+          "bizdeOncesi": "Sadakatta",
+          "bizdeSonrasi": "bulunanlara",
+          "parcaKaynagi": "google-uc"
+        }
+      ],
+      "ikinciTanik": {
+        "metin": "Sadakatta farz olan zekâttan fazla olarak kendi gönülleriyle teberruatta bulunanlara bir türlü, ve güçlerinin yetebildiğinden başkasını bulamıyanlara, diğer türlü lâf atarak bunlarla eğlenenler. Allah, onları maskaraya çevirdikten başka bir de, kendileri için elîm bir azab var.",
+        "url": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2151"
+      },
+      "eskiBaskidaBulunanSozler": [
+        "“Sadakatta farz olan zekâttan” → m0oOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": ""
+    },
+    {
+      "ayet": "10:4",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2167",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Dönüşünüz hep O'nadır, hakkâ Allah'ın va'di. Çünkü O ibtida halkediyor, sonra onu geri çevirecek, iman edip iyi iyi işler yapan kimselere, adâletle karşılık vermek için, küfredenlere ise, hamîmden bir şarab ve elîm bir azâb var, küfrettikleri için.",
+      "bizdekiEksikParca": "küfredenlere ise, hamîmden bir şarab ve elîm bir azâb var, küfrettikleri için.",
+      "ekYeri": [
+        {
+          "parca": "küfredenlere ise, hamîmden bir şarab ve elîm bir azâb var, küfrettikleri için.",
+          "bizdeOncesi": "karşılık vermek için,",
+          "bizdeSonrasi": "",
+          "parcaKaynagi": "yenda"
+        }
+      ],
+      "eskiBaskidaBulunanSozler": [],
+      "yekIleUyum": "imla",
+      "not": "Düşen parça yalnız Yenda’da görüldü; eski baskıda ayrıca doğrulanamadı (YEK ile aynı)."
+    },
+    {
+      "ayet": "10:95",
+      "kaynakUrl": "https://books.google.com/books?id=m0oOAQAAIAAJ",
+      "kaynak": "google-uc",
+      "imla": "ozgun",
+      "tamMetin": "Ve sakın Allahın âyetlerini tekzib edenlerden olma ki husrâna düşenlerden olmıyasın",
+      "bizdekiEksikParca": "Ve sakın Allahın âyetlerini tekzib edenlerden olma",
+      "ekYeri": [
+        {
+          "parca": "Ve sakın Allahın âyetlerini tekzib edenlerden olma",
+          "bizdeOncesi": "(10:94 sonu) sakın şüphe edenlerden olma",
+          "bizdeSonrasi": "ki husrâna",
+          "parcaKaynagi": "google-uc"
+        }
+      ],
+      "ikinciTanik": {
+        "metin": "Ve sakın Allah'ın âyetlerini tekzib edenlerden olma ki, hüsrâna düşenlerden olmayasın.",
+        "url": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2227"
+      },
+      "eskiBaskidaBulunanSozler": [],
+      "yekIleUyum": "imla",
+      "not": "Bizde 10:94'ün sonundaki ‘sakın şüphe edenlerden olma’ 10:95'in başına kaymış, 95'in kendi başı düşmüş. Düzeltme: 94 ‘… sakın şüphe edenlerden olma’ ile bitmeli."
+    },
+    {
+      "ayet": "14:36",
+      "kaynakUrl": "https://books.google.com/books?id=PUsOAQAAIAAJ",
+      "kaynak": "google-uc",
+      "imla": "ozgun",
+      "tamMetin": "Rabbım!. Çünkü onlar insanlardan bir çoğunu şaşırttılar, bundan böyle kim benim izimce gelirse işte o bendendir, kim de bana isyan ederse artık sen gafursun, rahîmsin",
+      "bizdekiEksikParca": "şaşırttılar … kim benim",
+      "ekYeri": [
+        {
+          "parca": "şaşırttılar",
+          "bizdeOncesi": "bir çoğunu",
+          "bizdeSonrasi": "bundan böyle",
+          "parcaKaynagi": "google-uc"
+        },
+        {
+          "parca": "kim benim",
+          "bizdeOncesi": "bundan böyle",
+          "bizdeSonrasi": "izimce",
+          "parcaKaynagi": "google-uc"
+        }
+      ],
+      "ikinciTanik": {
+        "metin": "Rabbım, çünkü onlar, insanlardan bir çoğunu şaşırttılar. Bundan böyle kim benim izimce gelirse işte o, bendendir. Kim de bana isyan ederse artık Sen, gafursun, rahimsin.",
+        "url": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2462"
+      },
+      "eskiBaskidaBulunanSozler": [],
+      "yekIleUyum": "imla",
+      "not": "Bizdeki ‘şaşırtırlar’ da kaynakta ‘şaşırttılar’; iki ayrı yerde fark var."
+    },
+    {
+      "ayet": "16:38",
+      "kaynakUrl": "https://books.google.com/books?id=PUsOAQAAIAAJ",
+      "kaynak": "google-uc",
+      "imla": "ozgun",
+      "tamMetin": "Allah ölen kimseyi ba'setmez diye olanca yeminleriyle Allaha kasem de ettiler, hayır ba'sedecek bu onun taahhüd buyurduğu hak bir va'd, ve lâkin nâsın ekserisi bilmezler",
+      "bizdekiEksikParca": "de ettiler, hayır ba'sedecek bu onun taahhüd buyurduğu",
+      "ekYeri": [
+        {
+          "parca": "de ettiler, hayır ba'sedecek bu onun taahhüd buyurduğu",
+          "bizdeOncesi": "Allaha kasem",
+          "bizdeSonrasi": "hak bir va'd",
+          "parcaKaynagi": "google-uc"
+        }
+      ],
+      "ikinciTanik": {
+        "metin": "“Allah, ölen kimseyi ba'setmez” diye olanca yeminleriyle Allah'a kasem de ettiler. Hayır, ba'sedecek bu, O'nun taahhüd buyurduğu hakk bir va'd ve lâkin nâsın ekserisi bilmezler.",
+        "url": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2520"
+      },
+      "eskiBaskidaBulunanSozler": [
+        "“kasem de ettiler Hayır” → PUsOAQAAIAAJ",
+        "“ba'sedecek bu O’nun taahhüd” → PUsOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": "Google OCR düzeltmesi: buyorduğu → buyurduğu (dayanak: Yenda; Google parçasındaki okunuş OCR hatası sayıldı)."
+    },
+    {
+      "ayet": "17:12",
+      "kaynakUrl": "https://books.google.com/books?id=PUsOAQAAIAAJ",
+      "kaynak": "google-uc",
+      "imla": "ozgun",
+      "tamMetin": "Halbuki biz geceyi, gündüzü iki âyet yaptık, sonra gece âyetini mahvettik ve gündüz âyetini gösterici gıldık ki rabbınızdan fadıl taleb edesiniz, ve senelerin sayısını ve hisabı bilesiniz, hem her şeyi tafsıl etmiş te etmişiz",
+      "bizdekiEksikParca": "edesiniz, ve senelerin sayısını ve hisabı bilesiniz, hem her şeyi tafsıl",
+      "ekYeri": [
+        {
+          "parca": "edesiniz, ve senelerin sayısını ve hisabı bilesiniz, hem her şeyi tafsıl",
+          "bizdeOncesi": "taleb",
+          "bizdeSonrasi": "etmiş te etmişiz",
+          "parcaKaynagi": "google-uc"
+        }
+      ],
+      "ikinciTanik": {
+        "metin": "Halbuki Biz, geceyi, gündüzü iki âyet yaptık. Sonra gece âyetini mahvettik ve gündüz âyetini gösterici kıldık ki, Rabbınız'dan fadıl taleb edesiniz. Ve senelerin sayısını ve hesabı bilesiniz, hem her şeyi tafsil etmiş de etmişiz.",
+        "url": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2579"
+      },
+      "eskiBaskidaBulunanSozler": [
+        "“edesiniz Ve senelerin sayısını” → PUsOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": "Kaynakta da ‘gıldık’ (bizdekiyle aynı dizgi hatası, doğrusu kıldık). Google OCR düzeltmesi: ikı → iki, bisabı → hisabı (dayanak: Yenda; Google parçasındaki okunuş OCR hatası sayıldı)."
+    },
+    {
+      "ayet": "20:130",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2721",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "O halde dediklerine sabret de, Rabbına hamdı ile tesbih eyle. Güneş doğmadan evvel ve batmadan evvel, gece saatlerinde de tesbih et, gündüzün etrafında da ki rızaya erebilesin.",
+      "bizdekiEksikParca": "ve batmadan evvel",
+      "ekYeri": [
+        {
+          "parca": "ve batmadan evvel",
+          "bizdeOncesi": "doğmadan evvel",
+          "bizdeSonrasi": ": gece saatlerinde",
+          "parcaKaynagi": "google-uc"
+        }
+      ],
+      "ozgunImlaliParca": {
+        "metin": "ve batmadan evvel: gece saatlerinde de tesbih et gündüzün etrafında da ki rızaya irebilesin",
+        "url": "https://books.google.com/books?id=PUsOAQAAIAAJ"
+      },
+      "eskiBaskidaBulunanSozler": [
+        "“evvel ve batmadan evvel” → 2TOYvQEACAAJ",
+        "“Güneş doğmadan evvel ve batmadan” → 2TOYvQEACAAJ",
+        "“ve batmadan evvel gece saatlerinde” → PUsOAQAAIAAJ",
+        "“ve batmadan evvel gece saatlerinde” → 2TOYvQEACAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": "Bizdeki ‘etrafın da’ kaynakta ‘etrafında da’. Tam ayet Yenda'dan; özgün imlâlı parça ayetin ikinci yarısı. Yenda'da ‘hamdı ile’ dizgi hatası."
+    },
+    {
+      "ayet": "22:17",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2763",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Onlar ki, iman ettiler ve onlar ki, Yehûdî oldular ve o Sabiîler ve o Nasârâ ve o Mecûs ve o şirk edenler, her halde Allah, Kıyamet günü bunların beynini şübhesiz fasledecektir. Çünkü Allah, her şeye şâhiddir.",
+      "bizdekiEksikParca": "Kıyamet günü bunların beynini şübhesiz fasledecektir, çünkü Allah",
+      "ekYeri": [
+        {
+          "parca": "Kıyamet günü bunların beynini şübhesiz fasledecektir, çünkü Allah",
+          "bizdeOncesi": "her halde Allah",
+          "bizdeSonrasi": "her şey'e",
+          "parcaKaynagi": "google-uc"
+        }
+      ],
+      "ozgunImlaliParca": {
+        "metin": "ettiler ve onlar ki Yehûdî oldular ve o sabiîler ve o Nesârâ ve o Mecûs ve o şirk edenler her halde Allah Kıyamet günü bunların beynini şübhesiz fasledecektir, çünkü Allah her şey'e şâhiddir",
+        "url": "https://books.google.com/books?id=PUsOAQAAIAAJ"
+      },
+      "eskiBaskidaBulunanSozler": [
+        "“Allah Kıyamet günü bunların” → PUsOAQAAIAAJ",
+        "“beynini şübhesiz fasledecektir Çünkü” → PUsOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": ""
+    },
+    {
+      "ayet": "22:50",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2780",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "İmdi iman edip salih salih iş yapanlar, onlar için hem bir mağfiret var, hem bir rızkı kerîm.",
+      "bizdekiEksikParca": "bir rızkı",
+      "ekYeri": [
+        {
+          "parca": "bir rızkı",
+          "bizdeOncesi": "var hem",
+          "bizdeSonrasi": "kerîm",
+          "parcaKaynagi": "google-uc"
+        }
+      ],
+      "ozgunImlaliParca": {
+        "metin": "salih salih iş yapanlar, onlar için hem bir mağfiret var hem bir rızkı kerim",
+        "url": "https://books.google.com/books?id=PUsOAQAAIAAJ"
+      },
+      "eskiBaskidaBulunanSozler": [
+        "“var hem bir rızkı” → PUsOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": "Bizdeki ‘mağrifet’ kaynakta ‘mağfiret’."
+    },
+    {
+      "ayet": "23:14",
+      "kaynakUrl": "https://books.google.com/books?id=PUsOAQAAIAAJ",
+      "kaynak": "google-uc",
+      "imla": "ozgun",
+      "tamMetin": "Sonra o nutfeyi bir aleka yarattık, derken o alakayı bir mudga yarattık derken o mudgayı bir takım kemik yarattık, derken o kemiklere bir et giydirdik, sonra ona diğer bir hılkat neş'eti verdik, bak ne şanlı o Allah, yaratanların en güzeli",
+      "bizdekiEksikParca": "derken o mudgayı bir takım kemik yarattık,",
+      "ekYeri": [
+        {
+          "parca": "derken o mudgayı bir takım kemik yarattık,",
+          "bizdeOncesi": "bir mudga yarattık",
+          "bizdeSonrasi": "derken o kemiklere",
+          "parcaKaynagi": "google-uc"
+        }
+      ],
+      "ikinciTanik": {
+        "metin": "Sonra o nutfeyi, bir alaka yarattık, derken o alakayı, bir mudga yarattık, derken o mudgayı bir takım kemik yarattık, derken o kemiklere bir et giydirdik. Sonra ona, diğer bir hilkat neş'eti verdik. Bak ne şanlı o Allah, yaratanların en güzeli.",
+        "url": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2795"
+      },
+      "eskiBaskidaBulunanSozler": [
+        "“derken o mudgayı bir” → PUsOAQAAIAAJ",
+        "“takım kemik yarattık derken” → PUsOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": "Bizdeki ‘nufteyi’ kaynakta ‘nutfeyi’."
+    },
+    {
+      "ayet": "23:34",
+      "kaynakUrl": "https://books.google.com/books?id=PUsOAQAAIAAJ",
+      "kaynak": "google-uc",
+      "imla": "ozgun",
+      "tamMetin": "ve şayet sizin gibi bir beşere itaat ederseniz muhakkak ki siz o halde kat'ıyyen husrandasınızdır",
+      "bizdekiEksikParca": "bir beşere itaat ederseniz muhakkak ki siz o halde",
+      "ekYeri": [
+        {
+          "parca": "bir beşere itaat ederseniz muhakkak ki siz o halde",
+          "bizdeOncesi": "sizin gibi",
+          "bizdeSonrasi": "kat'ıyyen",
+          "parcaKaynagi": "google-uc"
+        }
+      ],
+      "ikinciTanik": {
+        "metin": "Ve şayet sizin gibi bir beşere itat ederseniz muhakkak ki, siz, o halde kat'iyyen hüsrandasınızdır.",
+        "url": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2812"
+      },
+      "eskiBaskidaBulunanSozler": [
+        "“muhakkak ki siz o” → PUsOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": "Yenda'da ‘itat’ dizgi hatası; 1960 baskısında ‘itaat’."
+    },
+    {
+      "ayet": "28:6",
+      "kaynakUrl": "https://books.google.com/books?id=PUsOAQAAIAAJ",
+      "kaynak": "google-uc",
+      "imla": "ozgun",
+      "tamMetin": "Ve Arzda onlara kuvvet ve müknet verelim de Fir'avne ve Hamâne ve ordularına onlardan korktukları şeyi gösterelim",
+      "bizdekiEksikParca": "ve Hamâne",
+      "ekYeri": [
+        {
+          "parca": "ve Hamâne",
+          "bizdeOncesi": "Fir'avne",
+          "bizdeSonrasi": "ve ordularına",
+          "parcaKaynagi": "google-uc"
+        }
+      ],
+      "ikinciTanik": {
+        "metin": "Ve arzda onlara kuvvet ve müknet verelim de Fir'avn'e ve Haman'a ve ordularına onlardan korktukları şeyi gösterelim.",
+        "url": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n3024"
+      },
+      "eskiBaskidaBulunanSozler": [],
+      "yekIleUyum": "imla",
+      "not": "Aynı parça 1935 Ebüzziya baskısının kaydında da görüldü (…books?id=-_Yj1QZ6OAQC, s. 3717). Bizdeki ‘kortukları’ kaynakta ‘korktukları’. Google OCR düzeltmesi: kuv vet → kuvvet (dayanak: Yenda ve bizdeki metin)."
+    },
+    {
+      "ayet": "41:38",
+      "kaynakUrl": "https://books.google.com/books?id=4EsOAQAAIAAJ",
+      "kaynak": "google-uc",
+      "imla": "ozgun",
+      "tamMetin": "Buna karşı kibretmek isterlerse haberleri olsun ki rabbının huzurundakiler gece ve gündüz ona tesbih ederler, hem onlar usanmazlar",
+      "bizdekiEksikParca": "isterlerse haberleri",
+      "ekYeri": [
+        {
+          "parca": "isterlerse haberleri",
+          "bizdeOncesi": "kibretmek",
+          "bizdeSonrasi": "olsun ki",
+          "parcaKaynagi": "google-uc"
+        }
+      ],
+      "ikinciTanik": {
+        "metin": "Buna karşı kibretmek isterlerse haberleri olsun ki, Rabbın'ın huzûrundakiler, gece ve gündüz O'na tesbîh ederler, hem onlar usanmazlar.",
+        "url": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n3394"
+      },
+      "eskiBaskidaBulunanSozler": [
+        "“Buna karşı kibretmek isterlerse” → 4EsOAQAAIAAJ"
+      ],
+      "yekIleUyum": "imla",
+      "not": "Bizdeki ‘kibretmek olsun ki’ → ‘kibretmek isterlerse haberleri olsun ki’."
+    },
+    {
+      "ayet": "89:20",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n4587",
+      "kaynak": "yenda",
+      "imla": "kismen-yenilestirilmis",
+      "tamMetin": "Ve malı öyle bir seviş seviyorsunuz ki, yığmacasına.",
+      "bizdekiEksikParca": "Ve malı öyle bir seviş seviyorsunuz ki,",
+      "ekYeri": [
+        {
+          "parca": "Ve malı öyle bir seviş seviyorsunuz ki,",
+          "bizdeOncesi": "",
+          "bizdeSonrasi": "yığmacasına",
+          "parcaKaynagi": "yenda"
+        }
+      ],
+      "eskiBaskidaBulunanSozler": [],
+      "yekIleUyum": "imla",
+      "not": "Düşen parça yalnız Yenda’da görüldü; eski baskıda ayrıca doğrulanamadı (YEK ile aynı)."
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "ayet": "24:3",
+      "sebep": "Kaynağın meal bölümü YEK ile bir kelimede uyuşmuyor: Yenda mealde “müşriklerden başkasını”, YEK “müşrikeden başkasını”. Aynı Yenda baskısı tefsirinde bu cümleyi “müşrikeden” diye alıntılıyor; yani mealdeki büyük ihtimalle dizgi hatası. Düşen parça iki kaynakta da var, fakat özgün imlâlı bir parça bulunamadı.",
+      "bulunanMetin": "Zanî bir zaniye veya müşriklerden başkasını nikâh etmez. Zaniye, onu da bir zanî veya müşrikten başkası nikâh etmez. Mü'minlere ise, bu haram kılındı.",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n2842"
+    },
+    {
+      "ayet": "37:54",
+      "sebep": "Eksik değil. YEK 54 ile 55’i tek numara altında vermiş; “ikinci cümle” bizde 37:55 olarak duruyor. Yenda da 54’ü bizdeki gibi veriyor. Düzeltme gerekmez.",
+      "bulunanMetin": "Nasıl, der, bir bakıştırır mısınız?",
+      "kaynakUrl": "https://archive.org/details/hak-dini-kuran-dili-1-10-elmalili-hamdi-yazir-yenda-yay./page/n3276"
+    }
+  ]
+}

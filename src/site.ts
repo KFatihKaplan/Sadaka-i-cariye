@@ -10,6 +10,7 @@ export const SITE = {
 
 export const BOLUMLER = [
   { id: 'sorular', ad: 'Sorular', ikon: 'sorular', aciklama: 'Hükümlere hangi delilden varıldığını soru soru izle.' },
+  { id: 'ibadet', ad: 'İbadet', ikon: 'ibadet', aciklama: 'Namaz vakitleri, özel günler, zekât hesabı ve namazın kılınışı; delili ve kaynağıyla.' },
   { id: 'kitaplik', ad: 'Kitaplık', ikon: 'kitaplik', aciklama: "Kur'an ve meal okuyucu, telifsiz eserler." },
   { id: 'kelam', ad: 'Kelam', ikon: 'kelam', aciklama: 'İnanç konularında akıl yürütmeyi adım adım gör.' },
   { id: 'hadis-usulu', ad: 'Hadis Usulü', ikon: 'agac', aciklama: 'Rivayetlerin nasıl sınıflandırıldığını ağaç üzerinde keşfet.' },

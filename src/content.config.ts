@@ -44,7 +44,7 @@ const konular = defineCollection({
     .object({
       baslik: z.string(),
       soru: z.string(),
-      bolum: z.enum(['sorular', 'kelam', 'hadis-usulu']),
+      bolum: z.enum(['sorular', 'ibadet', 'kelam', 'hadis-usulu']),
       ...onayAlanlari,
       sira: z.number().default(100),
       kisaCevap: z.string(),
@@ -54,12 +54,14 @@ const konular = defineCollection({
           tur: z.enum(['yok', 'zaman-cizgisi', 'ozel']),
           /** tur "ozel" ise bileşenin adı: src/components/gorsel/<bilesen>.astro */
           bilesen: z.string().regex(/^[A-Z][A-Za-z0-9]+$/).optional(),
+          /** Görselin sayfadaki yeri. ozet: Özet katmanında (varsayılan). ust: başlığın hemen altında (araç sayfaları: vakitler, hesap). */
+          yer: z.enum(['ozet', 'ust']).default('ozet'),
           /** Kartlarda görünen kısa ad. Örn: "Kaydıraçlı borç simülasyonu" */
           ad: z.string().optional(),
           /** Görselin metinleri ve sayıları; bileşene "veri" olarak verilir. Biçimi bileşen belirler. */
           veri: z.unknown().optional(),
         })
-        .default({ tur: 'yok' }),
+        .default({ tur: 'yok', yer: 'ozet' }),
       dayanaklar: z.array(dayanak).default([]),
       ayetler: z
         .array(
