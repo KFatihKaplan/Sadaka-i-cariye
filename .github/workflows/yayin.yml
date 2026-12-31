@@ -37,7 +37,7 @@ jobs:
       # Site sahibinin kararı (31.12.2026): onay süreci bitene kadar site ÖNİZLEME modunda yayımlanır.
       # Taslak ve incelemedeki içerik "onaylanmadı" bandıyla görünür; her sayfa arama motorlarına kapalıdır (noindex).
       # Yalnız onaylı içeriği yayımlamak için aşağıdaki PUBLIC_ICERIK_MODU satırını silmek yeter.
-      - name: Derle (önizleme: taslaklar bantla görünür)
+      - name: "Derle (önizleme modu, taslaklar bantla görünür)"
         run: npm run build
         env:
           PUBLIC_ICERIK_MODU: onizleme
