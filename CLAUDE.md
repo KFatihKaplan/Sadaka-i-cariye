@@ -26,7 +26,8 @@ Kullanıcıyla Türkçe konuş; kıdemli geliştirici değil, önemli teknik kar
 - Ses: doğrulanmış serbest kayıt yok; oynatıcı gizli kalır.
 - Hadis Türkçesi: sitenin kendi anlam aktarımı (`ceviriTuru: editor-meali`).
 - Kullanılmaz: Quran.com / Quran Foundation verisi, KFGQPC Hafs yazı tipi, telifli tenkitli neşirlerin metni (yalnız karşılaştırma için bakılır).
-- Yayın: GitHub Pages, herkese açık depo. Taslaklar yalnız yerelde görünür.
+- Yayın: GitHub Pages, herkese açık depo. **31.12.2026 kararı:** onay süreci bitene kadar site önizleme modunda yayımlanır (`PUBLIC_ICERIK_MODU=onizleme`; iş akışında): taslaklar “onaylanmadı” bandıyla görünür, sayfalar `noindex`tir, bağlantı paylaşılmaz. `durum` onayı yine yalnız kullanıcıda.
+- İbadet ve uygulama sayfaları (namaz, zekât, vakitler vb.) **Hanefî mezhebine göre** yazılır; dört mezhep ayrı ayrı anlatılmaz, sayfada “Hanefî mezhebine göre” notu durur (31.12.2026 kararı).
 
 ## Kod
 - Astro + TypeScript strict, statik çıktı. Sunucu, veritabanı, üyelik yok.

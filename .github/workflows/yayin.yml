@@ -34,9 +34,13 @@ jobs:
         run: npm run kontrol
       - id: pages
         uses: actions/configure-pages@v6
-      - name: Derle (yalnız onaylı içerik)
+      # Site sahibinin kararı (31.12.2026): onay süreci bitene kadar site ÖNİZLEME modunda yayımlanır.
+      # Taslak ve incelemedeki içerik "onaylanmadı" bandıyla görünür; her sayfa arama motorlarına kapalıdır (noindex).
+      # Yalnız onaylı içeriği yayımlamak için aşağıdaki PUBLIC_ICERIK_MODU satırını silmek yeter.
+      - name: Derle (önizleme: taslaklar bantla görünür)
         run: npm run build
         env:
+          PUBLIC_ICERIK_MODU: onizleme
           # Adres ve alt yol GitHub'dan gelir; kullanıcı adı ve depo adı koda yazılmaz.
           SITE_ADRESI: ${{ steps.pages.outputs.origin }}
           ALT_YOL: ${{ steps.pages.outputs.base_path }}
