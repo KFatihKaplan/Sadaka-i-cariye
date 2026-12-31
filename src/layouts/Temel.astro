@@ -86,6 +86,10 @@ const mealStili = mealKimlikleri
   main { padding: var(--b5) var(--b4) var(--b7); max-width: var(--icerik-genislik); }
   main:focus { outline: none; }
   @media (min-width: 900px) {
-    main { margin-left: var(--menu-genislik); padding: var(--b7) clamp(32px, 5vw, 72px) var(--b8); }
+    /* İçerik menünün sağındaki alanı kullanır; alan içerik genişliğinden büyükse artan boşluk iki yana eşit dağılır. */
+    main {
+      margin-left: max(var(--menu-genislik), calc((100vw - var(--icerik-genislik) + var(--menu-genislik)) / 2));
+      padding: var(--b7) clamp(32px, 5vw, 72px) var(--b8);
+    }
   }
 </style>

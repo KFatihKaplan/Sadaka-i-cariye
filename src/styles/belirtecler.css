@@ -13,7 +13,11 @@
 
   --b1: 4px; --b2: 8px; --b3: 12px; --b4: 16px; --b5: 24px; --b6: 32px; --b7: 48px; --b8: 72px;
   --menu-genislik: 264px;
-  --icerik-genislik: 1080px;
+  /* Geniş ekranda içerik sağa doğru açılır (1.1.2027: 1080 px'te kalıp ortada sıkışıyordu). */
+  --icerik-genislik: 1600px;
+  --okuma-genislik: 66ch;   /* uzun metnin satır boyu */
+  --yan-sutun: 280px;       /* konu sayfasında geniş ekranda sağdaki "Bu sayfada" sütunu */
+  --genis-ekran: 1600px;    /* bilgi amaçlı: @media sorgularında değişken kullanılamadığı için aynı sayı elle yazılır */
   --dokunma: 44px; /* en küçük dokunma hedefi */
   --gecis: 0.15s ease;
 }

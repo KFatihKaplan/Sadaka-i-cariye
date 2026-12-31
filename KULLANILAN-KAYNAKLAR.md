@@ -6,7 +6,7 @@ Lisansların ayrıntısı ve doğrulama notları `LISANSLAR.md` dosyasındadır.
 
 ## 1. Kısa cevap
 
-- Site ücretsizdir, reklam ve gelir yoktur. Bütün içerik şu an **taslak**tır; hiçbiri yayında değildir.
+- Site ücretsizdir, reklam ve gelir yoktur. Bütün içerik şu an **incelemede**dir, hiçbiri onaylanmamıştır. Site önizleme modunda yayımlanır: her sayfada “onaylanmadı” bandı durur, sayfalar arama motorlarına kapalıdır.
 - Sitede 26 konu, 214 hadis kaydı ve 191 ayrı kaynak kullanılıyor.
 - **Anlatım metinlerinin tamamı sitenin kendi cümleleridir.** Kaynaklardan yalnız (a) kısa alıntı ve (b) bağlantı alınır.
 - Alıntıların büyük bölümü **müellifi yüzyıllar önce vefat etmiş klasik eserlerden**, özgün dilinde (Arapça) yapılır: 78 eser, 1555 alıntı, 214 hadis metni.

@@ -46,6 +46,10 @@ npm run build      # canlı derleme: yalnız onaylı içerik
 | `arastirma/` | Kaynaklardan kopyalanan alıntılar ve içerik dosyalarını üreten betikler |
 | `tasarim-onizleme/` | Tasarım maketleri (yayına girmez) |
 
+## İçeriği inceleyecek kişi için
+
+Önce [INCELEME-REHBERI.md](INCELEME-REHBERI.md): site nedir, hangi kaynaklar kullanıldı, bir bilgi nasıl teyit edilir, konu konu özet. Ayrıntılı kontrol listesi [DOGRULAMA.md](DOGRULAMA.md), kaynak dökümü [KULLANILAN-KAYNAKLAR.md](KULLANILAN-KAYNAKLAR.md).
+
 ## Yayın
 
 `main` dalına gönderilen her değişiklik GitHub Actions ile derlenir ve derlenen site `gh-pages` dalına gönderilir; GitHub Pages o dalı yayımlar (`.github/workflows/yayin.yml`). Depo ayarı: Settings → Pages → “Deploy from a branch”, dal `gh-pages`, klasör `/ (root)`.

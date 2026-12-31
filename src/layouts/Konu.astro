@@ -15,7 +15,7 @@ import ZamanCizgisi from '../components/konu/ZamanCizgisi.astro';
 import DayanakEtiketi from '../components/ortak/DayanakEtiketi.astro';
 import Ikon from '../components/ortak/Ikon.astro';
 import Metin from '../components/ortak/Metin.astro';
-import { hadisGetir, ilgiliSorular, kaynakGetir, konulariGetir, type Konu } from '../lib/icerik';
+import { hadisGetir, ilgiliSorular, kaynakGetir, konulariGetir, konuYolu, type Konu } from '../lib/icerik';
 import { ayetAdi } from '../lib/kuran';
 import { bolumCapasi, yol } from '../lib/yollar';
 import { BOLUMLER, MEZHEP_ADLARI } from '../site';
@@ -49,6 +49,18 @@ const derinBolumler = bolumler.filter((b) => b.katman === 'derin');
 const capa = bolumCapasi;
 const paragraflar = (metin: string) => metin.split(/\n+/).map((p) => p.trim()).filter(Boolean);
 
+// Geniş ekranda sağ sütunda duran "Bu sayfada" listesi: sayfadaki başlıkların çapaları.
+const icindekiler: { hedef: string; ad: string; alt?: boolean }[] = [
+  { hedef: '#ozet', ad: 'Özet' },
+  { hedef: '#aciklama', ad: 'Açıklama' },
+  ...ayetler.map((a) => ({ hedef: `#${a.kimlik}`, ad: ayetAdi(a.ref), alt: true })),
+  ...(adimlar.length > 0 ? [{ hedef: '#delil', ad: v.adimlarBasligi ?? 'Delil: hükme nasıl varıldı?', alt: true }] : []),
+  ...aciklamaBolumleri.map((b) => ({ hedef: `#${capa(b.baslik)}`, ad: b.baslik, alt: true })),
+  ...(hikmetler.length > 0 ? [{ hedef: '#hikmet', ad: v.hikmetBasligi ?? 'Hikmeti: bu hüküm neyi gözetir?', alt: true }] : []),
+  ...(itirazlar.length > 0 ? [{ hedef: '#itiraz', ad: 'İtirazlar ve cevaplar', alt: true }] : []),
+  { hedef: '#derin', ad: 'Derin: görüşler ve kaynaklar' },
+];
+
 // Konuya özel görsel: src/components/gorsel/<bilesen>.astro (dosyayı eklemek yeterli, burası değişmez)
 const gorselModulleri = import.meta.glob<{ default: (props: { veri: unknown; konu: Konu }) => unknown }>('../components/gorsel/*.astro', { eager: true });
 let OzelGorsel: ((props: { veri: unknown; konu: Konu }) => unknown) | undefined;
@@ -79,6 +91,8 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
 ---
 
 <Temel baslik={v.baslik} aciklama={v.kisaCevap} durum={v.durum}>
+ <div class="konu-duzeni">
+ <div class="ana-sutun">
   <nav class="ekmek" aria-label="Konum"><a href={yol(`/${bolum.id}/`)}>{bolum.ad}</a> › {v.baslik}</nav>
 
   <header class="konu-basligi">
@@ -327,9 +341,51 @@ const kaynaklar = (await Promise.all([...kaynakKimlikleri].map((id) => kaynakGet
       </>
     )
   }
+ </div>
+
+ <!-- Yalnız geniş ekranda görünür; dar ekranda aynı işi üstteki katman düğmeleri görür. -->
+ <aside class="yan-sutun">
+  <nav aria-label="Bu sayfada">
+    <p class="yan-baslik">Bu sayfada</p>
+    <ol>
+      {icindekiler.map((oge) => <li class:list={{ alt: oge.alt }}><a href={oge.hedef}>{oge.ad}</a></li>)}
+    </ol>
+  </nav>
+  {
+    ilgili.length > 0 && (
+      <nav aria-label="İlgili sorular">
+        <p class="yan-baslik">Buradan nereye?</p>
+        <ul>
+          {ilgili.map((k) => <li><a href={yol(konuYolu(k))}>{k.data.baslik}</a></li>)}
+        </ul>
+      </nav>
+    )
+  }
+ </aside>
+ </div>
 </Temel>
 
 <style>
+  /* Geniş ekranda iki sütun: metin + sağda yapışkan "Bu sayfada". Dar ekranda sağ sütun hiç görünmez. */
+  .ana-sutun { min-width: 0; }
+  .yan-sutun { display: none; }
+  @media (min-width: 1600px) {
+    .konu-duzeni { display: grid; grid-template-columns: minmax(0, 1fr) var(--yan-sutun); gap: var(--b7); align-items: start; }
+    .yan-sutun {
+      display: grid; gap: var(--b5); position: sticky; top: var(--b5);
+      max-height: calc(100vh - var(--b7)); overflow-y: auto; padding: var(--b4) 0 var(--b4) var(--b5);
+      border-left: 1px solid var(--cizgi); font-size: .9rem;
+    }
+    /* Sağ sütun aynı işi gördüğü için üstteki üç düğme gizlenir. */
+    .konu-duzeni .katmanlar { display: none; }
+  }
+  .yan-baslik { font: 700 .72rem var(--yazi-arayuz); letter-spacing: .08em; text-transform: uppercase; color: var(--ikincil); margin-bottom: var(--b2); }
+  .yan-sutun ol, .yan-sutun ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+  .yan-sutun a { display: block; padding: 6px var(--b2); border-radius: var(--yaricap); text-decoration: none; color: var(--metin); line-height: 1.35; }
+  .yan-sutun a:hover { background: var(--vurgu-yumusak); color: var(--vurgu); }
+  .yan-sutun li.alt a { padding-left: var(--b4); color: var(--metin-soluk); font-size: .86rem; }
+  .yan-sutun li.alt a:hover { color: var(--vurgu); }
+
   .ekmek { font-size: .85rem; color: var(--metin-soluk); margin-bottom: var(--b3); }
   .ekmek a { text-underline-offset: 3px; }
   .konu-basligi { display: grid; gap: var(--b4); margin-bottom: var(--b5); }

@@ -48,7 +48,9 @@ const gectigiYerler = (kimlik: string) => konular.filter((k) => k.data.terimler.
 </Temel>
 
 <style>
-  .sozluk { display: grid; gap: var(--b3); margin: 0; }
+  .sozluk { display: grid; gap: var(--b3); margin: 0; align-items: start; }
+  /* Geniş ekranda kartlar yan yana dizilir. */
+  @media (min-width: 1500px) { .sozluk { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   .sozluk > div {
     display: grid; gap: var(--b2); padding: var(--b4) var(--b5); scroll-margin-top: var(--b8);
     background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yaricap);

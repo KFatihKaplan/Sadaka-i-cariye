@@ -18,6 +18,7 @@ Kullanıcıyla Türkçe konuş; kıdemli geliştirici değil, önemli teknik kar
 ## Verilmiş kararlar
 - Arapça metin: Tanzil (Uthmani), değiştirmeden, kaynak notu ve bağlantıyla.
 - Yazı tipleri: Amiri Quran (Arapça), Literata (okuma), Inter (arayüz); hepsi SIL OFL.
+- Geniş ekran (1.1.2027, kullanıcı isteği): içerik ortada sıkışmaz; `--icerik-genislik` 1600 px, konu sayfasında 1600 px ve üstünde sağda yapışkan “Bu sayfada” sütunu, sözlük iki sütun. Yeni sayfa da 1920 px genişlikte denenir.
 - Tasarım: iki görünüm birlikte yaşar (A "Kâğıt ve Mürekkep", B "Çini"), açık/koyu temayla; kullanıcı Ayarlar sayfasından seçer. Yeni bileşen dördünde de (A/B × açık/koyu) kontrol edilir.
 - Meal: yalnız telifsiz. İkisi de tam metin olarak kullanılır (İzmirli ilk gösterilen, Elmalılı özgün; dipnotsuz); okur düğmeyle aralarında geçer, altında künye ve kaynağa bağlantı durur. **`durum` onayı kullanıcıda.** Ayrıntı `LISANSLAR.md`'de. Tanzil'deki "Elmalılı" ve sadeleştirilmiş sürümler kullanılmaz. Elmalılı'nın dijital metninde satır düşmüş ayetler var (31.12.2026 karşılaştırması); bunlar `meal-ayarlari.json` → `notlar` ile işaretlidir, telifli neşirden tamamlanmaz.
 - Çağdaş kaynaklardan kısa alıntılar şimdilik kalır (kullanıcı bir bilene soracak); dökümü `KULLANILAN-KAYNAKLAR.md`.
@@ -48,6 +49,7 @@ Kullanıcıyla Türkçe konuş; kıdemli geliştirici değil, önemli teknik kar
 - `KULLANILAN-KAYNAKLAR.md`: telif açısından “kimden ne kadar yararlandık” dökümü (betik üretir)
 - `arastirma/<konu>/`: ajanların kaynaklardan kopyaladığı JSON'lar + içerik dosyalarını üreten `uret.mjs` (`indirilen/` ve `goruntuler/` depoya girmez)
 - `arastirma/AJAN-TARIFI.md`: konu ajanlarının ortak tarifi · `RAPORLAR.json`: ajan raporları · `RAPORLAR-IBADET.json`: ibadet konularının raporları · `IBADET-TARIFI.md`: ibadet ajanlarının ek tarifi ve araçların veri sözleşmeleri · `sozluk-ornekleri.json`: eski terimlerin örnek cümleleri · `RAPORLAR-USLUP.json`: üslup düzeltmesi raporları (`uslup-raporlari-al.mjs` workflow günlüğünden çıkarır) · `sozluk-uret.mjs`, `dogrulama-listesi.mjs`: raporlardan sözlüğü ve `DOGRULAMA.md`'yi üretir
+- `INCELEME-REHBERI.md`: onaylayacak kişi için okunaklı giriş (site nedir, kaynaklar, nasıl teyit edilir, konu konu özet; `node scripts/inceleme-rehberi.mjs` üretir)
 - `DOGRULAMA.md`: onaylayacak kişi için konu konu bakılacaklar listesi (betik üretir)
 - `tasarim-onizleme/`: maketler ve ekran görüntüleri (yayına girmez)
 
